@@ -1,0 +1,226 @@
+{
+ "date": "2026-11-30",
+ "checked_since": "2026-11-28",
+ "previous_scored_on": "2026-11-28",
+ "headline": "No changes to the top 10 this week",
+ "method_changed": false,
+ "method_version": "v4",
+ "events_count": 0,
+ "companies_checked": 84,
+ "top10": [
+  {
+   "rank": 1,
+   "company": "The Wireless Infrastructure Company",
+   "score": 92.9,
+   "fit": "IN",
+   "segment": "Wireless networks, towers and fixed wireless",
+   "turnover": 38943912.0,
+   "margin": 0.587225905810387,
+   "access": "Medium",
+   "access_note": "sponsor-owned, sale timing depends on hold year",
+   "town": "London",
+   "confidence": "High",
+   "pts": {
+    "revenue_visibility": 16.0,
+    "growth": 12.8,
+    "strategy_fit": 15.0,
+    "size_fit": 14.1,
+    "margin_quality": 20.0,
+    "balance_sheet": 15.0
+   }
+  },
+  {
+   "rank": 2,
+   "company": "Wifinity",
+   "score": 89.7,
+   "fit": "IN",
+   "segment": "Fibre and wired telecoms networks",
+   "turnover": 39805588.0,
+   "margin": 0.41600382840720757,
+   "access": "Low",
+   "access_note": "sponsor bought in the last 2 years, unlikely to sell soon",
+   "town": "London",
+   "confidence": "High",
+   "pts": {
+    "revenue_visibility": 15.0,
+    "growth": 13.9,
+    "strategy_fit": 15.0,
+    "size_fit": 15.0,
+    "margin_quality": 15.8,
+    "balance_sheet": 15.0
+   }
+  },
+  {
+   "rank": 3,
+   "company": "VEA Group",
+   "score": 87.4,
+   "fit": "IN",
+   "segment": "Building and maintaining telecoms and utility networks",
+   "turnover": 32560948.0,
+   "margin": 0.2334146244024491,
+   "access": "Low-Medium",
+   "access_note": "UK arm of an overseas founder group, carve-out needed",
+   "town": "Bracknell",
+   "confidence": "High",
+   "pts": {
+    "revenue_visibility": 12.0,
+    "growth": 15.0,
+    "strategy_fit": 15.0,
+    "size_fit": 15.0,
+    "margin_quality": 15.4,
+    "balance_sheet": 15.0
+   }
+  },
+  {
+   "rank": 4,
+   "company": "The Networking People (TNP)",
+   "score": 82.1,
+   "fit": "IN",
+   "segment": "Other telecoms networks",
+   "turnover": 18099102.0,
+   "margin": 0.12734206371122722,
+   "access": "Low",
+   "access_note": "sponsor bought in the last 2 years, unlikely to sell soon",
+   "town": "Lancaster",
+   "confidence": "High",
+   "pts": {
+    "revenue_visibility": 14.0,
+    "growth": 15.0,
+    "strategy_fit": 15.0,
+    "size_fit": 15.0,
+    "margin_quality": 9.6,
+    "balance_sheet": 13.5
+   }
+  },
+  {
+   "rank": 5,
+   "company": "Redwood Technologies Group",
+   "score": 81.8,
+   "fit": "ADJACENT",
+   "segment": "Other telecoms networks",
+   "turnover": 80319834.0,
+   "margin": 0.161082915086702,
+   "access": "High",
+   "access_note": "founder-owned, proprietary approach possible",
+   "town": "Bracknell",
+   "confidence": "High",
+   "pts": {
+    "revenue_visibility": 18.0,
+    "growth": 13.4,
+    "strategy_fit": 9.0,
+    "size_fit": 15.0,
+    "margin_quality": 11.4,
+    "balance_sheet": 15.0
+   }
+  },
+  {
+   "rank": 6,
+   "company": "Open Fibre Networks",
+   "score": 81.5,
+   "fit": "IN",
+   "segment": "Fibre and wired telecoms networks",
+   "turnover": 27759695.0,
+   "margin": 0.5089354548023672,
+   "access": "Medium",
+   "access_note": "owned via a UK holding company",
+   "town": "Bury St. Edmunds",
+   "confidence": "Medium",
+   "pts": {
+    "revenue_visibility": 18.0,
+    "growth": 15.0,
+    "strategy_fit": 15.0,
+    "size_fit": 15.0,
+    "margin_quality": 14.0,
+    "balance_sheet": 4.5
+   }
+  },
+  {
+   "rank": 7,
+   "company": "Clarus Networks",
+   "score": 81.4,
+   "fit": "IN",
+   "segment": "Wireless networks, towers and fixed wireless",
+   "turnover": 26680567.0,
+   "margin": 0.11508904589621352,
+   "access": "High",
+   "access_note": "founder-owned, proprietary approach possible",
+   "town": "Bathgate",
+   "confidence": "High",
+   "pts": {
+    "revenue_visibility": 14.0,
+    "growth": 15.0,
+    "strategy_fit": 15.0,
+    "size_fit": 15.0,
+    "margin_quality": 8.4,
+    "balance_sheet": 14.0
+   }
+  },
+  {
+   "rank": 8,
+   "company": "Communicate Technology",
+   "score": 79.5,
+   "fit": "ADJACENT",
+   "segment": "Other telecoms networks",
+   "turnover": 13755104.0,
+   "margin": 0.1612189918738528,
+   "access": "Medium",
+   "access_note": "sponsor-owned, sale timing depends on hold year",
+   "town": "Billingham",
+   "confidence": "Medium",
+   "pts": {
+    "revenue_visibility": 15.0,
+    "growth": 15.0,
+    "strategy_fit": 9.0,
+    "size_fit": 15.0,
+    "margin_quality": 10.5,
+    "balance_sheet": 15.0
+   }
+  },
+  {
+   "rank": 9,
+   "company": "Rapid Response Telecoms",
+   "score": 79.2,
+   "fit": "IN",
+   "segment": "Building and maintaining telecoms and utility networks",
+   "turnover": 33104076.0,
+   "margin": 0.1634559442166578,
+   "access": "High",
+   "access_note": "founder-owned, proprietary approach possible",
+   "town": "Barnsley",
+   "confidence": "High",
+   "pts": {
+    "revenue_visibility": 8.0,
+    "growth": 15.0,
+    "strategy_fit": 15.0,
+    "size_fit": 15.0,
+    "margin_quality": 15.5,
+    "balance_sheet": 10.7
+   }
+  },
+  {
+   "rank": 10,
+   "company": "Alert Communications",
+   "score": 79.1,
+   "fit": "ADJACENT",
+   "segment": "Other telecoms networks",
+   "turnover": 10761040.0,
+   "margin": 0.5022290596447927,
+   "access": "Medium",
+   "access_note": "sponsor-owned, sale timing depends on hold year",
+   "town": "London",
+   "confidence": "High",
+   "pts": {
+    "revenue_visibility": 19.0,
+    "growth": 7.0,
+    "strategy_fit": 9.0,
+    "size_fit": 15.0,
+    "margin_quality": 17.5,
+    "balance_sheet": 11.6
+   }
+  }
+ ],
+ "top10_moves": [],
+ "all_moves": [],
+ "events": [],
+ "ranked": 84
+}
