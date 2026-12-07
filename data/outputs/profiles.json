@@ -4581,64 +4581,8 @@
    "infra_confidence": "Low"
   }
  },
- "00714431": {
-  "rank": 80,
-  "confidence": "High",
-  "confidence_reasons": "only adjacent to the thesis",
-  "why": [],
-  "checks": [
-   "Only adjacent to the investment case: confirm it owns or runs infrastructure",
-   "Repeat revenue is read from the accounts, which rarely give renewal rates: get the contract list and renewal history"
-  ],
-  "history": [
-   {
-    "year": 2022,
-    "sales": 28113730.0,
-    "margin": -0.04904116244980655,
-    "basis": "Operating profit"
-   },
-   {
-    "year": 2023,
-    "sales": 28804127.0,
-    "margin": 0.013867943298541907,
-    "basis": "Operating profit"
-   },
-   {
-    "year": 2024,
-    "sales": 26005566.0,
-    "margin": 0.0016076558379848375,
-    "basis": "Operating profit"
-   },
-   {
-    "year": 2025,
-    "sales": 26051888.0,
-    "margin": 0.0110711745728371,
-    "basis": "Operating profit"
-   }
-  ],
-  "ebitda": 341638.0,
-  "interest_cover": null,
-  "revenue_mix": "Strategic report: survey, design and installation projects; order book of contracts",
-  "revenue_mix_source": "Fourway Communication Limited accounts, latest filing (read 26 Nov 2026)",
-  "capex_share": 0.0033011568754206322,
-  "infra_test": {
-   "revenue_type": "merchant",
-   "revenue_type_basis": "described",
-   "contract_length": "under 1 year",
-   "contract_length_basis": "described",
-   "inflation_linkage": "unknown",
-   "inflation_basis": "inferred",
-   "infra_tier": "hybrid",
-   "tier_reason": null,
-   "barriers_to_entry": null,
-   "essential_service": null,
-   "evidence": "Survey, design and installation projects; order book of contracts.",
-   "source": "Fourway accounts (filed Dec 2025), strategic report",
-   "infra_confidence": "Low"
-  }
- },
  "03868503": {
-  "rank": 81,
+  "rank": 80,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing; only adjacent to the thesis",
   "why": [
@@ -4690,6 +4634,69 @@
    "evidence": "IT consultancy, maintenance and hardware; the growing hardware-as-a-service part runs on 3\u20137 year terms.",
    "source": "Medhurst accounts (filed Jul 2026), accounting policy",
    "infra_confidence": "Medium"
+  }
+ },
+ "00714431": {
+  "rank": 81,
+  "confidence": "High",
+  "confidence_reasons": "only adjacent to the thesis",
+  "why": [],
+  "checks": [
+   "Sales fell 14% last year: find out why",
+   "Only adjacent to the investment case: confirm it owns or runs infrastructure",
+   "Repeat revenue is read from the accounts, which rarely give renewal rates: get the contract list and renewal history"
+  ],
+  "history": [
+   {
+    "year": 2022,
+    "sales": 28113730.0,
+    "margin": -0.04904116244980655,
+    "basis": "Operating profit"
+   },
+   {
+    "year": 2023,
+    "sales": 28804127.0,
+    "margin": 0.013867943298541907,
+    "basis": "Operating profit"
+   },
+   {
+    "year": 2024,
+    "sales": 26005566.0,
+    "margin": 0.0016076558379848375,
+    "basis": "Operating profit"
+   },
+   {
+    "year": 2025,
+    "sales": 26051888.0,
+    "margin": 0.0110711745728371,
+    "basis": "Operating profit"
+   },
+   {
+    "year": 2026,
+    "sales": 22405282.0,
+    "margin": 0.008463227555002431,
+    "basis": "Operating profit"
+   }
+  ],
+  "ebitda": 230555.0,
+  "interest_cover": null,
+  "revenue_mix": "Strategic report: survey, design and installation projects; order book of contracts",
+  "revenue_mix_source": "Fourway Communication Limited accounts, latest filing (read 26 Nov 2026)",
+  "capex_share": 0.0033011568754206322,
+  "infra_test": {
+   "revenue_type": "merchant",
+   "revenue_type_basis": "described",
+   "contract_length": "under 1 year",
+   "contract_length_basis": "described",
+   "inflation_linkage": "unknown",
+   "inflation_basis": "inferred",
+   "infra_tier": "hybrid",
+   "tier_reason": null,
+   "barriers_to_entry": null,
+   "essential_service": null,
+   "evidence": "Survey, design and installation projects; order book of contracts.",
+   "source": "Fourway accounts (filed Dec 2025), strategic report",
+   "infra_confidence": "Low"
   }
  },
  "09180490": {

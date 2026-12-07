@@ -1,6 +1,6 @@
 /home/runner/work/infra-deal-scanner/infra-deal-scanner/scripts/lenses.py:16: Pandas4Warning: 'str' is not supported as a fill value for float64 dtype. In a future version, calling fillna with an incompatible value will raise. Explicitly cast to a common dtype before filling.
   OV = pd.read_csv(f'{CFG}/demand_driver_overrides.csv', dtype={'CompanyNumber': str}).fillna('').set_index('CompanyNumber')
-## Deal types and correlation (2026-11-30)
+## Deal types and correlation (2026-12-07)
 
 **The top 10 is about 5 independent bets, not 10.**
 

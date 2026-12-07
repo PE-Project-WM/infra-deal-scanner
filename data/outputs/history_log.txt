@@ -1,5 +1,5 @@
 /home/runner/work/infra-deal-scanner/infra-deal-scanner/scripts/history.py:66: Pandas4Warning: 'ndarray' is not supported as a fill value for float64 dtype. In a future version, calling fillna with an incompatible value will raise. Explicitly cast to a common dtype before filling.
   tagged['bank_debt'] = tagged['bank_debt'].fillna(tagged['bank_debt_overdraft'])
-Saved history.csv (1921 company-years) and history_summary.csv (818 companies)
-Years of sales read: {1: 43, 2: 579, 3: 65, 4: 130, 5: 1}
+Saved history.csv (1923 company-years) and history_summary.csv (818 companies)
+Years of sales read: {1: 42, 2: 580, 3: 65, 4: 129, 5: 2}
 Companies with a year confirmed by two filings: 185
