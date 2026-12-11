@@ -213,6 +213,33 @@ ul.plain li{padding:3px 0}
 .mx-panel .why{margin:0;padding:0;list-style:none;font-size:14px;color:var(--soft)}.mx-panel .why li{position:relative;padding:3px 0 3px 16px}
 .mx-panel .why li::before{content:"";position:absolute;left:0;top:11px;width:6px;height:6px;border-radius:50%;background:var(--pink)}
 .mx-panel .more{display:flex;align-items:flex-start;gap:7px;margin:8px 0 0;font-size:12px;color:#6B7478;max-width:none}.mx-panel .more svg{flex:none;margin-top:2px}
+.tabs3{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;padding:3px;margin-top:2px;background:#121516;border:1px solid var(--line);border-radius:8px}
+.tabs3 button{background:none;border:0;border-radius:6px;padding:9px 4px;font:inherit;font-size:13px;font-weight:500;color:var(--muted);cursor:pointer;transition:background .12s,color .12s}
+.tabs3 button:hover{color:var(--text)}
+.tabs3 button[aria-selected=true]{background:#2A3033;color:var(--text)}
+.tabs3 button:focus-visible{outline:2px solid var(--pink-text);outline-offset:1px}
+.panes3{position:relative}
+.pane3{padding:6px 0 2px}
+.pane3 dl{margin:0;font-size:14px}
+.kv3{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-top:1px solid var(--line)}
+.kv3 dt{color:var(--muted)}.kv3 dd{margin:0;text-align:right;color:var(--text)}
+.sc3{position:relative;display:flex;align-items:baseline;gap:6px}
+.sc3 b{font-family:var(--head);font-weight:800;font-size:52px;letter-spacing:-.04em;line-height:1}
+.sc3>span:not(.info){font-size:16px;color:var(--muted);font-weight:500}
+.info{position:static;align-self:center;margin-left:4px;width:18px;height:18px;border-radius:50%;border:1px solid #4A5357;color:var(--muted);font-size:11px;font-weight:600;font-style:italic;font-family:Georgia,serif;display:inline-flex;align-items:center;justify-content:center;cursor:help}
+.info:hover,.info:focus-visible{border-color:var(--pink-text);color:var(--text);outline:none}
+.tip{position:absolute;left:0;top:calc(100% + 8px);width:min(300px,100%);padding:10px 12px;border-radius:6px;background:#0E1112;border:1px solid var(--line);box-shadow:0 10px 30px rgba(0,0,0,.5);font:400 12.5px/1.5 Inter,system-ui,sans-serif;font-style:normal;color:var(--soft);text-align:left;opacity:0;visibility:hidden;transition:opacity .15s;z-index:5;pointer-events:none}
+.info:hover .tip,.info:focus .tip{opacity:1;visibility:visible}
+.bar3{height:4px;background:var(--line);border-radius:2px;margin:14px 0 10px}.bar3 i{display:block;height:4px;border-radius:2px;background:var(--pink)}
+.rank3{margin:0 0 10px;font-size:14px;color:var(--soft)}
+.lbl3{margin:4px 0 2px;font-size:12px;font-weight:600;color:var(--muted)}
+.ev3{margin:0;font-family:var(--head);font-weight:800;font-size:34px;letter-spacing:-.03em;line-height:1.1}.ev3s{font-size:24px}
+.sub3{margin:6px 0 12px;font-size:12.5px;color:var(--muted);line-height:1.5}
+.why3{list-style:none;margin:6px 0 0;padding:0;font-size:14.5px;color:var(--text)}
+.why3 li{position:relative;padding:8px 0 8px 18px;border-bottom:1px solid var(--line)}.why3 li:last-child{border-bottom:0}
+.why3 li::before{content:"";position:absolute;left:0;top:16px;width:6px;height:6px;border-radius:50%;background:var(--pink)}
+.fine3{margin:12px 0 0;font-size:12px;color:#7D868A;line-height:1.5}
+.mx-panel .go{width:100%;text-align:center}
 .mx-hint{position:absolute;top:14px;left:50%;z-index:2;transform:translate(-50%,-4px);margin:0;padding:8px 14px;border:1px solid #5A2236;border-left:3px solid var(--pink);border-radius:6px;background:rgba(18,21,22,.92);font-size:13px;color:var(--soft);white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .45s ease,transform .45s ease}
 .mx-hint.show{opacity:1;transform:translate(-50%,0)}
 .mx-panel .tz{margin:0;font-size:14px;color:var(--soft)}
@@ -236,7 +263,7 @@ ul.plain li{padding:3px 0}
   .mx-panel.open{transform:none;visibility:visible;transition:transform .25s ease}
   .mx-panel{max-height:62vh;padding-bottom:0;gap:12px}
   .mx-panel .go{position:sticky;bottom:0;display:block;width:auto;margin:4px -20px 0;border-radius:0;text-align:center;padding:16px 20px;box-shadow:0 -12px 18px var(--surface)}
-  .mx-score b{font-size:44px}
+  .sc3 b{font-size:46px}
 }
 @media (max-width:820px){
   .mx-sec h2{font-size:32px}
@@ -545,21 +572,52 @@ __BACKTEST__
     sel = id; nodes[id].classList.add('sel'); nodes[id].parentNode.appendChild(nodes[id]);
     document.querySelectorAll('.tk').forEach(function(b){ b.classList.toggle('on', c.top && +b.dataset.rank === c.r); });
     var secName = (D.sectors.filter(function(x){ return x.id === c.sec; })[0] || {}).name || '';
-    var more = function(t){ return '<p class="more">' + lock + '<span>' + t + '</span></p>'; };
-    var kv = function(k, v, cls){ return v ? '<div' + (cls ? ' class="' + cls + '"' : '') + '><dt>' + k + '</dt><dd>' + esc(v) + '</dd></div>' : ''; };
+    var ord = function(n){ var v = n % 100; return n + ((v > 10 && v < 14) ? 'th' : ({1: 'st', 2: 'nd', 3: 'rd'}[n % 10] || 'th')); };
+    var kv = function(k, v){ return v ? '<div class="kv3"><dt>' + k + '</dt><dd>' + esc(v) + '</dd></div>' : ''; };
+    var fine = function(t){ return '<p class="fine3">' + t + '</p>'; };
+    var tabs = [['score', 'Score'], ['fin', 'Financials'], ['why', 'Why it ranks']];
+    var panes = {
+      score: '<div class="sc3"><b>' + fmt(c.s, 1) + '</b><span>/100</span>' +
+               '<span class="info" tabindex="0" role="button" aria-label="What the score means" aria-describedby="sc-tip">i<span class="tip" role="tooltip" id="sc-tip">' +
+               'How well the company fits the written investment thesis, out of 100. It combines six weighted criteria (revenue visibility, margin quality, growth, strategy fit, size fit and balance sheet), each read from filed accounts. Companies are ranked by this score.</span></span></div>' +
+             '<div class="bar3"><i style="width:' + c.s + '%"></i></div>' +
+             '<p class="rank3">Ranked ' + ord(c.r) + ' of ' + D.total + ' screened targets</p>' +
+             '<dl>' + kv('Confidence in the figures', c.conf) + '</dl>',
+      fin: (c.ev
+              ? '<p class="lbl3">Indicative enterprise value</p><p class="ev3">' + esc(c.ev) + '</p>' +
+                '<p class="sub3">Broad range from multiples of filed earnings, before due diligence. Enterprise value, not equity value: debt and cash are not deducted.</p>'
+              : (c.band ? '<p class="lbl3">Indicative size</p><p class="ev3 ev3s">' + esc(c.band) + '</p><p class="sub3">No enterprise value range is estimated for this type of business.</p>' : '')) +
+           '<dl>' + kv('Investment profile', c.type) + kv('Financial data source', 'Filed accounts' + (c.filed ? ' (' + c.filed + ')' : '')) + '</dl>' +
+           fine('Detailed financial information and valuation analysis are available in the research portal.'),
+      why: (c.why.length ? '<ul class="why3">' + c.why.map(function(w){ return '<li>' + esc(w) + '</li>'; }).join('') + '</ul>' : '') +
+           fine('Explore the research portal for the full investment rationale.')
+    };
     detail.innerHTML = '<button type="button" class="x" aria-label="Close">×</button>' +
       (c.top
         ? '<p class="pr">Top 10 opportunity</p><h3>' + esc(c.n) + '</h3><p class="tz">' + esc(c.sub) + ' · ' + esc(c.reg) + '</p>'
-        : '<p class="pr pr-grey">Ranked company · ' + esc(secName) + '</p><h3>' + esc(c.reg) + '</h3><p class="tz">Company name in the research portal.</p>') +
-      '<div class="blk"><h4>Investment score</h4><div class="mx-score"><b>' + fmt(c.s, 1) + '<small>/100</small></b>' +
-        '<span class="rk"><strong>#' + c.r + '</strong>of ' + D.total + ' ranked</span></div><div class="mx-meter"><i style="width:' + c.s + '%"></i></div>' +
-        (c.conf ? '<dl class="kv" style="margin-top:8px">' + kv('Confidence in the figures', c.conf) + '</dl>' : '') + '</div>' +
-      '<div class="blk"><h4>Financial profile</h4><dl class="kv">' + kv('Indicative price', c.price, 'em') + kv('Type of deal', c.type) + '</dl>' +
-        more('Access the research portal for the complete financial profile.') + '</div>' +
-      '<div class="blk"><h4>Why it ranks</h4>' +
-        (c.why.length ? '<ul class="why">' + c.why.map(function(w){ return '<li>' + esc(w) + '</li>'; }).join('') + '</ul>' : '') +
-        more('Explore the research portal for the full investment rationale.') + '</div>' +
+        : '<p class="pr pr-grey">Ranked target · ' + esc(secName) + '</p><h3>' + esc(c.reg) + '</h3><p class="tz">Company name in the research portal</p>') +
+      '<div class="tabs3" role="tablist" aria-label="Company research preview">' + tabs.map(function(t, i){
+        return '<button type="button" role="tab" id="tab-' + t[0] + '" aria-controls="pane-' + t[0] + '" aria-selected="' + (i === 0) + '" tabindex="' + (i === 0 ? 0 : -1) + '">' + t[1] + '</button>'; }).join('') + '</div>' +
+      '<div class="panes3">' + tabs.map(function(t, i){
+        return '<div class="pane3" role="tabpanel" id="pane-' + t[0] + '" aria-labelledby="tab-' + t[0] + '"' + (i ? ' hidden' : '') + '>' + panes[t[0]] + '</div>'; }).join('') + '</div>' +
       '<a class="btn btn-primary go" href="platform.html#company-' + c.r + '">Access full research</a>';
+    var tbs = detail.querySelectorAll('[role=tab]');
+    function show(i){
+      tbs.forEach(function(t, j){ var on = i === j; t.setAttribute('aria-selected', on); t.tabIndex = on ? 0 : -1;
+        detail.querySelector('#' + t.getAttribute('aria-controls')).hidden = !on; });
+    }
+    tbs.forEach(function(t, i){
+      t.addEventListener('click', function(){ show(i); });
+      t.addEventListener('keydown', function(e){
+        var k = {ArrowRight: 1, ArrowLeft: -1}[e.key]; if (e.key === 'Home') k = -i; if (e.key === 'End') k = tbs.length - 1 - i;
+        if (k == null) return; e.preventDefault(); var n = (i + k + tbs.length) % tbs.length; show(n); tbs[n].focus(); });
+    });
+    // all three panes share the tallest height, so the button never moves between tabs
+    requestAnimationFrame(function(){   // measured once the panel is open (it is not laid out while hidden)
+      var ps = detail.querySelectorAll('.pane3'), h = 0;
+      ps.forEach(function(p){ var was = p.hidden; p.hidden = false; h = Math.max(h, p.offsetHeight); p.hidden = was; });
+      var box = detail.querySelector('.panes3'); if (box) box.style.minHeight = h + 'px';
+    });
     detail.querySelector('.x').addEventListener('click', function(){ close(); nodes[id].focus(); });
     panel.classList.add('open');
     if (narrow.matches) {   // phone: keep the chosen marker in view above the bottom panel

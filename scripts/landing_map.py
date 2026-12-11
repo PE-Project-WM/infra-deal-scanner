@@ -39,30 +39,42 @@ def money_range(lo, hi):
 
 
 def considerations(why):
-    """High-level reasons from the screening, without the figures (those are portal detail).
-    Ownership reasons are left out: ownership belongs to the portal."""
+    """Investment-oriented wording of the screening's own reasons (profiles.json), without figures.
+    A line appears only where the research has that reason; ownership reasons stay in the portal."""
     import re
     out = []
     for w in why or []:
-        if w.startswith('Founder-owned') or 'owned' in w.lower():
+        lw = w.lower()
+        if 'owned' in lw:
             continue
-        if w.startswith('EBITDA of'):
+        if w.startswith('Squarely inside the investment case'):
+            w = 'Strong alignment with the investment thesis'
+        elif w.startswith('EBITDA of'):
             m = re.search(r'buyers target for (.+)$', w)
-            w = f'Earnings inside the range buyers target for {m.group(1)}' if m else ''
+            w = f'Earnings in the size range buyers target for {m.group(1)}' if m else ''
         elif re.match(r'Sales up .* a year over', w):
-            w = 'Several years of sales growth'
+            w = 'Consistent revenue growth over several years'
         elif w.startswith('Sales up') and 'last year' in w:
-            w = 'Sales grew last year'
+            w = 'Revenue growth in the latest year'
         elif w.startswith('High margin'):
-            w = 'High margin'
+            w = 'Established profitability with high margins'
         elif w.startswith('Cash of'):
-            w = 'Cash and net assets on the balance sheet'
+            w = 'Balance sheet supported by cash and net assets'
         elif w.startswith('Most sales repeat'):
-            w = 'Most sales repeat'
+            w = 'Predominantly recurring revenue'
+        elif w.startswith('A type of business that usually earns repeat revenue'):
+            w = 'Business model typically associated with recurring revenue'
         w = re.sub(r'\s*\([^)]*\d[^)]*\)', '', w).strip()
         if w and not re.search(r'\d', w) and w not in out:
             out.append(w)
     return out[:3]
+
+
+def filed_month(d):
+    try:
+        return pd.Timestamp(d).strftime('%b %Y')
+    except Exception:
+        return ''
 
 
 def project(lon, lat):
@@ -106,8 +118,13 @@ def build(data, top_ranks):
              # research preview (William, 11 Dec): score, rank, confidence, type, a broad price range and high-level reasons.
              # Exact figures, multiples, weights, rationale detail and ownership stay in the portal.
              'r': a['rank'], 's': round(a['score'], 1), 'conf': str(a.get('confidence') or ''), 'type': a.get('type') or '',
-             'price': money_range(SZ.at[num, 'ev_low'], SZ.at[num, 'ev_high']) if num in SZ.index else '',
+             # enterprise value from multiples of filed EBITDA (size_check.py); where none is estimated, the size band it falls in
+             'ev': money_range(SZ.at[num, 'ev_low'], SZ.at[num, 'ev_high']) if num in SZ.index else '',
+             'band': str(SZ.at[num, 'size_flag']) if num in SZ.index and isinstance(SZ.at[num, 'size_flag'], str) else '',
+             'filed': filed_month(rk.at[a['rank'], 'accounts_filed']) if a['rank'] in rk.index else '',
              'why': considerations(P.get(num, {}).get('why'))}
+        if c['ev']:
+            c.pop('band')
         if c['top']:   # names and sub-sector only for the top 10, already public on the page
             c.update({'n': a['company'], 'sub': a['sector']})
         companies.append(c)
