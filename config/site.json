@@ -1,0 +1,4 @@
+{
+    "_about": "Website settings. contact_email: the address the Request a demonstration button writes to; null hides the button rather than showing one that goes nowhere.",
+    "contact_email": null
+}
