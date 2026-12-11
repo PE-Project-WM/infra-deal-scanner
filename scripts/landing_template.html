@@ -360,10 +360,9 @@ header .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
 #ukmap .m:hover circle.d,#ukmap .m:focus-visible circle.d{fill:#C9CFD2}
 #ukmap .m.top circle.d{fill:var(--pink)}
 #ukmap .m.top circle.h{fill:rgba(255,31,90,.18)}
-@media (prefers-reduced-motion:no-preference){#ukmap .m.top circle.h{fill:rgba(255,31,90,.1)}}
+@media (prefers-reduced-motion:no-preference){#ukmap .m.top circle.h{fill:rgba(255,31,90,.08)}}
 #ukmap .m.sel circle.d{fill:#F2F4F5}#ukmap .m.top.sel circle.d{fill:#FF4F7B}
-#ukmap .m circle.rp{fill:none;stroke:var(--pink);stroke-width:1.2;vector-effect:non-scaling-stroke;opacity:0;transform-box:fill-box;transform-origin:center;animation:radar 3.6s cubic-bezier(.2,.6,.35,1) infinite;animation-delay:calc(var(--d,0s) + var(--k,0) * 1.2s);pointer-events:none}
-@keyframes radar{0%{transform:scale(1);opacity:.45}70%{opacity:.06}100%{transform:scale(3);opacity:0}}
+#ukmap .m circle.rp{fill:none;stroke:#FF3D6E;vector-effect:non-scaling-stroke;opacity:0;pointer-events:none}
 #ukmap .m circle.ring{fill:none;stroke:var(--pink-text);opacity:0}
 #ukmap .m.sel circle.ring,#ukmap .m:focus-visible circle.ring{opacity:1}
 .mx-empty{position:absolute;left:0;bottom:16px;margin:0;font-size:14px;color:var(--soft)}
@@ -456,7 +455,7 @@ header .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
 }
 @media (max-width:400px){.bigs{gap:12px 20px}}
 @media (prefers-reduced-motion:reduce){.mx-hint{transition:none}}
-@media (prefers-reduced-motion:reduce){#ukmap .m circle.rp{animation:none;display:none}.mx-panel{transition:none!important}.ticker{overflow-x:auto}}
+@media (prefers-reduced-motion:reduce){#ukmap .m circle.rp{display:none}.mx-panel{transition:none!important}.ticker{overflow-x:auto}}
 @media (prefers-reduced-motion:reduce){.ticker-track{animation:none}.steps li,.views li,.sector{transition:none}.steps li:hover,.views li:hover,.later .sector:hover{transform:none}}
 @media (max-width:820px){
 }
@@ -725,11 +724,20 @@ __FUNNEL__
     var g = document.createElementNS(NS, 'g');
     g.setAttribute('class', 'm' + (c.top ? ' top' : '')); g.setAttribute('tabindex', '0'); g.setAttribute('role', 'button');
     g.setAttribute('aria-label', c.top ? 'Top 10 opportunity: ' + c.n + ', ' + c.reg : 'Ranked company in ' + c.reg);
-    (c.top ? ['rp', 'rp', 'rp', 'h', 'ring', 'd'] : ['h', 'ring', 'd']).forEach(function(k, i){
+    var ringsOn = c.top && !reduce;   // radio signal: three rings ripple out from each top-10 marker
+    (ringsOn ? ['rp', 'rp', 'rp', 'h', 'ring', 'd'] : ['h', 'ring', 'd']).forEach(function(k, i){
       var ci = document.createElementNS(NS, 'circle'); ci.setAttribute('class', k);
-      if (k === 'rp') ci.style.setProperty('--k', i);   // three rings, a third of a cycle apart
+      if (k === 'rp') {
+        var begin = (-(c.id * 0.73) % 2.7 - i * 0.9).toFixed(2) + 's';   // rings a third of a cycle apart; markers staggered
+        [['r', ''], ['opacity', '.85;0'], ['stroke-width', '2.2;.6']].forEach(function(a){
+          var an = document.createElementNS(NS, 'animate');
+          an.setAttribute('attributeName', a[0]); if (a[1]) an.setAttribute('values', a[1]);
+          an.setAttribute('dur', '2.7s'); an.setAttribute('begin', begin); an.setAttribute('repeatCount', 'indefinite');
+          an.setAttribute('calcMode', 'spline'); an.setAttribute('keyTimes', '0;1'); an.setAttribute('keySplines', '.2 .6 .35 1');
+          ci.appendChild(an);
+        });
+      }
       g.appendChild(ci); });
-    if (c.top) g.style.setProperty('--d', (-(c.id * 0.73) % 3.6).toFixed(2) + 's');   // stagger markers so they never pulse together
     var t = document.createElementNS(NS, 'title'); t.textContent = c.top ? c.n : 'Ranked company'; g.appendChild(t);
     g.addEventListener('click', function(){ select(c.id, false); });
     g.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); select(c.id, false); } });
@@ -775,7 +783,10 @@ __FUNNEL__
         var x = c.x + Math.cos(a) * rad, y = c.y + Math.sin(a) * rad, g = nodes[c.id];
         var cs = g.querySelectorAll('circle'), r = (c.top ? 6 : 4.2) * u, q = function(k){ return g.querySelector('circle.' + k); };
         cs.forEach(function(ci){ ci.setAttribute('cx', x.toFixed(2)); ci.setAttribute('cy', y.toFixed(2)); });
-        g.querySelectorAll('circle.rp').forEach(function(ci){ ci.setAttribute('r', (r * 1.15).toFixed(2)); });
+        g.querySelectorAll('circle.rp').forEach(function(ci){   // ring grows from the dot's edge to about four times its size
+          var a = ci.querySelector('animate[attributeName=r]'), r0 = r * 1.05, r1 = r * 4.2;
+          ci.setAttribute('r', r0.toFixed(2)); if (a) a.setAttribute('values', r0.toFixed(2) + ';' + r1.toFixed(2));
+        });
         q('h').setAttribute('r', c.top ? (r * 2).toFixed(2) : 0);
         q('ring').setAttribute('r', (r + 4.5 * u).toFixed(2)); q('ring').setAttribute('stroke-width', (1.6 * u).toFixed(2));
         q('d').setAttribute('r', r.toFixed(2)); q('d').setAttribute('stroke-width', (1 * u).toFixed(2));
