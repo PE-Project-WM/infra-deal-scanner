@@ -152,6 +152,25 @@ def build(data):
     import landing_map
     map_fill = landing_map.build(data, {int(t['rank']) for t in U['top10']})
 
+    # mandate: revenue band (a screen) and EBITDA target (scored), drawn on log scales, from the sector settings
+    import math
+    TH = json.load(open(f'{ROOT}/config/thesis/digital.json'))
+    rlo, rhi = TH['size_band_gbp']['turnover_min'], TH['size_band_gbp']['turnover_max']
+    spots = [v['ebitda_sweet_spot_gbp'] for k, v in TH['business_types'].items() if isinstance(v, dict) and v.get('ebitda_sweet_spot_gbp')]
+    elo, ehi = min(a for a, b in spots), max(b for a, b in spots)
+    def band(lo, hi, a, b):   # percent positions on a log10 scale from 10**a to 10**b
+        L = (math.log10(lo) - a) / (b - a) * 100; R = (math.log10(hi) - a) / (b - a) * 100
+        return f'left:{L:.1f}%;right:{100 - R:.1f}%'
+    mandate = (
+        '<div class="mn-chips"><span>United Kingdom</span><span>Privately held</span><span>Infrastructure</span></div>'
+        f'<div class="mn-r"><div class="mn-top"><span>Revenue</span><b>£{rlo / 1e6:g}–{rhi / 1e6:g}m</b></div>'
+        f'<div class="mn-ax"><i style="{band(rlo, rhi, 6, 9)}"></i></div><div class="mn-tk"><span>£1m</span><span>£10m</span><span>£100m</span><span>£1bn</span></div>'
+        '<p class="mn-n"><span class="mn-tag mn-hard">Screen</span>Companies outside this band are excluded.</p></div>'
+        f'<div class="mn-r"><div class="mn-top"><span>EBITDA</span><b>£{elo / 1e6:g}–{ehi / 1e6:g}m</b></div>'
+        f'<div class="mn-ax"><i class="mn-s" style="{band(elo, ehi, 5, 8)}"></i></div><div class="mn-tk"><span>£0.1m</span><span>£1m</span><span>£10m</span><span>£100m</span></div>'
+        '<p class="mn-n"><span class="mn-tag">Scored</span>Target range for buyers, set by business type.</p></div>'
+        f'<p class="mn-src">Bands from the {e(TH.get("sector", "digital").lower())} infrastructure thesis, the sector ranked today.</p>')
+
     page = open(f'{ROOT}/scripts/landing_template.html').read()
     fill = {
         '__UPDATED__': e(updated), '__TICKER__': tick, '__RANKED__': f'{ranked:,}', '__FUNNEL__': '\n'.join(bands), '__FUNNEL_SUMMARY__': e(f'{funnel[0][1]:,} records → {ranked:,} ranked companies.'),
@@ -159,6 +178,7 @@ def build(data):
         '__BACKTEST__': bt_line, '__DEMO__': demo_btn, '__DIGITAL_RANKED__': str(sum(s['ranked'] for s in digital)),
         '__SUBSECTOR_COUNT__': str(len(digital)), '__EXPLORE_CLASS__': 'btn-ghost' if contact else 'btn-primary',
     }
+    fill['__MANDATE__'] = mandate
     fill.update(map_fill)
     for k, v in fill.items():
         page = page.replace(k, v)
