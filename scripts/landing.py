@@ -66,7 +66,7 @@ def build(data):
         a = by_rank.get(int(t['rank']), {})
         attrs = ' aria-hidden="true" tabindex="-1"' if copy else ''
         return (f'<button type="button" class="tk" data-rank="{int(t["rank"])}"{attrs}><i>{int(t["rank"]):02d}</i>'
-                f'<span class="tk-n">{e(t["company"])}</span><b>{t["score"]:.1f}</b><span class="tk-s">{e(a.get("sector") or t["segment"])}</span></button>')
+                f'<span class="tk-n">{e(t["company"])}</span><span class="tk-s">{e(a.get("sector") or t["segment"])}</span></button>')
     tick = ''.join(tick_item(t, False) for t in U['top10']) + ''.join(tick_item(t, True) for t in U['top10'])
 
     # ---- top 10
@@ -77,12 +77,11 @@ def build(data):
         rk = int(t['rank'])
         a = by_rank.get(rk, {})
         sector = a.get('sector') or t['segment']
-        conf = str(t['confidence'])
-        # the blurred cells hold filler, never the real figure, so nothing can be read from the page source
+        # scores, confidence, price and ownership belong to the portal: the cells hold filler, never the real value,
+        # so nothing can be read from the page source
+        locked = lambda filler: f'<td><span class="lock">{lock}<span class="blur" aria-hidden="true">{filler}</span><span class="sr">In the portal</span></span></td>'
         rows.append(f'<tr><td class="rk">{rk}</td><th scope="row">{e(t["company"])}</th><td class="sec">{e(sector)}</td>'
-                    f'<td class="num"><b>{t["score"]:.1f}</b></td><td><span class="conf conf-{e(conf.lower())}">{e(conf)}</span></td>'
-                    f'<td><span class="lock">{lock}<span class="blur" aria-hidden="true">£00–00m</span><span class="sr">In the platform</span></span></td>'
-                    f'<td><span class="lock">{lock}<span class="blur" aria-hidden="true">Xxxxxxx</span><span class="sr">In the platform</span></span></td></tr>')
+                    + locked('00.0') + locked('Xxxxxx') + locked('£00–00m') + locked('Xxxxxxx') + '</tr>')
 
     # ---- sectors: digital with its sub-sectors from the sector map, the rest as planned
     digital = [s for s in data['sectors'] if s['status'] == 'screened']

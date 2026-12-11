@@ -1,5 +1,9 @@
 """The interactive UK map on the home page: region outlines, one marker per ranked company, filters and stats.
 
+What reaches the browser is deliberately thin: position, region and sector for every ranked company; name, rank and
+sub-sector for the top 10 only (already public in the top 10 table). Scores, figures and analysis stay in the portal.
+Companies are shuffled so their order in the page source says nothing about rank.
+
 Inputs (nothing is typed in by hand):
 - data['all'] from site.py: every ranked company with its rank, score, sub-sector, type of deal, confidence and sales;
 - data/outputs/locations.csv from locations.py: the registered office's postcode district, its centre point and region;
@@ -53,14 +57,17 @@ def build(data, top_ranks):
             unplaced += 1
             continue
         x, y = project(float(L['lon']), float(L['lat']))
-        companies.append({
-            'r': a['rank'], 'n': a['company'], 's': round(a['score'], 1), 'sub': a['sector'], 'sec': a.get('infra') or 'digital',   # only digital is ranked today; other sectors will pass 'infra'
-            'reg': L['region'], 'dist': L['district'], 'x': x, 'y': y, 'top': a['rank'] in top_ranks,
-            'type': a.get('type') or '', 'conf': str(a.get('confidence') or ''),
-            'sales': round(a['sales'] / 1e6, 1) if a.get('sales') == a.get('sales') and a.get('sales') else None,
-            'margin': round(a['margin'] * 100, 1) if a.get('margin') is not None else None,
-        })
+        # public page = storefront: only where a company is and whether it is in the (already public) top 10.
+        # Names, sub-sector and rank are sent for the top 10 only; scores, figures and analysis never leave the portal.
+        c = {'id': len(companies) + 1, 'x': x, 'y': y, 'reg': L['region'], 'sec': a.get('infra') or 'digital', 'top': a['rank'] in top_ranks}
+        if c['top']:
+            c.update({'r': a['rank'], 'n': a['company'], 'sub': a['sector']})
+        companies.append(c)
 
+    import random
+    random.Random(len(companies)).shuffle(companies)   # order in the source must not leak rank
+    for i, c in enumerate(companies, 1):
+        c['id'] = i
     sec_counts = {k: sum(c['sec'] == k for c in companies) for k, _ in SECTORS}
     reg_counts = {r: sum(c['reg'] == r for c in companies) for r in REGION_ORDER}
     payload = {'companies': companies, 'total': len(data['all']), 'box': box,

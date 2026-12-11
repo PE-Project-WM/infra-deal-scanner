@@ -209,7 +209,12 @@ table.top{width:100%;min-width:820px;border-collapse:separate;border-spacing:0;f
 .mx-panel dl{margin:0;font-size:14px}
 .mx-panel dl div{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid var(--line)}
 .mx-panel dt{color:var(--muted)}.mx-panel dd{margin:0;text-align:right}
-.mx-panel .locked{display:flex;align-items:center;gap:8px;margin:0;font-size:13px;color:var(--muted)}
+.mx-panel .pr-grey{color:var(--muted)}
+.mx-panel .tz{margin:0;font-size:14px;color:var(--soft)}
+.mx-panel .tl{list-style:none;margin:2px 0 0;padding:0;font-size:14px;color:var(--muted)}
+.mx-panel .tl li{display:flex;align-items:center;gap:10px;padding:9px 0;border-top:1px solid var(--line)}
+.mx-panel .tl li:last-child{border-bottom:1px solid var(--line)}
+.mx-panel .tl svg{color:#6B7478;flex:none}
 .mx-panel .x{position:absolute;top:14px;right:14px;background:transparent;border:1px solid #3A4245;color:var(--text);border-radius:999px;width:32px;height:32px;font-size:17px;line-height:1;cursor:pointer}
 .mx-panel .x:focus-visible{outline:2px solid var(--pink-text);outline-offset:2px}
 .mx-sec .ticker{margin-top:40px}
@@ -344,12 +349,12 @@ __BACKTEST__
 <h2 id="h-opps">Top 10 acquisition opportunities</h2>
 <p class="lead">Ranked on public filings, updated __UPDATED__. A high rank is a fit with the thesis, not a sign the company is for sale.</p>
 <div class="tbl"><table class="top">
-<thead><tr><th scope="col" style="width:6%">#</th><th scope="col" style="width:30%">Company</th><th scope="col" style="width:20%">Sector</th><th scope="col" class="num" style="width:9%">Score</th><th scope="col" style="width:11%">Confidence</th><th scope="col" style="width:12%">Likely price</th><th scope="col" style="width:12%">Ownership</th></tr></thead>
+<thead><tr><th scope="col" style="width:6%">#</th><th scope="col" style="width:30%">Company</th><th scope="col" style="width:20%">Sector</th><th scope="col" style="width:10%">Score</th><th scope="col" style="width:11%">Confidence</th><th scope="col" style="width:12%">Likely price</th><th scope="col" style="width:12%">Ownership</th></tr></thead>
 <tbody>
 __TOP10__
 </tbody></table></div>
 <div class="after">
-<p class="small" style="margin:0">Likely price, ownership and full figures are in the platform.</p>
+<p class="small" style="margin:0">Scores, likely price, ownership and the research behind each company are in the research portal.</p>
 <a class="btn btn-ghost" href="platform.html#companies">See all __RANKED__ ranked companies</a>
 </div>
 </div></section>
@@ -432,26 +437,26 @@ __TOP10__
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var narrow = window.matchMedia('(max-width: 1080px)');
   var ranked = D.sectors.filter(function(x){ return x.n; }).map(function(x){ return x.id; });
-  var full = D.box.slice(), view = full.slice(), sel = null, byRank = {}, nodes = {};
+  var full = D.box.slice(), view = full.slice(), sel = null, byRank = {}, byTop = {}, nodes = {};
   var esc = function(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); };
   var fmt = function(v, d){ return v.toLocaleString('en-GB', {minimumFractionDigits: d, maximumFractionDigits: d}); };
   svg.style.setProperty('--ar', (full[2] / full[3]).toFixed(3));
 
   // one marker per company; top 10 drawn last so they sit on top
-  D.companies.slice().sort(function(a, b){ return (a.top - b.top) || (b.r - a.r); }).forEach(function(c){
-    byRank[c.r] = c;
+  D.companies.slice().sort(function(a, b){ return (a.top - b.top) || (a.top ? b.r - a.r : a.id - b.id); }).forEach(function(c){
+    byRank[c.id] = c; if (c.top) byTop[c.r] = c.id;
     var g = document.createElementNS(NS, 'g');
     g.setAttribute('class', 'm' + (c.top ? ' top' : '')); g.setAttribute('tabindex', '0'); g.setAttribute('role', 'button');
-    g.setAttribute('aria-label', 'Rank ' + c.r + ', ' + c.n + ', score ' + fmt(c.s, 1) + ', ' + c.reg);
+    g.setAttribute('aria-label', c.top ? 'Top 10 opportunity: ' + c.n + ', ' + c.reg : 'Ranked company in ' + c.reg);
     (c.top ? ['rp', 'rp', 'rp', 'h', 'ring', 'd'] : ['h', 'ring', 'd']).forEach(function(k, i){
       var ci = document.createElementNS(NS, 'circle'); ci.setAttribute('class', k);
       if (k === 'rp') ci.style.setProperty('--k', i);   // three rings, a third of a cycle apart
       g.appendChild(ci); });
-    if (c.top) g.style.setProperty('--d', (-(c.r * 0.73) % 3.6).toFixed(2) + 's');   // stagger markers so they never pulse together
-    var t = document.createElementNS(NS, 'title'); t.textContent = c.r + '. ' + c.n + ' (' + fmt(c.s, 1) + ')'; g.appendChild(t);
-    g.addEventListener('click', function(){ select(c.r, false); });
-    g.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); select(c.r, false); } });
-    mk.appendChild(g); nodes[c.r] = g;
+    if (c.top) g.style.setProperty('--d', (-(c.id * 0.73) % 3.6).toFixed(2) + 's');   // stagger markers so they never pulse together
+    var t = document.createElementNS(NS, 'title'); t.textContent = c.top ? c.n : 'Ranked company'; g.appendChild(t);
+    g.addEventListener('click', function(){ select(c.id, false); });
+    g.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); select(c.id, false); } });
+    mk.appendChild(g); nodes[c.id] = g;
   });
 
   // the sector control is a dropdown only once two or more sectors have ranked companies
@@ -476,10 +481,10 @@ __TOP10__
     var groups = {};
     D.companies.forEach(function(c){ var k = c.x + ',' + c.y; (groups[k] = groups[k] || []).push(c); });
     Object.keys(groups).forEach(function(k){
-      groups[k].sort(function(a, b){ return a.r - b.r; }).forEach(function(c, i){
+      groups[k].sort(function(a, b){ return (b.top - a.top) || (a.id - b.id); }).forEach(function(c, i){
         // same district: spread on a small spiral so each marker can be selected
         var a = i * 2.4, rad = i ? 9 * Math.sqrt(i) * u : 0;
-        var x = c.x + Math.cos(a) * rad, y = c.y + Math.sin(a) * rad, g = nodes[c.r];
+        var x = c.x + Math.cos(a) * rad, y = c.y + Math.sin(a) * rad, g = nodes[c.id];
         var cs = g.querySelectorAll('circle'), r = (c.top ? 6 : 4.2) * u, q = function(k){ return g.querySelector('circle.' + k); };
         cs.forEach(function(ci){ ci.setAttribute('cx', x.toFixed(2)); ci.setAttribute('cy', y.toFixed(2)); });
         g.querySelectorAll('circle.rp').forEach(function(ci){ ci.setAttribute('r', (r * 1.15).toFixed(2)); });
@@ -493,7 +498,7 @@ __TOP10__
   function apply(){
     if (sectorSel.selectedOptions[0] && sectorSel.selectedOptions[0].disabled) sectorSel.value = '';   // a type with no ranked companies cannot be chosen
     var s = state(), shown = D.companies.filter(function(c){ return visible(c, s); });
-    D.companies.forEach(function(c){ var on = visible(c, s); nodes[c.r].style.display = on ? '' : 'none'; nodes[c.r].setAttribute('tabindex', on ? '0' : '-1'); });
+    D.companies.forEach(function(c){ var on = visible(c, s); nodes[c.id].style.display = on ? '' : 'none'; nodes[c.id].setAttribute('tabindex', on ? '0' : '-1'); });
     [sectorSel, regionSel].forEach(function(x){   // the box shows the chosen value without its count
       var o = x.selectedOptions[0]; x.closest('.mx-f').querySelector('.v').textContent = o ? o.textContent.replace(/ \([^)]*\)$/, '') : ''; });
     var filtered = !!s.region || !!(sectorSel && sectorSel.value);
@@ -512,15 +517,16 @@ __TOP10__
       if (!o.value || o.disabled) return; var x = D.sectors.filter(function(q){ return q.id === o.value; })[0];
       o.textContent = x.name + ' (' + D.companies.filter(function(c){ return c.sec === o.value && (!s.region || c.reg === s.region); }).length + ')';
     });
-    document.querySelectorAll('.tk').forEach(function(b){ var c = byRank[+b.dataset.rank]; b.classList.toggle('off', !c || !visible(c, s)); });
+    document.querySelectorAll('.tk').forEach(function(b){ var c = byRank[byTop[+b.dataset.rank]]; b.classList.toggle('off', !c || !visible(c, s)); });
     if (sel && !visible(byRank[sel], s)) close();
     setView(s.region);
   }
 
-  function row(k, v){ return '<div><dt>' + k + '</dt><dd>' + v + '</dd></div>'; }
-  var lock = '<svg width="12" height="12" viewBox="0 0 20 20" fill="none" stroke="#A3ABAF" stroke-width="2" aria-hidden="true"><rect x="4" y="9" width="12" height="9" rx="1.5"/><path d="M7 9V6a3 3 0 0 1 6 0v3"/></svg>';
-  function select(r, fromTicker){
-    var c = byRank[r]; if (!c) return;
+  var lock = '<svg width="12" height="12" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="9" width="12" height="9" rx="1.5"/><path d="M7 9V6a3 3 0 0 1 6 0v3"/></svg>';
+  var LOCKED = ['Investment score', 'Financial profile', 'Why it ranks', 'Likely price and ownership'];
+  // teaser only: the page holds no scores, figures or analysis to show
+  function select(id, fromTicker){
+    var c = byRank[id]; if (!c) return;
     var s = state();
     if (!visible(c, s)) {   // keep filters, markers and ticker in step: widen the filters just enough to show it
       if (sectorSel && sectorSel.value && sectorSel.value !== c.sec) sectorSel.value = '';
@@ -528,23 +534,20 @@ __TOP10__
       apply();
     }
     if (sel && nodes[sel]) nodes[sel].classList.remove('sel');
-    sel = r; nodes[r].classList.add('sel'); nodes[r].parentNode.appendChild(nodes[r]);
-    document.querySelectorAll('.tk').forEach(function(b){ b.classList.toggle('on', +b.dataset.rank === r); });
-    var sales = c.sales != null ? '£' + fmt(c.sales, 1) + 'm' : 'Not filed';
+    sel = id; nodes[id].classList.add('sel'); nodes[id].parentNode.appendChild(nodes[id]);
+    document.querySelectorAll('.tk').forEach(function(b){ b.classList.toggle('on', c.top && +b.dataset.rank === c.r); });
     var secName = (D.sectors.filter(function(x){ return x.id === c.sec; })[0] || {}).name || '';
-    detail.innerHTML = '<button type="button" class="x" aria-label="Close company details">×</button>' +
-      '<p class="pr">Rank ' + c.r + ' of ' + D.total + (c.top ? ' · Top 10' : '') + '</p><h3>' + esc(c.n) + '</h3>' +
-      '<div class="ps"><b>' + fmt(c.s, 1) + '</b><span class="small">out of 100</span></div><div class="mx-bar"><i style="width:' + c.s + '%"></i></div>' +
-      '<dl>' + row('Sector', esc(secName)) + row('Sub-sector', esc(c.sub)) + row('Registered office', esc(c.dist) + ', ' + esc(c.reg)) +
-      (c.type ? row('Type of deal', esc(c.type)) : '') + (c.conf ? row('Confidence', esc(c.conf)) : '') + row('Sales', sales) +
-      (c.margin != null ? row('EBITDA margin', fmt(c.margin, 1) + '%') : '') +
-      '</dl><p class="locked">' + lock + 'Likely price and ownership are in the platform.</p>' +
-      '<a class="btn btn-primary go" href="platform.html#company-' + c.r + '">Open in the platform</a>';
-    detail.querySelector('.x').addEventListener('click', function(){ close(); nodes[r].focus(); });
+    detail.innerHTML = '<button type="button" class="x" aria-label="Close">×</button>' +
+      (c.top
+        ? '<p class="pr">Top 10 opportunity</p><h3>' + esc(c.n) + '</h3><p class="tz">' + esc(c.sub) + ' · ' + esc(c.reg) + '</p>'
+        : '<p class="pr pr-grey">Ranked company · ' + esc(secName) + '</p><h3>' + esc(c.reg) + '</h3><p class="tz">Identified by the screening and ranked against the investment thesis. Its name and research are in the portal.</p>') +
+      '<ul class="tl">' + LOCKED.map(function(k){ return '<li>' + lock + '<span>' + k + '</span></li>'; }).join('') + '</ul>' +
+      '<a class="btn btn-primary go" href="platform.html#' + (c.top ? 'company-' + c.r : 'companies') + '">' + (c.top ? 'See the research' : 'Unlock in the research portal') + '</a>';
+    detail.querySelector('.x').addEventListener('click', function(){ close(); nodes[id].focus(); });
     panel.classList.add('open');
     if (narrow.matches) {   // phone: keep the chosen marker in view above the bottom panel
       setTimeout(function(){
-        var mr = nodes[r].getBoundingClientRect(), room = window.innerHeight - panel.getBoundingClientRect().height - 24;
+        var mr = nodes[id].getBoundingClientRect(), room = window.innerHeight - panel.getBoundingClientRect().height - 24;
         if (mr.top < 70 || mr.bottom > room) window.scrollBy({top: mr.top - Math.max(70, room * .45), behavior: reduce ? 'auto' : 'smooth'});
         panel.focus({preventScroll: true});
       }, fromTicker ? 120 : 280);
@@ -564,7 +567,7 @@ __TOP10__
   reset.addEventListener('click', function(){ regionSel.value = ''; if (sectorSel) sectorSel.value = ''; apply(); regionSel.focus(); });
   svg.querySelectorAll('.rg').forEach(function(p){ p.addEventListener('click', function(){
     regionSel.value = regionSel.value === p.dataset.region ? '' : p.dataset.region; apply(); }); });
-  document.querySelectorAll('.tk').forEach(function(b){ b.addEventListener('click', function(){ select(+b.dataset.rank, true); }); });
+  document.querySelectorAll('.tk').forEach(function(b){ b.addEventListener('click', function(){ select(byTop[+b.dataset.rank], true); }); });
   document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && sel) { var r = sel; close(); if (nodes[r]) nodes[r].focus(); } });
   window.addEventListener('resize', layout);
   apply();
