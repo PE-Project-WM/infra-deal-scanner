@@ -54,7 +54,7 @@ def build(data, top_ranks):
             continue
         x, y = project(float(L['lon']), float(L['lat']))
         companies.append({
-            'r': a['rank'], 'n': a['company'], 's': round(a['score'], 1), 'sub': a['sector'], 'sec': 'digital',
+            'r': a['rank'], 'n': a['company'], 's': round(a['score'], 1), 'sub': a['sector'], 'sec': a.get('infra') or 'digital',   # only digital is ranked today; other sectors will pass 'infra'
             'reg': L['region'], 'dist': L['district'], 'x': x, 'y': y, 'top': a['rank'] in top_ranks,
             'type': a.get('type') or '', 'conf': str(a.get('confidence') or ''),
             'sales': round(a['sales'] / 1e6, 1) if a.get('sales') == a.get('sales') and a.get('sales') else None,
@@ -67,12 +67,12 @@ def build(data, top_ranks):
                'regions': [{'name': r, 'n': reg_counts[r]} for r in REGION_ORDER],
                'sectors': [{'id': k, 'name': nm, 'n': sec_counts[k]} for k, nm in SECTORS]}
 
-    ranked_secs = [(k, nm) for k, nm in SECTORS if sec_counts[k]]
-    if len(ranked_secs) > 1:   # a real choice exists: offer only sectors that have ranked companies
-        sector = ('<label class="mx-f"><span>Sector</span><select id="mx-sector" aria-label="Sector"><option value="">All sectors</option>'
-                  + ''.join(f'<option value="{k}">{e(nm)} ({sec_counts[k]})</option>' for k, nm in ranked_secs) + '</select></label>')
-    else:                      # one sector ranked: show it as the active sector, nothing to choose
-        sector = ''.join(f'<span class="mx-f mx-fixed"><span>Sector</span><b>{e(nm)}</b></span>' for k, nm in ranked_secs)
+    # infrastructure type: all five sectors listed; a sector becomes selectable as soon as it has ranked companies
+    sector = ('<label class="mx-f" id="mx-sector-f"><span>Infrastructure type</span><select id="mx-sector" aria-label="Infrastructure type">'
+              '<option value="">All types</option>'
+              + ''.join(f'<option value="{k}">{e(nm)} ({sec_counts[k]})</option>' if sec_counts[k]
+                        else f'<option value="{k}" disabled>{e(nm)} (coming soon)</option>' for k, nm in SECTORS)
+              + '</select></label>')
     opts = ''.join(f'<option value="{e(r)}">{e(r)} ({reg_counts[r]})</option>' for r in REGION_ORDER)
     placed = len(companies)
     lead = f'{placed:,} ranked companies across the UK. Pink marks the top {sum(c["top"] for c in companies)}.'

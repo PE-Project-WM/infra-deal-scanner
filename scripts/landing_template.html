@@ -170,11 +170,10 @@ table.top{width:100%;min-width:820px;border-collapse:separate;border-spacing:0;f
 .mx-f>span{color:var(--muted);font-size:13px}
 .mx-f b{font-weight:500;padding-right:10px}
 .mx-f select{appearance:none;-webkit-appearance:none;background:transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23A3ABAF' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 10px center;border:0;color:var(--text);font:inherit;font-size:14px;font-weight:500;padding:8px 30px 8px 0;cursor:pointer;border-radius:999px}
-.mx-f select option{background:var(--surface);color:var(--text)}
+.mx-f select option{background:var(--surface);color:var(--text)}.mx-f select option:disabled{color:#6B7478}
 .mx-f:has(select:focus-visible){outline:2px solid var(--pink-text);outline-offset:2px}
 .mx-f select:focus{outline:none}
 .mx-f.set{border-color:#7A2A45}
-.mx-fixed{border-color:transparent;padding-left:0}.mx-fixed b{padding-right:4px}
 .mx-f select{width:190px}
 .mx-reset{background:none;border:0;padding:6px 2px;color:var(--muted);font:inherit;font-size:13px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 .mx-reset:hover{color:var(--pink-text)}.mx-reset:focus-visible{outline:2px solid var(--pink-text);outline-offset:3px;border-radius:3px}
@@ -214,6 +213,7 @@ table.top{width:100%;min-width:820px;border-collapse:separate;border-spacing:0;f
 /* ticker entries are buttons that open the company on the map */
 .tk{display:inline-flex;align-items:baseline;gap:8px;background:none;border:0;padding:4px 8px;border-radius:4px;color:var(--soft);font:inherit;font-size:15px;cursor:pointer;white-space:nowrap}
 .tk:hover,.tk.on{background:#1F1418;color:var(--text)}
+.tk.off{opacity:.35}.tk.off:hover{opacity:.7}
 .tk:focus-visible{outline:2px solid var(--pink-text);outline-offset:2px}
 .tk i{font-style:normal;color:var(--pink-text)}.tk b{color:var(--text)}.tk .tk-s{font-size:13px;color:var(--muted)}
 .ticker:focus-within .ticker-track{animation-play-state:paused}
@@ -226,11 +226,10 @@ table.top{width:100%;min-width:820px;border-collapse:separate;border-spacing:0;f
   .mx-sec h2{font-size:32px}
   .mx-lead{font-size:15px}
   .mx-top{margin-top:20px;gap:12px}
-  .mx-filters{width:100%;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .mx-filters{width:100%;display:grid;grid-template-columns:1fr;gap:8px}
   .mx-f{height:38px;padding-left:12px;min-width:0}
-  .mx-f>span{display:none}
+  .mx-f>span{flex:none}
   .mx-f select{width:100%}
-  .mx-fixed{padding-left:2px}
   .mx-f b,.mx-f select{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0;width:100%}
   .mx-reset{grid-column:1/-1;justify-self:start;padding:0}
   .mx-sec .ticker{margin-top:28px}
@@ -484,20 +483,26 @@ __TOP10__
   }
 
   function apply(){
+    if (sectorSel.selectedOptions[0] && sectorSel.selectedOptions[0].disabled) sectorSel.value = '';   // a type with no ranked companies cannot be chosen
     var s = state(), shown = D.companies.filter(function(c){ return visible(c, s); });
     D.companies.forEach(function(c){ var on = visible(c, s); nodes[c.r].style.display = on ? '' : 'none'; nodes[c.r].setAttribute('tabindex', on ? '0' : '-1'); });
     var filtered = !!s.region || !!(sectorSel && sectorSel.value);
     reset.hidden = !filtered;
     document.getElementById('mx-region-f').classList.toggle('set', !!s.region);
-    if (sectorSel) sectorSel.closest('.mx-f').classList.toggle('set', !!sectorSel.value);
+    sectorSel.closest('.mx-f').classList.toggle('set', !!sectorSel.value);
     var tops = shown.filter(function(c){ return c.top; }).length;
     showing.textContent = filtered ? shown.length + ' shown' + (s.region ? ' in ' + s.region : '') + (tops ? ', ' + tops + ' in the top 10' : '') : '';
     empty.hidden = !!shown.length;
-    if (!shown.length) empty.textContent = 'No ranked company is registered in ' + s.region + ' for this sector.';
+    if (!shown.length) empty.textContent = 'No ranked company in ' + (s.region || 'the UK') + ' for this infrastructure type.';
     Array.prototype.forEach.call(regionSel.options, function(o){   // region counts follow the sector choice
       if (!o.value) return; var n = D.companies.filter(function(c){ return c.reg === o.value && s.secs.indexOf(c.sec) > -1; }).length;
       o.textContent = o.value + ' (' + n + ')';
     });
+    Array.prototype.forEach.call(sectorSel.options, function(o){   // sector counts follow the region choice
+      if (!o.value || o.disabled) return; var x = D.sectors.filter(function(q){ return q.id === o.value; })[0];
+      o.textContent = x.name + ' (' + D.companies.filter(function(c){ return c.sec === o.value && (!s.region || c.reg === s.region); }).length + ')';
+    });
+    document.querySelectorAll('.tk').forEach(function(b){ var c = byRank[+b.dataset.rank]; b.classList.toggle('off', !c || !visible(c, s)); });
     if (sel && !visible(byRank[sel], s)) close();
     setView(s.region);
   }
