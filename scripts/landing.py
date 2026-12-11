@@ -56,7 +56,11 @@ def build(data):
         last = i == n - 1
         bands.append(
             f'<div role="listitem" class="band{" band-last" if last else ""}" style="width:{top:.1f}%;clip-path:polygon(0 0,100% 0,{100 - inset:.1f}% 100%,{inset:.1f}% 100%)">'
-            f'<span class="band-n">{value:,}</span><span class="band-l">{e(label)}</span></div>')
+            f'<span class="band-n" data-n="{value}">{value:,}</span><span class="band-l">{e(label)}</span></div>')
+
+    # ---- ticker of this week's top 10 (listed twice so the loop is seamless)
+    tick = ''.join(f'<span><i>{int(t["rank"]):02d}</i>{e(t["company"])}<b>{t["score"]:.1f}</b></span>' for t in U['top10'])
+    tick = tick + tick.replace('<span>', '<span aria-hidden="true">')
 
     # ---- top 10
     cards = []
@@ -98,7 +102,7 @@ def build(data):
 
     page = open(f'{ROOT}/scripts/landing_template.html').read()
     fill = {
-        '__UPDATED__': e(updated), '__RANKED__': f'{ranked:,}', '__FUNNEL__': '\n'.join(bands),
+        '__UPDATED__': e(updated), '__TICKER__': tick, '__RANKED__': f'{ranked:,}', '__FUNNEL__': '\n'.join(bands),
         '__TOP10__': '\n'.join(cards), '__SUBSECTORS__': sub_links, '__LATER__': later, '__CRITERIA__': crit,
         '__BACKTEST__': bt_line, '__DEMO__': demo_btn, '__DIGITAL_RANKED__': str(sum(s['ranked'] for s in digital)),
         '__SUBSECTOR_COUNT__': str(len(digital)), '__EXPLORE_CLASS__': 'btn-ghost' if contact else 'btn-primary',

@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Northing: infrastructure intelligence for private equity</title>
+<meta name="claude:search" content="Home page for Northing, a platform that ranks privately held UK infrastructure companies from their filed accounts for private equity buyers. Visitors read the thesis and method, see the top 10 acquisition opportunities with reasons, browse sector coverage and open the platform. Dark page with a pink accent, a moving strip of scores, a narrowing funnel of figures and an agent preview. Also: landing page, deal sourcing site, investment research product.">
 <meta name="description" content="Northing finds and ranks privately held UK infrastructure businesses against a written investment thesis, using their filed accounts.">
 <meta name="theme-color" content="#121516">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -111,6 +112,31 @@ ul.plain li{padding:3px 0}
 .faq p{margin:10px 0 0;color:var(--soft);font-size:15px}
 .close{text-align:left}
 .close h2{font-size:56px;max-width:820px}
+/* interactive pieces */
+.ticker{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden}
+.ticker-track{display:flex;width:max-content;gap:48px;padding:15px 0;white-space:nowrap;font-size:15px;color:var(--soft);animation:tick 60s linear infinite}
+.ticker:hover .ticker-track{animation-play-state:paused}
+.ticker b{color:var(--text);margin-left:6px}.ticker i{font-style:normal;color:var(--pink-text);margin-right:6px}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.opp{transition:background .15s}.opp:hover{background:#20252A}
+.steps li,.sector,.views li{transition:border-color .15s,transform .15s}
+.steps li:hover,.views li:hover,.later .sector:hover{border-color:#5A2236;transform:translateY(-2px)}
+.agent{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:20px;margin-top:36px;max-width:820px}
+.agent label{display:block;font-size:13px;color:var(--muted);margin-bottom:10px}
+.agent-row{display:flex;gap:10px;flex-wrap:wrap}
+.agent input{flex:1 1 380px;min-width:0;background:var(--bg);border:1px solid #3A4245;border-radius:6px;padding:14px 16px;color:var(--text);font:inherit}
+.agent input:focus{outline:2px solid var(--pink-text);outline-offset:1px}
+.agent button{font:inherit;cursor:pointer}
+.ask{background:var(--pink);color:#121516;border:0;border-radius:6px;padding:14px 22px;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chips button{background:transparent;color:var(--soft);border:1px solid #3A4245;border-radius:999px;padding:8px 12px;font-size:13px}
+.chips button:hover{border-color:var(--pink-text);color:var(--text)}
+.agent-reply{margin:14px 0 0;font-size:14px;color:var(--soft);min-height:1.6em}
+@media (prefers-reduced-motion:reduce){.ticker-track{animation:none}.steps li,.views li,.sector{transition:none}.steps li:hover,.views li:hover,.later .sector:hover{transform:none}}
+@media (max-width:820px){
+  .later{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:6px}
+  .later .sector{flex:0 0 78%;scroll-snap-align:start}
+}
 footer{border-top:1px solid var(--line);padding:36px 0 48px;font-size:14px;color:var(--muted)}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px}
 footer nav{display:flex;flex-wrap:wrap;gap:20px}
@@ -120,7 +146,6 @@ footer nav{display:flex;flex-wrap:wrap;gap:20px}
   h2{font-size:30px}.close h2{font-size:38px}
   section{padding:64px 0}
   .sectors{grid-template-columns:1fr}
-  .later{grid-template-columns:1fr}
   .opp{grid-template-columns:44px minmax(0,1fr);padding:20px 16px;gap:14px}
   .opp-score{grid-column:2;flex-direction:row;align-items:baseline;gap:8px;text-align:left}
   .conf{margin:0 0 0 auto;white-space:nowrap}
@@ -150,6 +175,8 @@ footer nav{display:flex;flex-wrap:wrap;gap:20px}
 <a class="btn btn-ghost" href="#opportunities">View top acquisition opportunities</a>
 </div>
 </div></section>
+
+<div class="ticker" aria-label="This week's top 10 scores"><div class="ticker-track">__TICKER__</div></div>
 
 <section id="overview" aria-labelledby="h-overview"><div class="wrap">
 <h2 id="h-overview">From the register to a ranked shortlist</h2>
@@ -223,7 +250,13 @@ __TOP10__
 
 <section id="platform" aria-labelledby="h-platform"><div class="wrap">
 <h2 id="h-platform">The platform behind this page</h2>
-<p class="lead">This page is an introduction. The platform holds the full working: every ranked company, its figures and the reasoning behind its place. No sign-in is needed during the preview.</p>
+<p class="lead">This page is an introduction. The platform holds the full working: every ranked company, its figures and the reasoning behind its place. No sign-in is needed during the preview. The agent below is a preview of what comes with accounts.</p>
+<div class="agent">
+<label for="ask">Ask the agent (preview)</label>
+<div class="agent-row"><input id="ask" type="text" placeholder="I have £10m of equity. Which ranked companies fit that cheque?" autocomplete="off"><button class="ask" type="button" id="ask-btn">Ask</button></div>
+<div class="chips"><button type="button">Which founder-owned companies rank highest?</button><button type="button">Who serves data centres?</button><button type="button">Compare VEA Group and Rapid Response Telecoms</button></div>
+<p class="agent-reply" id="agent-reply" aria-live="polite">The agent will answer from the ranked data, with the filing behind every number. It opens with platform accounts.</p>
+</div>
 <ul class="views">
 <li><a href="platform.html#companies">Companies</a><p>Every ranked company with its profile: figures, history, confidence, infrastructure labels and checks.</p></li>
 <li><a href="platform.html#sectors">Sectors</a><p>How each sub-sector compares: companies ranked, typical size and margin.</p></li>
@@ -258,5 +291,27 @@ __TOP10__
 <p style="margin:0;max-width:560px">Built from public Companies House filings under the Open Government Licence. Information only, not investment advice. Updated __UPDATED__.</p>
 <nav aria-label="Footer"><a href="platform.html">Platform</a><a href="platform.html#method">Methodology</a><a href="https://find-and-update.company-information.service.gov.uk/">Companies House</a><a href="https://github.com/PE-Project-WM/infra-deal-scanner">Method and code</a></nav>
 </div></footer>
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // funnel figures count up once, when the funnel comes into view
+  var nums = document.querySelectorAll('.band-n');
+  if (!reduce && 'IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(es){ es.forEach(function(en){
+      if (!en.isIntersecting) return; io.disconnect();
+      nums.forEach(function(el){ var end = +el.dataset.n, t0 = null;
+        function step(t){ t0 = t0 || t; var k = Math.min(1, (t - t0) / 900); el.textContent = Math.round(end * (1 - Math.pow(1 - k, 3))).toLocaleString('en-GB'); if (k < 1) requestAnimationFrame(step); }
+        requestAnimationFrame(step); });
+    }); }, {threshold: .35});
+    var f = document.querySelector('.funnel'); if (f) io.observe(f);
+  }
+  // agent preview: example questions fill the box; answers come with accounts
+  var input = document.getElementById('ask'), reply = document.getElementById('agent-reply');
+  document.querySelectorAll('.chips button').forEach(function(b){ b.addEventListener('click', function(){ input.value = b.textContent; input.focus(); }); });
+  function ask(){ reply.textContent = input.value.trim() ? 'Preview only, nothing is sent: "' + input.value.trim() + '". Answers, with sources, arrive when the agent opens with platform accounts. Until then, the platform has every ranked company.' : 'Type a question or pick an example.'; }
+  document.getElementById('ask-btn').addEventListener('click', ask);
+  input.addEventListener('keydown', function(e){ if (e.key === 'Enter') ask(); });
+})();
+</script>
 </body>
 </html>
