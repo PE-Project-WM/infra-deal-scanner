@@ -202,7 +202,7 @@ header .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
 }
 @media (prefers-reduced-motion:reduce){.px-p{animation:none}.px-s,.px-i{transition:none}}
 /* thesis: criteria tiles and expandable sections */
-.cws{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}
+.cws{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:2px}
 .cw{display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:6px 10px;padding:12px 14px 13px;background:#202427;border:1px solid #2A3033;border-radius:10px;color:var(--text);font:inherit;text-align:left;cursor:pointer;transition:background .2s,border-color .2s}
 .cw:hover{border-color:#3A4245}
 .cw[aria-expanded=true]{background:rgba(255,31,90,.08);border-color:rgba(255,31,90,.55)}
@@ -216,7 +216,7 @@ header .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
 .cwd dl{margin:0;display:grid;gap:0}
 .cwd dl div{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:8px 0;border-top:1px solid #23282B;font-size:14px}
 .cwd dt{color:var(--muted)}.cwd dd{margin:0;color:var(--soft)}
-.xps{margin-top:24px;display:grid;gap:10px}
+.xps{margin-top:20px;display:grid;gap:10px}
 .xp{background:#191C1E;border:1px solid #262B2E;border-radius:14px;transition:border-color .2s}
 .xp:hover{border-color:#343A3E}
 .xp.open{border-color:#343A3E}
@@ -548,12 +548,9 @@ __FUNNEL__
 <div class="md">
 <div class="md-top"><p class="md-sub">UK private digital infrastructure businesses.</p><span class="md-pill">Active thesis</span></div>
 <div class="md-figs"><div><span class="md-n">£10–250m</span><span class="md-l">Revenue</span></div><div><span class="md-n">£2–20m</span><span class="md-l">EBITDA</span></div></div>
-<h4 class="md-h2">How targets are assessed</h4>
-<p class="md-sub2">Six weighted criteria · 100 points available</p>
 </div>
-<div class="cws">__WEIGHTS__</div>
-<div class="cwds">__CRITERIA__</div>
-<div class="xps"><div class="xp" id="xp-scoring"><h4 class="xp-h"><button type="button" class="xp-b" aria-expanded="false" aria-controls="xpp-scoring"><span class="xp-ic" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20v-5M9.7 20v-8M14.3 20v-11M19 20V4"/></svg></span><span class="xp-tt"><span class="xp-ti">Scoring methodology</span><span class="xp-sub">How we score and rank companies.</span></span><span class="xp-pm" aria-hidden="true"></span></button></h4><div class="xp-p" id="xpp-scoring" role="region"><div class="xp-in"><div class="xp-body"><div class="sm">
+<div class="xps"><div class="xp" id="xp-criteria"><h4 class="xp-h"><button type="button" class="xp-b" aria-expanded="false" aria-controls="xpp-criteria"><span class="xp-ic" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg></span><span class="xp-tt"><span class="xp-ti">Scoring criteria</span><span class="xp-sub">Six weighted criteria, 100 points in all.</span></span><span class="xp-pm" aria-hidden="true"></span></button></h4><div class="xp-p" id="xpp-criteria" role="region"><div class="xp-in"><div class="xp-body"><div class="cws">__WEIGHTS__</div>
+<div class="cwds">__CRITERIA__</div></div></div></div></div><div class="xp" id="xp-scoring"><h4 class="xp-h"><button type="button" class="xp-b" aria-expanded="false" aria-controls="xpp-scoring"><span class="xp-ic" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20v-5M9.7 20v-8M14.3 20v-11M19 20V4"/></svg></span><span class="xp-tt"><span class="xp-ti">Scoring methodology</span><span class="xp-sub">How we score and rank companies.</span></span><span class="xp-pm" aria-hidden="true"></span></button></h4><div class="xp-p" id="xpp-scoring" role="region"><div class="xp-in"><div class="xp-body"><div class="sm">
 <div class="sm-stats"><div><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M7 20h10M5 7h14M12 4l-1 3"/><path d="M5 7l-2.5 6a3 3 0 0 0 5 0z"/><path d="M19 7l-2.5 6a3 3 0 0 0 5 0z"/></svg><b>6</b><span>Criteria</span></div><div><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9 6.8 19.6l1-5.8-4.3-4.1 5.9-.9z"/></svg><b>/100</b><span>Score</span></div><div><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8.5 20h7l-1-3h-5z"/></svg><b>Ranked</b><span>list</span></div></div>
 <ul class="sm-pts">
 <li><b>Weighted scoring</b><span>Six criteria, scored out of 100.</span></li>
