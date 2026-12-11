@@ -15,7 +15,6 @@ e = lambda s: html.escape(str(s), quote=True)
 # the five sectors in the order the site uses; only those with ranked companies have markers
 SECTORS = [('digital', 'Digital infrastructure'), ('energy', 'Energy transition'), ('water', 'Water and waste'),
            ('transport', 'Transport and logistics'), ('social', 'Social infrastructure')]
-STATUS = {'energy': 'Next'}   # build order of the unranked sectors, as on the sector panel (landing.LATER_SECTORS)
 REGION_ORDER = ['Scotland', 'Northern Ireland', 'North East', 'North West', 'Yorkshire and The Humber', 'Wales', 'West Midlands',
                 'East Midlands', 'East of England', 'South West', 'London', 'South East']
 LAT0 = 54.5
@@ -63,26 +62,25 @@ def build(data, top_ranks):
         })
 
     sec_counts = {k: sum(c['sec'] == k for c in companies) for k, _ in SECTORS}
-    sectors_ranked = sum(1 for k, _ in SECTORS if sec_counts[k])
     reg_counts = {r: sum(c['reg'] == r for c in companies) for r in REGION_ORDER}
     payload = {'companies': companies, 'total': len(data['all']), 'box': box,
                'regions': [{'name': r, 'n': reg_counts[r]} for r in REGION_ORDER],
                'sectors': [{'id': k, 'name': nm, 'n': sec_counts[k]} for k, nm in SECTORS]}
 
-    stats = (f'<div><b>{len(data["all"]):,}</b><span>Companies ranked</span></div>'
-             f'<div><b>{sectors_ranked} of {len(SECTORS)}</b><span>Sectors ranked</span></div>'
-             f'<div><b>{len(top_ranks)}</b><span>Top opportunities</span></div>'
-             f'<div><b>{sum(1 for v in reg_counts.values() if v)}</b><span>UK regions with a ranked company</span></div>')
-    chips = ''.join(
-        f'<label class="sf{"" if sec_counts[k] else " sf-empty"}"><input type="checkbox" value="{k}"{" checked" if sec_counts[k] else ""}>'
-        f'<span>{e(nm)}</span><em>{sec_counts[k] if sec_counts[k] else STATUS.get(k, "Planned")}</em></label>' for k, nm in SECTORS)
+    ranked_secs = [(k, nm) for k, nm in SECTORS if sec_counts[k]]
+    if len(ranked_secs) > 1:   # a real choice exists: offer only sectors that have ranked companies
+        sector = ('<label class="mx-f"><span>Sector</span><select id="mx-sector" aria-label="Sector"><option value="">All sectors</option>'
+                  + ''.join(f'<option value="{k}">{e(nm)} ({sec_counts[k]})</option>' for k, nm in ranked_secs) + '</select></label>')
+    else:                      # one sector ranked: show it as the active sector, nothing to choose
+        sector = ''.join(f'<span class="mx-f mx-fixed"><span>Sector</span><b>{e(nm)}</b></span>' for k, nm in ranked_secs)
     opts = ''.join(f'<option value="{e(r)}">{e(r)} ({reg_counts[r]})</option>' for r in REGION_ORDER)
-    note = (f'Markers sit at the centre of each company\'s registered-office postcode district (Companies House, located with '
-            f'ONS postcode data), spread slightly where several share a district. A registered office is not always where a business operates.')
+    placed = len(companies)
+    lead = f'{placed:,} ranked companies across the UK. Pink marks the top {sum(c["top"] for c in companies)}.'
+    note = 'Placed by registered-office postcode district.'
     if unplaced:
-        note += f' {unplaced} ranked {"company has" if unplaced == 1 else "companies have"} no located registered office and {"is" if unplaced == 1 else "are"} not shown.'
+        note += f' {unplaced} without a located office {"is" if unplaced == 1 else "are"} not shown.'
     svg = (f'<svg id="ukmap" viewBox="{" ".join(f"{v:.1f}" for v in box)}" preserveAspectRatio="xMidYMid meet" role="group" aria-label="Map of the UK with ranked companies">'
            f'<g id="rg">{"".join(paths)}</g><g id="mk"></g></svg>')
     data_json = json.dumps(payload, separators=(',', ':')).replace('</', '<\\/')
-    return {'__MAP_STATS__': stats, '__MAP_SECTORS__': chips, '__MAP_REGIONS__': opts, '__MAP_SVG__': svg,
+    return {'__MAP_LEAD__': e(lead), '__MAP_SECTOR__': sector, '__MAP_REGIONS__': opts, '__MAP_SVG__': svg,
             '__MAP_NOTE__': e(note), '__MAP_DATA__': data_json}
