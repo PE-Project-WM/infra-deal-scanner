@@ -68,7 +68,7 @@ def build(data, top_ranks):
                'sectors': [{'id': k, 'name': nm, 'n': sec_counts[k]} for k, nm in SECTORS]}
 
     # infrastructure type: all five sectors listed; a sector becomes selectable as soon as it has ranked companies
-    sector = ('<label class="mx-f" id="mx-sector-f"><span>Infrastructure type</span><select id="mx-sector" aria-label="Infrastructure type">'
+    sector = ('<label class="mx-f" id="mx-sector-f"><span>Infrastructure type</span><b class="v" aria-hidden="true">All types</b><select id="mx-sector" aria-label="Infrastructure type">'
               '<option value="">All types</option>'
               + ''.join(f'<option value="{k}">{e(nm)} ({sec_counts[k]})</option>' if sec_counts[k]
                         else f'<option value="{k}" disabled>{e(nm)} (coming soon)</option>' for k, nm in SECTORS)

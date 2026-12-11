@@ -165,17 +165,17 @@ table.top{width:100%;min-width:820px;border-collapse:separate;border-spacing:0;f
 .mx-sec h2{font-size:44px}
 .mx-lead{margin:10px 0 0;font-size:16px;color:var(--muted)}
 .mx-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px 24px;margin-top:28px}
-.mx-filters{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
-.mx-f{display:inline-flex;align-items:center;gap:10px;height:40px;padding:0 6px 0 14px;border:1px solid #30373A;border-radius:999px;font-size:14px;position:relative}
-.mx-f>span{color:var(--muted);font-size:13px}
-.mx-f b{font-weight:500;padding-right:10px}
-.mx-f select{appearance:none;-webkit-appearance:none;background:transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23A3ABAF' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 10px center;border:0;color:var(--text);font:inherit;font-size:14px;font-weight:500;padding:8px 30px 8px 0;cursor:pointer;border-radius:999px}
+.mx-filters{display:grid;grid-template-columns:repeat(2,240px) auto;align-items:stretch;gap:10px}
+.mx-f{position:relative;display:flex;flex-direction:column;justify-content:center;gap:2px;min-width:0;min-height:56px;padding:8px 34px 8px 14px;border:1px solid #30373A;border-radius:6px;background:#161A1B;transition:border-color .15s}
+.mx-f:hover{border-color:#4A5357}
+.mx-f>span{font-size:11px;font-weight:500;letter-spacing:.01em;color:var(--muted);line-height:1.3}
+.mx-f .v{font-size:14px;font-weight:500;color:var(--text);line-height:1.3}
+.mx-f::after{content:"";position:absolute;right:14px;top:50%;width:10px;height:6px;margin-top:-3px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23A3ABAF' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat;pointer-events:none}
+.mx-f select{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font:inherit;font-size:16px;appearance:none;-webkit-appearance:none;border:0}
 .mx-f select option{background:var(--surface);color:var(--text)}.mx-f select option:disabled{color:#6B7478}
 .mx-f:has(select:focus-visible){outline:2px solid var(--pink-text);outline-offset:2px}
-.mx-f select:focus{outline:none}
 .mx-f.set{border-color:#7A2A45}
-.mx-f select{width:190px}
-.mx-reset{background:none;border:0;padding:6px 2px;color:var(--muted);font:inherit;font-size:13px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.mx-reset{align-self:center;justify-self:start;background:none;border:0;padding:6px 2px;color:var(--muted);font:inherit;font-size:13px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 .mx-reset:hover{color:var(--pink-text)}.mx-reset:focus-visible{outline:2px solid var(--pink-text);outline-offset:3px;border-radius:3px}
 .mx-key{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;font-size:12px;color:var(--muted)}
 .mx-key span{display:inline-flex;align-items:center;gap:7px}
@@ -192,7 +192,10 @@ table.top{width:100%;min-width:820px;border-collapse:separate;border-spacing:0;f
 #ukmap .m:hover circle.d,#ukmap .m:focus-visible circle.d{fill:#C9CFD2}
 #ukmap .m.top circle.d{fill:var(--pink)}
 #ukmap .m.top circle.h{fill:rgba(255,31,90,.18)}
+@media (prefers-reduced-motion:no-preference){#ukmap .m.top circle.h{fill:rgba(255,31,90,.1)}}
 #ukmap .m.sel circle.d{fill:#F2F4F5}#ukmap .m.top.sel circle.d{fill:#FF4F7B}
+#ukmap .m circle.rp{fill:none;stroke:var(--pink);stroke-width:1.2;vector-effect:non-scaling-stroke;opacity:0;transform-box:fill-box;transform-origin:center;animation:radar 3.6s cubic-bezier(.2,.6,.35,1) infinite;animation-delay:calc(var(--d,0s) + var(--k,0) * 1.2s);pointer-events:none}
+@keyframes radar{0%{transform:scale(1);opacity:.45}70%{opacity:.06}100%{transform:scale(3);opacity:0}}
 #ukmap .m circle.ring{fill:none;stroke:var(--pink-text);opacity:0}
 #ukmap .m.sel circle.ring,#ukmap .m:focus-visible circle.ring{opacity:1}
 .mx-empty{position:absolute;left:0;bottom:16px;margin:0;font-size:14px;color:var(--soft)}
@@ -226,15 +229,15 @@ table.top{width:100%;min-width:820px;border-collapse:separate;border-spacing:0;f
   .mx-sec h2{font-size:32px}
   .mx-lead{font-size:15px}
   .mx-top{margin-top:20px;gap:12px}
-  .mx-filters{width:100%;display:grid;grid-template-columns:1fr;gap:8px}
-  .mx-f{height:38px;padding-left:12px;min-width:0}
-  .mx-f>span{flex:none}
-  .mx-f select{width:100%}
-  .mx-f b,.mx-f select{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0;width:100%}
+  .mx-filters{width:100%;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .mx-f{min-height:58px;padding:8px 30px 8px 12px}
+  .mx-f::after{right:12px}
+  .mx-f .v{font-size:13.5px}
   .mx-reset{grid-column:1/-1;justify-self:start;padding:0}
   .mx-sec .ticker{margin-top:28px}
 }
-@media (prefers-reduced-motion:reduce){.mx-panel{transition:none!important}.ticker{overflow-x:auto}}
+@media (max-width:400px){.bigs{gap:12px 20px}}
+@media (prefers-reduced-motion:reduce){#ukmap .m circle.rp{animation:none;display:none}.mx-panel{transition:none!important}.ticker{overflow-x:auto}}
 @media (prefers-reduced-motion:reduce){.ticker-track{animation:none}.steps li,.views li,.sector{transition:none}.steps li:hover,.views li:hover,.later .sector:hover{transform:none}}
 @media (max-width:820px){
   .later{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:6px}
@@ -281,7 +284,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:20px}
 <h2 id="h-map">Where the opportunities are.</h2>
 <p class="mx-lead">__MAP_LEAD__</p>
 <div class="mx-top">
-<div class="mx-filters">__MAP_SECTOR__<label class="mx-f" id="mx-region-f"><span>Region</span><select id="mx-region" aria-label="Region"><option value="">All UK regions</option>__MAP_REGIONS__</select></label><button type="button" class="mx-reset" id="mx-reset" hidden>Clear filters</button></div>
+<div class="mx-filters">__MAP_SECTOR__<label class="mx-f" id="mx-region-f"><span>Region</span><b class="v" aria-hidden="true">All UK regions</b><select id="mx-region" aria-label="Region"><option value="">All UK regions</option>__MAP_REGIONS__</select></label><button type="button" class="mx-reset" id="mx-reset" hidden>Clear filters</button></div>
 <div class="mx-key"><span><i class="p" aria-hidden="true"></i>Top 10</span><span><i aria-hidden="true"></i>Other ranked</span><span id="mx-showing" aria-live="polite"></span></div>
 </div>
 <div class="mx-map">
@@ -440,7 +443,11 @@ __TOP10__
     var g = document.createElementNS(NS, 'g');
     g.setAttribute('class', 'm' + (c.top ? ' top' : '')); g.setAttribute('tabindex', '0'); g.setAttribute('role', 'button');
     g.setAttribute('aria-label', 'Rank ' + c.r + ', ' + c.n + ', score ' + fmt(c.s, 1) + ', ' + c.reg);
-    ['h', 'ring', 'd'].forEach(function(k){ var ci = document.createElementNS(NS, 'circle'); ci.setAttribute('class', k); g.appendChild(ci); });
+    (c.top ? ['rp', 'rp', 'rp', 'h', 'ring', 'd'] : ['h', 'ring', 'd']).forEach(function(k, i){
+      var ci = document.createElementNS(NS, 'circle'); ci.setAttribute('class', k);
+      if (k === 'rp') ci.style.setProperty('--k', i);   // three rings, a third of a cycle apart
+      g.appendChild(ci); });
+    if (c.top) g.style.setProperty('--d', (-(c.r * 0.73) % 3.6).toFixed(2) + 's');   // stagger markers so they never pulse together
     var t = document.createElementNS(NS, 'title'); t.textContent = c.r + '. ' + c.n + ' (' + fmt(c.s, 1) + ')'; g.appendChild(t);
     g.addEventListener('click', function(){ select(c.r, false); });
     g.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); select(c.r, false); } });
@@ -473,11 +480,12 @@ __TOP10__
         // same district: spread on a small spiral so each marker can be selected
         var a = i * 2.4, rad = i ? 9 * Math.sqrt(i) * u : 0;
         var x = c.x + Math.cos(a) * rad, y = c.y + Math.sin(a) * rad, g = nodes[c.r];
-        var cs = g.querySelectorAll('circle'), r = (c.top ? 6 : 4.2) * u;
+        var cs = g.querySelectorAll('circle'), r = (c.top ? 6 : 4.2) * u, q = function(k){ return g.querySelector('circle.' + k); };
         cs.forEach(function(ci){ ci.setAttribute('cx', x.toFixed(2)); ci.setAttribute('cy', y.toFixed(2)); });
-        cs[0].setAttribute('r', c.top ? (r * 2).toFixed(2) : 0);
-        cs[1].setAttribute('r', (r + 4.5 * u).toFixed(2)); cs[1].setAttribute('stroke-width', (1.6 * u).toFixed(2));
-        cs[2].setAttribute('r', r.toFixed(2)); cs[2].setAttribute('stroke-width', (1 * u).toFixed(2));
+        g.querySelectorAll('circle.rp').forEach(function(ci){ ci.setAttribute('r', (r * 1.15).toFixed(2)); });
+        q('h').setAttribute('r', c.top ? (r * 2).toFixed(2) : 0);
+        q('ring').setAttribute('r', (r + 4.5 * u).toFixed(2)); q('ring').setAttribute('stroke-width', (1.6 * u).toFixed(2));
+        q('d').setAttribute('r', r.toFixed(2)); q('d').setAttribute('stroke-width', (1 * u).toFixed(2));
       });
     });
   }
@@ -486,6 +494,8 @@ __TOP10__
     if (sectorSel.selectedOptions[0] && sectorSel.selectedOptions[0].disabled) sectorSel.value = '';   // a type with no ranked companies cannot be chosen
     var s = state(), shown = D.companies.filter(function(c){ return visible(c, s); });
     D.companies.forEach(function(c){ var on = visible(c, s); nodes[c.r].style.display = on ? '' : 'none'; nodes[c.r].setAttribute('tabindex', on ? '0' : '-1'); });
+    [sectorSel, regionSel].forEach(function(x){   // the box shows the chosen value without its count
+      var o = x.selectedOptions[0]; x.closest('.mx-f').querySelector('.v').textContent = o ? o.textContent.replace(/ \([^)]*\)$/, '') : ''; });
     var filtered = !!s.region || !!(sectorSel && sectorSel.value);
     reset.hidden = !filtered;
     document.getElementById('mx-region-f').classList.toggle('set', !!s.region);
