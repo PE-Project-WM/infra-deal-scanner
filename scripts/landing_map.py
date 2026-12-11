@@ -1,7 +1,8 @@
 """The interactive UK map on the home page: region outlines, one marker per ranked company, filters and stats.
 
-What reaches the browser is deliberately thin: position, region and sector for every ranked company; name, rank and
-sub-sector for the top 10 only (already public in the top 10 table). Scores, figures and analysis stay in the portal.
+What reaches the browser is a research preview: position, region, sector, rank, score, confidence, type of deal, a broad
+price range and up to three high-level reasons for every ranked company; names and sub-sector for the top 10 only.
+Exact figures, multiples, the score breakdown, rationale detail and ownership stay in the portal.
 Companies are shuffled so their order in the page source says nothing about rank.
 
 Inputs (nothing is typed in by hand):
@@ -25,6 +26,45 @@ LAT0 = 54.5
 K = 100   # SVG units per degree of latitude
 
 
+def money_range(lo, hi):
+    """Broad, rounded price range: the multiples and EBITDA behind it stay in the portal."""
+    def r(v):
+        v = v / 1e6
+        step = 10 if v >= 100 else 1
+        return int(round(v / step) * step)
+    if not (lo == lo and hi == hi) or not lo or not hi:
+        return ''
+    a, b = r(lo), r(hi)
+    return f'£{a}m' if a == b else f'£{a}–{b}m'
+
+
+def considerations(why):
+    """High-level reasons from the screening, without the figures (those are portal detail).
+    Ownership reasons are left out: ownership belongs to the portal."""
+    import re
+    out = []
+    for w in why or []:
+        if w.startswith('Founder-owned') or 'owned' in w.lower():
+            continue
+        if w.startswith('EBITDA of'):
+            m = re.search(r'buyers target for (.+)$', w)
+            w = f'Earnings inside the range buyers target for {m.group(1)}' if m else ''
+        elif re.match(r'Sales up .* a year over', w):
+            w = 'Several years of sales growth'
+        elif w.startswith('Sales up') and 'last year' in w:
+            w = 'Sales grew last year'
+        elif w.startswith('High margin'):
+            w = 'High margin'
+        elif w.startswith('Cash of'):
+            w = 'Cash and net assets on the balance sheet'
+        elif w.startswith('Most sales repeat'):
+            w = 'Most sales repeat'
+        w = re.sub(r'\s*\([^)]*\d[^)]*\)', '', w).strip()
+        if w and not re.search(r'\d', w) and w not in out:
+            out.append(w)
+    return out[:3]
+
+
 def project(lon, lat):
     return round((lon + 2) * math.cos(math.radians(LAT0)) * K, 1), round((LAT0 - lat) * K, 1)
 
@@ -35,6 +75,9 @@ def build(data, top_ranks):
     loc = (pd.read_csv(loc_path, dtype={'CompanyNumber': str}).set_index('CompanyNumber')
            if os.path.exists(loc_path) else pd.DataFrame(columns=['district', 'region', 'lat', 'lon', 'status']))
     rk = pd.read_csv(f'{ROOT}/data/outputs/ranking_latest.csv', dtype={'CompanyNumber': str}).set_index('rank')
+    sz_path = f'{ROOT}/data/outputs/size_check.csv'
+    SZ = pd.read_csv(sz_path, dtype={'CompanyNumber': str}).set_index('CompanyNumber') if os.path.exists(sz_path) else pd.DataFrame()
+    P = json.load(open(f'{ROOT}/data/outputs/profiles.json')) if os.path.exists(f'{ROOT}/data/outputs/profiles.json') else {}
 
     # region outlines as SVG paths
     paths, xs, ys = [], [], []
@@ -59,9 +102,14 @@ def build(data, top_ranks):
         x, y = project(float(L['lon']), float(L['lat']))
         # public page = storefront: only where a company is and whether it is in the (already public) top 10.
         # Names, sub-sector and rank are sent for the top 10 only; scores, figures and analysis never leave the portal.
-        c = {'id': len(companies) + 1, 'x': x, 'y': y, 'reg': L['region'], 'sec': a.get('infra') or 'digital', 'top': a['rank'] in top_ranks}
-        if c['top']:
-            c.update({'r': a['rank'], 'n': a['company'], 'sub': a['sector']})
+        c = {'id': len(companies) + 1, 'x': x, 'y': y, 'reg': L['region'], 'sec': a.get('infra') or 'digital', 'top': a['rank'] in top_ranks,
+             # research preview (William, 11 Dec): score, rank, confidence, type, a broad price range and high-level reasons.
+             # Exact figures, multiples, weights, rationale detail and ownership stay in the portal.
+             'r': a['rank'], 's': round(a['score'], 1), 'conf': str(a.get('confidence') or ''), 'type': a.get('type') or '',
+             'price': money_range(SZ.at[num, 'ev_low'], SZ.at[num, 'ev_high']) if num in SZ.index else '',
+             'why': considerations(P.get(num, {}).get('why'))}
+        if c['top']:   # names and sub-sector only for the top 10, already public on the page
+            c.update({'n': a['company'], 'sub': a['sector']})
         companies.append(c)
 
     import random
