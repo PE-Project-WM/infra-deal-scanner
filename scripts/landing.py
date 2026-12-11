@@ -63,21 +63,19 @@ def build(data):
     tick = tick + tick.replace('<span>', '<span aria-hidden="true">')
 
     # ---- top 10
-    cards = []
+    rows = []
+    lock = ('<svg width="12" height="12" viewBox="0 0 20 20" fill="none" stroke="#A3ABAF" stroke-width="2" aria-hidden="true">'
+            '<rect x="4" y="9" width="12" height="9" rx="1.5"/><path d="M7 9V6a3 3 0 0 1 6 0v3"/></svg>')
     for t in U['top10']:
         rk = int(t['rank'])
-        a, r = by_rank.get(rk, {}), R.loc[rk]
-        prof = P.get(r['CompanyNumber'], {})
-        why = [w for w in prof.get('why', []) if not w.startswith('Squarely')][:2]
-        fit = any(w.startswith('Squarely') for w in prof.get('why', []))
-        it = prof.get('infra_test') or {}
-        tags = [a.get('sector') or t['segment'], str(r['business_type_label'])]
-        cards.append(f'''<li class="opp">
-<div class="opp-rank">{rk}</div>
-<div class="opp-main"><h3>{e(t['company'])}</h3><p class="tags">{''.join(f'<span>{e(x)}</span>' for x in tags)}</p>
-<ul class="why">{''.join(f'<li>{e(w)}</li>' for w in why)}</ul></div>
-<div class="opp-score"><span class="score">{t['score']:.1f}</span><span class="small">score out of 100</span><span class="conf conf-{e(str(t['confidence']).lower())}">{e(t['confidence'])} confidence</span></div>
-</li>''')
+        a = by_rank.get(rk, {})
+        sector = a.get('sector') or t['segment']
+        conf = str(t['confidence'])
+        # the blurred cells hold filler, never the real figure, so nothing can be read from the page source
+        rows.append(f'<tr><td class="rk">{rk}</td><th scope="row">{e(t["company"])}</th><td class="sec">{e(sector)}</td>'
+                    f'<td class="num"><b>{t["score"]:.1f}</b></td><td><span class="conf conf-{e(conf.lower())}">{e(conf)}</span></td>'
+                    f'<td><span class="lock">{lock}<span class="blur" aria-hidden="true">£00–00m</span><span class="sr">In the platform</span></span></td>'
+                    f'<td><span class="lock">{lock}<span class="blur" aria-hidden="true">Xxxxxxx</span><span class="sr">In the platform</span></span></td></tr>')
 
     # ---- sectors: digital with its sub-sectors from the sector map, the rest as planned
     digital = [s for s in data['sectors'] if s['status'] == 'screened']
@@ -86,10 +84,11 @@ def build(data):
 
     # ---- method
     W = data['weights']
+    weights = ''.join(f'<li>{e(lab)}<b>{W.get(k, 0)}</b></li>' for k, lab, d in CRITERIA)
     crit = ''.join(f'<tr><th scope="row">{e(lab)}</th><td class="num">{W.get(k, 0)}</td><td>{e(d)}</td></tr>' for k, lab, d in CRITERIA)
     bt_line = ''
     if BT:
-        bt_line = f'<p class="small">Weights tested against {BT["deals"]} UK deals since 2023; a small sample.</p>'
+        bt_line = f'<p>The weights were tested against {BT["deals"]} UK deals since 2023, a small sample, so they guide where to look rather than predict sales.</p>'
 
     contact = site.get('contact_email')
     demo_btn = (f'<a class="btn btn-primary" href="mailto:{e(contact)}?subject=Northing%20demonstration">Request a demonstration</a>'
@@ -98,7 +97,7 @@ def build(data):
     page = open(f'{ROOT}/scripts/landing_template.html').read()
     fill = {
         '__UPDATED__': e(updated), '__TICKER__': tick, '__RANKED__': f'{ranked:,}', '__FUNNEL__': '\n'.join(bands),
-        '__TOP10__': '\n'.join(cards), '__SUBSECTORS__': sub_links, '__LATER__': later, '__CRITERIA__': crit,
+        '__TOP10__': '\n'.join(rows), '__SUBSECTORS__': sub_links, '__LATER__': later, '__CRITERIA__': crit, '__WEIGHTS__': weights,
         '__BACKTEST__': bt_line, '__DEMO__': demo_btn, '__DIGITAL_RANKED__': str(sum(s['ranked'] for s in digital)),
         '__SUBSECTOR_COUNT__': str(len(digital)), '__EXPLORE_CLASS__': 'btn-ghost' if contact else 'btn-primary',
     }
