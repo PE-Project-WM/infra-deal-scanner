@@ -10,7 +10,7 @@ from fx import rate
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT, CFG = f'{ROOT}/data/outputs', f'{ROOT}/config'
-from settings import W
+from settings import W, TYPES
 R = pd.read_csv(f'{OUT}/ranking_latest.csv', dtype={'CompanyNumber': str})
 L = pd.read_csv(f'{OUT}/lenses_latest.csv', dtype={'CompanyNumber': str}).set_index('CompanyNumber')
 H = pd.read_csv(f'{OUT}/history.csv', dtype={'CompanyNumber': str}) if os.path.exists(f'{OUT}/history.csv') else pd.DataFrame(columns=['CompanyNumber'])
@@ -38,7 +38,10 @@ def why(r):
     if frac.get('margin_quality', 0) >= 0.75:
         out.append(f"High margin ({pct(r['ebitda_margin'])} EBITDA)")
     if frac.get('size_fit', 0) >= 0.99:
-        out.append(f"EBITDA of {m(r['ebitda'])}, in the £2–15m range most mid-market buyers target")
+        lo, hi = TYPES.get(r['business_type'], {}).get('ebitda_sweet_spot_gbp', [2e6, 15e6])
+        kind = {'network_owner': 'network owners', 'recurring_services': 'recurring-services businesses', 'contractor': 'contractors',
+                'project_company': 'project companies'}.get(r['business_type'], 'this type of business')
+        out.append(f"EBITDA of {m(r['ebitda'])}, inside the £{lo / 1e6:g}–{hi / 1e6:g}m range buyers target for {kind}")
     cagr = hs(r['CompanyNumber'], 'sales_cagr')
     if cagr is not None and cagr >= 0.1:
         out.append(f"Sales up {pct(cagr)} a year over {int(hs(r['CompanyNumber'], 'years_of_sales'))} years")

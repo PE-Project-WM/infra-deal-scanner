@@ -1,4 +1,4 @@
-"""Build the public website (docs/index.html, served by GitHub Pages) from the latest update."""
+"""Build the website from the latest update: the platform (docs/platform.html) and the landing page (docs/index.html, via landing.py), served by GitHub Pages."""
 import os, json, html, re as _re
 import pandas as pd
 
@@ -14,13 +14,15 @@ scanned_unread = int(fin['status'].astype(str).str.startswith('PDF scan').sum())
 scanned_ocr = int(fin['figures_source'].astype(str).str.startswith('OCR').sum())
 clean = pd.read_csv(f'{ROOT}/data/outputs/candidates_clean.csv', dtype={'CompanyNumber': str})
 IN_BAND = ['Shortlist', 'Watchlist (loss-making)', 'In band, EBITDA unknown']
-shortlist = clean[clean['goes_forward'] & (clean['status'] == 'Shortlist')]
+import score as _score   # profitable is counted after the EBITDA rules, as the ranking counts it (score.py)
+_ruled = _score.load_candidates()
+shortlist = _ruled[_ruled['goes_forward'] & (_ruled['status'] == 'Shortlist')]
 funnel = [
     ('Companies House records under six digital-infrastructure industry codes', 48467),
     ('Active, private, filing full accounts, three or more years old', len(fin)),
     ('Sales between £10m and £250m', int(fin['status'].isin(IN_BAND).sum())),
     ('Left after ownership checks, duplicates and clearly off-topic firms', int(clean['goes_forward'].sum())),
-    ('Profitable', len(shortlist)),
+    ('Profitable once the same EBITDA rules are applied to every company', len(shortlist)),
     ('Confirmed to trade in the sector, and ranked', U['ranked']),
 ]
 weights = C['scoring_weights']
@@ -128,6 +130,8 @@ data = {'update': U, 'funnel': funnel, 'weights': weights, 'corr': corr, 'all': 
 payload = json.dumps(data, default=str).replace('</', '<\\/')
 
 page = open(f'{ROOT}/scripts/site_template.html').read()   # layout and styles live in the template
-open(f'{ROOT}/docs/index.html', 'w').write(page.replace('__DATA__', payload))
+open(f'{ROOT}/docs/platform.html', 'w').write(page.replace('__DATA__', payload))   # the platform (dashboard)
 open(f'{ROOT}/docs/.nojekyll', 'w').write('')
-print('Built docs/index.html')
+print('Built docs/platform.html')
+import landing
+landing.build(data)   # the public landing page, docs/index.html

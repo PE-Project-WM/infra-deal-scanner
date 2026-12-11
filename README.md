@@ -26,6 +26,7 @@ Built by William Mikollovci with Python, GitHub Actions and Claude.
 | 6g. Infrastructure test (v4.1) | Four labels an infrastructure investor would use, per ranked company: revenue type (contracted, regulated, merchant, mixed), typical contract length, inflation linkage and tier (core, core-plus, value-add, hybrid), each with a basis and confidence. Shown on the profiles and in the workbook, not scored | `scripts/infra_test.py`, `config/infra_test.csv` |
 | 6h. Data-centre check (v4.1) | Companies whose accounts link them to data centres (operator, power, cooling, fit-out, connectivity, or users of data-centre space), and whether each is ranked or why not | `scripts/dc_adjacent.py`, `config/dc_adjacent.csv` |
 | Memo template | One-page screening memo, with an infrastructure-characteristics section and seven risk headings | `method/memo_template.md` |
+| 7a. Landing page | Public home page built from the same data: proposition, funnel, process, method, top 10 with reasons, sector coverage, FAQ. The dashboard is now the platform at `platform.html` | `scripts/landing.py`, `scripts/landing_template.html`, `config/site.json` |
 | 7. Website | Rebuilt from the latest run and published with GitHub Pages | `scripts/site.py` + `scripts/site_template.html` → `docs/` |
 
 The weekly run is `.github/workflows/weekly.yml` (Mondays, 05:30 UTC). Each run commits its results to `data/` and opens an issue with the update.
