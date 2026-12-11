@@ -18,13 +18,13 @@ LATER_SECTORS = [   # mapped but not yet ranked; order follows the build plan (m
     ('Transport and logistics', 'Planned', ['Ports', 'Airport and aviation services', 'Rail: rolling stock, maintenance, freight', 'Roads, motorway services and parking', 'Cold storage and freight terminals']),
     ('Social infrastructure', 'Planned', ['Healthcare buildings', 'Education: PFI schools, student housing', 'Justice and defence buildings', 'Public-sector facilities services']),
 ]
-CRITERIA = [   # weights come from the thesis file; descriptions summarise method/METHOD.md section 7
-    ('revenue_visibility', 'Revenue visibility', 'Share of sales that repeats, read from the accounts where they give it, otherwise estimated from the business type.'),
-    ('margin_quality', 'Margin quality', 'EBITDA margin against what is good for the business type, and how stable it has been over three years.'),
-    ('growth', 'Growth', 'Average yearly sales growth over three or more years of filed accounts.'),
-    ('strategy_fit', 'Strategy fit', 'How squarely the business sits inside the thesis: in the sector, or adjacent to it.'),
-    ('size_fit', 'Size fit', 'EBITDA against the range buyers target for that type of business.'),
-    ('balance_sheet', 'Balance sheet', 'Net assets, cash, interest cover and net debt against what the business type can carry.'),
+CRITERIA = [   # weights come from the thesis file; one-line summaries of method/METHOD.md section 7
+    ('revenue_visibility', 'Revenue visibility', 'Share of sales that repeats'),
+    ('margin_quality', 'Margin quality', 'EBITDA margin and how stable it is'),
+    ('growth', 'Growth', 'Sales growth over three or more years'),
+    ('strategy_fit', 'Strategy fit', 'How squarely it fits the thesis'),
+    ('size_fit', 'Size fit', 'EBITDA against the range buyers target'),
+    ('balance_sheet', 'Balance sheet', 'Cash, net assets and debt'),
 ]
 TIER = {'core': 'Core', 'core-plus': 'Core-plus', 'value-add': 'Value-add', 'hybrid': 'Hybrid'}
 
@@ -68,14 +68,10 @@ def build(data):
         rk = int(t['rank'])
         a, r = by_rank.get(rk, {}), R.loc[rk]
         prof = P.get(r['CompanyNumber'], {})
-        why = [w for w in prof.get('why', []) if not w.startswith('Squarely')][:3]
+        why = [w for w in prof.get('why', []) if not w.startswith('Squarely')][:2]
         fit = any(w.startswith('Squarely') for w in prof.get('why', []))
         it = prof.get('infra_test') or {}
         tags = [a.get('sector') or t['segment'], str(r['business_type_label'])]
-        if it.get('infra_tier'):
-            tags.append(f"{TIER.get(it['infra_tier'], it['infra_tier'])} infrastructure")
-        if fit:
-            tags.append('Core thesis fit')
         cards.append(f'''<li class="opp">
 <div class="opp-rank">{rk}</div>
 <div class="opp-main"><h3>{e(t['company'])}</h3><p class="tags">{''.join(f'<span>{e(x)}</span>' for x in tags)}</p>
@@ -93,8 +89,7 @@ def build(data):
     crit = ''.join(f'<tr><th scope="row">{e(lab)}</th><td class="num">{W.get(k, 0)}</td><td>{e(d)}</td></tr>' for k, lab, d in CRITERIA)
     bt_line = ''
     if BT:
-        bt_line = (f'<li>The weights are checked against {BT["deals"]} UK deals logged since 2023, {BT["pe_deals"]} of them by private equity. '
-                   'That sample is small, so the ranking points to where to look first; it does not predict which companies will sell.</li>')
+        bt_line = f'<p class="small">Weights tested against {BT["deals"]} UK deals since 2023; a small sample.</p>'
 
     contact = site.get('contact_email')
     demo_btn = (f'<a class="btn btn-primary" href="mailto:{e(contact)}?subject=Northing%20demonstration">Request a demonstration</a>'

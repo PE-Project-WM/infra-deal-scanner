@@ -35,7 +35,8 @@ header .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
 .hero{padding:72px 0 80px;border-top:0}
 .hero h1{font-size:76px;line-height:.98;font-weight:800;max-width:900px}
 .hero h1 em{font-style:normal;color:var(--pink)}
-.hero .lead{font-size:19px;max-width:660px;margin-top:26px}
+.hero .lead{font-size:19px;max-width:600px;margin-top:26px}
+.formula{margin:16px 0 0;font-size:15px;color:var(--muted)}.formula span{color:var(--pink);font-weight:600;margin:0 4px}
 .diff{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin:36px 0 0;padding:0;list-style:none;max-width:900px}
 .diff li{display:flex;gap:10px;align-items:flex-start;font-size:15px;color:var(--soft)}
 .diff svg{flex:none;margin-top:4px}
@@ -147,11 +148,12 @@ footer nav{display:flex;flex-wrap:wrap;gap:20px}
   section{padding:64px 0}
   .sectors{grid-template-columns:1fr}
   .opp{grid-template-columns:44px minmax(0,1fr);padding:20px 16px;gap:14px}
-  .opp-score{grid-column:2;flex-direction:row;align-items:baseline;gap:8px;text-align:left}
-  .conf{margin:0 0 0 auto;white-space:nowrap}
+  .opp-score{grid-column:2;flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:6px 8px;text-align:left}
+  .conf{margin:0;white-space:nowrap}
   .opp-score .small{white-space:nowrap}
   header .btn{padding:10px 14px;font-size:14px}
   .band-n{font-size:22px}.band-l{font-size:12px}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.steps li{padding:18px}.steps h3{font-size:18px}
 }
 </style>
 </head>
@@ -164,15 +166,11 @@ footer nav{display:flex;flex-wrap:wrap;gap:20px}
 <main>
 <section class="hero"><div class="wrap">
 <h1>Infrastructure intelligence for <em>private equity.</em></h1>
-<p class="lead">Northing finds and ranks privately held UK infrastructure businesses against a written investment thesis, using their filed accounts. It is built for private equity funds, infrastructure investors and independent sponsors who need a shortlist, not another company database.</p>
-<ul class="diff">
-<li><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="#FF4F7B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 10 4 4 8-8"/></svg>Every company screened against one thesis and ranked, not listed</li>
-<li><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="#FF4F7B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 10 4 4 8-8"/></svg>Every figure traced to the filing it came from</li>
-<li><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="#FF4F7B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 10 4 4 8-8"/></svg>Refreshed every Monday from Companies House</li>
-</ul>
+<p class="lead">We read the filed accounts of private UK infrastructure companies and rank the ones worth acquiring, so you see the best targets first.</p>
+<p class="formula">Public filings <span>+</span> one written method <span>=</span> a ranked list of targets</p>
 <div class="ctas">
 <a class="btn btn-primary" href="platform.html">Explore the platform</a>
-<a class="btn btn-ghost" href="#opportunities">View top acquisition opportunities</a>
+<a class="btn btn-ghost" href="#opportunities">See the top 10</a>
 </div>
 </div></section>
 
@@ -180,27 +178,27 @@ footer nav{display:flex;flex-wrap:wrap;gap:20px}
 
 <section id="overview" aria-labelledby="h-overview"><div class="wrap">
 <h2 id="h-overview">From the register to a ranked shortlist</h2>
-<p class="lead">Digital infrastructure, the first sector covered. Each band is a filter in the method, applied to every company in the same way.</p>
+<p class="lead">Digital infrastructure, refreshed every Monday.</p>
 <div class="funnel" role="list" aria-label="How many companies pass each step">
 __FUNNEL__
 </div>
-<p class="small funnel-note">Last update: __UPDATED__. Figures come from filed accounts, which can be up to two years old.</p>
+<p class="small funnel-note">Last update: __UPDATED__.</p>
 </div></section>
 
 <section id="process" aria-labelledby="h-process"><div class="wrap">
 <h2 id="h-process">How the platform works</h2>
-<p class="lead">A repeatable sourcing process, run the same way every week, rather than a directory to search.</p>
+
 <ol class="steps">
-<li><span class="n">01</span><h3>Read</h3><p>Every active private company under the sector's industry codes, and up to three years of its filed accounts, digital or scanned.</p></li>
-<li><span class="n">02</span><h3>Screen</h3><p>Written rules decide whether a business is in the sector, who owns it, whether it can be bought on its own and whether its figures pass checks.</p></li>
-<li><span class="n">03</span><h3>Rank</h3><p>Six weighted criteria score each business out of 100. Confidence in the figures is shown beside the score, never added to it.</p></li>
-<li><span class="n">04</span><h3>Act</h3><p>For each company, the platform gives the figures, likely deal size, ownership and the checks to run before an approach.</p></li>
+<li><span class="n">01</span><h3>Read</h3><p>Three years of filed accounts for every company in the sector.</p></li>
+<li><span class="n">02</span><h3>Screen</h3><p>Written rules keep only businesses in the sector that can be bought.</p></li>
+<li><span class="n">03</span><h3>Rank</h3><p>Six weighted criteria give a score out of 100.</p></li>
+<li><span class="n">04</span><h3>Act</h3><p>The platform shows figures, likely price and what to check first.</p></li>
 </ol>
 </div></section>
 
 <section id="method" aria-labelledby="h-method"><div class="wrap">
 <h2 id="h-method">Investment thesis and methodology</h2>
-<p class="lead">Mid-market UK digital infrastructure: businesses that own, build, maintain or run networks, or sell services carried on them. Sales of £10–250m, privately owned, and able to be bought on their own. The EBITDA sweet spot is £2–15m, or £3–20m for network owners.</p>
+<p class="lead">Private UK businesses that own, build or run digital networks, with sales of £10–250m and EBITDA of about £2–20m.</p>
 <div class="cols">
 <div>
 <table class="crit">
@@ -209,73 +207,54 @@ __FUNNEL__
 __CRITERIA__
 </tbody>
 </table>
-<p class="small" style="margin-top:14px">What counts as a good margin, size or debt level depends on the type of business: network owner, recurring services, contractor or single-contract project company.</p>
+
 </div>
-<div class="facts">
-<div><h3>What it uses</h3><p>Annual accounts filed at Companies House, the register of people with significant control for ownership, and hand checks recorded with their sources. Public information only.</p></div>
-<div><h3>How much to trust each figure</h3><p>Each company carries a confidence rating: High where figures are tagged in digital accounts or checked against the filing, lower where they were read from scans or estimated.</p></div>
-<div><h3>Limits of the data</h3><ul>
-<li>Accounts can be up to two years old.</li>
-<li>Renewal and churn rates are rarely published, so repeat revenue is read as a share of sales.</li>
-<li>Net debt is checked by hand only for the leading companies.</li>
-<li>Deal size is an estimate from peer and deal multiples, not a valuation.</li>
-<li>Companies registered under other industry codes can be missed.</li>
+<div class="facts"><p>Built only from public filings at Companies House. Accounts can be up to two years old and deal sizes are estimates, so the ranking shows where to look first; it is not a valuation.</p>
 __BACKTEST__
-</ul></div>
-<p><a href="platform.html#method">Read the full methodology</a></p>
-</div>
-</div>
+<p><a href="platform.html#method">Read the full methodology</a></p></div></div>
 </div></section>
 
 <section id="opportunities" aria-labelledby="h-opps"><div class="wrap">
 <h2 id="h-opps">Top 10 acquisition opportunities</h2>
-<p class="lead">Digital infrastructure, ranked on public filings. Updated __UPDATED__. A high rank means the business fits the thesis well on its accounts; it does not mean the company is for sale.</p>
+<p class="lead">Ranked on public filings, updated __UPDATED__. A high rank is a fit with the thesis, not a sign the company is for sale.</p>
 <ol class="opps">
 __TOP10__
 </ol>
 <div class="after">
-<p class="small" style="margin:0">Three-year figures, likely deal size, ownership and the checks to run first are in the platform.</p>
+<p class="small" style="margin:0">Full figures, likely price and ownership are in the platform.</p>
 <a class="btn btn-ghost" href="platform.html#companies">See all __RANKED__ ranked companies</a>
 </div>
 </div></section>
 
 <section id="sectors" aria-labelledby="h-sectors"><div class="wrap">
 <h2 id="h-sectors">Sector coverage</h2>
-<p class="lead">Five infrastructure sectors, one method. Digital is ranked today; each further sector gets its own thesis settings and then the same process.</p>
+<p class="lead">Five sectors, one method. Digital is ranked today.</p>
 <div class="sectors">
-<div class="sector digital"><p class="status">Ranked now</p><h3>Digital infrastructure</h3><p class="small" style="margin:0 0 10px">__DIGITAL_RANKED__ companies across __SUBSECTOR_COUNT__ sub-sectors. Open one in the platform:</p><ul>__SUBSECTORS__</ul></div>
+<div class="sector digital"><p class="status">Ranked now</p><h3>Digital infrastructure</h3><p class="small" style="margin:0 0 10px">__DIGITAL_RANKED__ companies ranked</p><ul>__SUBSECTORS__</ul></div>
 <div class="later">__LATER__</div>
 </div>
 </div></section>
 
 <section id="platform" aria-labelledby="h-platform"><div class="wrap">
-<h2 id="h-platform">The platform behind this page</h2>
-<p class="lead">This page is an introduction. The platform holds the full working: every ranked company, its figures and the reasoning behind its place. No sign-in is needed during the preview. The agent below is a preview of what comes with accounts.</p>
+<h2 id="h-platform">The platform</h2>
+<p class="lead">Every ranked company, its figures and the reasoning behind its place. Open during the preview, no sign-in.</p>
 <div class="agent">
 <label for="ask">Ask the agent (preview)</label>
 <div class="agent-row"><input id="ask" type="text" placeholder="I have £10m of equity. Which ranked companies fit that cheque?" autocomplete="off"><button class="ask" type="button" id="ask-btn">Ask</button></div>
 <div class="chips"><button type="button">Which founder-owned companies rank highest?</button><button type="button">Who serves data centres?</button><button type="button">Compare VEA Group and Rapid Response Telecoms</button></div>
 <p class="agent-reply" id="agent-reply" aria-live="polite">The agent will answer from the ranked data, with the filing behind every number. It opens with platform accounts.</p>
 </div>
-<ul class="views">
-<li><a href="platform.html#companies">Companies</a><p>Every ranked company with its profile: figures, history, confidence, infrastructure labels and checks.</p></li>
-<li><a href="platform.html#sectors">Sectors</a><p>How each sub-sector compares: companies ranked, typical size and margin.</p></li>
-<li><a href="platform.html#price">Price check</a><p>Price ranges and buyer returns for the leading companies, by type of business, with how the prices were set.</p></li>
-<li><a href="platform.html#market">Market intelligence</a><p>What changed this week, how many separate bets the top 10 really are, and a watchlist of fast-growing networks.</p></li>
-</ul>
+
 <div class="ctas"><a class="btn btn-primary" href="platform.html">Explore the platform</a></div>
 </div></section>
 
 <section id="faq" aria-labelledby="h-faq"><div class="wrap">
-<h2 id="h-faq">Data and transparency</h2>
+<h2 id="h-faq">Questions</h2>
 <div class="faq">
 <details><summary>Where does the data come from?</summary><p>Annual accounts filed at Companies House, read three years deep, and the register of people with significant control. Recent deals not yet on the register are added by hand with a source.</p></details>
-<details><summary>How are companies screened?</summary><p>Written rules decide whether a business is in the sector, whether it can be bought on its own, and whether its figures pass checks. Foreign-owned subsidiaries, listed companies and parts of much larger groups are left out.</p></details>
-<details><summary>How are the rankings produced?</summary><p>Six criteria, weighted as shown above, give a score out of 100. Ownership and how easy a company is to buy are shown beside the score, never inside it, so availability cannot outrank quality.</p></details>
 <details><summary>How often is it refreshed?</summary><p>Every Monday. New filings are read on the first of each month, so three years of accounts stay current.</p></details>
 <details><summary>What are the limits?</summary><p>Public information only, accounts up to two years old, estimated deal sizes and a small deal sample for testing the weights. The ranking shows where to look first; it is not a valuation and does not guarantee that a company is for sale or will produce a return.</p></details>
 <details><summary>Can the thesis be tailored?</summary><p>Each sector runs on one settings file: size band, weights, business types and price ranges. A fund's own thesis could be set up the same way; this is part of the plan for the platform rather than a service offered today.</p></details>
-<details><summary>How do I get access to the platform?</summary><p>The platform is open during the preview, with no sign-in. Accounts are planned for the full version.</p></details>
 <details><summary>Is this investment advice?</summary><p>No. It is information drawn from public filings, with sources, to help decide where to look.</p></details>
 </div>
 </div></section>
