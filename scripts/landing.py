@@ -69,20 +69,6 @@ def build(data):
                 f'<span class="tk-n">{e(t["company"])}</span><span class="tk-s">{e(a.get("sector") or t["segment"])}</span></button>')
     tick = ''.join(tick_item(t, False) for t in U['top10']) + ''.join(tick_item(t, True) for t in U['top10'])
 
-    # ---- top 10
-    rows = []
-    lock = ('<svg width="12" height="12" viewBox="0 0 20 20" fill="none" stroke="#A3ABAF" stroke-width="2" aria-hidden="true">'
-            '<rect x="4" y="9" width="12" height="9" rx="1.5"/><path d="M7 9V6a3 3 0 0 1 6 0v3"/></svg>')
-    for t in U['top10']:
-        rk = int(t['rank'])
-        a = by_rank.get(rk, {})
-        sector = a.get('sector') or t['segment']
-        # scores, confidence, price and ownership belong to the portal: the cells hold filler, never the real value,
-        # so nothing can be read from the page source
-        locked = lambda filler: f'<td><span class="lock">{lock}<span class="blur" aria-hidden="true">{filler}</span><span class="sr">In the portal</span></span></td>'
-        rows.append(f'<tr><td class="rk">{rk}</td><th scope="row">{e(t["company"])}</th><td class="sec">{e(sector)}</td>'
-                    + locked('00.0') + locked('Xxxxxx') + locked('£00–00m') + locked('Xxxxxxx') + '</tr>')
-
     # ---- sectors: digital with its sub-sectors from the sector map, the rest as planned
     digital = [s for s in data['sectors'] if s['status'] == 'screened']
     sub_links = ''.join(f'<li><a href="platform.html#sector-{e(s["id"])}">{e(s["name"])}</a><span>{s["ranked"]} ranked</span></li>' for s in digital)
@@ -106,7 +92,7 @@ def build(data):
     page = open(f'{ROOT}/scripts/landing_template.html').read()
     fill = {
         '__UPDATED__': e(updated), '__TICKER__': tick, '__RANKED__': f'{ranked:,}', '__FUNNEL__': '\n'.join(bands),
-        '__TOP10__': '\n'.join(rows), '__SUBSECTORS__': sub_links, '__LATER__': later, '__CRITERIA__': crit, '__WEIGHTS__': weights,
+        '__SUBSECTORS__': sub_links, '__LATER__': later, '__CRITERIA__': crit, '__WEIGHTS__': weights,
         '__BACKTEST__': bt_line, '__DEMO__': demo_btn, '__DIGITAL_RANKED__': str(sum(s['ranked'] for s in digital)),
         '__SUBSECTOR_COUNT__': str(len(digital)), '__EXPLORE_CLASS__': 'btn-ghost' if contact else 'btn-primary',
     }

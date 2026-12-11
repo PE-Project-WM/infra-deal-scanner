@@ -128,15 +128,6 @@ ul.plain li{padding:3px 0}
 .more summary::after{content:"+";color:var(--pink-text)}.more details[open] summary::after{content:"−"}
 .more p{color:var(--soft);font-size:15px;margin:12px 0 0}
 .more table{margin-top:10px}
-.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:var(--surface);margin-top:32px}
-table.top{width:100%;min-width:820px;border-collapse:separate;border-spacing:0;font-size:15px}
-.top th,.top td{padding:14px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
-.top thead th{font-size:13px;font-weight:500;color:var(--muted)}
-.top tbody tr:last-child th,.top tbody tr:last-child td{border-bottom:0}
-.top tbody tr{transition:background .15s}.top tbody tr:hover{background:#20252A}
-.top .rk{font-family:var(--head);font-weight:800;color:var(--pink-text)}
-.top tbody th{font-weight:600}
-.top .sec{color:var(--soft)}
 .blur{filter:blur(5px);user-select:none;color:var(--soft)}
 .lock{position:relative;display:inline-flex;align-items:center;gap:6px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -280,7 +271,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:20px}
 <p class="formula">Public filings <span>+</span> one written method <span>=</span> a ranked list of targets</p>
 <div class="ctas">
 <a class="btn btn-primary" href="platform.html">Explore the platform</a>
-<a class="btn btn-ghost" href="#opportunities">See the top 10</a>
+<a class="btn btn-ghost" href="#map">See the map</a>
 </div>
 </div></section>
 
@@ -345,19 +336,6 @@ __BACKTEST__
 <p style="margin-top:20px"><a href="platform.html#method">Read the full methodology</a></p>
 </div></section>
 
-<section id="opportunities" aria-labelledby="h-opps"><div class="wrap">
-<h2 id="h-opps">Top 10 acquisition opportunities</h2>
-<p class="lead">Ranked on public filings, updated __UPDATED__. A high rank is a fit with the thesis, not a sign the company is for sale.</p>
-<div class="tbl"><table class="top">
-<thead><tr><th scope="col" style="width:6%">#</th><th scope="col" style="width:30%">Company</th><th scope="col" style="width:20%">Sector</th><th scope="col" style="width:10%">Score</th><th scope="col" style="width:11%">Confidence</th><th scope="col" style="width:12%">Likely price</th><th scope="col" style="width:12%">Ownership</th></tr></thead>
-<tbody>
-__TOP10__
-</tbody></table></div>
-<div class="after">
-<p class="small" style="margin:0">Scores, likely price, ownership and the research behind each company are in the research portal.</p>
-<a class="btn btn-ghost" href="platform.html#companies">See all __RANKED__ ranked companies</a>
-</div>
-</div></section>
 
 <section id="sectors" aria-labelledby="h-sectors"><div class="wrap">
 <h2 id="h-sectors">Sector coverage</h2>
