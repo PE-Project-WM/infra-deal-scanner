@@ -13,7 +13,7 @@ Checked by hand: 16 companies, 9 of them ranked. A further 65 mention data centr
 | Glide Student & Residential Limited | uses data centres | Ranked (rank 46) | Runs its own core network, data centres and points of presence for its broadband service; a user, not a supplier |
 | John Henry Group Limited | power, connectivity | Ranked (rank 55) | Pursuing data-centre projects into FY27; grid upgrade work it ties to data-centre demand |
 | Saint Topco Limited | uses data centres | Ranked (rank 58) | Hosts its telephony platforms across three or four UK data centres; a user, not a supplier |
-| Intercity Technology Limited | uses data centres | Ranked (rank 70) | Runs data-centre and server facilities for its managed services; a user, not a supplier |
+| Intercity Technology Limited | uses data centres | Ranked (rank 69) | Runs data-centre and server facilities for its managed services; a user, not a supplier |
 | Community Fibre Limited | uses data centres | Ranked (rank 48) | Rents data-centre space for its network; a user, not a supplier |
 | Nlighten Uk Ltd | operator | In the universe, not ranked: Watchlist (loss-making) | Edge data centres in the UK; loss-making, so on the building list |
 | Datalec Power Installations Limited | fit-out, power | In the universe, not ranked: Part of a much larger group (not buyable on its own): Merged with 3C in October 2026 to form 3C Datalec, expecting more than $400m of revenue in 2026 | Technical fit-out and containment for data-centre providers and cloud companies; merged with 3C in Oct 2026, so part of a much larger group |

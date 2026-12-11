@@ -41,6 +41,7 @@ SC145376,satellite,checked,"Main activity from the sector call (rulebook, 26 Nov
 02797895,services,checked,Main activity from the checked company description (25 Nov 2026)
 02763306,build,checked,Main activity from the checked company description (25 Nov 2026)
 09956206,build,checked,Main activity from the checked company description (25 Nov 2026)
+11864247,services,industry code,"Industry code 61900 only, not yet checked"
 03921568,wireless,checked,Main activity from the checked company description (25 Nov 2026)
 04210561,services,checked,Main activity from the checked company description (25 Nov 2026)
 NI620995,build,checked,Main activity from the checked company description (25 Nov 2026)
@@ -63,6 +64,7 @@ NI612801,build,checked,Main activity from the checked company description (25 No
 SC492820,services,checked,Main activity from the checked company description (25 Nov 2026)
 01763970,critical,checked,Main activity from the checked company description (25 Nov 2026)
 10021562,build,checked,Main activity from the checked company description (25 Nov 2026)
+NI614374,build,checked,Main activity from the checked company description (25 Nov 2026)
 10174559,build,checked,Main activity from the checked company description (25 Nov 2026)
 02386327,fibre,checked,Main activity from the checked company description (25 Nov 2026)
 07974624,services,checked,Main activity from the checked company description (25 Nov 2026)
@@ -75,7 +77,6 @@ SC492820,services,checked,Main activity from the checked company description (25
 04380546,services,checked,Main activity from the checked company description (25 Nov 2026)
 03513467,services,checked,Main activity from the checked company description (25 Nov 2026)
 06391276,build,checked,Main activity from the checked company description (25 Nov 2026)
-NI614374,build,checked,Main activity from the checked company description (25 Nov 2026)
 02652955,services,checked,Main activity from the checked company description (25 Nov 2026)
 09180490,services,checked,Main activity from the checked company description (25 Nov 2026)
 06968249,services,checked,Main activity from the checked company description (25 Nov 2026)
@@ -323,7 +324,6 @@ SC351010,wireless,industry code,"Industry code 61200 only, not yet checked"
 09836502,datacentres,industry code,"Industry code 63110 only, not yet checked"
 04416972,build,industry code,"Industry code 42220 only, not yet checked"
 08678572,satellite,industry code,"Industry code 61300 only, not yet checked"
-11864247,services,industry code,"Industry code 61900 only, not yet checked"
 08338473,services,industry code,"Industry code 61900 only, not yet checked"
 SC258471,build,industry code,"Industry code 42220 only, not yet checked"
 04013134,services,industry code,"Industry code 61900 only, not yet checked"

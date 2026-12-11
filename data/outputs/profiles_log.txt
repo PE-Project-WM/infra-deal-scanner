@@ -36,7 +36,7 @@ WIFINITY LIMITED {
  "why": [
   "Squarely inside the investment case",
   "High margin (42% EBITDA)",
-  "EBITDA of \u00a316.6m, in the \u00a32\u201315m range most mid-market buyers target",
+  "EBITDA of \u00a316.6m, inside the \u00a33\u201320m range buyers target for network owners",
   "Sales up 13% a year over 4 years"
  ],
  "checks": [
@@ -48,7 +48,6 @@ WIFINITY LIMITED {
  "history": [
   {
    "year": 2022,
-   "sa
 VEA GROUP LIMITED {
  "rank": 3,
  "confidence": "High",
@@ -56,7 +55,7 @@ VEA GROUP LIMITED {
  "why": [
   "Squarely inside the investment case",
   "High margin (23% EBITDA)",
-  "EBITDA of \u00a37.6m, in the \u00a32\u201315m range most mid-market buyers target",
+  "EBITDA of \u00a37.6m, inside the \u00a32\u201315m range buyers target for contractors",
   "Sales up 65% a year over 3 years"
  ],
  "checks": [
@@ -70,5 +69,5 @@ VEA GROUP LIMITED {
   {
    "year": 2024,
    "sales": 11906487.0,
-   "margin": 0.17386891700297494,
+   "margin": 0.17386891700297
 Saved profiles.json for 84 ranked companies

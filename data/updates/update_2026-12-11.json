@@ -1,0 +1,786 @@
+{
+ "date": "2026-12-11",
+ "checked_since": "2026-09-12",
+ "previous_scored_on": "2026-11-30",
+ "headline": "0 new in the top 10, 0 dropped out, 0 moved within it",
+ "method_changed": false,
+ "method_version": "v4",
+ "events_count": 30,
+ "companies_checked": 84,
+ "top10": [
+  {
+   "rank": 1,
+   "company": "The Wireless Infrastructure Company",
+   "score": 92.9,
+   "fit": "IN",
+   "segment": "Wireless networks, towers and fixed wireless",
+   "turnover": 38943912.0,
+   "margin": 0.587225905810387,
+   "access": "Medium",
+   "access_note": "sponsor-owned, sale timing depends on hold year",
+   "town": "London",
+   "confidence": "High",
+   "pts": {
+    "revenue_visibility": 16.0,
+    "growth": 12.8,
+    "strategy_fit": 15.0,
+    "size_fit": 14.1,
+    "margin_quality": 20.0,
+    "balance_sheet": 15.0
+   }
+  },
+  {
+   "rank": 2,
+   "company": "Wifinity",
+   "score": 89.7,
+   "fit": "IN",
+   "segment": "Fibre and wired telecoms networks",
+   "turnover": 39805588.0,
+   "margin": 0.41600382840720757,
+   "access": "Low",
+   "access_note": "sponsor bought in the last 2 years, unlikely to sell soon",
+   "town": "London",
+   "confidence": "High",
+   "pts": {
+    "revenue_visibility": 15.0,
+    "growth": 13.9,
+    "strategy_fit": 15.0,
+    "size_fit": 15.0,
+    "margin_quality": 15.8,
+    "balance_sheet": 15.0
+   }
+  },
+  {
+   "rank": 3,
+   "company": "VEA Group",
+   "score": 87.4,
+   "fit": "IN",
+   "segment": "Building and maintaining telecoms and utility networks",
+   "turnover": 32560948.0,
+   "margin": 0.2334146244024491,
+   "access": "Low-Medium",
+   "access_note": "UK arm of an overseas founder group, carve-out needed",
+   "town": "Bracknell",
+   "confidence": "High",
+   "pts": {
+    "revenue_visibility": 12.0,
+    "growth": 15.0,
+    "strategy_fit": 15.0,
+    "size_fit": 15.0,
+    "margin_quality": 15.4,
+    "balance_sheet": 15.0
+   }
+  },
+  {
+   "rank": 4,
+   "company": "The Networking People (TNP)",
+   "score": 82.1,
+   "fit": "IN",
+   "segment": "Other telecoms networks",
+   "turnover": 18099102.0,
+   "margin": 0.12734206371122722,
+   "access": "Low",
+   "access_note": "sponsor bought in the last 2 years, unlikely to sell soon",
+   "town": "Lancaster",
+   "confidence": "High",
+   "pts": {
+    "revenue_visibility": 14.0,
+    "growth": 15.0,
+    "strategy_fit": 15.0,
+    "size_fit": 15.0,
+    "margin_quality": 9.6,
+    "balance_sheet": 13.5
+   }
+  },
+  {
+   "rank": 5,
+   "company": "Redwood Technologies Group",
+   "score": 81.8,
+   "fit": "ADJACENT",
+   "segment": "Other telecoms networks",
+   "turnover": 80319834.0,
+   "margin": 0.161082915086702,
+   "access": "High",
+   "access_note": "founder-owned, proprietary approach possible",
+   "town": "Bracknell",
+   "confidence": "High",
+   "pts": {
+    "revenue_visibility": 18.0,
+    "growth": 13.4,
+    "strategy_fit": 9.0,
+    "size_fit": 15.0,
+    "margin_quality": 11.4,
+    "balance_sheet": 15.0
+   }
+  },
+  {
+   "rank": 6,
+   "company": "Open Fibre Networks",
+   "score": 81.5,
+   "fit": "IN",
+   "segment": "Fibre and wired telecoms networks",
+   "turnover": 27759695.0,
+   "margin": 0.5089354548023672,
+   "access": "Medium",
+   "access_note": "owned via a UK holding company",
+   "town": "Bury St. Edmunds",
+   "confidence": "Medium",
+   "pts": {
+    "revenue_visibility": 18.0,
+    "growth": 15.0,
+    "strategy_fit": 15.0,
+    "size_fit": 15.0,
+    "margin_quality": 14.0,
+    "balance_sheet": 4.5
+   }
+  },
+  {
+   "rank": 7,
+   "company": "Clarus Networks",
+   "score": 81.4,
+   "fit": "IN",
+   "segment": "Wireless networks, towers and fixed wireless",
+   "turnover": 26680567.0,
+   "margin": 0.11508904589621352,
+   "access": "High",
+   "access_note": "founder-owned, proprietary approach possible",
+   "town": "Bathgate",
+   "confidence": "High",
+   "pts": {
+    "revenue_visibility": 14.0,
+    "growth": 15.0,
+    "strategy_fit": 15.0,
+    "size_fit": 15.0,
+    "margin_quality": 8.4,
+    "balance_sheet": 14.0
+   }
+  },
+  {
+   "rank": 8,
+   "company": "Communicate Technology",
+   "score": 79.5,
+   "fit": "ADJACENT",
+   "segment": "Other telecoms networks",
+   "turnover": 13755104.0,
+   "margin": 0.1612189918738528,
+   "access": "Medium",
+   "access_note": "sponsor-owned, sale timing depends on hold year",
+   "town": "Billingham",
+   "confidence": "Medium",
+   "pts": {
+    "revenue_visibility": 15.0,
+    "growth": 15.0,
+    "strategy_fit": 9.0,
+    "size_fit": 15.0,
+    "margin_quality": 10.5,
+    "balance_sheet": 15.0
+   }
+  },
+  {
+   "rank": 9,
+   "company": "Rapid Response Telecoms",
+   "score": 79.2,
+   "fit": "IN",
+   "segment": "Building and maintaining telecoms and utility networks",
+   "turnover": 33104076.0,
+   "margin": 0.1634559442166578,
+   "access": "High",
+   "access_note": "founder-owned, proprietary approach possible",
+   "town": "Barnsley",
+   "confidence": "High",
+   "pts": {
+    "revenue_visibility": 8.0,
+    "growth": 15.0,
+    "strategy_fit": 15.0,
+    "size_fit": 15.0,
+    "margin_quality": 15.5,
+    "balance_sheet": 10.7
+   }
+  },
+  {
+   "rank": 10,
+   "company": "Alert Communications",
+   "score": 79.1,
+   "fit": "ADJACENT",
+   "segment": "Other telecoms networks",
+   "turnover": 10761040.0,
+   "margin": 0.5022290596447927,
+   "access": "Medium",
+   "access_note": "sponsor-owned, sale timing depends on hold year",
+   "town": "London",
+   "confidence": "High",
+   "pts": {
+    "revenue_visibility": 19.0,
+    "growth": 7.0,
+    "strategy_fit": 9.0,
+    "size_fit": 15.0,
+    "margin_quality": 17.5,
+    "balance_sheet": 11.6
+   }
+  }
+ ],
+ "top10_moves": [
+  {
+   "company": "Communicate Technology",
+   "number": "07867043",
+   "kind": "same",
+   "from": 8,
+   "to": 8,
+   "score_from": 79.5,
+   "score_to": 79.5,
+   "reasons": [],
+   "events": [
+    "Director resigned (2026-11-04): Mullen, Christopher resigned"
+   ]
+  },
+  {
+   "company": "Rapid Response Telecoms",
+   "number": "11480193",
+   "kind": "same",
+   "from": 9,
+   "to": 9,
+   "score_from": 79.2,
+   "score_to": 79.2,
+   "reasons": [],
+   "events": [
+    "New charge (2026-10-16): Security registered in favour of Barclays Bank PLC (possible new borrowing)"
+   ]
+  },
+  {
+   "company": "Alert Communications",
+   "number": "03912906",
+   "kind": "same",
+   "from": 10,
+   "to": 10,
+   "score_from": 79.1,
+   "score_to": 79.1,
+   "reasons": [],
+   "events": [
+    "Director appointed (2026-11-04): Britton, Cara Marie appointed"
+   ]
+  }
+ ],
+ "all_moves": [
+  {
+   "company": "Fourway Communication",
+   "number": "00714431",
+   "kind": "down",
+   "from": 80,
+   "to": 81,
+   "score_from": 40.9,
+   "score_to": 38.8,
+   "reasons": [
+    "turnover \u00a326.1m \u2192 \u00a322.4m",
+    "margin 1% \u2192 1%",
+    "growth -1.8"
+   ],
+   "events": []
+  },
+  {
+   "company": "Avoira",
+   "number": "01763970",
+   "kind": "up",
+   "from": 69,
+   "to": 68,
+   "score_from": 50.7,
+   "score_to": 50.7,
+   "reasons": [
+    "moved because companies around it entered or left the ranking"
+   ],
+   "events": []
+  },
+  {
+   "company": "Intercity Technology",
+   "number": "01938625",
+   "kind": "up",
+   "from": 70,
+   "to": 69,
+   "score_from": 50.4,
+   "score_to": 50.4,
+   "reasons": [
+    "moved because companies around it entered or left the ranking"
+   ],
+   "events": []
+  },
+  {
+   "company": "Vanco UK",
+   "number": "02296733",
+   "kind": "up",
+   "from": 71,
+   "to": 70,
+   "score_from": 50.3,
+   "score_to": 50.3,
+   "reasons": [
+    "moved because companies around it entered or left the ranking"
+   ],
+   "events": []
+  },
+  {
+   "company": "National Grid Telecoms",
+   "number": "02386327",
+   "kind": "same",
+   "from": 31,
+   "to": 31,
+   "score_from": 71.0,
+   "score_to": 71.0,
+   "reasons": [],
+   "events": [
+    "New accounts (2026-11-24): New accounts filed, but figures could not be read (PDF or untagged)",
+    "Director resigned (2026-10-01): Sharma, Tanya Joy resigned"
+   ]
+  },
+  {
+   "company": "Charterhouse Voice & Data",
+   "number": "02804354",
+   "kind": "same",
+   "from": 60,
+   "to": 60,
+   "score_from": 56.1,
+   "score_to": 56.1,
+   "reasons": [],
+   "events": [
+    "Director resigned (2026-11-11): Stevenson, Kelly Louise resigned",
+    "Director resigned (2026-11-11): Crawford, Amy Elizabeth resigned",
+    "Director appointed (2026-11-11): Skiba, Giles Tomasz Christopher appointed",
+    "Director appointed (2026-11-11): Pitt, Jonathan Louis appointed",
+    "Director appointed (2026-11-11): Parkman, Ross Stuart appointed",
+    "Director appointed (2026-11-11): Brar, Taranjit Singh appointed"
+   ]
+  },
+  {
+   "company": "JSM Group Services",
+   "number": "03591105",
+   "kind": "same",
+   "from": 13,
+   "to": 13,
+   "score_from": 77.0,
+   "score_to": 77.0,
+   "reasons": [],
+   "events": [
+    "Director appointed (2026-10-26): Howat, Noreen Bridget appointed"
+   ]
+  },
+  {
+   "company": "Medhurst Communications",
+   "number": "03868503",
+   "kind": "up",
+   "from": 81,
+   "to": 80,
+   "score_from": 40.4,
+   "score_to": 40.4,
+   "reasons": [
+    "moved because companies around it entered or left the ranking"
+   ],
+   "events": []
+  },
+  {
+   "company": "Alert Communications",
+   "number": "03912906",
+   "kind": "same",
+   "from": 10,
+   "to": 10,
+   "score_from": 79.1,
+   "score_to": 79.1,
+   "reasons": [],
+   "events": [
+    "Director appointed (2026-11-04): Britton, Cara Marie appointed"
+   ]
+  },
+  {
+   "company": "Babble Cloud",
+   "number": "04213760",
+   "kind": "same",
+   "from": 45,
+   "to": 45,
+   "score_from": 68.9,
+   "score_to": 68.9,
+   "reasons": [],
+   "events": [
+    "Director resigned (2026-11-19): Clark, Alexander Ross resigned",
+    "Director appointed (2026-11-09): Thompson, Neil Philip appointed",
+    "Director appointed (2026-11-09): Serajian-Esfahan, Saam appointed"
+   ]
+  },
+  {
+   "company": "Satcom Global",
+   "number": "05208041",
+   "kind": "same",
+   "from": 20,
+   "to": 20,
+   "score_from": 73.5,
+   "score_to": 73.5,
+   "reasons": [],
+   "events": [
+    "New accounts (2026-11-26): New accounts filed, but figures could not be read (PDF or untagged)"
+   ]
+  },
+  {
+   "company": "North PB",
+   "number": "05217343",
+   "kind": "same",
+   "from": 53,
+   "to": 53,
+   "score_from": 64.4,
+   "score_to": 64.4,
+   "reasons": [],
+   "events": [
+    "Director appointed (2026-10-28): Mauguy, Philippe Robert Francis appointed",
+    "Director resigned (2026-10-28): Crawford, David William resigned"
+   ]
+  },
+  {
+   "company": "4Net Technologies",
+   "number": "05448638",
+   "kind": "same",
+   "from": 24,
+   "to": 24,
+   "score_from": 72.2,
+   "score_to": 72.2,
+   "reasons": [],
+   "events": [
+    "New charge (2026-10-23): Security registered in favour of Alter Domus Trustees (UK) Limited, as Security Agent (possible new borrowing)",
+    "Charge satisfied (2026-09-23): Security for Alter Domus Trustees (UK) Limited as Security Agent released (debt repaid or refinanced)",
+    "New charge (2026-09-18): Security registered in favour of Alter Domus Trustees (UK) Limited as Security Agent (possible new borrowing)",
+    "New charge (2026-09-18): Security registered in favour of Palatine Private Equity LLP (The Security Trustee) (possible new borrowing)"
+   ]
+  },
+  {
+   "company": "Communicate Technology",
+   "number": "07867043",
+   "kind": "same",
+   "from": 8,
+   "to": 8,
+   "score_from": 79.5,
+   "score_to": 79.5,
+   "reasons": [],
+   "events": [
+    "Director resigned (2026-11-04): Mullen, Christopher resigned"
+   ]
+  },
+  {
+   "company": "Redcentric Solutions",
+   "number": "08322856",
+   "kind": "same",
+   "from": 33,
+   "to": 33,
+   "score_from": 70.6,
+   "score_to": 70.6,
+   "reasons": [],
+   "events": [
+    "New accounts (2026-12-08): New accounts filed, but figures could not be read (PDF or untagged)"
+   ]
+  },
+  {
+   "company": "Croft Communications",
+   "number": "09585068",
+   "kind": "same",
+   "from": 42,
+   "to": 42,
+   "score_from": 69.4,
+   "score_to": 69.4,
+   "reasons": [],
+   "events": [
+    "Director appointed (2026-11-26): Storey, James appointed"
+   ]
+  },
+  {
+   "company": "Heneghan Holdings",
+   "number": "09956206",
+   "kind": "same",
+   "from": 27,
+   "to": 27,
+   "score_from": 71.6,
+   "score_to": 71.6,
+   "reasons": [],
+   "events": [
+    "Director resigned (2026-10-26): Heneghan, Patrick William resigned",
+    "Director resigned (2026-10-26): Heneghan, Michael Edward resigned"
+   ]
+  },
+  {
+   "company": "Rapid Response Telecoms",
+   "number": "11480193",
+   "kind": "same",
+   "from": 9,
+   "to": 9,
+   "score_from": 79.2,
+   "score_to": 79.2,
+   "reasons": [],
+   "events": [
+    "New charge (2026-10-16): Security registered in favour of Barclays Bank PLC (possible new borrowing)"
+   ]
+  },
+  {
+   "company": "Saint Topco",
+   "number": "13567332",
+   "kind": "same",
+   "from": 58,
+   "to": 58,
+   "score_from": 57.5,
+   "score_to": 57.5,
+   "reasons": [],
+   "events": [
+    "Director appointed (2026-10-05): Overd, Matthew John appointed",
+    "Director appointed (2026-10-05): Pile, Daryl James appointed"
+   ]
+  },
+  {
+   "company": "Talk Straight Holdings",
+   "number": "14354114",
+   "kind": "same",
+   "from": 74,
+   "to": 74,
+   "score_from": 48.9,
+   "score_to": 48.9,
+   "reasons": [],
+   "events": [
+    "Director appointed (2026-12-01): Grove, Shayne appointed"
+   ]
+  },
+  {
+   "company": "M & M Contractors (Europe)",
+   "number": "NI614374",
+   "kind": "down",
+   "from": 68,
+   "to": 72,
+   "score_from": 51.6,
+   "score_to": 50.1,
+   "reasons": [
+    "turnover \u00a320.3m \u2192 \u00a324.2m",
+    "margin 4% \u2192 2%",
+    "balance sheet -2.1",
+    "margin quality +1.1",
+    "growth -0.5"
+   ],
+   "events": [
+    "New accounts (2026-12-08): New accounts filed (made up to 2025-10-31): turnover \u00a324.2m (+19%), EBITDA margin 2%"
+   ]
+  },
+  {
+   "company": "Electricityworx",
+   "number": "NI624452",
+   "kind": "up",
+   "from": 72,
+   "to": 71,
+   "score_from": 50.2,
+   "score_to": 50.2,
+   "reasons": [
+    "moved because companies around it entered or left the ranking"
+   ],
+   "events": []
+  }
+ ],
+ "events": [
+  {
+   "CompanyNumber": "NI614374",
+   "CompanyName": "M & M CONTRACTORS (EUROPE) LTD",
+   "event": "New accounts",
+   "date": "2026-12-08",
+   "detail": "New accounts filed (made up to 2025-10-31): turnover \u00a324.2m (+19%), EBITDA margin 2%"
+  },
+  {
+   "CompanyNumber": "08322856",
+   "CompanyName": "REDCENTRIC SOLUTIONS LIMITED",
+   "event": "New accounts",
+   "date": "2026-12-08",
+   "detail": "New accounts filed, but figures could not be read (PDF or untagged)"
+  },
+  {
+   "CompanyNumber": "14354114",
+   "CompanyName": "TALK STRAIGHT HOLDINGS LIMITED",
+   "event": "Director appointed",
+   "date": "2026-12-01",
+   "detail": "Grove, Shayne appointed"
+  },
+  {
+   "CompanyNumber": "09585068",
+   "CompanyName": "CROFT COMMUNICATIONS LIMITED",
+   "event": "Director appointed",
+   "date": "2026-11-26",
+   "detail": "Storey, James appointed"
+  },
+  {
+   "CompanyNumber": "05208041",
+   "CompanyName": "SATCOM GLOBAL LIMITED",
+   "event": "New accounts",
+   "date": "2026-11-26",
+   "detail": "New accounts filed, but figures could not be read (PDF or untagged)"
+  },
+  {
+   "CompanyNumber": "02386327",
+   "CompanyName": "NATIONAL GRID TELECOMS LIMITED",
+   "event": "New accounts",
+   "date": "2026-11-24",
+   "detail": "New accounts filed, but figures could not be read (PDF or untagged)"
+  },
+  {
+   "CompanyNumber": "04213760",
+   "CompanyName": "BABBLE CLOUD LIMITED",
+   "event": "Director resigned",
+   "date": "2026-11-19",
+   "detail": "Clark, Alexander Ross resigned"
+  },
+  {
+   "CompanyNumber": "02804354",
+   "CompanyName": "CHARTERHOUSE VOICE & DATA LIMITED",
+   "event": "Director resigned",
+   "date": "2026-11-11",
+   "detail": "Stevenson, Kelly Louise resigned"
+  },
+  {
+   "CompanyNumber": "02804354",
+   "CompanyName": "CHARTERHOUSE VOICE & DATA LIMITED",
+   "event": "Director resigned",
+   "date": "2026-11-11",
+   "detail": "Crawford, Amy Elizabeth resigned"
+  },
+  {
+   "CompanyNumber": "02804354",
+   "CompanyName": "CHARTERHOUSE VOICE & DATA LIMITED",
+   "event": "Director appointed",
+   "date": "2026-11-11",
+   "detail": "Skiba, Giles Tomasz Christopher appointed"
+  },
+  {
+   "CompanyNumber": "02804354",
+   "CompanyName": "CHARTERHOUSE VOICE & DATA LIMITED",
+   "event": "Director appointed",
+   "date": "2026-11-11",
+   "detail": "Pitt, Jonathan Louis appointed"
+  },
+  {
+   "CompanyNumber": "02804354",
+   "CompanyName": "CHARTERHOUSE VOICE & DATA LIMITED",
+   "event": "Director appointed",
+   "date": "2026-11-11",
+   "detail": "Parkman, Ross Stuart appointed"
+  },
+  {
+   "CompanyNumber": "02804354",
+   "CompanyName": "CHARTERHOUSE VOICE & DATA LIMITED",
+   "event": "Director appointed",
+   "date": "2026-11-11",
+   "detail": "Brar, Taranjit Singh appointed"
+  },
+  {
+   "CompanyNumber": "04213760",
+   "CompanyName": "BABBLE CLOUD LIMITED",
+   "event": "Director appointed",
+   "date": "2026-11-09",
+   "detail": "Thompson, Neil Philip appointed"
+  },
+  {
+   "CompanyNumber": "04213760",
+   "CompanyName": "BABBLE CLOUD LIMITED",
+   "event": "Director appointed",
+   "date": "2026-11-09",
+   "detail": "Serajian-Esfahan, Saam appointed"
+  },
+  {
+   "CompanyNumber": "03912906",
+   "CompanyName": "ALERT COMMUNICATIONS LIMITED",
+   "event": "Director appointed",
+   "date": "2026-11-04",
+   "detail": "Britton, Cara Marie appointed"
+  },
+  {
+   "CompanyNumber": "07867043",
+   "CompanyName": "COMMUNICATE TECHNOLOGY LIMITED",
+   "event": "Director resigned",
+   "date": "2026-11-04",
+   "detail": "Mullen, Christopher resigned"
+  },
+  {
+   "CompanyNumber": "05217343",
+   "CompanyName": "NORTH PB LIMITED",
+   "event": "Director appointed",
+   "date": "2026-10-28",
+   "detail": "Mauguy, Philippe Robert Francis appointed"
+  },
+  {
+   "CompanyNumber": "05217343",
+   "CompanyName": "NORTH PB LIMITED",
+   "event": "Director resigned",
+   "date": "2026-10-28",
+   "detail": "Crawford, David William resigned"
+  },
+  {
+   "CompanyNumber": "09956206",
+   "CompanyName": "HENEGHAN HOLDINGS LIMITED",
+   "event": "Director resigned",
+   "date": "2026-10-26",
+   "detail": "Heneghan, Patrick William resigned"
+  },
+  {
+   "CompanyNumber": "09956206",
+   "CompanyName": "HENEGHAN HOLDINGS LIMITED",
+   "event": "Director resigned",
+   "date": "2026-10-26",
+   "detail": "Heneghan, Michael Edward resigned"
+  },
+  {
+   "CompanyNumber": "03591105",
+   "CompanyName": "JSM GROUP SERVICES LIMITED",
+   "event": "Director appointed",
+   "date": "2026-10-26",
+   "detail": "Howat, Noreen Bridget appointed"
+  },
+  {
+   "CompanyNumber": "05448638",
+   "CompanyName": "4NET TECHNOLOGIES LTD",
+   "event": "New charge",
+   "date": "2026-10-23",
+   "detail": "Security registered in favour of Alter Domus Trustees (UK) Limited, as Security Agent (possible new borrowing)"
+  },
+  {
+   "CompanyNumber": "11480193",
+   "CompanyName": "RAPID RESPONSE TELECOMS LTD",
+   "event": "New charge",
+   "date": "2026-10-16",
+   "detail": "Security registered in favour of Barclays Bank PLC (possible new borrowing)"
+  },
+  {
+   "CompanyNumber": "13567332",
+   "CompanyName": "SAINT TOPCO LIMITED",
+   "event": "Director appointed",
+   "date": "2026-10-05",
+   "detail": "Overd, Matthew John appointed"
+  },
+  {
+   "CompanyNumber": "13567332",
+   "CompanyName": "SAINT TOPCO LIMITED",
+   "event": "Director appointed",
+   "date": "2026-10-05",
+   "detail": "Pile, Daryl James appointed"
+  },
+  {
+   "CompanyNumber": "02386327",
+   "CompanyName": "NATIONAL GRID TELECOMS LIMITED",
+   "event": "Director resigned",
+   "date": "2026-10-01",
+   "detail": "Sharma, Tanya Joy resigned"
+  },
+  {
+   "CompanyNumber": "05448638",
+   "CompanyName": "4NET TECHNOLOGIES LTD",
+   "event": "Charge satisfied",
+   "date": "2026-09-23",
+   "detail": "Security for Alter Domus Trustees (UK) Limited as Security Agent released (debt repaid or refinanced)"
+  },
+  {
+   "CompanyNumber": "05448638",
+   "CompanyName": "4NET TECHNOLOGIES LTD",
+   "event": "New charge",
+   "date": "2026-09-18",
+   "detail": "Security registered in favour of Alter Domus Trustees (UK) Limited as Security Agent (possible new borrowing)"
+  },
+  {
+   "CompanyNumber": "05448638",
+   "CompanyName": "4NET TECHNOLOGIES LTD",
+   "event": "New charge",
+   "date": "2026-09-18",
+   "detail": "Security registered in favour of Palatine Private Equity LLP (The Security Trustee) (possible new borrowing)"
+  }
+ ],
+ "ranked": 84
+}
