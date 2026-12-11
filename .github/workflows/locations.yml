@@ -1,0 +1,38 @@
+name: Company locations (registered-office postcode district)
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/locations.py'
+      - '.github/workflows/locations.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: locations-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  locations:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas requests
+      - name: Look up registered-office postcode districts
+        env:
+          CH_API_KEY: ${{ secrets.CH_API_KEY }}
+        run: python scripts/locations.py
+      - name: Save
+        run: |
+          git config user.name "screener-bot"
+          git config user.email "screener-bot@users.noreply.github.com"
+          git add data/outputs/locations.csv
+          git commit -m "Company locations $(date -u +%Y-%m-%d)" || echo "Nothing to commit"
+          git pull --rebase -X theirs
+          git push
