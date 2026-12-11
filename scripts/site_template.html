@@ -433,6 +433,7 @@ body{background:var(--surface)}
   .osec a{grid-template-columns:minmax(0,1.5fr) minmax(0,.8fr) 34px 34px;gap:8px}
 }
 @media (prefers-reduced-motion:reduce){.side{transition:none}}
+tr.hit td{background:rgba(255,31,90,.14);transition:background .3s}
 </style></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -769,7 +770,7 @@ const draw = () => {
   const sel = Object.fromEntries(Object.entries(F).map(([k, id]) => [k, document.getElementById(id).value]));
   const rows = A.filter(a => Object.entries(sel).every(([k, v]) => !v || a[k] === v));
   document.getElementById('f-count').textContent = `${rows.length} of ${A.length} shown`;
-  document.getElementById('all-body').innerHTML = rows.map(a => `<tr><td class="num">${a.rank}</td><td><b>${esc(a.company)}</b><small>${esc(a.what)}</small></td><td>${esc(a.sector)}</td><td>${tagFor(a.type)}</td><td>${confTag(a.confidence)}</td><td class="num">${money(a.sales)}</td><td class="num">${a.margin != null ? pct(a.margin) : '–'}</td><td>${sizeTag(a.size)}</td><td class="num"><b>${a.score.toFixed(0)}</b></td></tr>`).join('')
+  document.getElementById('all-body').innerHTML = rows.map(a => `<tr id="company-${a.rank}"><td class="num">${a.rank}</td><td><b>${esc(a.company)}</b><small>${esc(a.what)}</small></td><td>${esc(a.sector)}</td><td>${tagFor(a.type)}</td><td>${confTag(a.confidence)}</td><td class="num">${money(a.sales)}</td><td class="num">${a.margin != null ? pct(a.margin) : '–'}</td><td>${sizeTag(a.size)}</td><td class="num"><b>${a.score.toFixed(0)}</b></td></tr>`).join('')
     || '<tr><td colspan="9">No companies match these filters. Clear one to see more.</td></tr>';
 };
 Object.values(F).forEach(id => document.getElementById(id).addEventListener('change', draw));
@@ -809,7 +810,7 @@ if (SEC.length) {
         [`${x.in_size_band} of ${x.ranked}`, 'likely priced £10–250m']];
       panel.innerHTML = head + `<div class="sd-stats">${st.map(([b, l]) => `<div><b>${b}</b><span>${l}</span></div>`).join('')}</div>
         <div class="sd-body"><div class="tablebox scroll"><table class="tbl"><thead><tr><th class="num">Rank</th><th>Company</th><th class="opt">Type of deal</th><th>Confidence</th><th class="num opt">Sales</th><th class="num opt">Margin</th><th class="opt">Likely deal size</th><th class="num">Score</th></tr></thead><tbody>${
-          rows.map(a => `<tr><td class="num">${a.rank}</td><td><b>${esc(a.company)}</b>${top.has(a.rank) ? '<span class="top10tag">Top ten</span>' : ''}<small>${esc(a.what)}</small></td><td class="opt">${tagFor(a.type)}</td><td>${confTag(a.confidence)}</td><td class="num opt">${money(a.sales)}</td><td class="num opt">${a.margin != null ? pct(a.margin) : '–'}</td><td class="opt">${sizeTag(a.size)}</td><td class="num"><b>${a.score.toFixed(0)}</b></td></tr>`).join('')}</tbody></table></div>
+          rows.map(a => `<tr id="company-${a.rank}"><td class="num">${a.rank}</td><td><b>${esc(a.company)}</b>${top.has(a.rank) ? '<span class="top10tag">Top ten</span>' : ''}<small>${esc(a.what)}</small></td><td class="opt">${tagFor(a.type)}</td><td>${confTag(a.confidence)}</td><td class="num opt">${money(a.sales)}</td><td class="num opt">${a.margin != null ? pct(a.margin) : '–'}</td><td class="opt">${sizeTag(a.size)}</td><td class="num"><b>${a.score.toFixed(0)}</b></td></tr>`).join('')}</tbody></table></div>
         <div class="sd-foot"><p><b>Sales band to ranking:</b> ${x.in_band} in the sales band, ${x.forward} passed ownership and quality checks, ${x.ranked} ranked.</p>
         <p><b>Sector measures not yet collected:</b> ${esc((x.measures_to_add || []).join(', ')) || 'none listed'}. Scores use the same five factors in every sector.</p></div></div>`;
     }
@@ -938,7 +939,7 @@ document.getElementById('funnel').innerHTML = D.funnel.map(([lab, n]) => `<div c
   let current = '';
   const route = () => {
     const h = location.hash.slice(1);
-    const v = h.startsWith('sector-') ? 'sectors' : VIEWS.includes(h) ? h : (ALIAS[h] || 'overview');
+    const v = h.startsWith('company-') ? 'companies' : h.startsWith('sector-') ? 'sectors' : VIEWS.includes(h) ? h : (ALIAS[h] || 'overview');
     if (v !== current) {
       document.querySelectorAll('.view').forEach(el => { el.hidden = el.dataset.view !== v; });
       document.querySelectorAll('[data-nav]').forEach(a => a.toggleAttribute('aria-current', false));
@@ -948,7 +949,9 @@ document.getElementById('funnel').innerHTML = D.funnel.map(([lab, n]) => `<div c
     }
     closeMenu();
     const det = document.getElementById('sec-detail');
-    if (h.startsWith('sector-') && det && !det.hidden) det.scrollIntoView({block: 'start'});
+    const co = h.startsWith('company-') ? document.getElementById(h) : null;
+    if (co) { co.scrollIntoView({block: 'center'}); co.classList.add('hit'); setTimeout(() => co.classList.remove('hit'), 2400); }
+    else if (h.startsWith('sector-') && det && !det.hidden) det.scrollIntoView({block: 'start'});
     else window.scrollTo({top: 0, behavior: 'instant'});
   };
   window.addEventListener('hashchange', route);

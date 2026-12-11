@@ -61,9 +61,13 @@ def build(data):
             f'<div role="listitem" class="band{" band-last" if last else ""}" style="width:{top:.1f}%;clip-path:polygon(0 0,100% 0,{100 - inset:.1f}% 100%,{inset:.1f}% 100%)">'
             f'<span class="band-n" data-n="{value}">{value:,}</span><span class="band-l">{e(label)}</span></div>')
 
-    # ---- ticker of this week's top 10 (listed twice so the loop is seamless)
-    tick = ''.join(f'<span><i>{int(t["rank"]):02d}</i>{e(t["company"])}<b>{t["score"]:.1f}</b></span>' for t in U['top10'])
-    tick = tick + tick.replace('<span>', '<span aria-hidden="true">')
+    # ---- ticker of this week's top 10: each entry opens the company on the map (listed twice so the loop is seamless)
+    def tick_item(t, copy):
+        a = by_rank.get(int(t['rank']), {})
+        attrs = ' aria-hidden="true" tabindex="-1"' if copy else ''
+        return (f'<button type="button" class="tk" data-rank="{int(t["rank"])}"{attrs}><i>{int(t["rank"]):02d}</i>'
+                f'<span class="tk-n">{e(t["company"])}</span><b>{t["score"]:.1f}</b><span class="tk-s">{e(a.get("sector") or t["segment"])}</span></button>')
+    tick = ''.join(tick_item(t, False) for t in U['top10']) + ''.join(tick_item(t, True) for t in U['top10'])
 
     # ---- top 10
     rows = []
@@ -97,6 +101,9 @@ def build(data):
     demo_btn = (f'<a class="btn btn-primary" href="mailto:{e(contact)}?subject=Northing%20demonstration">Request a demonstration</a>'
                 if contact else '')
 
+    import landing_map
+    map_fill = landing_map.build(data, {int(t['rank']) for t in U['top10']})
+
     page = open(f'{ROOT}/scripts/landing_template.html').read()
     fill = {
         '__UPDATED__': e(updated), '__TICKER__': tick, '__RANKED__': f'{ranked:,}', '__FUNNEL__': '\n'.join(bands),
@@ -104,6 +111,7 @@ def build(data):
         '__BACKTEST__': bt_line, '__DEMO__': demo_btn, '__DIGITAL_RANKED__': str(sum(s['ranked'] for s in digital)),
         '__SUBSECTOR_COUNT__': str(len(digital)), '__EXPLORE_CLASS__': 'btn-ghost' if contact else 'btn-primary',
     }
+    fill.update(map_fill)
     for k, v in fill.items():
         page = page.replace(k, v)
     open(f'{ROOT}/docs/index.html', 'w').write(page)

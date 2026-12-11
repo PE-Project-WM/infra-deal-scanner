@@ -27,6 +27,7 @@ Built by William Mikollovci with Python, GitHub Actions and Claude.
 | 6h. Data-centre check (v4.1) | Companies whose accounts link them to data centres (operator, power, cooling, fit-out, connectivity, or users of data-centre space), and whether each is ranked or why not | `scripts/dc_adjacent.py`, `config/dc_adjacent.csv` |
 | Memo template | One-page screening memo, with an infrastructure-characteristics section and seven risk headings | `method/memo_template.md` |
 | 7a. Landing page | Public home page built from the same data: proposition, funnel, process, method, top 10 with reasons, sector coverage, FAQ. The dashboard is now the platform at `platform.html` | `scripts/landing.py`, `scripts/landing_template.html`, `config/site.json` |
+| 7b. Opportunity map | Interactive UK map on the home page: every ranked company at its registered-office postcode district (Companies House + ONS postcode data via postcodes.io; district only, never the full address), top 10 in pink, sector and region filters, details panel, clickable top-10 strip. Region outlines from Natural Earth (public domain) | `scripts/locations.py`, `scripts/landing_map.py`, `config/uk_regions.json`, `scripts/make_uk_regions.py` |
 | 7. Website | Rebuilt from the latest run and published with GitHub Pages | `scripts/site.py` + `scripts/site_template.html` → `docs/` |
 
 The weekly run is `.github/workflows/weekly.yml` (Mondays, 05:30 UTC). Each run commits its results to `data/` and opens an issue with the update.
