@@ -91,7 +91,7 @@ def build(data):
 
     page = open(f'{ROOT}/scripts/landing_template.html').read()
     fill = {
-        '__UPDATED__': e(updated), '__TICKER__': tick, '__RANKED__': f'{ranked:,}', '__FUNNEL__': '\n'.join(bands),
+        '__UPDATED__': e(updated), '__TICKER__': tick, '__RANKED__': f'{ranked:,}', '__FUNNEL__': '\n'.join(bands), '__FUNNEL_SUMMARY__': e(f'{funnel[0][1]:,} records → {ranked:,} ranked companies.'),
         '__SUBSECTORS__': sub_links, '__LATER__': later, '__CRITERIA__': crit, '__WEIGHTS__': weights,
         '__BACKTEST__': bt_line, '__DEMO__': demo_btn, '__DIGITAL_RANKED__': str(sum(s['ranked'] for s in digital)),
         '__SUBSECTOR_COUNT__': str(len(digital)), '__EXPLORE_CLASS__': 'btn-ghost' if contact else 'btn-primary',
