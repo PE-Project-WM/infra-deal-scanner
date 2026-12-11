@@ -313,12 +313,13 @@ header .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
 .sm-stats div:first-child{border-left:0}
 .sm-stats svg{color:#E0466F;margin-bottom:8px}
 .sm-stats b{font-family:var(--head);font-weight:800;font-size:24px;color:var(--text);letter-spacing:-.02em;line-height:1.1}
-.sm-stats span{font-size:14px;color:var(--muted)}
+.sm-stats span{font-size:14px;color:var(--muted);line-height:1.35}
 .sm-pts{list-style:none;margin:20px 0 0;padding:20px 0 0;border-top:1px solid #2A3033;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 28px}
 .sm-pts li{position:relative;padding-left:22px;display:flex;flex-direction:column;gap:2px}
 .sm-pts li::before{content:"";position:absolute;left:0;top:6px;width:10px;height:10px;border-radius:50%;background:#E0466F}
 .sm-pts b{color:var(--text);font-weight:600;font-size:15px}
 .sm-pts span{font-size:14px;color:var(--muted)}
+.sm-note p{margin:18px 0 0;font-size:13px;color:#7D868A;text-align:center}
 .sm-btn{display:table;margin:24px auto 0;padding:10px 20px;border:1px solid rgba(255,31,90,.55);border-radius:10px;color:#FF4F7B;font-size:14.5px;font-weight:500;text-decoration:none;transition:background .2s}
 .sm-btn:hover{background:rgba(255,31,90,.08);color:#FF4F7B}
 .sm-btn:focus-visible{outline:2px solid var(--pink-text);outline-offset:2px}
@@ -559,15 +560,17 @@ __FUNNEL__
 <li><b>Ranking process</b><span>Ranked by score, refreshed weekly.</span></li>
 </ul>
 <a class="sm-btn" href="platform.html#method">View full methodology <span aria-hidden="true">→</span></a>
-</div></div></div></div></div><div class="xp" id="xp-limits"><h4 class="xp-h"><button type="button" class="xp-b" aria-expanded="false" aria-controls="xpp-limits"><span class="xp-ic" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="7" ry="2.8"/><path d="M5 5.5v13c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8v-13"/><path d="M5 12c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8"/></svg></span><span class="xp-tt"><span class="xp-ti">Data sources and limitations</span><span class="xp-sub">Our data and key caveats.</span></span><span class="xp-pm" aria-hidden="true"></span></button></h4><div class="xp-p" id="xpp-limits" role="region"><div class="xp-in"><div class="xp-body"><ul class="xp-ul">
-<li><b>Source.</b> Built only from public filings at Companies House: the annual accounts are the source of every financial figure.</li>
-<li><b>History.</b> Three years of accounts are read where they have been filed.</li>
-<li><b>Timing.</b> Accounts can be up to two years old, so the latest trading may not yet be on the register.</li>
-<li><b>Reported figures.</b> Filed accounts are historical and prepared for statutory purposes. Where figures were read from scans or text and not yet checked against the filing, the confidence rating is lower.</li>
-<li><b>Deal sizes.</b> Deal sizes are estimates from multiples of earnings, not valuations.</li>
-<li><b>Screening, not diligence.</b> The ranking shows where to look first; it is not a valuation and does not replace due diligence.</li>
+</div></div></div></div></div><div class="xp" id="xp-limits"><h4 class="xp-h"><button type="button" class="xp-b" aria-expanded="false" aria-controls="xpp-limits"><span class="xp-ic" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="7" ry="2.8"/><path d="M5 5.5v13c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8v-13"/><path d="M5 12c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8"/></svg></span><span class="xp-tt"><span class="xp-ti">Data sources and limitations</span><span class="xp-sub">Our data and key caveats.</span></span><span class="xp-pm" aria-hidden="true"></span></button></h4><div class="xp-p" id="xpp-limits" role="region"><div class="xp-in"><div class="xp-body"><div class="sm">
+<div class="sm-stats"><div><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V9l7-5 7 5v12"/><path d="M9 21v-6h6v6M8.5 11.5h1M14.5 11.5h1"/></svg><b>Public</b><span>Companies House filings</span></div><div><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><b>3 yrs</b><span>of accounts read</span></div><div><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><b>≤2 yrs</b><span>age of latest accounts</span></div></div>
+<ul class="sm-pts">
+<li><b>Reported figures</b><span>Unchecked figures lower confidence.</span></li>
+<li><b>Deal sizes</b><span>Estimates from earnings, not a valuation.</span></li>
+<li><b>Timing</b><span>Recent trading may not be filed yet.</span></li>
+<li><b>Screening, not due diligence</b><span>Shows where to look first.</span></li>
 </ul>
-__BACKTEST__</div></div></div></div></div>
+<div class="sm-note">__BACKTEST__</div>
+<a class="sm-btn" href="platform.html#method">View data and limits <span aria-hidden="true">→</span></a>
+</div></div></div></div></div></div>
 <p style="margin-top:20px"><a href="platform.html#method">Read the full methodology</a></p>
 </div></div></div>
 </div>
