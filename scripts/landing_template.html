@@ -58,12 +58,6 @@ header .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
 .steps p{margin:0;font-size:15px;color:var(--soft)}
 /* method */
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:48px;margin-top:40px}
-table.crit{width:100%;border-collapse:separate;border-spacing:0;font-size:15px}
-.crit th,.crit td{padding:13px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
-.crit thead th{font-size:13px;font-weight:500;color:var(--muted)}
-.crit tbody th{font-weight:600;white-space:nowrap}
-.crit td:last-child{color:var(--soft)}
-.crit .num{font-family:var(--head);font-weight:800;color:var(--pink-text)}
 .facts{display:grid;gap:28px}
 .facts h3{font-size:17px;margin-bottom:8px}
 .facts p,.facts li{color:var(--soft);font-size:15px}
@@ -118,16 +112,7 @@ ul.plain li{padding:3px 0}
 .big{font-family:var(--head);font-weight:800;font-size:clamp(30px,6vw,56px);letter-spacing:-.03em;line-height:1.05}
 .bigs .small{font-size:15px}
 .scored{margin:32px 0 0;color:var(--soft)}
-.weights{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
-.weights li{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:14px 16px;display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-weight:500}
-.weights b{font-family:var(--head);font-weight:800;font-size:22px;color:var(--pink-text)}
 .more{max-width:860px;margin-top:20px}
-.more details{border-top:1px solid var(--line);padding:16px 0}.more details:last-child{border-bottom:1px solid var(--line)}
-.more summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between}
-.more summary::-webkit-details-marker{display:none}
-.more summary::after{content:"+";color:var(--pink-text)}.more details[open] summary::after{content:"−"}
-.more p{color:var(--soft);font-size:15px;margin:12px 0 0}
-.more table{margin-top:10px}
 .blur{filter:blur(5px);user-select:none;color:var(--soft)}
 .lock{position:relative;display:inline-flex;align-items:center;gap:6px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -228,6 +213,45 @@ ul.plain li{padding:3px 0}
   .px-o{flex-direction:column;gap:4px}
 }
 @media (prefers-reduced-motion:reduce){.px-p{animation:none}.px-s,.px-i{transition:none}}
+/* thesis: criteria tiles and expandable sections */
+.cws{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}
+.cw{display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:6px 10px;padding:12px 14px 13px;background:#202427;border:1px solid #2A3033;border-radius:10px;color:var(--text);font:inherit;text-align:left;cursor:pointer;transition:background .2s,border-color .2s}
+.cw:hover{border-color:#3A4245}
+.cw[aria-expanded=true]{background:rgba(255,31,90,.08);border-color:rgba(255,31,90,.55)}
+.cw:focus-visible{outline:2px solid var(--pink-text);outline-offset:2px}
+.cw-t{font-size:14px;font-weight:500}
+.cw b{font-family:var(--head);font-weight:800;font-size:18px;color:#E0466F}
+.cw-bar{grid-column:1/-1;height:3px;background:#2A3033;border-radius:2px}.cw-bar i{display:block;height:3px;border-radius:2px;background:#E0466F}
+.cwds{margin-top:8px}
+.cwd{background:#151819;border:1px solid #262B2E;border-radius:10px;padding:16px 18px;animation:pxin .25s ease}
+.cwd-h{margin:0 0 6px;font-family:var(--head);font-weight:800;font-size:16px}.cwd-h span{font-family:Inter,system-ui,sans-serif;font-weight:500;font-size:13px;color:#E0466F;margin-left:6px}
+.cwd dl{margin:0;display:grid;gap:0}
+.cwd dl div{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:8px 0;border-top:1px solid #23282B;font-size:14px}
+.cwd dt{color:var(--muted)}.cwd dd{margin:0;color:var(--soft)}
+.xps{margin-top:24px;border-top:1px solid var(--line)}
+.xp{border-bottom:1px solid var(--line)}
+.xp-h{margin:0;font:inherit;letter-spacing:0}
+.xp-b{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:17px 2px;background:none;border:0;color:var(--text);font:inherit;font-weight:600;font-size:16px;text-align:left;cursor:pointer}
+.xp-b:hover{color:#fff}
+.xp-b:focus-visible{outline:2px solid var(--pink-text);outline-offset:2px;border-radius:4px}
+.xp-pm{position:relative;width:14px;height:14px;flex:none}
+.xp-pm::before,.xp-pm::after{content:"";position:absolute;left:0;top:6px;width:14px;height:2px;border-radius:1px;background:#E0466F;transition:transform .25s ease}
+.xp-pm::after{transform:rotate(90deg)}
+.xp.open .xp-pm::after{transform:rotate(0)}
+.xp-p{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s ease}
+.xp.open .xp-p{grid-template-rows:1fr}
+.xp-in{overflow:hidden;min-height:0}
+.xp-body{padding:0 2px 20px;font-size:14.5px;color:var(--soft)}
+.xp-dl{margin:0}.xp-dl div{display:grid;grid-template-columns:170px 1fr;gap:18px;padding:10px 0;border-top:1px solid #23282B}.xp-dl div:first-child{border-top:0}
+.xp-dl dt{color:var(--text);font-weight:600;font-size:14px}.xp-dl dd{margin:0}
+.xp-ul{list-style:none;margin:0;padding:0}.xp-ul li{padding:9px 0;border-top:1px solid #23282B}.xp-ul li:first-child{border-top:0}.xp-ul b{color:var(--text);font-weight:600}
+.xp-body>p{margin:12px 0 0;font-size:14px}
+.px-go{color:#FF4F7B}
+@media (max-width:820px){
+  .cws{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cwd dl div,.xp-dl div{grid-template-columns:1fr;gap:3px}
+}
+@media (prefers-reduced-motion:reduce){.xp-p,.xp-pm::after,.cwd{transition:none;animation:none}}
 /* map explorer */
 .mx-sec{padding-bottom:0}
 .mx-sec h2{font-size:44px}
@@ -437,7 +461,7 @@ __FUNNEL__
 <h3 class="mc-h"><button type="button" class="mc-btn" id="mcb-process" aria-expanded="false" aria-controls="mcp-process">
 <span class="mc-t"><span class="mc-n">02</span><span class="mc-title">How the platform works</span><span class="mc-d">Read → Screen → Rank → Act.</span></span><svg class="mc-chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.5 5l5 5-5 5"/></svg><span class="tiles" aria-hidden="true"><span class="tl" data-stage="read"><span class="tl-i"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></span><span class="tl-t">Read</span></span><span class="tl-ar" aria-hidden="true">→</span><span class="tl" data-stage="screen"><span class="tl-i"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg></span><span class="tl-t">Screen</span></span><span class="tl-ar" aria-hidden="true">→</span><span class="tl" data-stage="rank"><span class="tl-i"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20v-6M10 20V8M15 20v-9M20 20V4"/></svg></span><span class="tl-t">Rank</span></span><span class="tl-ar" aria-hidden="true">→</span><span class="tl" data-stage="act"><span class="tl-i"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span><span class="tl-t">Act</span></span></span></button></h3>
 <div class="mc-p" id="mcp-process" role="region" aria-labelledby="mcb-process"><div class="mc-in"><div class="mc-body">
-<div class="px"><div class="px-tabs" role="tablist" aria-label="Stages of the process"><button type="button" role="tab" class="px-s" id="px-t-read" aria-controls="px-p-read" aria-selected="true" tabindex="0" data-stage="read"><span class="px-i"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></span><span class="px-l"><em>01</em>Read</span></button><button type="button" role="tab" class="px-s" id="px-t-screen" aria-controls="px-p-screen" aria-selected="false" tabindex="-1" data-stage="screen"><span class="px-i"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg></span><span class="px-l"><em>02</em>Screen</span></button><button type="button" role="tab" class="px-s" id="px-t-rank" aria-controls="px-p-rank" aria-selected="false" tabindex="-1" data-stage="rank"><span class="px-i"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20v-6M10 20V8M15 20v-9M20 20V4"/></svg></span><span class="px-l"><em>03</em>Rank</span></button><button type="button" role="tab" class="px-s" id="px-t-act" aria-controls="px-p-act" aria-selected="false" tabindex="-1" data-stage="act"><span class="px-i"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span><span class="px-l"><em>04</em>Act</span></button></div><div class="px-panes"><div class="px-p" role="tabpanel" id="px-p-read" aria-labelledby="px-t-read"><p class="px-k">01 — READ</p><h4 class="px-h">Understand the underlying business.</h4><p class="px-d">The platform builds a financial picture of each company using three years of filed accounts.</p><p class="px-lbl">What happens at this stage</p><ul class="px-list"><li>Historical financial accounts.</li><li>Revenue and profitability.</li><li>Balance sheet position.</li><li>Financial data extraction and standardisation.</li></ul><div class="px-o"><span>Output</span><p>A structured financial dataset for each company.</p></div></div><div class="px-p" role="tabpanel" id="px-p-screen" aria-labelledby="px-t-screen" hidden><p class="px-k">02 — SCREEN</p><h4 class="px-h">Filter for investability.</h4><p class="px-d">Companies are assessed against the platform’s written investment thesis to identify businesses that fit the target sector and acquisition parameters.</p><p class="px-lbl">What happens at this stage</p><ul class="px-list"><li>Sector and sub-sector eligibility.</li><li>Target revenue and EBITDA ranges.</li><li>Company status and ownership information.</li><li>Initial financial and operational checks.</li></ul><div class="px-o"><span>Output</span><p>A filtered universe of companies meeting the initial investment requirements.</p></div></div><div class="px-p" role="tabpanel" id="px-p-rank" aria-labelledby="px-t-rank" hidden><p class="px-k">03 — RANK</p><h4 class="px-h">Prioritise the strongest opportunities.</h4><p class="px-d">Eligible companies are assessed against six weighted investment criteria to produce a comparable score out of 100.</p><p class="px-lbl">What happens at this stage</p><ul class="px-list px-w">__RANK_CRITERIA__</ul><div class="px-o"><span>Output</span><p>A ranked shortlist of companies based on their alignment with the investment thesis.</p></div></div><div class="px-p" role="tabpanel" id="px-p-act" aria-labelledby="px-t-act" hidden><p class="px-k">04 — ACT</p><h4 class="px-h">Turn research into acquisition opportunities.</h4><p class="px-d">The platform brings together company financials, investment scores and indicative pricing to help investors determine which businesses warrant further investigation.</p><p class="px-lbl">What happens at this stage</p><ul class="px-list"><li>Individual company financial profiles.</li><li>Investment scores and supporting metrics.</li><li>Indicative acquisition pricing.</li><li>Areas requiring further due diligence.</li><li>Prioritised acquisition opportunities.</li></ul><div class="px-o"><span>Output</span><p>An actionable shortlist for further investor review.</p></div></div></div></div>
+<div class="px"><div class="px-tabs" role="tablist" aria-label="Stages of the process"><button type="button" role="tab" class="px-s" id="px-t-read" aria-controls="px-p-read" aria-selected="true" tabindex="0" data-stage="read"><span class="px-i"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></span><span class="px-l"><em>01</em>Read</span></button><button type="button" role="tab" class="px-s" id="px-t-screen" aria-controls="px-p-screen" aria-selected="false" tabindex="-1" data-stage="screen"><span class="px-i"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg></span><span class="px-l"><em>02</em>Screen</span></button><button type="button" role="tab" class="px-s" id="px-t-rank" aria-controls="px-p-rank" aria-selected="false" tabindex="-1" data-stage="rank"><span class="px-i"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20v-6M10 20V8M15 20v-9M20 20V4"/></svg></span><span class="px-l"><em>03</em>Rank</span></button><button type="button" role="tab" class="px-s" id="px-t-act" aria-controls="px-p-act" aria-selected="false" tabindex="-1" data-stage="act"><span class="px-i"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span><span class="px-l"><em>04</em>Act</span></button></div><div class="px-panes"><div class="px-p" role="tabpanel" id="px-p-read" aria-labelledby="px-t-read"><p class="px-k">01 — READ</p><h4 class="px-h">Understand the underlying business.</h4><p class="px-d">The platform builds a financial picture of each company using three years of filed accounts.</p><p class="px-lbl">What happens at this stage</p><ul class="px-list"><li>Historical financial accounts.</li><li>Revenue and profitability.</li><li>Balance sheet position.</li><li>Financial data extraction and standardisation.</li></ul><div class="px-o"><span>Output</span><p>A structured financial dataset for each company.</p></div></div><div class="px-p" role="tabpanel" id="px-p-screen" aria-labelledby="px-t-screen" hidden><p class="px-k">02 — SCREEN</p><h4 class="px-h">Filter for investability.</h4><p class="px-d">Companies are assessed against the platform’s written investment thesis to identify businesses that fit the target sector and acquisition parameters.</p><p class="px-lbl">What happens at this stage</p><ul class="px-list"><li>Sector and sub-sector eligibility.</li><li>Target revenue and EBITDA ranges.</li><li>Company status and ownership information.</li><li>Initial financial and operational checks.</li></ul><div class="px-o"><span>Output</span><p>A filtered universe of companies meeting the initial investment requirements.</p></div></div><div class="px-p" role="tabpanel" id="px-p-rank" aria-labelledby="px-t-rank" hidden><p class="px-k">03 — RANK</p><h4 class="px-h">Prioritise the strongest opportunities.</h4><p class="px-d">Eligible companies are assessed against six weighted investment criteria to produce a comparable score out of 100.</p><p class="px-lbl">What happens at this stage</p><ul class="px-list"><li>Six weighted investment criteria, 100 points in all.</li><li>A comparable score out of 100 for every eligible company.</li><li>Confidence in the figures rated separately, never added to the score.</li><li>Criteria and weights: <a href="#mc-thesis" class="px-go" data-open="thesis">see Investment thesis and scoring</a>.</li></ul><div class="px-o"><span>Output</span><p>A ranked shortlist of companies based on their alignment with the investment thesis.</p></div></div><div class="px-p" role="tabpanel" id="px-p-act" aria-labelledby="px-t-act" hidden><p class="px-k">04 — ACT</p><h4 class="px-h">Turn research into acquisition opportunities.</h4><p class="px-d">The platform brings together company financials, investment scores and indicative pricing to help investors determine which businesses warrant further investigation.</p><p class="px-lbl">What happens at this stage</p><ul class="px-list"><li>Individual company financial profiles.</li><li>Investment scores and supporting metrics.</li><li>Indicative acquisition pricing.</li><li>Areas requiring further due diligence.</li><li>Prioritised acquisition opportunities.</li></ul><div class="px-o"><span>Output</span><p>An actionable shortlist for further investor review.</p></div></div></div></div>
 </div></div></div>
 </div>
 <div class="mc" id="mc-thesis">
@@ -450,22 +474,24 @@ __FUNNEL__
 <div class="mc-p" id="mcp-thesis" role="region" aria-labelledby="mcb-thesis"><div class="mc-in"><div class="mc-body">
 <p class="lead">Private UK businesses that own, build or run digital networks.</p>
 <div class="bigs"><div><span class="big">£10–250m</span><span class="small">Sales</span></div><div><span class="big">£2–20m</span><span class="small">EBITDA</span></div></div>
-<p class="scored">Each is scored out of 100:</p>
-<ul class="weights">__WEIGHTS__</ul>
-<div class="more">
-<details><summary>How each criterion is judged</summary>
-<table class="crit">
-<thead><tr><th scope="col">Criterion</th><th scope="col" class="num">Points</th><th scope="col">How it is judged</th></tr></thead>
-<tbody>
-__CRITERIA__
-</tbody>
-</table>
-</details>
-<details><summary>Data and limits</summary>
-<p>Built only from public filings at Companies House. Accounts can be up to two years old and deal sizes are estimates, so the ranking shows where to look first; it is not a valuation.</p>
-__BACKTEST__
-</details>
-</div>
+<p class="scored">Six weighted criteria, 100 points in all. Select one to see what it measures.</p>
+<div class="cws">__WEIGHTS__</div>
+<div class="cwds">__CRITERIA__</div>
+<div class="xps"><div class="xp" id="xp-scoring"><h4 class="xp-h"><button type="button" class="xp-b" aria-expanded="false" aria-controls="xpp-scoring">Scoring methodology<span class="xp-pm" aria-hidden="true"></span></button></h4><div class="xp-p" id="xpp-scoring" role="region"><div class="xp-in"><div class="xp-body"><dl class="xp-dl">
+<div><dt>Weighted scoring</dt><dd>Each of the six criteria is scored from 0 to 1, then multiplied by its weight. The six results add up to the score out of 100, so a company strong on the heavier criteria, revenue visibility and margin quality, gains most.</dd></div>
+<div><dt>Assessment scale</dt><dd>Each criterion is scored against written thresholds, many of them set by type of business (network owner, recurring services, contractor, project company), so a contractor is judged against contractors. Where a figure cannot be read, a set default is used (for repeat revenue, what is usual for the type of business) and the confidence rating reflects it. The thresholds are in the full methodology.</dd></div>
+<div><dt>Financial evidence</dt><dd>Turnover, EBITDA, cash, net assets and debt from the filed accounts, and the split of recurring revenue where the accounts state it. EBITDA is put on one basis for every company: leases under IFRS 16 are treated as rent, a one-year margin jump is averaged until a second year confirms it, and exceptional items are adjusted only once checked against the filing.</dd></div>
+<div><dt>Ranking process</dt><dd>Companies that pass the screening checks and are profitable on those EBITDA rules are ranked by score, highest first, and the ranking is refreshed every Monday.</dd></div>
+<div><dt>Confidence rating</dt><dd>Each company also carries a confidence rating, High, Medium or Low, for how far its figures can be trusted, based on how they were read and checked. It is shown beside the score and never added to it.</dd></div>
+</dl></div></div></div></div><div class="xp" id="xp-limits"><h4 class="xp-h"><button type="button" class="xp-b" aria-expanded="false" aria-controls="xpp-limits">Data sources and limitations<span class="xp-pm" aria-hidden="true"></span></button></h4><div class="xp-p" id="xpp-limits" role="region"><div class="xp-in"><div class="xp-body"><ul class="xp-ul">
+<li><b>Source.</b> Built only from public filings at Companies House: the annual accounts are the source of every financial figure.</li>
+<li><b>History.</b> Three years of accounts are read where they have been filed.</li>
+<li><b>Timing.</b> Accounts can be up to two years old, so the latest trading may not yet be on the register.</li>
+<li><b>Reported figures.</b> Filed accounts are historical and prepared for statutory purposes. Where figures were read from scans or text and not yet checked against the filing, the confidence rating is lower.</li>
+<li><b>Deal sizes.</b> Deal sizes are estimates from multiples of earnings, not valuations.</li>
+<li><b>Screening, not diligence.</b> The ranking shows where to look first; it is not a valuation and does not replace due diligence.</li>
+</ul>
+__BACKTEST__</div></div></div></div></div>
 <p style="margin-top:20px"><a href="platform.html#method">Read the full methodology</a></p>
 </div></div></div>
 </div>
@@ -541,6 +567,23 @@ __BACKTEST__
       var k = {ArrowRight: 1, ArrowLeft: -1}[e.key]; if (e.key === 'Home') k = -i; if (e.key === 'End') k = pxTabs.length - 1 - i;
       if (k == null) return; e.preventDefault(); pxShow(pxTabs[(i + k + pxTabs.length) % pxTabs.length].dataset.stage, true); });
   });
+  // thesis: one criterion detail open at a time; selecting it again closes it
+  var cws = document.querySelectorAll('.cw');
+  cws.forEach(function(b){ b.addEventListener('click', function(){
+    var open = b.getAttribute('aria-expanded') !== 'true';
+    cws.forEach(function(x){ x.setAttribute('aria-expanded', 'false'); document.getElementById(x.getAttribute('aria-controls')).hidden = true; });
+    if (open) { b.setAttribute('aria-expanded', 'true'); document.getElementById(b.getAttribute('aria-controls')).hidden = false; }
+  }); });
+  // expandable sections: the whole heading row toggles; plus turns to minus
+  document.querySelectorAll('.xp').forEach(function(x){
+    var b = x.querySelector('.xp-b'), p = x.querySelector('.xp-p'); p.inert = true;
+    b.addEventListener('click', function(){ var o = !x.classList.contains('open'); x.classList.toggle('open', o); b.setAttribute('aria-expanded', o); p.inert = !o; });
+  });
+  document.querySelectorAll('.px-go').forEach(function(a){ a.addEventListener('click', function(e){
+    e.preventDefault(); var b = document.getElementById('mcb-' + a.dataset.open); if (!b) return;
+    if (b.getAttribute('aria-expanded') !== 'true') b.click();
+    setTimeout(function(){ b.scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block: 'start'}); b.focus({preventScroll: true}); }, 380);
+  }); });
   // methodology accordion: one card open at a time; the header button toggles it
   var cards = document.querySelectorAll('.mc');
   function setCard(card, open){

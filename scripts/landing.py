@@ -26,6 +26,27 @@ CRITERIA = [   # weights come from the thesis file; one-line summaries of method
     ('size_fit', 'Size fit', 'EBITDA against the range buyers target'),
     ('balance_sheet', 'Balance sheet', 'Cash, net assets and debt'),
 ]
+# What each criterion looks at, in plain terms (method/METHOD.md section 7). Principles only: the thresholds stay in the full methodology.
+CRITERION_DETAIL = {
+    'revenue_visibility': ("How much of the company's sales repeat each year, through contracts, subscriptions or recurring services.",
+                           'The split of recurring revenue stated in the latest filed accounts; where the accounts give none, the business description and what is usual for its type of business.',
+                           'Repeat revenue makes earnings predictable, which supports debt and the price a buyer can pay.'),
+    'margin_quality': ('The level of the EBITDA margin against what is normal for its type of business, and how steady it has been.',
+                       'EBITDA margin in each year of filed accounts read.',
+                       'High, steady margins point to pricing power and a business that holds up through a cycle.'),
+    'growth': ('The average yearly growth in sales.',
+               'Sales across three or more years of filed accounts (one year where only two are read). For project companies, the years left on the contract.',
+               'Growth is the main source of value created during a hold period.'),
+    'strategy_fit': ('How squarely the business sits inside the investment thesis: inside it, or adjacent to it.',
+                     'What the company does, from its filed activity and business description.',
+                     'A business inside the thesis is easier to underwrite and to build on.'),
+    'size_fit': ('Whether earnings fall in the range buyers target for its type of business.',
+                 'EBITDA, put on one basis across companies.',
+                 "A business of the right size fits a fund's cheque and can be financed."),
+    'balance_sheet': ('The strength of the balance sheet.',
+                      'Net assets, cash against sales, margin headroom, interest cover and net debt.',
+                      'A sound balance sheet means fewer surprises in diligence and room to borrow.'),
+}
 TIER = {'core': 'Core', 'core-plus': 'Core-plus', 'value-add': 'Value-add', 'hybrid': 'Hybrid'}
 
 
@@ -76,8 +97,17 @@ def build(data):
 
     # ---- method
     W = data['weights']
-    weights = ''.join(f'<li>{e(lab)}<b>{W.get(k, 0)}</b></li>' for k, lab, d in CRITERIA)
-    crit = ''.join(f'<tr><th scope="row">{e(lab)}</th><td class="num">{W.get(k, 0)}</td><td>{e(d)}</td></tr>' for k, lab, d in CRITERIA)
+    # six criteria as compact tiles; the bar shows each weight against the largest. Selecting one reveals what it measures.
+    wmax = max(W.get(k, 0) for k, _, _ in CRITERIA) or 1
+    weights = ''.join(
+        f'<button type="button" class="cw" id="cw-{k}" aria-expanded="false" aria-controls="cwd-{k}"><span class="cw-t">{e(lab)}</span>'
+        f'<b>{W.get(k, 0)}</b><span class="cw-bar" aria-hidden="true"><i style="width:{W.get(k, 0) / wmax * 100:.0f}%"></i></span></button>'
+        for k, lab, d in CRITERIA)
+    crit = ''.join(
+        f'<div class="cwd" id="cwd-{k}" role="region" aria-labelledby="cw-{k}" hidden><p class="cwd-h">{e(lab)} <span>{W.get(k, 0)} of 100 points</span></p>'
+        f'<dl><div><dt>What it measures</dt><dd>{e(CRITERION_DETAIL[k][0])}</dd></div><div><dt>What is examined</dt><dd>{e(CRITERION_DETAIL[k][1])}</dd></div>'
+        f'<div><dt>Why it matters</dt><dd>{e(CRITERION_DETAIL[k][2])}</dd></div></dl></div>'
+        for k, lab, d in CRITERIA)
     bt_line = ''
     if BT:
         bt_line = f'<p>The weights were tested against {BT["deals"]} UK deals since 2023, a small sample, so they guide where to look rather than predict sales.</p>'
@@ -91,7 +121,7 @@ def build(data):
 
     page = open(f'{ROOT}/scripts/landing_template.html').read()
     fill = {
-        '__UPDATED__': e(updated), '__TICKER__': tick, '__RANKED__': f'{ranked:,}', '__FUNNEL__': '\n'.join(bands), '__RANK_CRITERIA__': ''.join(f'<li>{e(lab)}<b>{W.get(k, 0)}</b></li>' for k, lab, d in CRITERIA), '__FUNNEL_SUMMARY__': e(f'{funnel[0][1]:,} records → {ranked:,} ranked companies.'),
+        '__UPDATED__': e(updated), '__TICKER__': tick, '__RANKED__': f'{ranked:,}', '__FUNNEL__': '\n'.join(bands), '__FUNNEL_SUMMARY__': e(f'{funnel[0][1]:,} records → {ranked:,} ranked companies.'),
         '__SUBSECTORS__': sub_links, '__LATER__': later, '__CRITERIA__': crit, '__WEIGHTS__': weights,
         '__BACKTEST__': bt_line, '__DEMO__': demo_btn, '__DIGITAL_RANKED__': str(sum(s['ranked'] for s in digital)),
         '__SUBSECTOR_COUNT__': str(len(digital)), '__EXPLORE_CLASS__': 'btn-ghost' if contact else 'btn-primary',
