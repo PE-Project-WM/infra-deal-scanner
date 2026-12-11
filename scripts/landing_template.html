@@ -47,7 +47,7 @@ header .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
 .band:nth-child(n+3){background:#26202A}.band:nth-child(n+5){background:#3A1C27}
 .band-last{background:var(--pink)!important;color:#121516}
 .band-n{font-family:var(--head);font-weight:800;font-size:28px;letter-spacing:-.03em;line-height:1.2}
-.band-l{font-size:13px;color:var(--soft);max-width:420px;line-height:1.4;padding:0 6%}
+.band-l{font-size:14px;color:var(--soft);line-height:1.4;padding:0 6%}
 .band-last .band-l{color:#121516;font-weight:500}
 .funnel-note{text-align:center;margin-top:20px}
 /* steps */
@@ -113,7 +113,12 @@ ul.plain li{padding:3px 0}
 .faq p{margin:10px 0 0;color:var(--soft);font-size:15px}
 .close{text-align:left}
 .close h2{font-size:56px;max-width:820px}
-.weights{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.bigs{display:grid;grid-template-columns:repeat(2,max-content);gap:12px 48px;margin-top:28px}
+.bigs div{display:flex;flex-direction:column}
+.big{font-family:var(--head);font-weight:800;font-size:clamp(30px,6vw,56px);letter-spacing:-.03em;line-height:1.05}
+.bigs .small{font-size:15px}
+.scored{margin:32px 0 0;color:var(--soft)}
+.weights{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .weights li{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:14px 16px;display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-weight:500}
 .weights b{font-family:var(--head);font-weight:800;font-size:22px;color:var(--pink-text)}
 .more{max-width:860px;margin-top:20px}
@@ -174,7 +179,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:20px}
   .conf{margin:0;white-space:nowrap}
   .opp-score .small{white-space:nowrap}
   header .btn{padding:10px 14px;font-size:14px}
-  .band-n{font-size:22px}.band-l{font-size:12px}
+  .band-n{font-size:22px}.band-l{font-size:13px}
   .steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.steps li{padding:18px}.steps h3{font-size:18px}
 }
 </style>
@@ -220,7 +225,9 @@ __FUNNEL__
 
 <section id="method" aria-labelledby="h-method"><div class="wrap">
 <h2 id="h-method">Investment thesis and methodology</h2>
-<p class="lead">Private UK businesses that own, build or run digital networks, with sales of £10–250m and EBITDA of about £2–20m. Each is scored out of 100:</p>
+<p class="lead">Private UK businesses that own, build or run digital networks.</p>
+<div class="bigs"><div><span class="big">£10–250m</span><span class="small">Sales</span></div><div><span class="big">£2–20m</span><span class="small">EBITDA</span></div></div>
+<p class="scored">Each is scored out of 100:</p>
 <ul class="weights">__WEIGHTS__</ul>
 <div class="more">
 <details><summary>How each criterion is judged</summary>

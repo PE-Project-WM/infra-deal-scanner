@@ -50,6 +50,9 @@ def build(data):
     # ---- funnel: one band per step, each narrower than the last
     n = len(funnel)
     bands = []
+    short = ['Records read', 'Active, full accounts', 'Sales £10–250m', 'Passed checks', 'Profitable', 'Ranked']
+    if len(short) == len(funnel):   # short labels on the landing page; the platform keeps the full definitions
+        funnel = [(short[i], v) for i, (_, v) in enumerate(funnel)]
     for i, (label, value) in enumerate(funnel):
         top, bottom = 100 - i * (56 / n), 100 - (i + 1) * (56 / n)
         inset = (top - bottom) / 2 / top * 100
