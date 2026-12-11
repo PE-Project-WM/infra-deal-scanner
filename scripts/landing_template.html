@@ -172,6 +172,7 @@ ul.plain li{padding:3px 0}
 .tl{flex:0 1 112px;display:flex;flex-direction:column;align-items:center;gap:8px;padding:16px 8px 14px;background:#202427;border:1px solid #2A3033;border-radius:12px;color:#D5DADC}
 .tl-t{font-size:14px;color:#C9CFD2}
 .tl-ar{color:#6B7478;font-size:16px}
+.mc.open .tiles{display:none}   /* open: the selectable stages below replace the preview tiles */
 .mc-p{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s ease}
 .mc.open .mc-p{grid-template-rows:1fr}
 .mc-in{overflow:hidden;min-height:0}
@@ -193,6 +194,40 @@ ul.plain li{padding:3px 0}
 }
 @media (max-width:360px){.tl-ar{display:none}.g-fun{width:76px;height:64px}.g-chart{width:68px;height:56px}}
 @media (prefers-reduced-motion:reduce){.mc-p,.mc-body,.mc-chev{transition:none}}
+/* process explorer */
+.px{margin-top:8px}
+.px-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.px-s{display:flex;flex-direction:column;align-items:center;gap:8px;padding:16px 8px 14px;background:#202427;border:1px solid #2A3033;border-radius:12px;color:#C9CFD2;font:inherit;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.px-s:hover{border-color:#3A4245;color:var(--text)}
+.px-s[aria-selected=true]{background:rgba(255,31,90,.08);border-color:rgba(255,31,90,.55);color:var(--text)}
+.px-s[aria-selected=true] .px-i{color:#FF4F7B}
+.px-s:focus-visible{outline:2px solid var(--pink-text);outline-offset:2px}
+.px-i{display:flex;color:#C9CFD2;transition:color .2s}
+.px-l{display:flex;flex-direction:column;align-items:center;font-size:14px;font-weight:500;line-height:1.3}
+.px-l em{font-style:normal;font-family:var(--head);font-weight:800;font-size:11px;color:var(--muted)}
+.px-s[aria-selected=true] .px-l em{color:#FF4F7B}
+.px-panes{margin-top:14px;background:#151819;border:1px solid #262B2E;border-radius:12px;padding:26px 28px}
+.px-p{animation:pxin .25s ease}
+@keyframes pxin{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+.px-k{margin:0;font-family:var(--head);font-weight:800;font-size:12px;letter-spacing:.04em;color:#E0466F}
+.px-h{margin:6px 0 0;font-family:var(--head);font-weight:800;font-size:22px;letter-spacing:-.02em;line-height:1.25}
+.px-d{margin:8px 0 0;max-width:680px;font-size:15px;color:var(--soft)}
+.px-lbl{margin:22px 0 8px;font-size:12px;font-weight:600;color:var(--muted)}
+.px-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px;font-size:14.5px}
+.px-list li{position:relative;padding:10px 0 10px 18px;border-top:1px solid #23282B}
+.px-list li::before{content:"";position:absolute;left:0;top:18px;width:6px;height:6px;border-radius:1px;background:#E0466F}
+.px-w li{display:flex;justify-content:space-between;gap:12px}
+.px-w li b{font-family:var(--head);font-weight:800;color:#E0466F}
+.px-o{margin-top:22px;display:flex;gap:16px;align-items:baseline;padding:14px 16px;background:#1C2023;border:1px solid #2A3033;border-left:3px solid #E0466F;border-radius:8px}
+.px-o span{flex:none;font-size:12px;font-weight:600;color:#E0466F}
+.px-o p{margin:0;font-size:15px;font-weight:500;color:var(--text)}
+@media (max-width:820px){
+  .px-tabs{gap:6px}.px-s{padding:12px 4px 10px;gap:6px;border-radius:10px}.px-l{font-size:12.5px}
+  .px-panes{padding:20px 18px}.px-h{font-size:19px}.px-d{font-size:14.5px}
+  .px-list{grid-template-columns:1fr}
+  .px-o{flex-direction:column;gap:4px}
+}
+@media (prefers-reduced-motion:reduce){.px-p{animation:none}.px-s,.px-i{transition:none}}
 /* map explorer */
 .mx-sec{padding-bottom:0}
 .mx-sec h2{font-size:44px}
@@ -400,14 +435,9 @@ __FUNNEL__
 </div>
 <div class="mc mc-wide" id="mc-process">
 <h3 class="mc-h"><button type="button" class="mc-btn" id="mcb-process" aria-expanded="false" aria-controls="mcp-process">
-<span class="mc-t"><span class="mc-n">02</span><span class="mc-title">How the platform works</span><span class="mc-d">Read → Screen → Rank → Act.</span></span><svg class="mc-chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.5 5l5 5-5 5"/></svg><span class="tiles" aria-hidden="true"><span class="tl"><span class="tl-i"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></span><span class="tl-t">Read</span></span><span class="tl-ar" aria-hidden="true">→</span><span class="tl"><span class="tl-i"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg></span><span class="tl-t">Screen</span></span><span class="tl-ar" aria-hidden="true">→</span><span class="tl"><span class="tl-i"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20v-6M10 20V8M15 20v-9M20 20V4"/></svg></span><span class="tl-t">Rank</span></span><span class="tl-ar" aria-hidden="true">→</span><span class="tl"><span class="tl-i"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span><span class="tl-t">Act</span></span></span></button></h3>
+<span class="mc-t"><span class="mc-n">02</span><span class="mc-title">How the platform works</span><span class="mc-d">Read → Screen → Rank → Act.</span></span><svg class="mc-chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.5 5l5 5-5 5"/></svg><span class="tiles" aria-hidden="true"><span class="tl" data-stage="read"><span class="tl-i"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></span><span class="tl-t">Read</span></span><span class="tl-ar" aria-hidden="true">→</span><span class="tl" data-stage="screen"><span class="tl-i"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg></span><span class="tl-t">Screen</span></span><span class="tl-ar" aria-hidden="true">→</span><span class="tl" data-stage="rank"><span class="tl-i"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20v-6M10 20V8M15 20v-9M20 20V4"/></svg></span><span class="tl-t">Rank</span></span><span class="tl-ar" aria-hidden="true">→</span><span class="tl" data-stage="act"><span class="tl-i"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span><span class="tl-t">Act</span></span></span></button></h3>
 <div class="mc-p" id="mcp-process" role="region" aria-labelledby="mcb-process"><div class="mc-in"><div class="mc-body">
-<ol class="steps">
-<li><span class="n">01</span><h3>Read</h3><p>Three years of filed accounts for every company in the sector.</p></li>
-<li><span class="n">02</span><h3>Screen</h3><p>Written rules keep only businesses in the sector that can be bought.</p></li>
-<li><span class="n">03</span><h3>Rank</h3><p>Six weighted criteria give a score out of 100.</p></li>
-<li><span class="n">04</span><h3>Act</h3><p>The platform shows figures, likely price and what to check first.</p></li>
-</ol>
+<div class="px"><div class="px-tabs" role="tablist" aria-label="Stages of the process"><button type="button" role="tab" class="px-s" id="px-t-read" aria-controls="px-p-read" aria-selected="true" tabindex="0" data-stage="read"><span class="px-i"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></span><span class="px-l"><em>01</em>Read</span></button><button type="button" role="tab" class="px-s" id="px-t-screen" aria-controls="px-p-screen" aria-selected="false" tabindex="-1" data-stage="screen"><span class="px-i"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg></span><span class="px-l"><em>02</em>Screen</span></button><button type="button" role="tab" class="px-s" id="px-t-rank" aria-controls="px-p-rank" aria-selected="false" tabindex="-1" data-stage="rank"><span class="px-i"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20v-6M10 20V8M15 20v-9M20 20V4"/></svg></span><span class="px-l"><em>03</em>Rank</span></button><button type="button" role="tab" class="px-s" id="px-t-act" aria-controls="px-p-act" aria-selected="false" tabindex="-1" data-stage="act"><span class="px-i"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span><span class="px-l"><em>04</em>Act</span></button></div><div class="px-panes"><div class="px-p" role="tabpanel" id="px-p-read" aria-labelledby="px-t-read"><p class="px-k">01 — READ</p><h4 class="px-h">Understand the underlying business.</h4><p class="px-d">The platform builds a financial picture of each company using three years of filed accounts.</p><p class="px-lbl">What happens at this stage</p><ul class="px-list"><li>Historical financial accounts.</li><li>Revenue and profitability.</li><li>Balance sheet position.</li><li>Financial data extraction and standardisation.</li></ul><div class="px-o"><span>Output</span><p>A structured financial dataset for each company.</p></div></div><div class="px-p" role="tabpanel" id="px-p-screen" aria-labelledby="px-t-screen" hidden><p class="px-k">02 — SCREEN</p><h4 class="px-h">Filter for investability.</h4><p class="px-d">Companies are assessed against the platform’s written investment thesis to identify businesses that fit the target sector and acquisition parameters.</p><p class="px-lbl">What happens at this stage</p><ul class="px-list"><li>Sector and sub-sector eligibility.</li><li>Target revenue and EBITDA ranges.</li><li>Company status and ownership information.</li><li>Initial financial and operational checks.</li></ul><div class="px-o"><span>Output</span><p>A filtered universe of companies meeting the initial investment requirements.</p></div></div><div class="px-p" role="tabpanel" id="px-p-rank" aria-labelledby="px-t-rank" hidden><p class="px-k">03 — RANK</p><h4 class="px-h">Prioritise the strongest opportunities.</h4><p class="px-d">Eligible companies are assessed against six weighted investment criteria to produce a comparable score out of 100.</p><p class="px-lbl">What happens at this stage</p><ul class="px-list px-w">__RANK_CRITERIA__</ul><div class="px-o"><span>Output</span><p>A ranked shortlist of companies based on their alignment with the investment thesis.</p></div></div><div class="px-p" role="tabpanel" id="px-p-act" aria-labelledby="px-t-act" hidden><p class="px-k">04 — ACT</p><h4 class="px-h">Turn research into acquisition opportunities.</h4><p class="px-d">The platform brings together company financials, investment scores and indicative pricing to help investors determine which businesses warrant further investigation.</p><p class="px-lbl">What happens at this stage</p><ul class="px-list"><li>Individual company financial profiles.</li><li>Investment scores and supporting metrics.</li><li>Indicative acquisition pricing.</li><li>Areas requiring further due diligence.</li><li>Prioritised acquisition opportunities.</li></ul><div class="px-o"><span>Output</span><p>An actionable shortlist for further investor review.</p></div></div></div></div>
 </div></div></div>
 </div>
 <div class="mc" id="mc-thesis">
@@ -499,6 +529,18 @@ __BACKTEST__
       function step(t){ t0 = t0 || t; var k = Math.min(1, (t - t0) / 900); el.textContent = Math.round(end * (1 - Math.pow(1 - k, 3))).toLocaleString('en-GB'); if (k < 1) requestAnimationFrame(step); }
       requestAnimationFrame(step); });
   }
+  // process explorer: one stage selected at a time, Read by default
+  var pxTabs = document.querySelectorAll('.px-s');
+  function pxShow(key, focus){
+    pxTabs.forEach(function(t){ var on = t.dataset.stage === key; t.setAttribute('aria-selected', on); t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute('aria-controls')).hidden = !on; if (on && focus) t.focus(); });
+  }
+  pxTabs.forEach(function(t, i){
+    t.addEventListener('click', function(){ pxShow(t.dataset.stage); });
+    t.addEventListener('keydown', function(e){
+      var k = {ArrowRight: 1, ArrowLeft: -1}[e.key]; if (e.key === 'Home') k = -i; if (e.key === 'End') k = pxTabs.length - 1 - i;
+      if (k == null) return; e.preventDefault(); pxShow(pxTabs[(i + k + pxTabs.length) % pxTabs.length].dataset.stage, true); });
+  });
   // methodology accordion: one card open at a time; the header button toggles it
   var cards = document.querySelectorAll('.mc');
   function setCard(card, open){
@@ -508,8 +550,10 @@ __BACKTEST__
   }
   cards.forEach(function(card){
     setCard(card, false);
-    card.querySelector('.mc-btn').addEventListener('click', function(){
-      var open = !card.classList.contains('open');
+    card.querySelector('.mc-btn').addEventListener('click', function(e){
+      var tile = e.target.closest('.tl[data-stage]');
+      if (tile) pxShow(tile.dataset.stage);
+      var open = tile ? true : !card.classList.contains('open');
       cards.forEach(function(c){ if (c !== card) setCard(c, false); });
       setCard(card, open);
       if (open && card.id === 'mc-funnel') countUp();
