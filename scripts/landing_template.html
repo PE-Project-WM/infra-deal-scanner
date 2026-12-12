@@ -7,9 +7,15 @@
 <meta name="claude:search" content="Home page for Northing, a platform that ranks privately held UK infrastructure companies from their filed accounts for private equity buyers. Visitors read the thesis and method, see the top 10 acquisition opportunities with reasons, browse sector coverage and open the platform. Dark page with a pink accent, a moving strip of scores, a narrowing funnel of figures and an agent preview. Also: landing page, deal sourcing site, investment research product.">
 <meta name="description" content="Northing finds and ranks privately held UK infrastructure businesses against a written investment thesis, using their filed accounts.">
 <meta name="theme-color" content="#121516">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+/* fonts served from this site (no outside requests); SIL Open Font License, see fonts/LICENSE-*.txt */
+@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/inter-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/inter-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/inter-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/inter-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Sora';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/sora-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Sora';font-style:normal;font-weight:800;font-display:swap;src:url(fonts/sora-latin-800-normal.woff2) format('woff2')}
+</style>
 <style>
 :root{--bg:#121516;--surface:#1A1E20;--line:#2A3033;--text:#F2F4F5;--muted:#A3ABAF;--soft:#C9CFD2;--pink:#FF1F5A;--pink-text:#FF4F7B;--head:'Sora',system-ui,sans-serif}
 *{box-sizing:border-box}
@@ -515,7 +521,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px}
 footer nav{display:flex;flex-wrap:wrap;gap:20px}
 @media (max-width:820px){
   .wrap{padding:0 20px}
-  .hero{padding:44px 0 56px}.hero h1{font-size:46px}
+  .hero{padding:44px 0 56px}.hero h1{font-size:clamp(34px,12.4vw,46px)}
   .formula{font-size:16.5px}
   h2{font-size:30px}.close h2{font-size:38px}
   section{padding:64px 0}
@@ -527,6 +533,72 @@ footer nav{display:flex;flex-wrap:wrap;gap:20px}
   .band-n{font-size:22px}.band-l{font-size:13px}
   .steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.steps li{padding:18px}.steps h3{font-size:18px}
 }
+
+/* ---- 12 Dec: sector groups, map line, research table, About ---- */
+/* sector coverage: slim switcher and business-type groups */
+.sx-tabs{display:flex;gap:4px;background:#191C1E;border:1px solid #262B2E;border-radius:12px;padding:4px;max-width:640px}
+.sx-t{flex:1;flex-direction:column;gap:5px;padding:10px 4px 8px;background:none;border:0;border-radius:9px}
+.sx-t[aria-selected=true]{background:#2A2F32;border:0;box-shadow:inset 0 -2px 0 #E0466F}
+.sx-tabs .sx-i,.sx-tabs .sx-pill{display:none}
+.sx-tabs .sx-long{display:none}.sx-tabs .sx-short{display:inline}
+.sx-tabs .sx-n{min-height:0;font-size:14px;flex-direction:column}
+.sx-tabs .sx-n::after{content:"";display:block;width:5px;height:5px;border-radius:50%;background:#3A4245;margin:5px auto 0}
+.sx-tabs .sx-live .sx-n::after{background:#FF4F7B}
+.sg-bar{display:flex;gap:2px;height:10px;border-radius:5px;overflow:hidden;margin:12px 0 6px}.sg-bar i{display:block}
+.sg{border-top:1px solid #23282B}.sg:first-of-type{border-top:0}
+.sg-h{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:grid;grid-template-columns:10px 1fr auto;gap:12px;align-items:start;padding:16px 0}
+.sg-h:focus-visible{outline:2px solid var(--pink-text);outline-offset:2px;border-radius:6px}
+.sg-h>i{width:10px;height:10px;border-radius:3px;margin-top:6px}
+.sg-t b{display:block;font-family:var(--head);font-weight:700;font-size:16px}.sg-t span{display:block;margin-top:3px;font-size:13.5px;color:var(--muted)}
+.sg-n{text-align:right;font-size:12.5px;color:#A9B1B5;white-space:nowrap}.sg-n b{font-family:var(--head);font-weight:800;font-size:24px;color:var(--text);margin-right:4px}
+.sg-n small{display:block;font-size:11.5px;color:var(--muted);margin-top:2px}
+.sg-l{list-style:none;margin:0 0 14px 22px;padding:0;display:none}.sg-open .sg-l{display:block}
+.sg-l li{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-top:1px dashed #262B2E;font-size:14px}
+.sg-l a{text-decoration:none;color:var(--soft)}.sg-l a:hover{color:#FF4F7B}.sg-l span{font-weight:600}
+.sg-note{margin:10px 0 0;font-size:12.5px;color:var(--muted)}.sg-note a{color:#FF4F7B;text-decoration:none}
+@media (max-width:600px){.sx-tabs .sx-n{font-size:12.5px}.sg-t b{font-size:15px}.sg-n b{font-size:22px}}
+.mx-cta{display:inline-flex;align-items:center;gap:8px;margin-top:4px;color:#FF4F7B;font-weight:500}.mx-ping{flex:none;margin-left:-2px}@media (prefers-reduced-motion:reduce){.mx-ping animate{display:none}}
+.t{--pw:128px;--sw:60px;margin-top:32px;border:1px solid #2A3033;border-radius:16px;overflow:hidden;background:#15181A}
+.t-r{display:grid;grid-template-columns:minmax(0,1fr) var(--sw) var(--pw);height:56px;border-top:1px solid #22272A}
+.t-r>span{display:flex;align-items:center;min-width:0}
+.t-l{padding:0 4px 0 16px;font-size:14px;line-height:24px;color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.t-b{color:var(--text);font-weight:600}
+.t-s{justify-content:center;font-size:13px;color:var(--muted)}
+.t-p{padding:0 12px;gap:8px;background:rgba(255,31,90,.06);border-left:1px solid rgba(255,31,90,.22)}
+.t-h{height:64px;border-top:0}.t-h .t-s{font-size:13px;font-weight:600}
+.t-pill{display:inline-flex;align-items:center;gap:8px;height:32px;padding:0 16px 0 12px;border-radius:16px;background:#E0466F;color:#121516;font-size:13px;font-weight:700}
+.t-g{height:40px}.t-g>span:first-child{padding:16px 16px 0;align-items:flex-end;padding-bottom:8px;font-size:12px;line-height:16px;font-weight:600;color:#6B7478}
+.t-gp>span:first-child{color:#FF8FAA}
+.t-c{display:inline-flex;color:#6B7478}.t-c.on{color:#FF4F7B}
+.t-dash{display:block;width:8px;height:2px;border-radius:1px;background:#3A4245}
+.t-ic{display:inline-flex;color:#FF4F7B;flex:none}
+.t-v{font-size:13px;line-height:24px;color:var(--text);white-space:nowrap}
+.t-soon{font-size:11px;line-height:16px;font-weight:600;color:#FFD3DE;background:#3A2532;border-radius:8px;padding:4px 8px;white-space:nowrap}
+.t-cta{margin-top:32px}.t-cta .btn{display:inline-flex;align-items:center;gap:8px}
+@media (max-width:389px){.t{--pw:124px;--sw:48px}.t-r{height:auto;min-height:56px}.t-g{min-height:40px}.t-h{min-height:64px}.t-l{white-space:normal;font-size:13px;line-height:16px;padding:12px 4px 12px 12px}.t-p{padding:0 10px}}
+@media (min-width:760px){.t{--pw:34%;--sw:120px;max-width:760px}.t-l{font-size:15px}}
+.t-sm{display:none}@media (max-width:389px){.t-lg{display:none}.t-sm{display:inline}}.t-all{font-weight:600}.t-note{display:flex;align-items:center;gap:8px;margin:16px 0 0;font-size:13px;line-height:16px;color:var(--muted)}.t-note svg{color:#FF4F7B;flex:none}.t-g>span:nth-child(2){display:none}.t-g>span:first-child{grid-column:1/span 2;white-space:nowrap}@media (max-width:359px){.t-g>span:first-child{white-space:normal}}.t-p{justify-content:flex-start;padding-left:16px;padding-right:8px}.t-h .t-p,.t-p:has(> .t-c:only-child){justify-content:center;padding-left:12px}@media (min-width:390px) and (max-width:429px){.t-l{font-size:13.5px;letter-spacing:-.005em}}
+/* real-font spacing: every value keeps >=16px to the right edge, every label >=8px to the site column */
+.t{--sw:48px;--pw:41%}
+.t-p{padding-left:16px!important;padding-right:16px!important}
+.t-h .t-p,.t-p:has(> .t-c:only-child){padding-left:16px!important}
+@media (min-width:390px) and (max-width:429px){.t-l{font-size:14px;letter-spacing:0}}
+@media (max-width:389px){.t{--sw:44px;--pw:41%}.t-p{padding-left:12px!important;padding-right:12px!important}}
+@media (min-width:760px){.t{--sw:120px;--pw:34%}}
+
+@media (min-width:390px) and (max-width:429px){.t{--pw:40.5%}.t-l{font-size:13.5px}}
+@media (max-width:389px){.t{--pw:42%}.t-v{font-size:12.5px}}
+@media (max-width:359px){.t{--sw:40px;--pw:42%}.t-v{white-space:normal;line-height:16px}.t-p{padding-left:10px!important;padding-right:10px!important;gap:6px}}
+
+/* balance: the icon+value block (widest ~108px) sits centred in the portal column, icons still on one line */
+.t-r:not(.t-h):not(.t-g) .t-p:not(:has(> .t-c:only-child)){padding-left:max(10px,calc(50% - 54px))!important;padding-right:10px!important}
+
+/* tighter: the portal column hugs its widest entry with 12px either side */
+@media (min-width:375px) and (max-width:759px){.t{--pw:136px;--sw:52px}}
+.t-r:not(.t-h):not(.t-g) .t-p:not(:has(> .t-c:only-child)){padding-left:max(10px,calc(50% - 56px))!important}
+.t-r:not(.t-h):not(.t-g) .t-p:not(:has(> .t-c:only-child)){padding-left:max(8px,calc(50% - 60px))!important}.t-r:not(.t-h):not(.t-g) .t-p:not(:has(> .t-c:only-child)){padding-left:6px!important}@media (min-width:375px) and (max-width:759px){.t{--pw:148px;--sw:48px}}.t-r:not(.t-h):not(.t-g) .t-p:not(:has(> .t-c:only-child)){padding-left:10px!important}@media (min-width:375px) and (max-width:759px){.t{--sw:62px}}.t-r .t-s{padding-right:14px;box-sizing:border-box}@media (min-width:375px) and (max-width:759px){.t{--pw:136px;--sw:60px}}.t-r .t-s{padding-right:12px}
+.ab{max-width:560px}.ab-h{margin:0 0 6px;font-size:13px;font-weight:600;color:var(--text)}.ab-t{margin:0;font-size:14px;line-height:1.5;color:var(--muted)}
+footer .wrap{align-items:flex-start}
 </style>
 </head>
 <body>
@@ -548,7 +620,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:20px}
 
 <section id="map" class="mx-sec" aria-labelledby="h-map"><div class="wrap">
 <h2 id="h-map">UK Infrastructure Acquisition Targets</h2>
-<p class="mx-lead">Explore opportunities across the UK.</p>
+<p class="mx-lead">__RANKED__ ranked companies, one dot each.<br><span class="mx-cta"><svg class="mx-ping" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="4.5" fill="none" stroke="#FF4F7B" stroke-width="1.4" opacity=".7"><animate attributeName="r" values="4.5;10" dur="2.7s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0" dur="2.7s" repeatCount="indefinite"/></circle><circle cx="11" cy="11" r="4" fill="#FF4F7B"/></svg>Tap a dot to see the company profile.</span></p>
 <div class="mx-top">
 <div class="mx-filters">__MAP_SECTOR__<label class="mx-f" id="mx-region-f"><span>Region</span><b class="v" aria-hidden="true">All UK regions</b><select id="mx-region" aria-label="Region"><option value="">All UK regions</option>__MAP_REGIONS__</select></label><button type="button" class="mx-reset" id="mx-reset" hidden>Clear filters</button></div>
 <div class="mx-key"><span><i class="p" aria-hidden="true"></i>Top 10</span><span><i aria-hidden="true"></i>Other ranked</span><span id="mx-showing" aria-live="polite"></span></div>
@@ -629,24 +701,20 @@ __MAP_SVG__
 </div></section>
 
 <section id="platform" aria-labelledby="h-platform"><div class="wrap">
-<h2 id="h-platform">The platform</h2>
-<p class="lead">Every ranked company, its figures and the reasoning behind its place. Open during the preview, no sign-in.</p>
-<div class="agent">
-<label for="ask">Ask the agent (preview)</label>
-<div class="agent-row"><input id="ask" type="text" placeholder="I have £10m of equity. Which ranked companies fit that cheque?" autocomplete="off"><button class="ask" type="button" id="ask-btn">Ask</button></div>
-<div class="chips"><button type="button">Which founder-owned companies rank highest?</button><button type="button">Who serves data centres?</button><button type="button">Compare VEA Group and Rapid Response Telecoms</button></div>
-<p class="agent-reply" id="agent-reply" aria-live="polite">The agent will answer from the ranked data, with the filing behind every number. It opens with platform accounts.</p>
-</div>
-
-<div class="ctas"><a class="btn btn-primary" href="platform.html">Explore the platform</a></div>
+<h2 id="h-platform">Go deeper on every target</h2>
+<p class="lead">All __RANKED__ ranked companies in one place, with deep research on the leaders.</p>
+<div class="t"><div class="t-r t-h"><span></span><span class="t-s">Site</span><span class="t-p"><span class="t-pill"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Portal</span></span></div><div class="t-r t-g"><span>Both include</span><span></span><span class="t-p"></span></div><div class="t-r"><span class="t-l">Rank and score</span><span class="t-s"><span class="t-c " role="img" aria-label="On the site"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span></span><span class="t-p"><span class="t-c on" role="img" aria-label="In the portal"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span></span></div><div class="t-r"><span class="t-l">Value range</span><span class="t-s"><span class="t-c " role="img" aria-label="On the site"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span></span><span class="t-p"><span class="t-c on" role="img" aria-label="In the portal"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span></span></div><div class="t-r"><span class="t-l">High-level reasons</span><span class="t-s"><span class="t-c " role="img" aria-label="On the site"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span></span><span class="t-p"><span class="t-c on" role="img" aria-label="In the portal"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span></span></div><div class="t-r t-g t-gp"><span>Across all __RANKED__</span><span></span><span class="t-p"></span></div><div class="t-r"><span class="t-l t-b">Target names</span><span class="t-s"><span class="t-txt">Top 10</span></span><span class="t-p"><span class="t-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7" cy="8" r="2.5"/><circle cx="17" cy="8" r="2.5"/><circle cx="7" cy="17" r="2.5"/><circle cx="17" cy="17" r="2.5"/></svg></span><span class="t-v t-all">All __RANKED__</span></span></div><div class="t-r"><span class="t-l t-b">Revenue &amp; EBITDA</span><span class="t-s"><span class="t-dash" role="img" aria-label="Not on the site"></span></span><span class="t-p"><span class="t-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19l5-6 4 3 7-9"/><path d="M15 7h5v5"/></svg></span><span class="t-v">Latest year</span></span></div><div class="t-r"><span class="t-l t-b">Ownership &amp; access</span><span class="t-s"><span class="t-dash" role="img" aria-label="Not on the site"></span></span><span class="t-p"><span class="t-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c1.2-3.6 3.8-5.5 7-5.5s5.8 1.9 7 5.5"/></svg></span><span class="t-v">Access rating</span></span></div><div class="t-r t-g t-gp"><span>Deep dives, top 10</span><span></span><span class="t-p"></span></div><div class="t-r"><span class="t-l t-b">Historical financials</span><span class="t-s"><span class="t-dash" role="img" aria-label="Not on the site"></span></span><span class="t-p"><span class="t-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20v-6M11 20V10M17 20V5M3 20h18"/></svg></span><span class="t-v">Up to 4 yrs</span></span></div><div class="t-r"><span class="t-l t-b">Scoring breakdown</span><span class="t-s"><span class="t-dash" role="img" aria-label="Not on the site"></span></span><span class="t-p"><span class="t-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h11M4 17h7"/></svg></span><span class="t-v">Per criterion</span></span></div><div class="t-r"><span class="t-l t-b">Valuation &amp; returns</span><span class="t-s"><span class="t-dash" role="img" aria-label="Not on the site"></span></span><span class="t-p"><span class="t-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6.5A5 5 0 0 0 7.5 10v8M5 13h7M5 18h12"/></svg></span><span class="t-v">IRR, MOIC</span></span></div><div class="t-r"><span class="t-l t-b">Diligence priorities</span><span class="t-s"><span class="t-dash" role="img" aria-label="Not on the site"></span></span><span class="t-p"><span class="t-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6l1 1 2-2M4 12l1 1 2-2M4 18l1 1 2-2"/></svg></span><span class="t-v">Key risks</span></span></div><div class="t-r"><span class="t-l t-b">Deal type &amp; fit</span><span class="t-s"><span class="t-dash" role="img" aria-label="Not on the site"></span></span><span class="t-p"><span class="t-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r=".8" fill="currentColor"/></svg></span><span class="t-v">Fund fit</span></span></div><div class="t-r t-g t-gp"><span>Coming next</span><span></span><span class="t-p"></span></div><div class="t-r"><span class="t-l t-b">AI analyst</span><span class="t-s"><span class="t-dash" role="img" aria-label="Not on the site"></span></span><span class="t-p"><span class="t-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.6L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.9z"/><path d="M18 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg></span><span class="t-soon"><span class="t-lg">Coming soon</span><span class="t-sm">Soon</span></span></span></div></div>
+<p class="t-note"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg><span>Refreshed every Monday as new accounts are filed.</span></p>
+<div class="t-cta"><a class="btn btn-primary" href="platform.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Request access</a></div>
 </div></section>
 
 <section id="faq" aria-labelledby="h-faq"><div class="wrap">
 <h2 id="h-faq">Questions</h2>
 <div class="faq">
-<details><summary>Where does the data come from?</summary><p>Annual accounts filed at Companies House, read three years deep, and the register of people with significant control. Recent deals not yet on the register are added by hand with a source.</p></details>
-<details><summary>How often is it refreshed?</summary><p>Every Monday. New filings are read on the first of each month, so three years of accounts stay current.</p></details>
-<details><summary>What are the limits?</summary><p>Public information only, accounts up to two years old, estimated deal sizes and a small deal sample for testing the weights. The ranking shows where to look first; it is not a valuation and does not guarantee that a company is for sale or will produce a return.</p></details>
+<details><summary>Where does the data come from?</summary><p>Annual accounts filed at Companies House, usually three or four years per company, and the register of people with significant control. Recent deals not yet on the register are added by hand with a source.</p></details>
+<details><summary>How often is it refreshed?</summary><p>Every Monday. New filings are read on the first of each month, so each company’s accounts stay current.</p></details>
+<details><summary>What are the limits?</summary><p>Public information only, accounts up to two years old, and a small sample of past deals for testing the weights. Values are indicative, a first pass rather than a formal valuation, and the ranking shows where to look first; it does not mean a company is for sale or will produce a return.</p></details>
+<details><summary>Why are only the top 10 in depth?</summary><p>Deep dives take hand checks against the filings. They start with the strongest targets and widen over time.</p></details>
 <details><summary>Can the thesis be tailored?</summary><p>Each sector runs on one settings file: size band, weights, business types and price ranges. A fund's own thesis could be set up the same way; this is part of the plan for the platform rather than a service offered today.</p></details>
 <details><summary>Is this investment advice?</summary><p>No. It is information drawn from public filings, with sources, to help decide where to look.</p></details>
 </div>
@@ -660,7 +728,7 @@ __MAP_SVG__
 </main>
 
 <footer><div class="wrap">
-<p style="margin:0;max-width:560px">Built from public Companies House filings under the Open Government Licence. Information only, not investment advice. Updated __UPDATED__.</p>
+<div class="ab"><p class="ab-h">About Northing</p><p class="ab-t">An independent research platform, built in London, that ranks UK infrastructure companies as acquisition targets using public filings and one written method.</p></div>
 <nav aria-label="Footer"><a href="platform.html">Platform</a><a href="platform.html#method">Methodology</a><a href="https://find-and-update.company-information.service.gov.uk/">Companies House</a><a href="https://github.com/PE-Project-WM/infra-deal-scanner">Method and code</a></nav>
 </div></footer>
 <script>
@@ -743,12 +811,6 @@ __MAP_SVG__
       if (open && card.id === 'mc-funnel') countUp();
     });
   });
-  // agent preview: example questions fill the box; answers come with accounts
-  var input = document.getElementById('ask'), reply = document.getElementById('agent-reply');
-  document.querySelectorAll('.chips button').forEach(function(b){ b.addEventListener('click', function(){ input.value = b.textContent; input.focus(); }); });
-  function ask(){ reply.textContent = input.value.trim() ? 'Preview only, nothing is sent: "' + input.value.trim() + '". Answers, with sources, arrive when the agent opens with platform accounts. Until then, the platform has every ranked company.' : 'Type a question or pick an example.'; }
-  document.getElementById('ask-btn').addEventListener('click', ask);
-  input.addEventListener('keydown', function(e){ if (e.key === 'Enter') ask(); });
 })();
 </script>
 <script type="application/json" id="map-data">__MAP_DATA__</script>
@@ -969,6 +1031,10 @@ __MAP_SVG__
   window.addEventListener('resize', layout);
   apply();
 })();
+
+// sector coverage groups: tap a group to open or close its sub-sectors
+document.querySelectorAll('.sg-h').forEach(function(b){ b.addEventListener('click', function(){
+  var g = b.parentNode, open = !g.classList.contains('sg-open'); g.classList.toggle('sg-open', open); b.setAttribute('aria-expanded', open ? 'true' : 'false'); }); });
 </script>
 </body>
 </html>
