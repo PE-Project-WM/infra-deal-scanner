@@ -106,6 +106,37 @@ def build(data):
     SECTORS5 = [('digital', 'Digital infrastructure', 'Digital', 'Ranked now', None)] + [
         (k, nm, short, st, subs) for k, (nm, st, subs), short in zip(['energy', 'water', 'transport', 'social'], LATER_SECTORS,
                                                                     ['Energy', 'Water', 'Transport', 'Social'])]
+    # digital sector grouped by the kind of business (the pipeline's business type: config/business_type.csv, else the
+    # default for the sub-sector), so investors see the asset owners apart from service firms and contractors
+    def sector_groups():
+        names = {x['id']: x['name'] for x in digital}
+        try:
+            import pandas as pd
+            it = pd.read_csv(f'{ROOT}/data/outputs/infra_test_latest.csv', dtype={'CompanyNumber': str})
+            sc = pd.read_csv(f'{ROOT}/data/outputs/sectors.csv', dtype={'CompanyNumber': str})
+            m = it.merge(sc[['CompanyNumber', 'sector']], on='CompanyNumber', how='left')
+        except Exception:
+            m = None
+        if m is None or len(m) != n_ranked:   # fall back to the plain sub-sector list
+            return (f'<p class="sx-sum">{len(digital)} sub-sectors ranked, {n_ranked} companies in all.</p><ul class="sx-list">'
+                    + ''.join(f'<li><a href="platform.html#sector-{e(x["id"])}">{e(x["name"])}</a><span>{x["ranked"]} ranked</span></li>' for x in digital) + '</ul>')
+        m['g'] = m['business_type'].replace({'project_company': 'network_owner'})
+        GROUPS = [('network_owner', 'Infrastructure owners', 'Own the network or asset.', '#FF4F7B'),
+                  ('recurring_services', 'Recurring services', 'Asset-light, repeat contracts.', '#B8566F'),
+                  ('contractor', 'Contractors', 'Build and maintain networks, project by project.', '#6B5A60')]
+        bar = ''.join(f'<i style="flex:{int((m.g == k).sum())};background:{c}"></i>' for k, _, _, c in GROUPS if (m.g == k).sum())
+        out = [f'<p class="sx-sum">{n_ranked} companies ranked, grouped by the kind of business.</p><div class="sg-bar" aria-hidden="true">{bar}</div>']
+        for j, (k, t, d, c) in enumerate(GROUPS):
+            d_ = m[m.g == k]
+            if not len(d_): continue
+            subs = d_.groupby('sector').size().sort_values(ascending=False)
+            rows = ''.join(f'<li><a href="platform.html#sector-{e(sid)}">{e(names.get(sid, sid))}</a><span>{n}</span></li>' for sid, n in subs.items())
+            out.append(f'<div class="sg{" sg-open" if j == 0 else ""}"><button type="button" class="sg-h" aria-expanded="{"true" if j == 0 else "false"}">'
+                       f'<i style="background:{c}"></i><span class="sg-t"><b>{t}</b><span>{d}</span></span>'
+                       f'<span class="sg-n"><b>{len(d_)}</b> companies<small>{int((d_["rank"] <= 10).sum())} in top 10</small></span></button>'
+                       f'<ul class="sg-l">{rows}</ul></div>')
+        out.append('<p class="sg-note">Tap a group to see its sub-sectors. Type set by sub-sector unless reviewed. <a href="platform.html#method">How we classify</a></p>')
+        return ''.join(out)
     tiles, panels = [], []
     for i, (k, nm, short, st, subs) in enumerate(SECTORS5):
         live = subs is None
@@ -114,9 +145,7 @@ def build(data):
                      f'<span class="sx-i">{svg(k, 30)}</span><span class="sx-n"><span class="sx-long">{e(nm)}</span><span class="sx-short">{e(short)}</span></span>'
                      f'<span class="sx-pill">{e("Ranked" if live else st)}</span></button>')
         if live:
-            body = (f'<p class="sx-sum">{len(digital)} sub-sectors ranked, {n_ranked} companies in all.</p>'
-                    '<ul class="sx-list">' + ''.join(f'<li><a href="platform.html#sector-{e(x["id"])}">{e(x["name"])}</a><span>{x["ranked"]} ranked</span></li>' for x in digital) + '</ul>'
-                    '<a class="sx-more" href="platform.html#sectors">Explore this sector in the platform <span aria-hidden="true">→</span></a>')
+            body = sector_groups()
         else:
             when = 'The next sector to be ranked.' if st == 'Next' else 'Planned, after the sectors ahead of it in the build order.'
             body = (f'<p class="sx-sum">Mapped, not yet ranked. {when} It will be ranked with the same method once its companies are read.</p>'
