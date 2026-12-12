@@ -38,6 +38,8 @@ on:
       - 'scripts/landing.py'
       - 'scripts/landing_template.html'
       - 'config/site.json'
+      - 'scripts/landing_map.py'
+      - 'config/uk_regions.json'
       - 'config/demand_drivers.json'
       - 'config/demand_driver_overrides.csv'
       - 'scripts/infra_test.py'
@@ -93,6 +95,7 @@ jobs:
           python scripts/signals.py
           python scripts/dc_adjacent.py
           python scripts/backtest.py > /dev/null
+          python scripts/locations.py
           python scripts/site.py
       - name: Save results
         run: |
