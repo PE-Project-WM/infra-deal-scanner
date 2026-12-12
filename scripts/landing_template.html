@@ -346,6 +346,28 @@ header .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
 .mn-src{margin:16px 0 0;font-size:12px;color:#6B7478}
 .md{padding-bottom:22px;border-bottom:1px solid var(--line)}
 @media (max-width:820px){.mn-top b{font-size:24px}.mn-n{font-size:13px}}
+/* funnel led by the investable universe */
+.fx{margin-top:22px;max-width:620px}
+.fx-top{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;text-align:center}
+.fx-top b{display:block;font-family:var(--head);font-weight:800;font-size:44px;letter-spacing:-.035em;line-height:1}
+.fx-top span{display:block;margin-top:6px;font-size:13px;color:var(--muted)}
+.fx-hot b{color:#FF4F7B}
+.fx-ar{color:#C9506F;display:flex}
+.fx-field{display:block;width:100%;height:auto;margin-top:22px}
+.fx-field circle{fill:#2C3134}
+.fx-field circle.pk{fill:#E0466F}
+.fx-key{display:flex;gap:18px;margin:10px 0 0;font-size:12px;color:var(--muted)}
+.fx-key span{display:inline-flex;align-items:center;gap:6px}.fx-key i{width:7px;height:7px;border-radius:50%;background:#2C3134;box-shadow:0 0 0 1px #3A4045}.fx-key i.pk{background:#E0466F}
+.fx-from{margin:10px 0 0;font-size:12.5px;color:#7D868A;line-height:1.5}
+.fx-steps{list-style:none;margin:18px 0 0;padding:16px 0 0;border-top:1px solid var(--line);display:grid;gap:14px}
+.fx-steps li{display:grid;grid-template-columns:34px 1fr auto;align-items:center;gap:4px 12px}
+.fx-ic{grid-row:span 2;width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#221A1E;border:1px solid #33242B;color:#E0587E}
+.fx-l{font-size:14px;color:var(--soft)}
+.fx-steps b{font-family:var(--head);font-weight:700;font-size:17px}
+.fx-last b{color:#FF4F7B}
+.fx-bar{grid-column:2/-1;height:4px;background:#23282B;border-radius:2px}.fx-bar i{display:block;height:4px;border-radius:2px;background:#5B2E40}
+.fx-last .fx-bar i{background:#E0466F}
+@media (max-width:820px){.fx-top b{font-size:36px}.fx-top{gap:6px}}
 /* map explorer */
 .mx-sec{padding-bottom:0}
 .mx-sec h2{font-size:44px}
@@ -542,9 +564,7 @@ __MAP_SVG__
 <polygon points="26,58 94,58 87,76 33,76" fill="#5B2E40"/><polygon points="35,80 85,80 79,96 41,96" fill="#D9335F"/></svg></span><svg class="mc-chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.5 5l5 5-5 5"/></svg></button></h3>
 <div class="mc-p" id="mcp-funnel" role="region" aria-labelledby="mcb-funnel"><div class="mc-in"><div class="mc-body">
 <p class="lead">Digital infrastructure, refreshed every Monday.</p>
-<div class="funnel" role="list" aria-label="How many companies pass each step">
-__FUNNEL__
-</div>
+<div class="fx">__FUNNEL__</div>
 </div></div></div>
 </div>
 <div class="mc mc-wide" id="mc-process">
@@ -904,8 +924,12 @@ __FUNNEL__
     panel.classList.add('open');
     if (narrow.matches) {   // phone: keep the chosen marker in view above the bottom panel
       setTimeout(function(){
-        var mr = nodes[id].getBoundingClientRect(), room = window.innerHeight - panel.getBoundingClientRect().height - 24;
-        if (mr.top < 70 || mr.bottom > room) window.scrollBy({top: mr.top - Math.max(70, room * .45), behavior: reduce ? 'auto' : 'smooth'});
+        function keepVisible(smooth){
+          var mr = nodes[id].getBoundingClientRect(), room = window.innerHeight - panel.getBoundingClientRect().height - 32;
+          if (mr.top < 70 || mr.bottom > room) window.scrollBy({top: mr.top - Math.max(70, room * .4), behavior: smooth && !reduce ? 'smooth' : 'auto'});
+        }
+        keepVisible(true);
+        setTimeout(function(){ keepVisible(false); }, 700);   // second check once the scroll and panel have settled
         panel.focus({preventScroll: true});
       }, fromTicker ? 120 : 280);
     } else if (fromTicker) {

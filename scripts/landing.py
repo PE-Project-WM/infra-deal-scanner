@@ -171,9 +171,34 @@ def build(data):
         '<p class="mn-n"><span class="mn-tag">Scored</span>Target range for buyers, set by business type.</p></div>'
         f'<p class="mn-src">Bands from the {e(TH.get("sector", "digital").lower())} infrastructure thesis, the sector ranked today.</p>')
 
+    # funnel, led by the investable universe: big numbers, a dot field (one dot per investable company, ranked in pink),
+    # and the three steps with icons and bars. Every figure comes from the funnel in site.py.
+    import random as _rnd
+    univ, band_n, checks_n = funnel[1][1], funnel[2][1], funnel[3][1]
+    cols = 41; rows = -(-univ // cols); gap = 7
+    pink = set(_rnd.Random(univ * 7 + ranked).sample(range(univ), ranked))
+    PK = ' class="pk"'
+    dots = ''.join(f'<circle cx="{(i % cols) * gap + 3.5}" cy="{(i // cols) * gap + 3.5}" r="2.1"{PK if i in pink else ""}/>' for i in range(univ))
+    field = (f'<svg class="fx-field" viewBox="0 0 {cols * gap} {rows * gap}" role="img" '
+             f'aria-label="{univ:,} investable companies, of which {ranked:,} are ranked">{dots}</svg>')
+    FICON = {'band': '<path d="M16 7.5a4 4 0 0 0-7.5 2V17M7 13h6M7 17h10"/>',
+             'checks': '<path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M8.8 12.2l2.2 2.2 4.2-4.4"/>',
+             'ranked': '<path d="M5 20v-5M9.7 20v-8M14.3 20v-11M19 20V4"/>'}
+    fic = lambda k: f'<span class="fx-ic" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">{FICON[k]}</svg></span>'
+    fsteps = [('band', 'Sales £10–250m', band_n), ('checks', 'After ownership and sector checks', checks_n), ('ranked', 'Profitable and ranked', ranked)]
+    funnel_html = (
+        f'<div class="fx-top"><div><b class="band-n" data-n="{univ}">{univ:,}</b><span>investable UK companies</span></div>'
+        '<span class="fx-ar" aria-hidden="true"><svg width="28" height="16" viewBox="0 0 28 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h22M18 2l6 6-6 6"/></svg></span>'
+        f'<div class="fx-hot"><b class="band-n" data-n="{ranked}">{ranked:,}</b><span>ranked targets</span></div></div>'
+        f'{field}<p class="fx-key"><span><i></i>Investable company</span><span><i class="pk"></i>Ranked target</span></p>'
+        f'<p class="fx-from">From {funnel[0][1]:,} Companies House records in six digital-infrastructure industry codes. Investable means active, private, filing full accounts and three or more years old.</p>'
+        '<ul class="fx-steps">' + ''.join(
+            f'<li class="{"fx-last" if k == "ranked" else ""}">{fic(k)}<span class="fx-l">{e(l)}</span><b>{n:,}</b>'
+            f'<span class="fx-bar" aria-hidden="true"><i style="width:{n / univ * 100:.1f}%"></i></span></li>' for k, l, n in fsteps) + '</ul>')
+
     page = open(f'{ROOT}/scripts/landing_template.html').read()
     fill = {
-        '__UPDATED__': e(updated), '__TICKER__': tick, '__RANKED__': f'{ranked:,}', '__FUNNEL__': '\n'.join(bands), '__FUNNEL_SUMMARY__': e(f'{funnel[0][1]:,} records → {ranked:,} ranked companies.'),
+        '__UPDATED__': e(updated), '__TICKER__': tick, '__RANKED__': f'{ranked:,}', '__FUNNEL__': funnel_html, '__FUNNEL_SUMMARY__': e(f'{funnel[1][1]:,} investable companies → {ranked:,} ranked targets.'),
         '__SUBSECTORS__': sub_links, '__LATER__': later, '__CRITERIA__': crit, '__WEIGHTS__': weights,
         '__BACKTEST__': bt_line, '__DEMO__': demo_btn, '__DIGITAL_RANKED__': str(sum(s['ranked'] for s in digital)),
         '__SUBSECTOR_COUNT__': str(len(digital)), '__EXPLORE_CLASS__': 'btn-ghost' if contact else 'btn-primary',
