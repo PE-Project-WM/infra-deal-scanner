@@ -152,6 +152,43 @@ def build(data):
     import landing_map
     map_fill = landing_map.build(data, {int(t['rank']) for t in U['top10']})
 
+    # card 02 "Why use Northing": the example tab shows this week's number 1 from the map's public preview,
+    # so it never shows more than the map already does
+    _mp = json.loads(map_fill['__MAP_DATA__'])
+    _top = min((c for c in _mp['companies'] if c.get('top')), key=lambda c: c['r'])
+    _ICON = {'clock': '<circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/>',
+             'star': '<path d="m12 3 2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.9 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/>',
+             'score': '<path d="M5 20v-6M10 20V8M15 20v-9M20 20V4"/>',
+             'lock': '<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>'}
+    wic = lambda k, s=24: f'<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{_ICON[k]}</svg>'
+    WTABS = [('time', 'clock', 'Time'), ('edge', 'star', 'The edge'), ('example', 'score', 'Example'), ('portal', 'lock', 'Portal')]
+    ex = _top
+    panes = {
+        'time': ('<h4 class="px-h">The manual work, already done.</h4><p class="px-d">Without Northing, an analyst would:</p>'
+                 '<ol class="wy-ol"><li>Pull accounts company by company from Companies House</li><li>Type the figures into a spreadsheet</li>'
+                 '<li>Check each one against your size band and ownership rules</li><li>Do it again when new accounts are filed</li></ol>'
+                 '<div class="px-o"><p>Here it runs every Monday, on the same rules for every company.</p></div>'),
+        'edge': ('<h4 class="px-h">Targets found before a broker sends them.</h4><p class="px-d">Every company on the list is:</p>'
+                 '<ul class="wy-ck"><li><b>Independently owned</b><span>not a subsidiary of a larger group</span></li>'
+                 '<li><b>Sourced directly</b><span>found in public filings, not sent by an adviser</span></li>'
+                 '<li><b>Already checked</b><span>against a written mandate before it is ranked</span></li></ul>'
+                 '<div class="px-o"><p>Start a conversation before a process starts.</p></div>'),
+        'example': (f'<div class="wy-ex"><div class="wy-exh"><div><p class="wy-n">{e(ex.get("n", ""))}</p><p class="wy-s">{e(ex.get("sub", ""))} · {e(ex["reg"])}</p></div>'
+                    f'<div class="wy-sc"><b>{ex["s"]:.1f}</b><span>/100</span></div></div>'
+                    f'<div class="wy-g"><div><span>Rank</span><b>{ex["r"]} of {ranked:,}</b></div><div><span>Confidence</span><b>{e(ex["conf"])}</b></div>'
+                    f'<div><span>Deal type</span><b>{e(ex["type"])}</b></div><div><span>Indicative EV</span><b>{e(ex.get("ev") or ex.get("band") or "—")}</b></div></div>'
+                    + (('<p class="wy-lbl">Why it ranks</p><ul class="wy-why">' + ''.join(f'<li>{e(w)}</li>' for w in ex['why']) + '</ul>') if ex.get('why') else '')
+                    + f'</div><p class="wy-fine">Live entry from this week’s ranking. Accounts filed {e(ex.get("filed", ""))}. EV is the value of the whole business, not the shares.</p>'),
+        'portal': (f'<h4 class="px-h">The full research sits in the portal.</h4><p class="px-d">For every ranked company, not just the top 10:</p>'
+                   '<div class="wy-chips"><span>Full financials</span><span>Score breakdown</span><span>Valuation workings</span><span>What to check first</span></div>'
+                   f'<p style="margin:18px 0 0"><a class="btn btn-primary" href="platform.html#company-{ex["r"]}">Access full research</a></p>'),
+    }
+    why_tiles = ''.join(f'<span class="tl" data-stage="{k}"><span class="tl-i">{wic(i)}</span><span class="tl-t">{t}</span></span>' for k, i, t in WTABS)
+    why_tabs = ''.join(
+        f'<button type="button" role="tab" class="px-s" id="px-t-{k}" aria-controls="px-p-{k}" aria-selected="{"true" if j == 0 else "false"}" tabindex="{0 if j == 0 else -1}" data-stage="{k}">'
+        f'<span class="px-i">{wic(i, 22)}</span><span class="px-l">{t}</span></button>' for j, (k, i, t) in enumerate(WTABS))
+    why_panes = ''.join(f'<div class="px-p" role="tabpanel" id="px-p-{k}" aria-labelledby="px-t-{k}"{"" if j == 0 else " hidden"}>{panes[k]}</div>' for j, (k, i, t) in enumerate(WTABS))
+
     # mandate: revenue band (a screen) and EBITDA target (scored), drawn on log scales, from the sector settings
     import math
     TH = json.load(open(f'{ROOT}/config/thesis/digital.json'))
@@ -204,6 +241,7 @@ def build(data):
         '__SUBSECTOR_COUNT__': str(len(digital)), '__EXPLORE_CLASS__': 'btn-ghost' if contact else 'btn-primary',
     }
     fill['__MANDATE__'] = mandate
+    fill.update({'__WHY_TILES__': why_tiles, '__WHY_TABS__': why_tabs, '__WHY_PANES__': why_panes})
     fill.update(map_fill)
     for k, v in fill.items():
         page = page.replace(k, v)
