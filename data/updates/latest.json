@@ -1,11 +1,11 @@
 {
- "date": "2026-12-11",
- "checked_since": "2026-09-12",
+ "date": "2026-12-12",
+ "checked_since": "2026-09-13",
  "previous_scored_on": "2026-11-30",
  "headline": "0 new in the top 10, 0 dropped out, 0 moved within it",
  "method_changed": false,
  "method_version": "v4",
- "events_count": 30,
+ "events_count": 29,
  "companies_checked": 84,
  "top10": [
   {
@@ -552,9 +552,7 @@
     "margin quality +1.1",
     "growth -0.5"
    ],
-   "events": [
-    "New accounts (2026-12-08): New accounts filed (made up to 2025-10-31): turnover \u00a324.2m (+19%), EBITDA margin 2%"
-   ]
+   "events": []
   },
   {
    "company": "Electricityworx",
@@ -572,13 +570,6 @@
  ],
  "events": [
   {
-   "CompanyNumber": "NI614374",
-   "CompanyName": "M & M CONTRACTORS (EUROPE) LTD",
-   "event": "New accounts",
-   "date": "2026-12-08",
-   "detail": "New accounts filed (made up to 2025-10-31): turnover \u00a324.2m (+19%), EBITDA margin 2%"
-  },
-  {
    "CompanyNumber": "08322856",
    "CompanyName": "REDCENTRIC SOLUTIONS LIMITED",
    "event": "New accounts",
@@ -593,18 +584,18 @@
    "detail": "Grove, Shayne appointed"
   },
   {
-   "CompanyNumber": "09585068",
-   "CompanyName": "CROFT COMMUNICATIONS LIMITED",
-   "event": "Director appointed",
-   "date": "2026-11-26",
-   "detail": "Storey, James appointed"
-  },
-  {
    "CompanyNumber": "05208041",
    "CompanyName": "SATCOM GLOBAL LIMITED",
    "event": "New accounts",
    "date": "2026-11-26",
    "detail": "New accounts filed, but figures could not be read (PDF or untagged)"
+  },
+  {
+   "CompanyNumber": "09585068",
+   "CompanyName": "CROFT COMMUNICATIONS LIMITED",
+   "event": "Director appointed",
+   "date": "2026-11-26",
+   "detail": "Storey, James appointed"
   },
   {
    "CompanyNumber": "02386327",
@@ -677,18 +668,18 @@
    "detail": "Serajian-Esfahan, Saam appointed"
   },
   {
-   "CompanyNumber": "03912906",
-   "CompanyName": "ALERT COMMUNICATIONS LIMITED",
-   "event": "Director appointed",
-   "date": "2026-11-04",
-   "detail": "Britton, Cara Marie appointed"
-  },
-  {
    "CompanyNumber": "07867043",
    "CompanyName": "COMMUNICATE TECHNOLOGY LIMITED",
    "event": "Director resigned",
    "date": "2026-11-04",
    "detail": "Mullen, Christopher resigned"
+  },
+  {
+   "CompanyNumber": "03912906",
+   "CompanyName": "ALERT COMMUNICATIONS LIMITED",
+   "event": "Director appointed",
+   "date": "2026-11-04",
+   "detail": "Britton, Cara Marie appointed"
   },
   {
    "CompanyNumber": "05217343",
