@@ -272,6 +272,47 @@ def build(data):
     fill['__MANDATE__'] = mandate
     fill.update({'__WHY_TILES__': why_tiles, '__WHY_TABS__': why_tabs, '__WHY_PANES__': why_panes})
     fill.update(map_fill)
+
+    # "Deals we track" strip under the opening: buyers of companies we track, short names and order from
+    # config/deal_history.csv (strip_name, strip_order); rows without a strip_name are not shown.
+    import csv
+    deals = [r for r in csv.DictReader(open(f'{ROOT}/config/deal_history.csv')) if (r.get('strip_name') or '').strip()]
+    deals.sort(key=lambda r: int(r.get('strip_order') or 999))
+    names = [r['strip_name'].strip() for r in deals]
+    row = ''.join(f'<span>{e(n)}</span><i aria-hidden="true">●</i>' for n in names)
+    fill['__DEALS_LABEL__'] = e('Deals we track: ' + '; '.join(names))
+    fill['__DEALS_ROW__'] = row
+
+    # "Top 10 this week": rank, name, sub-sector and region from the map's public preview, score, and the move
+    # against the ranking saved about a week earlier (data/outputs/rankings/ranking_YYYY-MM-DD.csv)
+    import glob, pandas as pd
+    from datetime import timedelta
+    tops = sorted((c for c in _mp['companies'] if c.get('top')), key=lambda c: c['r'])
+    latest = pd.read_csv(f'{ROOT}/data/outputs/ranking_latest.csv', dtype={'CompanyNumber': str})
+    num_by_rank = dict(zip(latest['rank'].astype(int), latest['CompanyNumber']))
+    today = date.fromisoformat(str(U['date'])[:10])
+    prev = None
+    for f in sorted(glob.glob(f'{ROOT}/data/outputs/rankings/ranking_*.csv'), reverse=True):
+        d = date.fromisoformat(os.path.basename(f)[8:18])
+        if d <= today - timedelta(days=5):
+            prev = pd.read_csv(f, dtype={'CompanyNumber': str}); break
+    prev_rank = dict(zip(prev['CompanyNumber'], prev['rank'].astype(int))) if prev is not None else {}
+    def move(r):
+        p_ = prev_rank.get(num_by_rank.get(r))
+        if prev is None: return ''
+        if p_ is None: return '<span class="lb-ch up" title="New to the ranking this week">New</span>'
+        if p_ == r: return '<span class="lb-ch" title="Same position as last week">= last week</span>'
+        if p_ > r: return f'<span class="lb-ch up" title="Up {p_ - r} since last week">▲ {p_ - r}</span>'
+        return f'<span class="lb-ch dn" title="Down {r - p_} since last week">▼ {r - p_}</span>'
+    fill['__LEADERBOARD__'] = ''.join(
+        f'<li class="lb-c"><span class="lb-r">{c["r"]}</span><span class="lb-t"><b>{e(c["n"])}</b><span>{e(c["sub"])} · {e(c["reg"])}</span></span>'
+        f'<span class="lb-s"><b>{c["s"]:.1f}</b>{move(c["r"])}</span></li>' for c in tops)
+    fill['__TOP_COUNT__'] = str(len(tops))
+
+    # years of filed accounts held per company in the portal (history.py), for the Site vs Portal table
+    hs = pd.read_csv(f'{ROOT}/data/outputs/history_summary.csv', dtype={'CompanyNumber': str})
+    yrs = hs[hs['CompanyNumber'].isin(latest['CompanyNumber'])]['years_of_sales'].max()
+    fill['__HIST_YRS__'] = str(int(yrs)) if pd.notna(yrs) else '4'
     for k, v in fill.items():
         page = page.replace(k, v)
     open(f'{ROOT}/docs/index.html', 'w').write(page)

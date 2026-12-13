@@ -133,6 +133,13 @@ def build(data, top_ranks):
     random.Random(len(companies)).shuffle(companies)   # order in the source must not leak rank
     for i, c in enumerate(companies, 1):
         c['id'] = i
+    # default view: cropped to where the companies are (William, 13 Dec): from just west of and well above the
+    # furthest dots, to the east and south edges of the map, so the far north and its empty islands are left out
+    if companies:
+        right, bottom = box[0] + box[2] + 4, box[1] + box[3] + 4
+        left = min(c['x'] for c in companies) - 36
+        top = min(c['y'] for c in companies) - 97
+        box = [round(left, 1), round(top, 1), round(right - left, 1), round(bottom - top, 1)]
     sec_counts = {k: sum(c['sec'] == k for c in companies) for k, _ in SECTORS}
     reg_counts = {r: sum(c['reg'] == r for c in companies) for r in REGION_ORDER}
     payload = {'companies': companies, 'total': len(data['all']), 'box': box,
