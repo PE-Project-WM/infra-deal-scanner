@@ -1,0 +1,50 @@
+{
+ "sector": "water_waste",
+ "universe": 858,
+ "accounts_read": 390,
+ "status": {
+  "PDF scan (check by hand or OCR later)": 447,
+  "Shortlist": 250,
+  "Outside size band": 82,
+  "Watchlist (loss-making)": 34,
+  "In band, EBITDA unknown": 24,
+  "Digital accounts, turnover not found": 21
+ },
+ "in_size_band": 308,
+ "after_sector_call_and_cleaning": 234,
+ "profitable_ranked": 196,
+ "needs_sector_check": 0,
+ "loss_making": 20,
+ "realistic_targets": 177,
+ "realistic_in_thesis": 111,
+ "by_ownership": {
+  "UK group, owner-managed": 86,
+  "Founder or family-owned": 66,
+  "Likely sponsor-owned (check)": 25,
+  "Unknown": 17,
+  "Employee-owned (EOT)": 2
+ },
+ "by_type": {
+  "recurring_services": 100,
+  "network_owner": 54,
+  "contractor": 42
+ },
+ "by_segment": {
+  "Waste collection": 52,
+  "Recycling (recovery of sorted materials)": 45,
+  "Waste treatment and disposal": 34,
+  "Remediation": 28,
+  "Water projects": 12,
+  "Sewerage": 7,
+  "Water supply networks": 7,
+  "Hazardous waste treatment": 6,
+  "Hazardous waste collection": 3,
+  "Building water and pipeline networks": 2
+ },
+ "confidence": {
+  "Low": 122,
+  "Medium": 73,
+  "High": 1
+ },
+ "built": "2026-12-15"
+}

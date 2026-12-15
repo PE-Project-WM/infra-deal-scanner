@@ -1,0 +1,42 @@
+{
+ "sector": "grid_heat",
+ "universe": 2190,
+ "accounts_read": 509,
+ "status": {
+  "PDF scan (check by hand or OCR later)": 1529,
+  "Shortlist": 273,
+  "Outside size band": 203,
+  "Digital accounts, turnover not found": 151,
+  "In band, EBITDA unknown": 22,
+  "Watchlist (loss-making)": 11,
+  "No accounts found": 1
+ },
+ "in_size_band": 306,
+ "after_sector_call_and_cleaning": 14,
+ "profitable_ranked": 13,
+ "needs_sector_check": 0,
+ "loss_making": 1,
+ "realistic_targets": 12,
+ "realistic_in_thesis": 11,
+ "by_ownership": {
+  "Founder or family-owned": 6,
+  "UK group, owner-managed": 5,
+  "Unknown": 1,
+  "Likely sponsor-owned (check)": 1
+ },
+ "by_type": {
+  "contractor": 8,
+  "network_owner": 5
+ },
+ "by_segment": {
+  "Electrical installation for networks": 4,
+  "Building electricity networks": 4,
+  "Heat networks and cooling": 4,
+  "Gas distribution networks": 1
+ },
+ "confidence": {
+  "Low": 8,
+  "Medium": 5
+ },
+ "built": "2026-12-15"
+}

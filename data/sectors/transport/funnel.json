@@ -1,0 +1,54 @@
+{
+ "sector": "transport",
+ "universe": 989,
+ "accounts_read": 383,
+ "status": {
+  "PDF scan (check by hand or OCR later)": 587,
+  "Shortlist": 258,
+  "Outside size band": 80,
+  "In band, EBITDA unknown": 25,
+  "Watchlist (loss-making)": 20,
+  "Digital accounts, turnover not found": 18,
+  "No accounts found": 1
+ },
+ "in_size_band": 303,
+ "after_sector_call_and_cleaning": 237,
+ "profitable_ranked": 201,
+ "needs_sector_check": 0,
+ "loss_making": 18,
+ "realistic_targets": 180,
+ "realistic_in_thesis": 24,
+ "by_ownership": {
+  "Founder or family-owned": 80,
+  "UK group, owner-managed": 77,
+  "Likely sponsor-owned (check)": 23,
+  "Unknown": 19,
+  "Employee-owned (EOT)": 2
+ },
+ "by_type": {
+  "recurring_services": 94,
+  "contractor": 73,
+  "network_owner": 34
+ },
+ "by_segment": {
+  "Warehousing and cold storage": 83,
+  "Building roads": 63,
+  "Airports and air transport services": 12,
+  "Port storage": 10,
+  "Building bridges and tunnels": 6,
+  "Ports and harbours": 5,
+  "Cargo handling at ports": 5,
+  "Building railways": 4,
+  "Rail freight": 4,
+  "Airport storage": 3,
+  "Bus and coach stations": 3,
+  "Cargo handling at airports": 1,
+  "Railway stations": 1,
+  "Cargo handling on land": 1
+ },
+ "confidence": {
+  "Low": 139,
+  "Medium": 62
+ },
+ "built": "2026-12-15"
+}
