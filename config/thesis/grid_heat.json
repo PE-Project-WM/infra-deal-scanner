@@ -181,8 +181,9 @@
     "codes": {
       "35300": {
         "segment": "Heat networks and cooling",
-        "relevance": "IN",
-        "type": "network_owner"
+        "relevance": "GATE",
+        "type": "network_owner",
+        "in_words": "heat network|district heat|communal heat|energy centre|heat supply|supply of heat|steam supply|supply of steam|heating network"
       },
       "35130": {
         "segment": "Electricity distribution networks",

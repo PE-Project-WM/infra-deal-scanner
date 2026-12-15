@@ -204,13 +204,15 @@
       },
       "52220": {
         "segment": "Ports and harbours",
-        "relevance": "IN",
-        "type": "network_owner"
+        "relevance": "GATE",
+        "type": "network_owner",
+        "in_words": "\\bports?\\b|harbour|dock|marina|terminal|pilotage|quay|wharf|jetty"
       },
       "52230": {
-        "segment": "Airports and air transport services",
-        "relevance": "IN",
-        "type": "network_owner"
+        "segment": "Airports",
+        "relevance": "GATE",
+        "type": "network_owner",
+        "in_words": "airport|aerodrome|airfield"
       },
       "52241": {
         "segment": "Cargo handling at ports",
@@ -239,8 +241,11 @@
       },
       "52103": {
         "segment": "Warehousing and cold storage",
-        "relevance": "ADJACENT",
-        "type": "recurring_services"
+        "relevance": "GATE",
+        "type": "recurring_services",
+        "gate_to": "ADJACENT",
+        "in_words": "cold stor|warehous|storage",
+        "out_words": "haulage|haulier|road transport|transport of goods|freight forwarding|removal|courier|distribution of goods"
       },
       "49200": {
         "segment": "Rail freight",

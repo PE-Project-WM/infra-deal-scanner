@@ -36,7 +36,7 @@ def thesis(sector):
 
 def norm_name(s):
     s = re.sub(r'[^A-Z0-9 ]', ' ', str(s).upper())
-    s = re.sub(r'\b(LIMITED|LTD|PLC|THE|HOLDINGS?|CO|COMPANY)\b', ' ', s)
+    s = re.sub(r'\b(LIMITED|LTD|PLC|THE)\b', ' ', s)   # 'Holdings' and 'Group' kept: a holding company is not the project company
     return re.sub(r'\s+', ' ', s).strip()
 
 
@@ -199,6 +199,14 @@ def score_sector(sector):
     t = thesis(sector)
     codes = t['first_pass']['codes']
     U = pd.read_csv(f'{BASE}/{sector}/universe.csv', dtype={'CompanyNumber': str})
+    if t['first_pass'].get('pfi_list'):   # keep exact matches to an SPV name or number on the government list
+        P = pfi_projects(t['first_pass']['pfi_list'])
+        nums = set(P['spv_number'].astype(str).str.replace(r'\.0$', '', regex=True).str.strip().str.upper().map(lambda x: x.zfill(8) if x.isdigit() else x))
+        names = set(P['spv_name'].map(norm_name))
+        before = len(U)
+        U = U[U['CompanyNumber'].isin(nums) | U['CompanyName'].map(norm_name).isin(names)]
+        U = U[~U['CompanyNumber'].str.match(r'^(IP|RS)')]   # registered societies (housing associations) are partners, not project companies
+        print(f'PFI list: {before} -> {len(U)} companies after exact name or number matching', flush=True)
     parts = [pd.read_csv(p, dtype={'CompanyNumber': str}) for p in sorted(glob.glob(f'{BASE}/{sector}/financials_*.csv'))]
     F = pd.concat(parts, ignore_index=True).drop_duplicates('CompanyNumber')
     F = F.drop(columns=[c for c in F.columns if c in ('CompanyName',)]).merge(U, on='CompanyNumber', how='left')
