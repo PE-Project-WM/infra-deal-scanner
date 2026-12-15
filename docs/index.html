@@ -60,7 +60,34 @@ body.b1 .bg1,body.b2 .bg2,body.b3 .bg3,body.b4 .bg4,body.b5 .bg5{display:block}
 .bg5{opacity:.2}
 #h-platform{padding-top:8px}
 #dv-bar{display:flex}
-.tv{display:none}body.v1 .tv1,body.v2 .tv2,body.v3 .tv3{display:block}</style>
+.tv{display:none}body.v1 .tv1,body.v2 .tv2,body.v3 .tv3{display:block}/* desktop only (William, 15 Dec): phones keep their layout */
+.mc-g2{display:none}
+.faq-sub{display:none}
+.faq-cost summary{color:#FF4F7B}
+@media (min-width:900px){
+/* opening centred, headline on two lines */
+.hy1 .hy-in.hp{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.hy1 .hy-in.hp>*{grid-column:auto;margin-left:auto;margin-right:auto}
+.hy1 .hy-in.hp h1{max-width:none}
+.hy1 .hy-in.hp h1 span{display:block}
+/* card 02 shows a graphic like 01 and 03; the four tiles stay on phones */
+#mc-process .tiles{display:none}
+#mc-process .mc-g2{display:flex}
+.g-why{width:120px;height:100px}
+/* portal section split: words left, table right */
+#platform .bg2{filter:none;-webkit-mask-image:none;mask-image:none;left:-120px;top:-120px;width:620px;height:460px;background:radial-gradient(ellipse 50% 45% at 45% 40%,rgba(255,79,123,.12),transparent 72%)}
+#platform .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);column-gap:64px;align-items:center}
+#platform .wrap>*{grid-column:1}
+#platform .t{grid-column:2;grid-row:1/span 6;margin-top:0;max-width:none}
+#platform #h-platform{font-size:52px;line-height:1.05;max-width:6em}
+/* FAQ split: heading left, questions right */
+#faq .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);column-gap:64px;align-items:start}
+#faq .wrap>*{grid-column:1}
+#faq .faq{grid-column:2;grid-row:1/span 3;margin-top:0;max-width:none}
+#faq #h-faq{font-size:52px;line-height:1.05}
+.faq-sub{display:block;margin:14px 0 0;color:var(--soft);font-size:16px;max-width:30ch}
+}
+</style>
 <style>
 :root{--bg:#121516;--surface:#1A1E20;--line:#2A3033;--text:#F2F4F5;--muted:#A3ABAF;--soft:#C9CFD2;--pink:#FF1F5A;--pink-text:#FF4F7B;--head:'Sora',system-ui,sans-serif}
 *{box-sizing:border-box}
@@ -874,7 +901,8 @@ body.t1 .tp-a{display:flex}body.t2 .tp-b{display:inline-flex}body.t3.lvmap .tp-c
 </div>
 <div class="mc mc-wide" id="mc-process">
 <h3 class="mc-h"><button type="button" class="mc-btn" id="mcb-process" aria-expanded="false" aria-controls="mcp-process">
-<span class="mc-t"><span class="mc-n">02</span><span class="mc-title">Why use Northing</span><span class="mc-d">What it saves you, and what you can’t get elsewhere.</span></span><svg class="mc-chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.5 5l5 5-5 5"/></svg><span class="tiles" aria-hidden="true"><span class="tl" data-stage="time"><span class="tl-i"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></span><span class="tl-t">Time</span></span><span class="tl" data-stage="edge"><span class="tl-i"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.9 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg></span><span class="tl-t">The edge</span></span><span class="tl" data-stage="example"><span class="tl-i"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20v-6M10 20V8M15 20v-9M20 20V4"/></svg></span><span class="tl-t">Example</span></span><span class="tl" data-stage="portal"><span class="tl-i"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span><span class="tl-t">Portal</span></span></span></button></h3>
+<span class="mc-t"><span class="mc-n">02</span><span class="mc-title">Why use Northing</span><span class="mc-d">What it saves you, and what you can’t get elsewhere.</span></span><span class="mc-g mc-g2"><svg class="g-why" viewBox="0 0 120 100" aria-hidden="true"><path d="M30 8 H90 L112 34 H8 Z" fill="#3A353B"/><path d="M8 34 H112 L60 96 Z" fill="#2E3337"/>
+<path d="M44 8 H76 L84 34 H36 Z" fill="#5B2E40"/><path d="M36 34 H84 L60 96 Z" fill="#D9335F"/><path d="M30 8 L44 8 L36 34 L8 34 Z" fill="#45404A"/></svg></span><svg class="mc-chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.5 5l5 5-5 5"/></svg><span class="tiles" aria-hidden="true"><span class="tl" data-stage="time"><span class="tl-i"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></span><span class="tl-t">Time</span></span><span class="tl" data-stage="edge"><span class="tl-i"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.9 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg></span><span class="tl-t">The edge</span></span><span class="tl" data-stage="example"><span class="tl-i"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20v-6M10 20V8M15 20v-9M20 20V4"/></svg></span><span class="tl-t">Example</span></span><span class="tl" data-stage="portal"><span class="tl-i"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span><span class="tl-t">Portal</span></span></span></button></h3>
 <div class="mc-p" id="mcp-process" role="region" aria-labelledby="mcb-process"><div class="mc-in"><div class="mc-body">
 <div class="px"><div class="px-tabs" role="tablist" aria-label="Why use Northing"><button type="button" role="tab" class="px-s" id="px-t-time" aria-controls="px-p-time" aria-selected="true" tabindex="0" data-stage="time"><span class="px-i"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></span><span class="px-l">Time</span></button><button type="button" role="tab" class="px-s" id="px-t-edge" aria-controls="px-p-edge" aria-selected="false" tabindex="-1" data-stage="edge"><span class="px-i"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.9 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg></span><span class="px-l">The edge</span></button><button type="button" role="tab" class="px-s" id="px-t-example" aria-controls="px-p-example" aria-selected="false" tabindex="-1" data-stage="example"><span class="px-i"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20v-6M10 20V8M15 20v-9M20 20V4"/></svg></span><span class="px-l">Example</span></button><button type="button" role="tab" class="px-s" id="px-t-portal" aria-controls="px-p-portal" aria-selected="false" tabindex="-1" data-stage="portal"><span class="px-i"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span><span class="px-l">Portal</span></button></div><div class="px-panes"><div class="px-p" role="tabpanel" id="px-p-time" aria-labelledby="px-t-time"><h4 class="px-h">The manual work, already done.</h4><p class="px-d">Without Northing, an analyst would:</p><ol class="wy-ol"><li>Pull accounts company by company from Companies House</li><li>Type the figures into a spreadsheet</li><li>Check each one against your size band and ownership rules</li><li>Do it again when new accounts are filed</li></ol><div class="px-o"><p>Here it runs every Monday, on the same rules for every company.</p></div></div><div class="px-p" role="tabpanel" id="px-p-edge" aria-labelledby="px-t-edge" hidden><h4 class="px-h">Targets found before a broker sends them.</h4><p class="px-d">Every company on the list is:</p><ul class="wy-ck"><li><b>Independently owned</b><span>not a subsidiary of a larger group</span></li><li><b>Sourced directly</b><span>found in public filings, not sent by an adviser</span></li><li><b>Already checked</b><span>against a written mandate before it is ranked</span></li></ul><div class="px-o"><p>Start a conversation before a process starts.</p></div></div><div class="px-p" role="tabpanel" id="px-p-example" aria-labelledby="px-t-example" hidden><div class="wy-ex"><div class="wy-exh"><div><p class="wy-n">The Wireless Infrastructure Company</p><p class="wy-s">Towers · London</p></div><div class="wy-sc"><b>92.9</b><span>/100</span></div></div><div class="wy-g"><div><span>Rank</span><b>1 of 84</b></div><div><span>Confidence</span><b>High</b></div><div><span>Deal type</span><b>Steady compounder</b></div><div><span>Indicative EV</span><b>£270–410m</b></div></div><p class="wy-lbl">Why it ranks</p><ul class="wy-why"><li>Strong alignment with the investment thesis</li><li>Established profitability with high margins</li><li>Consistent revenue growth over several years</li></ul></div><p class="wy-fine">Live entry from this week’s ranking. Accounts filed Nov 2026. EV is the value of the whole business, not the shares.</p></div><div class="px-p" role="tabpanel" id="px-p-portal" aria-labelledby="px-t-portal" hidden><h4 class="px-h">The full research sits in the portal.</h4><p class="px-d">For every ranked company, not just the top 10:</p><div class="wy-chips"><span>Full financials</span><span>Score breakdown</span><span>Valuation workings</span><span>What to check first</span></div><p style="margin:18px 0 0"><a class="btn btn-primary" href="platform.html#company-1">Access full research</a></p></div></div></div>
 </div></div></div>
@@ -930,7 +958,7 @@ body.t1 .tp-a{display:flex}body.t2 .tp-b{display:inline-flex}body.t3.lvmap .tp-c
 </div></section>
 
 <section id="faq" aria-labelledby="h-faq"><div class="wrap">
-<h2 id="h-faq">Questions</h2>
+<h2 id="h-faq">Questions</h2><p class="faq-sub">Short answers on the data, the method and access.</p>
 <div class="faq">
 <details><summary>Where does the data come from?</summary><p>Annual accounts filed at Companies House, usually three or four years per company, and the register of people with significant control. Recent deals not yet on the register are added by hand with a source.</p></details>
 <details><summary>How often is it refreshed?</summary><p>Every Monday. New filings are read on the first of each month, so each company’s accounts stay current.</p></details>
@@ -938,7 +966,7 @@ body.t1 .tp-a{display:flex}body.t2 .tp-b{display:inline-flex}body.t3.lvmap .tp-c
 <details><summary>Why are only the top 10 in depth?</summary><p>Deep dives take hand checks against the filings. They start with the strongest targets and widen over time.</p></details>
 <details><summary>Can the thesis be tailored?</summary><p>Each sector runs on one settings file: size band, weights, business types and price ranges. A fund's own thesis could be set up the same way; this is part of the plan for the platform rather than a service offered today.</p></details>
 <details><summary>Is this investment advice?</summary><p>No. It is information drawn from public filings, with sources, to help decide where to look.</p></details>
-<details><summary>Is there a charge?</summary><p>No. Access is complimentary for now.</p></details>
+<details class="faq-cost"><summary>What does it cost?</summary><p>Nothing. Access is complimentary for now.</p></details>
 </div>
 </div></section>
 

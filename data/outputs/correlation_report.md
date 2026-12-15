@@ -1,4 +1,4 @@
-## Deal types and correlation (2026-12-14)
+## Deal types and correlation (2026-12-15)
 
 **The top 10 is about 5 independent bets, not 10.**
 
