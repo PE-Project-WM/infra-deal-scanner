@@ -12,31 +12,30 @@
   "No accounts found": 1
  },
  "in_size_band": 306,
- "after_sector_call_and_cleaning": 14,
- "profitable_ranked": 13,
+ "after_sector_call_and_cleaning": 10,
+ "profitable_ranked": 9,
  "needs_sector_check": 0,
  "loss_making": 1,
- "realistic_targets": 12,
- "realistic_in_thesis": 11,
+ "realistic_targets": 8,
+ "realistic_in_thesis": 7,
  "by_ownership": {
-  "Founder or family-owned": 6,
-  "UK group, owner-managed": 5,
+  "UK group, owner-managed": 4,
+  "Founder or family-owned": 3,
   "Unknown": 1,
   "Likely sponsor-owned (check)": 1
  },
  "by_type": {
   "contractor": 8,
-  "network_owner": 5
+  "network_owner": 1
  },
  "by_segment": {
   "Electrical installation for networks": 4,
   "Building electricity networks": 4,
-  "Heat networks and cooling": 4,
   "Gas distribution networks": 1
  },
  "confidence": {
-  "Low": 8,
-  "Medium": 5
+  "Low": 5,
+  "Medium": 4
  },
  "built": "2026-12-15"
 }

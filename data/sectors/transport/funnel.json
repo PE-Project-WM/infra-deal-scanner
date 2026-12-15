@@ -12,43 +12,43 @@
   "No accounts found": 1
  },
  "in_size_band": 303,
- "after_sector_call_and_cleaning": 237,
- "profitable_ranked": 201,
+ "after_sector_call_and_cleaning": 141,
+ "profitable_ranked": 120,
  "needs_sector_check": 0,
- "loss_making": 18,
- "realistic_targets": 180,
- "realistic_in_thesis": 24,
+ "loss_making": 11,
+ "realistic_targets": 112,
+ "realistic_in_thesis": 13,
  "by_ownership": {
-  "Founder or family-owned": 80,
-  "UK group, owner-managed": 77,
-  "Likely sponsor-owned (check)": 23,
-  "Unknown": 19,
-  "Employee-owned (EOT)": 2
+  "UK group, owner-managed": 50,
+  "Founder or family-owned": 47,
+  "Likely sponsor-owned (check)": 15,
+  "Unknown": 7,
+  "Employee-owned (EOT)": 1
  },
  "by_type": {
-  "recurring_services": 94,
   "contractor": 73,
-  "network_owner": 34
+  "recurring_services": 27,
+  "network_owner": 20
  },
  "by_segment": {
-  "Warehousing and cold storage": 83,
   "Building roads": 63,
-  "Airports and air transport services": 12,
+  "Warehousing and cold storage": 16,
   "Port storage": 10,
   "Building bridges and tunnels": 6,
-  "Ports and harbours": 5,
   "Cargo handling at ports": 5,
   "Building railways": 4,
   "Rail freight": 4,
   "Airport storage": 3,
   "Bus and coach stations": 3,
+  "Airports and air transport services": 2,
+  "Ports and harbours": 1,
   "Cargo handling at airports": 1,
   "Railway stations": 1,
   "Cargo handling on land": 1
  },
  "confidence": {
-  "Low": 139,
-  "Medium": 62
+  "Low": 79,
+  "Medium": 41
  },
  "built": "2026-12-15"
 }
