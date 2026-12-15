@@ -4,13 +4,17 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'top10 = last 3 tagged accounts of the top 10; history = last 3 accounts (tagged and scanned) of every company going forward; universe = add companies under the extra industry codes'
+        description: 'top10 = last 3 tagged accounts of the top 10; history = last 3 accounts (tagged and scanned) of every company going forward; universe = add companies under the extra industry codes; first_pass = company list, latest accounts and provisional ranking for the new sectors'
         required: false
         default: 'top10'
       shards:
         description: 'Parallel jobs for history mode (1-20)'
         required: false
         default: '16'
+      sectors:
+        description: 'first_pass mode only: comma-separated sectors (config/thesis/<name>.json)'
+        required: false
+        default: 'grid_heat,water_waste,transport,social'
       numbers:
         description: 'History mode only: comma-separated company numbers for a top-up run (blank = every company going forward)'
         required: false
@@ -226,3 +230,116 @@ jobs:
           git commit -m "Universe widened to extra industry codes $(date -u +%Y-%m-%dT%H:%MZ)" || echo "Nothing to commit"
           git pull --rebase -X theirs
           git push
+
+  # ---------- first pass for the new sectors (scripts/first_pass.py); results go to data/sectors/<sector>/ on the branch it runs on
+  fp-list:
+    if: ${{ inputs.mode == 'first_pass' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas requests beautifulsoup4 lxml odfpy
+      - name: List the companies under each sector's industry codes
+        env:
+          STAGE: list
+          SECTORS: ${{ inputs.sectors }}
+        run: python scripts/first_pass.py
+      - id: m
+        name: Plan the reading jobs (about 8,000 companies per job, one job at a time for the API limit)
+        run: |
+          python - <<'EOF' >> $GITHUB_OUTPUT
+          import json, math, os, pandas as pd
+          inc = []
+          for s in [x.strip() for x in os.environ['SECTORS'].split(',') if x.strip()]:
+              n = len(pd.read_csv(f'data/sectors/{s}/universe.csv'))
+              k = max(1, math.ceil(n / 8000))
+              inc += [{'sector': s, 'shard': i, 'shards': k} for i in range(k)] if n else []
+          print('matrix=' + json.dumps(inc))
+          EOF
+        env:
+          SECTORS: ${{ inputs.sectors }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fp-universe
+          path: data/sectors
+          retention-days: 7
+
+  fp-read:
+    needs: fp-list
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        include: ${{ fromJSON(needs.fp-list.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas requests beautifulsoup4 lxml
+      - uses: actions/download-artifact@v4
+        with:
+          name: fp-universe
+          path: data/sectors
+      - name: Read the latest accounts of each company in this job
+        env:
+          CH_API_KEY: ${{ secrets.CH_API_KEY }}
+          STAGE: read
+          SECTOR: ${{ matrix.sector }}
+          SHARD: ${{ matrix.shard }}
+          SHARDS: ${{ matrix.shards }}
+        run: python scripts/first_pass.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fp-read-${{ matrix.sector }}-${{ matrix.shard }}
+          path: data/sectors/${{ matrix.sector }}/financials_*.csv
+          retention-days: 7
+
+  fp-score:
+    needs: [fp-list, fp-read]
+    if: ${{ always() && needs.fp-list.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas requests beautifulsoup4 lxml
+      - uses: actions/download-artifact@v4
+        with:
+          name: fp-universe
+          path: data/sectors
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: fp-read-*
+          path: data/sectors-read
+      - name: Put each job's file in its sector's folder
+        run: |
+          for d in data/sectors-read/fp-read-*; do
+            s=$(basename "$d" | sed -E 's/^fp-read-(.*)-[0-9]+$/\1/')
+            cp "$d"/financials_*.csv "data/sectors/$s/" || true
+          done
+          rm -rf data/sectors-read
+      - name: Sector calls, ownership and the provisional ranking
+        env:
+          CH_API_KEY: ${{ secrets.CH_API_KEY }}
+          STAGE: score
+          SECTORS: ${{ inputs.sectors }}
+        run: python scripts/first_pass.py 2>&1 | tee data/sectors/score_log.txt
+      - name: Save the results to this branch
+        run: |
+          git config user.name "screener-bot"
+          git config user.email "screener-bot@users.noreply.github.com"
+          git add data/sectors
+          git commit -m "First pass for new sectors $(date -u +%Y-%m-%dT%H:%MZ)" || echo "Nothing to commit"
+          git pull --rebase -X theirs origin ${{ github.ref_name }}
+          git push origin HEAD:${{ github.ref_name }}

@@ -1,0 +1,261 @@
+{
+  "hard_stops": {
+    "company_status": [
+      "Active"
+    ],
+    "allowed_company_types": [
+      "Private Limited Company",
+      "Public Limited Company"
+    ],
+    "exclude_if_listed": true,
+    "accounts_categories_allowed": [
+      "FULL",
+      "GROUP",
+      "MEDIUM"
+    ],
+    "min_years_since_incorporation": 3,
+    "country": "United Kingdom"
+  },
+  "size_band_gbp": {
+    "turnover_min": 10000000,
+    "turnover_max": 250000000,
+    "note": "Turnover comes from filed accounts in a later step; the bulk company file has no financials."
+  },
+  "sector_gate": {
+    "ranked_if_relevance_in": [
+      "IN",
+      "ADJACENT"
+    ],
+    "otherwise": "Listed separately as needing a sector check, not ranked"
+  },
+  "fit_scores": {
+    "IN": 1.0,
+    "ADJACENT": 0.6
+  },
+  "scoring_weights": {
+    "revenue_visibility": 20,
+    "growth": 15,
+    "strategy_fit": 15,
+    "size_fit": 15,
+    "margin_quality": 20,
+    "balance_sheet": 15
+  },
+  "default_type": "recurring_services",
+  "small_ebitda_threshold_gbp": 3000000,
+  "small_ebitda_discount": 0.5,
+  "growth_scale": {
+    "floor": -0.1,
+    "full_marks": 0.15,
+    "_rule": "Score 0 at -10% a year or worse, rising in a straight line to 1 at +15% a year or better. Zero growth scores 0.4."
+  },
+  "contract_life_full_marks_years": 15,
+  "building_list": {
+    "_rule": "Network owners with EBITDA at or below zero are not dropped: they go on a separate list (still building), shown with sales, growth, losses and funding, because buyers price them on the network (premises, sites, MW), not on EBITDA.",
+    "types": [
+      "network_owner"
+    ]
+  },
+  "accessibility": {
+    "Founder or family-owned": "High: founder-owned, proprietary approach possible",
+    "Likely sponsor-owned (check)": "Medium: sponsor-owned, sale timing depends on hold year",
+    "UK group, owner-managed": "Medium: owned via a UK holding company",
+    "Employee-owned (EOT)": "Low: employee-owned, rarely for sale",
+    "Foreign parent, founder group": "Low-Medium: UK arm of an overseas founder group, carve-out needed",
+    "Sponsor-owned, recent entry": "Low: sponsor bought in the last 2 years, unlikely to sell soon",
+    "Unknown": "Check: ownership not found"
+  },
+  "confidence": {
+    "_rule": "How far the inputs can be trusted. Shown beside the score, never added to it. Points start from where the figures came from, then move for history, gaps and fit. High at 0.85 or more, Medium at 0.6 or more, otherwise Low.",
+    "source": {
+      "tagged": 1.0,
+      "checked_against_filing": 0.9,
+      "confirmed_by_two_filings": 0.85,
+      "text_unchecked": 0.6,
+      "ocr_unchecked": 0.5
+    },
+    "three_years_read": 0.05,
+    "one_year_only": -0.15,
+    "ebitda_estimated": -0.2,
+    "missing_item": -0.05,
+    "revenue_mix_estimated": -0.05,
+    "adjacent": -0.1,
+    "high": 0.85,
+    "medium": 0.6
+  },
+  "_about": "Thesis settings for one sector (first pass, Dec 2026). Same scoring method and weights as digital (v4); only the universe, the sector calls and the business types differ. Scores are provisional: no figures checked by hand, one year of accounts read, no deal history yet. Run with SECTOR=grid_heat scripts/first_pass.py.",
+  "sector": "grid_heat",
+  "sub_sector": "UK grid and heat (energy transition, first pass)",
+  "version": "2026-12-15",
+  "method_version": "v4-first-pass (15 Dec 2026): digital v4 scoring applied to a new sector, provisional",
+  "scope": "Heat networks, last-mile electricity (connections, independent distribution and transmission networks), grid-deferral batteries under network contracts. Generation and smart-grid software are left out of this sector (Claude's suggestion of 15 Dec 2026, to be confirmed by William).",
+  "business_types": {
+    "_rule": "Each company gets one type (config/business_type.csv, else the default for its sector below). The type sets the size sweet spot, what counts as a good margin, how much debt is comfortable, the price range and the debt a buyer would raise.",
+    "network_owner": {
+      "label": "Network owner",
+      "about": "Owns the network or site and earns from access to it: fibre networks, towers, data centres, owned wifi networks.",
+      "ebitda_sweet_spot_gbp": [
+        3000000,
+        20000000
+      ],
+      "ebitda_min_useful_gbp": 1000000,
+      "ebitda_upper_fade_to_gbp": 40000000,
+      "margin_full_marks": 0.5,
+      "net_debt_comfort_x": 5.0,
+      "visibility_default": 0.8,
+      "price_range": {
+        "low": 12.0,
+        "mid": 15.0,
+        "high": 18.0,
+        "why": "Digital price ranges carried over for the first pass; to be set from deals in this sector in the deep pass.",
+        "sources": [
+          "https://mobileworldlive.com/network-tech/liberty-global-dumps-vodafoneziggo-tower-assets",
+          "https://www.sorainen.com/?p=116246"
+        ]
+      },
+      "debt_turns": 5.0,
+      "hurdle_irr": 0.12
+    },
+    "recurring_services": {
+      "label": "Recurring services",
+      "about": "Sells services that repeat under contract or by subscription: managed networks, business connectivity, cloud communications.",
+      "ebitda_sweet_spot_gbp": [
+        2000000,
+        15000000
+      ],
+      "ebitda_min_useful_gbp": 1000000,
+      "ebitda_upper_fade_to_gbp": 30000000,
+      "margin_full_marks": 0.3,
+      "net_debt_comfort_x": 1.0,
+      "visibility_default": 0.6,
+      "price_range": {
+        "low": 6.0,
+        "mid": 7.0,
+        "high": 8.0,
+        "why": "Digital price ranges carried over for the first pass; to be set from deals in this sector in the deep pass."
+      },
+      "debt_turns": 3.0,
+      "hurdle_irr": 0.2
+    },
+    "contractor": {
+      "label": "Contractor",
+      "about": "Builds, installs and maintains networks for their owners, mostly project by project.",
+      "ebitda_sweet_spot_gbp": [
+        2000000,
+        15000000
+      ],
+      "ebitda_min_useful_gbp": 1000000,
+      "ebitda_upper_fade_to_gbp": 30000000,
+      "margin_full_marks": 0.15,
+      "net_debt_comfort_x": 1.0,
+      "visibility_default": 0.35,
+      "price_range": {
+        "low": 5.0,
+        "mid": 6.0,
+        "high": 7.0,
+        "why": "Digital price ranges carried over for the first pass; to be set from deals in this sector in the deep pass."
+      },
+      "debt_turns": 2.5,
+      "hurdle_irr": 0.2
+    },
+    "project_company": {
+      "label": "Project company",
+      "about": "Exists to deliver one long contract (for example a PFI contract) and ends with it: valued on the cash left in the contract, not on a multiple.",
+      "ebitda_sweet_spot_gbp": [
+        2000000,
+        15000000
+      ],
+      "ebitda_min_useful_gbp": 1000000,
+      "ebitda_upper_fade_to_gbp": 30000000,
+      "margin_full_marks": 0.5,
+      "net_debt_comfort_x": 5.0,
+      "visibility_default": 0.95,
+      "price_range": null,
+      "debt_turns": null,
+      "hurdle_irr": null
+    },
+    "_hurdle": "Network owners are bought by infrastructure funds, which target lower returns (about 10-15% a year for core-plus and value-add funds) than private equity's 20%; the price check uses 12% for them."
+  },
+  "sector_default_type": {},
+  "first_pass": {
+    "_rule": "Each industry code has a default sector call. IN and ADJACENT apply to every company under the code. GATE codes are broad: the company is IN (or the gate_to call) only if its principal activity or name matches in_words, OUT if it matches out_words or nothing, so a general electrician or a solar farm is not ranked as grid infrastructure.",
+    "codes": {
+      "35300": {
+        "segment": "Heat networks and cooling",
+        "relevance": "IN",
+        "type": "network_owner"
+      },
+      "35130": {
+        "segment": "Electricity distribution networks",
+        "relevance": "IN",
+        "type": "network_owner"
+      },
+      "35120": {
+        "segment": "Electricity transmission (incl. offshore transmission owners)",
+        "relevance": "IN",
+        "type": "project_company"
+      },
+      "35220": {
+        "segment": "Gas distribution networks",
+        "relevance": "ADJACENT",
+        "type": "network_owner"
+      },
+      "35140": {
+        "segment": "Electricity trading, charging and flexibility",
+        "relevance": "GATE",
+        "type": "recurring_services",
+        "in_words": "charging|charge ?point|electric vehicle|\\bev\\b|battery|energy storage|flexibility services|demand response|metering|smart meter|distribution network|network operator",
+        "out_words": "supplier|supply of (gas|electricity) to|retail|trading of energy|energy trading"
+      },
+      "35110": {
+        "segment": "Battery storage (generation codes, storage only)",
+        "relevance": "GATE",
+        "type": "project_company",
+        "gate_to": "ADJACENT",
+        "in_words": "battery|energy storage|grid balancing|flexibility services",
+        "out_words": "solar|wind|biomass|hydro|anaerobic|landfill gas|generation of electricity from"
+      },
+      "42220": {
+        "segment": "Building electricity networks",
+        "relevance": "GATE",
+        "type": "contractor",
+        "in_words": "grid|substation|high voltage|\\bhv\\b|\\bev\\b|electric vehicle|charging|charge ?point|grid connection|independent connection|distribution network|network operator|idno|independent distribution|transmission|ofto|heat network|district heat|battery|energy storage|flexibility services|demand response|smart meter|metering|power cable|cable laying|overhead line|power network|utility|utilities",
+        "out_words": "telecom|fibre|broadband|mobile|mast"
+      },
+      "43210": {
+        "segment": "Electrical installation for networks",
+        "relevance": "GATE",
+        "type": "contractor",
+        "in_words": "grid|substation|high voltage|\\bhv\\b|\\bev\\b|electric vehicle|charging|charge ?point|grid connection|independent connection|distribution network|network operator|idno|independent distribution|transmission|ofto|heat network|district heat|battery|energy storage|flexibility services|demand response|smart meter|metering|power cable|cable laying|overhead line|power network|utility|utilities"
+      }
+    }
+  },
+  "visibility_rules": [
+    [
+      0.9,
+      "heat network|district heat|distribution network|transmission|ofto|idno|regulated"
+    ],
+    [
+      0.7,
+      "metering|charg|maintenance|operation"
+    ],
+    [
+      0.5,
+      "battery|storage|flexib"
+    ],
+    [
+      0.35,
+      "contractor|installation|construction|build|connection"
+    ]
+  ],
+  "segment_default_visibility": {},
+  "sector_measures": {
+    "_rule": "Sector measures (homes passed, take-up, sites, MW, order book) are shown but not scored. A measure starts to count in the score only when it has been collected from filings or company disclosures for at least 80% of the ranked companies of that business type in the sector, so that no company is marked down for a figure nobody collected. Until then it informs the price check and the company page only.",
+    "scored": [],
+    "to_collect": [
+      "homes and buildings connected",
+      "MW of heat",
+      "connections delivered",
+      "MWh of storage under contract"
+    ]
+  }
+}

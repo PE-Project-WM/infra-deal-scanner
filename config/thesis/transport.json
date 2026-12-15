@@ -1,0 +1,301 @@
+{
+  "hard_stops": {
+    "company_status": [
+      "Active"
+    ],
+    "allowed_company_types": [
+      "Private Limited Company",
+      "Public Limited Company"
+    ],
+    "exclude_if_listed": true,
+    "accounts_categories_allowed": [
+      "FULL",
+      "GROUP",
+      "MEDIUM"
+    ],
+    "min_years_since_incorporation": 3,
+    "country": "United Kingdom"
+  },
+  "size_band_gbp": {
+    "turnover_min": 10000000,
+    "turnover_max": 250000000,
+    "note": "Turnover comes from filed accounts in a later step; the bulk company file has no financials."
+  },
+  "sector_gate": {
+    "ranked_if_relevance_in": [
+      "IN",
+      "ADJACENT"
+    ],
+    "otherwise": "Listed separately as needing a sector check, not ranked"
+  },
+  "fit_scores": {
+    "IN": 1.0,
+    "ADJACENT": 0.6
+  },
+  "scoring_weights": {
+    "revenue_visibility": 20,
+    "growth": 15,
+    "strategy_fit": 15,
+    "size_fit": 15,
+    "margin_quality": 20,
+    "balance_sheet": 15
+  },
+  "default_type": "recurring_services",
+  "small_ebitda_threshold_gbp": 3000000,
+  "small_ebitda_discount": 0.5,
+  "growth_scale": {
+    "floor": -0.1,
+    "full_marks": 0.15,
+    "_rule": "Score 0 at -10% a year or worse, rising in a straight line to 1 at +15% a year or better. Zero growth scores 0.4."
+  },
+  "contract_life_full_marks_years": 15,
+  "building_list": {
+    "_rule": "Network owners with EBITDA at or below zero are not dropped: they go on a separate list (still building), shown with sales, growth, losses and funding, because buyers price them on the network (premises, sites, MW), not on EBITDA.",
+    "types": [
+      "network_owner"
+    ]
+  },
+  "accessibility": {
+    "Founder or family-owned": "High: founder-owned, proprietary approach possible",
+    "Likely sponsor-owned (check)": "Medium: sponsor-owned, sale timing depends on hold year",
+    "UK group, owner-managed": "Medium: owned via a UK holding company",
+    "Employee-owned (EOT)": "Low: employee-owned, rarely for sale",
+    "Foreign parent, founder group": "Low-Medium: UK arm of an overseas founder group, carve-out needed",
+    "Sponsor-owned, recent entry": "Low: sponsor bought in the last 2 years, unlikely to sell soon",
+    "Unknown": "Check: ownership not found"
+  },
+  "confidence": {
+    "_rule": "How far the inputs can be trusted. Shown beside the score, never added to it. Points start from where the figures came from, then move for history, gaps and fit. High at 0.85 or more, Medium at 0.6 or more, otherwise Low.",
+    "source": {
+      "tagged": 1.0,
+      "checked_against_filing": 0.9,
+      "confirmed_by_two_filings": 0.85,
+      "text_unchecked": 0.6,
+      "ocr_unchecked": 0.5
+    },
+    "three_years_read": 0.05,
+    "one_year_only": -0.15,
+    "ebitda_estimated": -0.2,
+    "missing_item": -0.05,
+    "revenue_mix_estimated": -0.05,
+    "adjacent": -0.1,
+    "high": 0.85,
+    "medium": 0.6
+  },
+  "_about": "Thesis settings for one sector (first pass, Dec 2026). Same scoring method and weights as digital (v4); only the universe, the sector calls and the business types differ. Scores are provisional: no figures checked by hand, one year of accounts read, no deal history yet. Run with SECTOR=transport scripts/first_pass.py.",
+  "sector": "transport",
+  "sub_sector": "UK transport and logistics (first pass)",
+  "version": "2026-12-15",
+  "method_version": "v4-first-pass (15 Dec 2026): digital v4 scoring applied to a new sector, provisional",
+  "scope": "Ports, airports, rail and bus stations, rail freight terminals, car parks and toll roads, pipelines, cargo handling and storage, and the contractors that build rail, bridges and roads. Airlines, shipping lines, train operators, bus operators and haulage are left out: they run vehicles, not infrastructure.",
+  "business_types": {
+    "_rule": "Each company gets one type (config/business_type.csv, else the default for its sector below). The type sets the size sweet spot, what counts as a good margin, how much debt is comfortable, the price range and the debt a buyer would raise.",
+    "network_owner": {
+      "label": "Network owner",
+      "about": "Owns the network or site and earns from access to it: fibre networks, towers, data centres, owned wifi networks.",
+      "ebitda_sweet_spot_gbp": [
+        3000000,
+        20000000
+      ],
+      "ebitda_min_useful_gbp": 1000000,
+      "ebitda_upper_fade_to_gbp": 40000000,
+      "margin_full_marks": 0.5,
+      "net_debt_comfort_x": 5.0,
+      "visibility_default": 0.8,
+      "price_range": {
+        "low": 12.0,
+        "mid": 15.0,
+        "high": 18.0,
+        "why": "Digital price ranges carried over for the first pass; to be set from deals in this sector in the deep pass.",
+        "sources": [
+          "https://mobileworldlive.com/network-tech/liberty-global-dumps-vodafoneziggo-tower-assets",
+          "https://www.sorainen.com/?p=116246"
+        ]
+      },
+      "debt_turns": 5.0,
+      "hurdle_irr": 0.12
+    },
+    "recurring_services": {
+      "label": "Recurring services",
+      "about": "Sells services that repeat under contract or by subscription: managed networks, business connectivity, cloud communications.",
+      "ebitda_sweet_spot_gbp": [
+        2000000,
+        15000000
+      ],
+      "ebitda_min_useful_gbp": 1000000,
+      "ebitda_upper_fade_to_gbp": 30000000,
+      "margin_full_marks": 0.3,
+      "net_debt_comfort_x": 1.0,
+      "visibility_default": 0.6,
+      "price_range": {
+        "low": 6.0,
+        "mid": 7.0,
+        "high": 8.0,
+        "why": "Digital price ranges carried over for the first pass; to be set from deals in this sector in the deep pass."
+      },
+      "debt_turns": 3.0,
+      "hurdle_irr": 0.2
+    },
+    "contractor": {
+      "label": "Contractor",
+      "about": "Builds, installs and maintains networks for their owners, mostly project by project.",
+      "ebitda_sweet_spot_gbp": [
+        2000000,
+        15000000
+      ],
+      "ebitda_min_useful_gbp": 1000000,
+      "ebitda_upper_fade_to_gbp": 30000000,
+      "margin_full_marks": 0.15,
+      "net_debt_comfort_x": 1.0,
+      "visibility_default": 0.35,
+      "price_range": {
+        "low": 5.0,
+        "mid": 6.0,
+        "high": 7.0,
+        "why": "Digital price ranges carried over for the first pass; to be set from deals in this sector in the deep pass."
+      },
+      "debt_turns": 2.5,
+      "hurdle_irr": 0.2
+    },
+    "project_company": {
+      "label": "Project company",
+      "about": "Exists to deliver one long contract (for example a PFI contract) and ends with it: valued on the cash left in the contract, not on a multiple.",
+      "ebitda_sweet_spot_gbp": [
+        2000000,
+        15000000
+      ],
+      "ebitda_min_useful_gbp": 1000000,
+      "ebitda_upper_fade_to_gbp": 30000000,
+      "margin_full_marks": 0.5,
+      "net_debt_comfort_x": 5.0,
+      "visibility_default": 0.95,
+      "price_range": null,
+      "debt_turns": null,
+      "hurdle_irr": null
+    },
+    "_hurdle": "Network owners are bought by infrastructure funds, which target lower returns (about 10-15% a year for core-plus and value-add funds) than private equity's 20%; the price check uses 12% for them."
+  },
+  "sector_default_type": {},
+  "first_pass": {
+    "_rule": "Each industry code has a default sector call. IN and ADJACENT apply to every company under the code. GATE codes are broad: the company is IN (or the gate_to call) only if its principal activity or name matches in_words, OUT if it matches out_words or nothing, so a general electrician or a solar farm is not ranked as grid infrastructure.",
+    "codes": {
+      "52211": {
+        "segment": "Rail freight terminals",
+        "relevance": "IN",
+        "type": "network_owner"
+      },
+      "52212": {
+        "segment": "Railway stations",
+        "relevance": "IN",
+        "type": "network_owner"
+      },
+      "52213": {
+        "segment": "Bus and coach stations",
+        "relevance": "IN",
+        "type": "network_owner"
+      },
+      "52219": {
+        "segment": "Car parks, toll roads and other land transport services",
+        "relevance": "GATE",
+        "type": "recurring_services",
+        "gate_to": "ADJACENT",
+        "in_words": "car park|parking|toll|bridge|tunnel|charging|charge ?point|terminal|depot|station",
+        "out_words": "removal|courier|taxi"
+      },
+      "52220": {
+        "segment": "Ports and harbours",
+        "relevance": "IN",
+        "type": "network_owner"
+      },
+      "52230": {
+        "segment": "Airports and air transport services",
+        "relevance": "IN",
+        "type": "network_owner"
+      },
+      "52241": {
+        "segment": "Cargo handling at ports",
+        "relevance": "ADJACENT",
+        "type": "recurring_services"
+      },
+      "52242": {
+        "segment": "Cargo handling at airports",
+        "relevance": "ADJACENT",
+        "type": "recurring_services"
+      },
+      "52243": {
+        "segment": "Cargo handling on land",
+        "relevance": "ADJACENT",
+        "type": "recurring_services"
+      },
+      "52101": {
+        "segment": "Port storage",
+        "relevance": "ADJACENT",
+        "type": "network_owner"
+      },
+      "52102": {
+        "segment": "Airport storage",
+        "relevance": "ADJACENT",
+        "type": "network_owner"
+      },
+      "52103": {
+        "segment": "Warehousing and cold storage",
+        "relevance": "ADJACENT",
+        "type": "recurring_services"
+      },
+      "49200": {
+        "segment": "Rail freight",
+        "relevance": "ADJACENT",
+        "type": "recurring_services"
+      },
+      "49500": {
+        "segment": "Pipelines",
+        "relevance": "IN",
+        "type": "network_owner"
+      },
+      "42120": {
+        "segment": "Building railways",
+        "relevance": "IN",
+        "type": "contractor"
+      },
+      "42130": {
+        "segment": "Building bridges and tunnels",
+        "relevance": "IN",
+        "type": "contractor"
+      },
+      "42110": {
+        "segment": "Building roads",
+        "relevance": "ADJACENT",
+        "type": "contractor"
+      }
+    }
+  },
+  "visibility_rules": [
+    [
+      0.9,
+      "port|harbour|airport|concession|toll|pipeline"
+    ],
+    [
+      0.7,
+      "car park|parking|station|terminal|maintenance"
+    ],
+    [
+      0.5,
+      "cargo|handling|storage|warehous|freight"
+    ],
+    [
+      0.35,
+      "contractor|construction|civil|build|surfacing"
+    ]
+  ],
+  "segment_default_visibility": {},
+  "sector_measures": {
+    "_rule": "Sector measures (homes passed, take-up, sites, MW, order book) are shown but not scored. A measure starts to count in the score only when it has been collected from filings or company disclosures for at least 80% of the ranked companies of that business type in the sector, so that no company is marked down for a figure nobody collected. Until then it informs the price check and the company page only.",
+    "scored": [],
+    "to_collect": [
+      "passengers",
+      "tonnes through the port",
+      "parking spaces",
+      "contract years left"
+    ]
+  }
+}

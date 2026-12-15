@@ -1,0 +1,437 @@
+"""First pass for a new sector (Dec 2026): the company list, the latest accounts and a provisional ranking.
+
+The deep work done for digital (figures checked by hand, sector calls one by one, three years read, deal history,
+valuations) is left for the sectors that turn out to hold real targets. This pass answers one question per sector:
+how many realistic, in-band targets are there?
+
+Settings come from config/thesis/<sector>.json ("first_pass": industry codes, default sector calls, keyword gates).
+Everything is written to data/sectors/<sector>/, so the digital outputs are never touched.
+
+Stages (STAGE=...):
+  list   one job for every sector: downloads the Companies House free company data product once and keeps active
+         private or public limited companies, incorporated 3+ years ago, filing full, group or medium accounts, under the
+         sector's industry codes; social infrastructure comes from the government list of current PFI and PF2 projects.
+         -> data/sectors/<sector>/universe.csv
+  read   SECTOR, SHARD, SHARDS: reads each company's latest accounts exactly as the digital run did (accounts.py).
+         -> data/sectors/<sector>/financials_<shard>.csv
+  score  SECTOR: size band, sector call, number checks, ownership on the register, group rule, then the digital v4
+         scoring (score.py) with this sector's settings. -> ranking_provisional.csv, sector_check.csv, excluded.csv, funnel.json
+  summary  compares the sectors -> data/sectors/first_pass_summary.md
+Skills: market-map-and-sourcing (target universe), deal-screening (scoring rubric).
+"""
+import os, re, io, sys, json, glob, zipfile, datetime
+import pandas as pd
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+STAGE = os.environ.get('STAGE', 'list')
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+BASE = f'{ROOT}/data/sectors'
+NEW = [s.strip() for s in os.environ.get('SECTORS', 'grid_heat,water_waste,transport,social').split(',') if s.strip()]
+SHARD, SHARDS = int(os.environ.get('SHARD', '0')), int(os.environ.get('SHARDS', '1'))
+
+
+def thesis(sector):
+    return json.load(open(f'{ROOT}/config/thesis/{sector}.json'))
+
+
+def norm_name(s):
+    s = re.sub(r'[^A-Z0-9 ]', ' ', str(s).upper())
+    s = re.sub(r'\b(LIMITED|LTD|PLC|THE|HOLDINGS?|CO|COMPANY)\b', ' ', s)
+    return re.sub(r'\s+', ' ', s).strip()
+
+
+# ---------------------------------------------------------------- list
+def pfi_projects(url):
+    """Government list of current PFI and PF2 projects: SPV name, SPV company number (if given), sector, contract end."""
+    import requests
+    raw = requests.get(url, timeout=300, headers={'User-Agent': 'Mozilla/5.0'}).content
+    book = pd.read_excel(io.BytesIO(raw), engine='odf', sheet_name=None, header=None)
+    best = None
+    for name, sh in book.items():   # find the sheet and header row that name the SPV
+        for i in range(min(30, len(sh))):
+            row = [str(x).strip().lower() for x in sh.iloc[i].tolist()]
+            if any('spv' in x and 'name' in x for x in row):
+                best = (name, i)
+                break
+        if best:
+            break
+    if not best:
+        raise SystemExit('PFI list: no column naming the SPV found; sheets: ' + ', '.join(book))
+    sh = book[best[0]]
+    sh.columns = [re.sub(r'\s+', ' ', str(c)).strip() for c in sh.iloc[best[1]]]
+    sh = sh.iloc[best[1] + 1:].reset_index(drop=True)
+    col = lambda *words: next((c for c in sh.columns if all(w in c.lower() for w in words)), None)
+    c_name, c_num = col('spv', 'name'), col('spv', 'number') or col('company', 'number')
+    c_proj, c_dept = col('project', 'name'), col('department') or col('sector')
+    c_end = col('end', 'year') or col('contract', 'end') or col('expiry') or col('end date')
+    print('PFI list columns used:', dict(name=c_name, number=c_num, project=c_proj, department=c_dept, end=c_end), flush=True)
+    out = pd.DataFrame({'spv_name': sh[c_name].astype(str).str.strip(),
+                        'spv_number': sh[c_num].astype(str) if c_num else '',
+                        'project': sh[c_proj].astype(str) if c_proj else '',
+                        'department': sh[c_dept].astype(str) if c_dept else '',
+                        'contract_end': sh[c_end].astype(str) if c_end else ''})
+    out = out[out['spv_name'].str.len() > 2]
+    out = out[~out['spv_name'].str.lower().isin(['nan', 'none', 'n/a', 'not applicable', 'unknown'])]
+    print(f'PFI list: {len(out)} projects with an SPV name', flush=True)
+    return out
+
+
+def end_year(v):
+    v = str(v)
+    m = re.search(r'(20[2-6]\d)', v)
+    return int(m.group(1)) if m else None
+
+
+def list_all():
+    from universe_extend import download_bulk
+    raw, snapshot = download_bulk()
+    z = zipfile.ZipFile(io.BytesIO(raw))
+    T = {s: thesis(s) for s in NEW}
+    code_map = {}   # code -> list of (sector, settings)
+    for s, t in T.items():
+        for code, cfg in t['first_pass']['codes'].items():
+            code_map.setdefault(code, []).append((s, cfg))
+    hs = T[NEW[0]]['hard_stops']
+    cutoff = (datetime.date.fromisoformat(snapshot) - datetime.timedelta(days=365 * hs['min_years_since_incorporation'])).isoformat()
+    want = ['CompanyName', 'CompanyNumber', 'CompanyCategory', 'CompanyStatus', 'IncorporationDate', 'Accounts.AccountCategory',
+            'RegAddress.PostTown', 'RegAddress.PostCode'] + [f'SICCode.SicText_{i}' for i in range(1, 5)]
+    pfi = {s: pfi_projects(T[s]['first_pass']['pfi_list']) for s in NEW if T[s]['first_pass'].get('pfi_list')}
+    pfi_nums = {s: set(p['spv_number'].str.replace(r'\.0$', '', regex=True).str.strip().str.upper().map(
+        lambda x: x.zfill(8) if x.isdigit() else x)) for s, p in pfi.items()}
+    pfi_names = {s: dict(zip(p['spv_name'].map(norm_name), p.index)) for s, p in pfi.items()}
+    rows = {s: [] for s in NEW}
+    with z.open(z.namelist()[0]) as f:
+        for chunk in pd.read_csv(f, dtype=str, usecols=lambda c: c.strip() in want, chunksize=200_000):
+            chunk.columns = [c.strip() for c in chunk.columns]
+            live = chunk[chunk['CompanyStatus'] == 'Active']
+            ok = live[live['CompanyCategory'].isin(hs['allowed_company_types'])
+                      & live['Accounts.AccountCategory'].isin(hs['accounts_categories_allowed'])]
+            inc = pd.to_datetime(ok['IncorporationDate'], dayfirst=True, errors='coerce').dt.strftime('%Y-%m-%d')
+            ok = ok[inc <= cutoff]
+            sic = ok[[f'SICCode.SicText_{i}' for i in range(1, 5)]].fillna('').apply(lambda s: s.str[:5])
+            for idx, codes in zip(ok.index, sic.values.tolist()):
+                done = set()
+                for code in codes:
+                    for s, cfg in code_map.get(code, []):
+                        if s in done:
+                            continue
+                        done.add(s)
+                        r = ok.loc[idx].to_dict()
+                        r.update(code=code, segment=cfg['segment'], default_call=cfg['relevance'], type_default=cfg['type'])
+                        rows[s].append(r)
+            for s in pfi:   # PFI project companies: any account category (the list is the evidence), active only
+                byn = live[live['CompanyNumber'].isin(pfi_nums[s])]
+                byname = live[live['CompanyName'].map(norm_name).isin(pfi_names[s])]
+                for _, r in pd.concat([byn, byname]).drop_duplicates('CompanyNumber').iterrows():
+                    r = r.to_dict()
+                    k = pfi_names[s].get(norm_name(r['CompanyName']))
+                    p = pfi[s].loc[k] if k is not None else None
+                    r.update(code='PFI', segment=(f"PFI/PF2: {p['department']}" if p is not None else 'PFI/PF2 project company'),
+                             default_call='IN', type_default='project_company',
+                             project=(p['project'] if p is not None else ''),
+                             contract_end_year=(end_year(p['contract_end']) if p is not None else None))
+                    rows[s].append(r)
+    for s in NEW:
+        os.makedirs(f'{BASE}/{s}', exist_ok=True)
+        U = pd.DataFrame(rows[s]).drop_duplicates('CompanyNumber') if rows[s] else pd.DataFrame(columns=want + ['code', 'segment'])
+        U['snapshot'] = snapshot
+        U.to_csv(f'{BASE}/{s}/universe.csv', index=False)
+        print(f'{s}: {len(U)} companies', U['code'].value_counts().to_dict() if len(U) else {}, flush=True)
+
+
+# ---------------------------------------------------------------- read
+def read_shard(sector):
+    os.environ['SECTOR'] = sector
+    import accounts as A
+    from universe_extend import activity
+    U = pd.read_csv(f'{BASE}/{sector}/universe.csv', dtype={'CompanyNumber': str})
+    U = U.sort_values('CompanyNumber').reset_index(drop=True)
+    U = U[U.index % SHARDS == SHARD]
+    print(f'{sector} shard {SHARD + 1} of {SHARDS}: {len(U)} companies', flush=True)
+    rows = []
+    for i, (_, u) in enumerate(U.iterrows()):
+        row = {'CompanyNumber': u['CompanyNumber']}
+        item, err = A.latest_accounts(u['CompanyNumber'])
+        if item:
+            row.update(accounts_type=item.get('type'), accounts_filed=item.get('date'),
+                       accounts_kind=(item.get('description') or '').replace('accounts-with-accounts-type-', ''))
+            raw, fmt, err = A.fetch_document(item['links']['document_metadata'])
+            row['format'] = fmt
+            if raw:
+                try:
+                    row.update(A.parse_ixbrl(raw))
+                    if row.get('turnover') is not None:
+                        row['figures_source'] = 'Tagged'
+                    else:
+                        for k, v in A.from_text(raw).items():
+                            if row.get(k) is None:
+                                row[k] = v
+                    row['currency'] = A.currency_of(raw)
+                    row['activity_text'] = activity(raw)
+                except Exception as e:
+                    err = f'parse error: {e}'
+        row['error'] = err
+        rows.append(A.classify(A.add_ebitda(row)))
+        if i % 100 == 0:
+            print(f'{i} read', flush=True)
+    pd.DataFrame(rows).to_csv(f'{BASE}/{sector}/financials_{SHARD}.csv', index=False)
+    print(f'Saved {len(rows)} companies', flush=True)
+
+
+# ---------------------------------------------------------------- score
+def sector_call(r, cfg):
+    text = f"{r.get('activity_text') or ''} {r.get('CompanyName') or ''}".lower()
+    act = str(r.get('activity_text') or '').strip()[:140] or 'no principal activity found'
+    call = cfg.get('relevance', 'UNSURE')
+    if call != 'GATE':
+        return call, f"{cfg['segment']} (industry code {r['code']}, automatic call): {act}"
+    if cfg.get('out_words') and re.search(cfg['out_words'], text):
+        return 'OUT', f"{cfg['segment']}: accounts describe other work (automatic call): {act}"
+    if cfg.get('in_words') and re.search(cfg['in_words'], text):
+        return cfg.get('gate_to', 'IN'), f"{cfg['segment']} (matched the sector's words, automatic call): {act}"
+    return 'OUT', f"Registered under a broad code ({r['code']}) and the accounts describe no {cfg['segment'].lower()} work (automatic call): {act}"
+
+
+def score_sector(sector):
+    os.environ['SECTOR'] = sector
+    import importlib, settings
+    importlib.reload(settings)
+    t = thesis(sector)
+    codes = t['first_pass']['codes']
+    U = pd.read_csv(f'{BASE}/{sector}/universe.csv', dtype={'CompanyNumber': str})
+    parts = [pd.read_csv(p, dtype={'CompanyNumber': str}) for p in sorted(glob.glob(f'{BASE}/{sector}/financials_*.csv'))]
+    F = pd.concat(parts, ignore_index=True).drop_duplicates('CompanyNumber')
+    F = F.drop(columns=[c for c in F.columns if c in ('CompanyName',)]).merge(U, on='CompanyNumber', how='left')
+    funnel = {'sector': sector, 'universe': len(U), 'accounts_read': int(F['turnover'].notna().sum()),
+              'status': F['status'].value_counts().to_dict()}
+    D = F[F['status'].isin(['Shortlist', 'Watchlist (loss-making)', 'In band, EBITDA unknown'])].copy().reset_index(drop=True)
+    funnel['in_size_band'] = len(D)
+    # sector call
+    calls = [sector_call(r, codes.get(str(r['code']), {'relevance': r.get('default_call', 'IN'), 'segment': r['segment']}))
+             for _, r in D.iterrows()]
+    D['relevance'] = [c[0] for c in calls]
+    D['relevance_reason'] = [c[1] for c in calls]
+    if 'project' in D.columns:
+        has = D['project'].fillna('').astype(str).str.len() > 0
+        D.loc[has, 'relevance_reason'] = 'PFI/PF2 project company: ' + D.loc[has, 'project'].astype(str) + ' (HM Treasury list of current projects, March 2025)'
+    # number checks (same rules as clean.py)
+    def flags(r):
+        f, m, g = [], r['ebitda_margin'], r['turnover_growth']
+        if pd.notna(m) and m > 0.6:
+            f.append('EBITDA margin above 60%')
+        if pd.notna(r['ebitda']) and pd.notna(r['turnover']) and r['ebitda'] > r['turnover']:
+            f.append('EBITDA bigger than turnover')
+        if pd.notna(g) and abs(g) > 3:
+            f.append('turnover growth above 300%')
+        if pd.notna(m) and 0 < m < 0.005:
+            f.append('EBITDA margin under 0.5% (check scale)')
+        if str(r.get('currency') or 'GBP') != 'GBP':
+            f.append(f"accounts in {r['currency']}")
+        return '; '.join(f)
+    D['data_flags'] = D.apply(flags, axis=1)
+    D['numbers_ok'] = D['data_flags'] == ''
+    # ownership on the register, for in-band companies that pass the sector call
+    look = D['relevance'].isin(['IN', 'ADJACENT', 'UNSURE'])
+    D['ownership'], D['owner_chain'], D['parent_numbers'], D['owner_since'] = 'Unknown', '', '', None
+    if os.environ.get('CH_API_KEY', '').strip():
+        own = ownership_lookup()
+        for i in D.index[look]:
+            kind, chain, numbers, since = own(D.at[i, 'CompanyNumber'])
+            D.at[i, 'ownership'], D.at[i, 'owner_chain'] = kind, ' > '.join(chain)
+            D.at[i, 'parent_numbers'], D.at[i, 'owner_since'] = '|'.join(numbers), since
+    D['owner_since_year'] = pd.to_datetime(D['owner_since'], errors='coerce').dt.year
+    # group rule: a UK parent in the same list files the group accounts, so the parent is ranked once
+    in_list = set(D['CompanyNumber'])
+    name_of = dict(zip(D['CompanyNumber'], D['CompanyName']))
+    D['duplicate_of'] = ''
+    for i, r in D.iterrows():
+        parents = [p for p in str(r['parent_numbers'] or '').split('|') if p in in_list and p != r['CompanyNumber']]
+        if parents:
+            D.at[i, 'duplicate_of'] = name_of[parents[-1]]
+    first = D['CompanyName'].str.upper().str.split().str[0]
+    for a in D.index:
+        for b in D.index:
+            if a >= b or D.at[a, 'duplicate_of'] or D.at[b, 'duplicate_of']:
+                continue
+            ta, tb = D.at[a, 'turnover'], D.at[b, 'turnover']
+            if first[a] == first[b] and pd.notna(ta) and pd.notna(tb) and abs(ta - tb) <= 0.02 * max(ta, tb):
+                ga = bool(re.search(r'HOLDING|GROUP|TOPCO', D.at[a, 'CompanyName'].upper()))
+                gb = bool(re.search(r'HOLDING|GROUP|TOPCO', D.at[b, 'CompanyName'].upper()))
+                keep, drop = (a, b) if (ga if ga != gb else ta >= tb) else (b, a)
+                D.at[drop, 'duplicate_of'] = D.at[keep, 'CompanyName']
+
+    def exclusion(r):
+        if r['relevance'] == 'OUT':
+            return 'Not in this sector: ' + r['relevance_reason']
+        if r['duplicate_of']:
+            return 'Duplicate of ' + r['duplicate_of']
+        if r['ownership'] == 'Foreign-owned subsidiary':
+            return 'Foreign-owned subsidiary (not buyable on its own): ' + str(r['owner_chain']).split(' > ')[0]
+        return ''
+    D['excluded_reason'] = D.apply(exclusion, axis=1)
+    D['goes_forward'] = D['excluded_reason'] == ''
+    funnel['after_sector_call_and_cleaning'] = int(D['goes_forward'].sum())
+    # business type: the code's default
+    D['business_type'] = D['type_default'].fillna(t['default_type'])
+    D['figures_source'] = D['figures_source'].fillna('')
+    D['ebitda_basis'] = D['ebitda_basis'].fillna('')
+    # scoring: digital v4 functions with this sector's settings
+    import score as SC
+    importlib.reload(SC)
+    if 'contract_end_year' in D.columns:   # PFI contracts: years left score growth for project companies
+        for _, r in D[D['contract_end_year'].notna()].iterrows():
+            SC.BT.loc[r['CompanyNumber'], 'contract_end_year'] = int(r['contract_end_year'])
+    for c in ('cash', 'net_assets'):
+        D[c] = pd.to_numeric(D.get(c), errors='coerce')
+    fwd = D[D['goes_forward']]
+    gate = t['sector_gate']['ranked_if_relevance_in']
+    S = fwd[(fwd['status'] == 'Shortlist') & fwd['relevance'].isin(gate)].copy()
+    check = fwd[(fwd['status'] == 'Shortlist') & ~fwd['relevance'].isin(gate)].copy()
+    building = fwd[(fwd['status'] == 'Watchlist (loss-making)') & fwd['relevance'].isin(gate)].copy()
+    funnel.update(profitable_ranked=len(S), needs_sector_check=len(check), loss_making=len(building))
+    if len(S):
+        S = SC.score_frame(S, t['scoring_weights'])
+        cf = S.apply(SC.confidence, axis=1)
+        S['confidence'], S['confidence_reasons'] = [c[0] for c in cf], [c[1] for c in cf]
+    else:
+        S = S.assign(score=[], confidence=[], confidence_reasons=[], **{f'pts_{k}': [] for k in t['scoring_weights']})
+    S['business_type_label'] = S['business_type'].map(lambda x: t['business_types'][x]['label'])
+    S['accessibility'] = S['ownership'].map(t['accessibility']).fillna('Check')
+    S = S.sort_values('score', ascending=False).reset_index(drop=True)
+    S.insert(0, 'rank', S.index + 1)
+    S['scored_on'] = datetime.date.today().isoformat()
+    S['method_version'] = 'v4-first-pass'
+    cols = (['rank', 'CompanyName', 'CompanyNumber', 'score'] + [f'pts_{k}' for k in t['scoring_weights']] +
+            ['confidence', 'confidence_reasons', 'business_type_label', 'accessibility', 'ownership', 'owner_chain', 'relevance',
+             'relevance_reason', 'segment', 'code', 'turnover', 'turnover_growth', 'ebitda', 'ebitda_margin', 'ebitda_basis',
+             'figures_source', 'cash', 'net_assets', 'data_flags', 'growth_basis', 'revenue_visibility_basis',
+             'RegAddress.PostTown', 'RegAddress.PostCode', 'accounts_filed', 'contract_end_year', 'scored_on', 'method_version'])
+    S[[c for c in cols if c in S.columns]].to_csv(f'{BASE}/{sector}/ranking_provisional.csv', index=False)
+    keep = ['CompanyName', 'CompanyNumber', 'relevance', 'relevance_reason', 'segment', 'turnover', 'ebitda', 'ownership']
+    check[keep].to_csv(f'{BASE}/{sector}/sector_check.csv', index=False)
+    building[keep].to_csv(f'{BASE}/{sector}/loss_making.csv', index=False)
+    D[~D['goes_forward']][['CompanyName', 'CompanyNumber', 'segment', 'turnover', 'excluded_reason']].to_csv(f'{BASE}/{sector}/excluded.csv', index=False)
+    real = S[S['accessibility'].str.startswith(('High', 'Medium'))]
+    funnel.update(realistic_targets=int(len(real)), realistic_in_thesis=int((real['relevance'] == 'IN').sum()),
+                  by_ownership=S['ownership'].value_counts().to_dict(), by_type=S['business_type'].value_counts().to_dict(),
+                  by_segment=S['segment'].value_counts().to_dict(), confidence=S['confidence'].value_counts().to_dict(),
+                  built=datetime.date.today().isoformat())
+    json.dump(funnel, open(f'{BASE}/{sector}/funnel.json', 'w'), indent=1, default=str)
+    print(json.dumps(funnel, indent=1, default=str))
+    print(S[['rank', 'CompanyName', 'score', 'business_type', 'relevance', 'confidence', 'accessibility']].head(15).to_string(index=False))
+
+
+def ownership_lookup():
+    """The register walk from clean.py: who controls the company, up to four levels."""
+    import requests, time
+    key = os.environ['CH_API_KEY'].strip()
+    API = 'https://api.company-information.service.gov.uk'
+    sess, last, cache = requests.Session(), [0.0], {}
+    sess.auth = (key, '')
+    UK = ('united kingdom', 'england', 'wales', 'scotland', 'northern ireland', 'great britain', 'companies house', 'registrar of companies', 'uk')
+    SPONSOR = r'\b(BIDCO|TOPCO|MIDCO|HOLDCO|CAPITAL|PARTNERS|EQUITY|INVESTMENTS?|ACQUISITIONS?|L\.?P\.?|FUND|INFRASTRUCTURE)\b'
+
+    def get(url, **kw):
+        r = None
+        for _ in range(5):
+            wait = 0.55 - (time.time() - last[0])
+            if wait > 0:
+                time.sleep(wait)
+            last[0] = time.time()
+            try:
+                r = sess.get(url, timeout=60, **kw)
+            except requests.RequestException:
+                time.sleep(5)
+                continue
+            if r.status_code == 429:
+                time.sleep(60)
+                continue
+            return r
+        return r
+
+    def psc(num):
+        if num not in cache:
+            r = get(f'{API}/company/{num}/persons-with-significant-control', params={'items_per_page': 25})
+            cache[num] = [i for i in r.json().get('items', []) if not i.get('ceased_on')] if (r is not None and r.status_code == 200) else None
+        return cache[num]
+
+    def uk_number(reg):
+        reg = re.sub(r'\s', '', str(reg or '')).upper()
+        if re.fullmatch(r'\d{5,8}', reg):
+            return reg.zfill(8)
+        return reg if re.fullmatch(r'(SC|NI|OC|SO)\d{6}', reg) else None
+
+    def walk(num):
+        chain, numbers, since, current, seen = [], [], None, num, {num}
+        for level in range(4):
+            items = psc(current)
+            if items is None:
+                return 'Unknown', chain, numbers, since
+            corps = [i for i in items if 'corporate' in i.get('kind', '') or 'legal-person' in i.get('kind', '')]
+            people = [i for i in items if 'individual' in i.get('kind', '')]
+            if not corps:
+                if people:
+                    if level == 0:
+                        return 'Founder or family-owned', chain, numbers, min((i.get('notified_on') or '') for i in people) or None
+                    return 'UK group, owner-managed', chain, numbers, since
+                return 'Unknown', chain, numbers, since
+            c = corps[0]
+            ident = c.get('identification', {}) or {}
+            chain.append(c.get('name', ''))
+            if level == 0:
+                since = c.get('notified_on')
+            place = ' '.join(str(ident.get(k, '')) for k in ('country_registered', 'place_registered', 'legal_authority')).lower()
+            is_uk = any(w in place for w in UK)
+            if place.strip() and not is_uk:
+                return 'Foreign-owned subsidiary', chain, numbers, since
+            nxt = uk_number(ident.get('registration_number'))
+            if not is_uk and not nxt:
+                return 'Foreign-owned subsidiary', chain, numbers, since
+            if not nxt or nxt in seen:
+                return 'UK group, owner-managed', chain, numbers, since
+            seen.add(nxt)
+            numbers.append(nxt)
+            current = nxt
+        return 'UK group, owner-managed', chain, numbers, since
+
+    def own(num):
+        kind, chain, numbers, since = walk(num)
+        if any(re.search(r'\bEOT\b|EMPLOYEE OWNERSHIP|EMPLOYEE BENEFIT|EMPLOYEE TRUST', n.upper()) for n in chain):
+            kind = 'Employee-owned (EOT)'
+        elif any(re.search(SPONSOR, n.upper()) for n in chain):
+            kind = 'Likely sponsor-owned (check)'
+        return kind, chain, numbers, since
+    return own
+
+
+# ---------------------------------------------------------------- summary
+def summary():
+    lines = ['# First pass: new sectors (provisional)', '',
+             f'Built {datetime.date.today().isoformat()}. Same scoring as digital (method v4) with each sector\'s settings in config/thesis/. '
+             'Nothing checked by hand: one year of accounts, automatic sector calls, ownership from the register. '
+             'Realistic targets = ranked companies whose ownership reads founder-owned, sponsor-owned or owned through a UK holding company.', '',
+             '| Sector | Companies under the codes | Accounts read | In the £10-250m band | Ranked (profitable, in sector) | Realistic targets | of which IN the thesis | Loss-making | Needs a sector check |',
+             '| --- | --- | --- | --- | --- | --- | --- | --- | --- |']
+    for s in NEW:
+        p = f'{BASE}/{s}/funnel.json'
+        if not os.path.exists(p):
+            lines.append(f'| {s} | not run | | | | | | | |')
+            continue
+        f = json.load(open(p))
+        lines.append(f"| {s} | {f['universe']} | {f['accounts_read']} | {f['in_size_band']} | {f['profitable_ranked']} | {f['realistic_targets']} | "
+                     f"{f['realistic_in_thesis']} | {f['loss_making']} | {f['needs_sector_check']} |")
+    open(f'{BASE}/first_pass_summary.md', 'w').write('\n'.join(lines) + '\n')
+    print('\n'.join(lines))
+
+
+if __name__ == '__main__':
+    if STAGE == 'list':
+        list_all()
+    elif STAGE == 'read':
+        read_shard(os.environ['SECTOR'])
+    elif STAGE == 'score':
+        for s in NEW:
+            score_sector(s)
+        summary()
+    elif STAGE == 'summary':
+        summary()
