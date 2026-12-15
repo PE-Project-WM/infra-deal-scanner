@@ -60,7 +60,34 @@ body.b1 .bg1,body.b2 .bg2,body.b3 .bg3,body.b4 .bg4,body.b5 .bg5{display:block}
 .bg5{opacity:.2}
 #h-platform{padding-top:8px}
 #dv-bar{display:flex}
-.tv{display:none}body.v1 .tv1,body.v2 .tv2,body.v3 .tv3{display:block}</style>
+.tv{display:none}body.v1 .tv1,body.v2 .tv2,body.v3 .tv3{display:block}/* desktop only (William, 15 Dec): phones keep their layout */
+.mc-g2{display:none}
+.faq-sub{display:none}
+.faq-cost summary{color:#FF4F7B}
+@media (min-width:900px){
+/* opening centred, headline on two lines */
+.hy1 .hy-in.hp{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.hy1 .hy-in.hp>*{grid-column:auto;margin-left:auto;margin-right:auto}
+.hy1 .hy-in.hp h1{max-width:none}
+.hy1 .hy-in.hp h1 span{display:block}
+/* card 02 shows a graphic like 01 and 03; the four tiles stay on phones */
+#mc-process .tiles{display:none}
+#mc-process .mc-g2{display:flex}
+.g-why{width:120px;height:100px}
+/* portal section split: words left, table right */
+#platform .bg2{filter:none;-webkit-mask-image:none;mask-image:none;left:-120px;top:-120px;width:620px;height:460px;background:radial-gradient(ellipse 50% 45% at 45% 40%,rgba(255,79,123,.12),transparent 72%)}
+#platform .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);column-gap:64px;align-items:center}
+#platform .wrap>*{grid-column:1}
+#platform .t{grid-column:2;grid-row:1/span 6;margin-top:0;max-width:none}
+#platform #h-platform{font-size:52px;line-height:1.05;max-width:6em}
+/* FAQ split: heading left, questions right */
+#faq .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);column-gap:64px;align-items:start}
+#faq .wrap>*{grid-column:1}
+#faq .faq{grid-column:2;grid-row:1/span 3;margin-top:0;max-width:none}
+#faq #h-faq{font-size:52px;line-height:1.05}
+.faq-sub{display:block;margin:14px 0 0;color:var(--soft);font-size:16px;max-width:30ch}
+}
+</style>
 <style>
 :root{--bg:#121516;--surface:#1A1E20;--line:#2A3033;--text:#F2F4F5;--muted:#A3ABAF;--soft:#C9CFD2;--pink:#FF1F5A;--pink-text:#FF4F7B;--head:'Sora',system-ui,sans-serif}
 *{box-sizing:border-box}
@@ -874,7 +901,8 @@ __MAP_SVG__<div class="tq tq1" id="tq1"><svg class="tp-ping" width="18" height="
 </div>
 <div class="mc mc-wide" id="mc-process">
 <h3 class="mc-h"><button type="button" class="mc-btn" id="mcb-process" aria-expanded="false" aria-controls="mcp-process">
-<span class="mc-t"><span class="mc-n">02</span><span class="mc-title">Why use Northing</span><span class="mc-d">What it saves you, and what you can’t get elsewhere.</span></span><svg class="mc-chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.5 5l5 5-5 5"/></svg><span class="tiles" aria-hidden="true">__WHY_TILES__</span></button></h3>
+<span class="mc-t"><span class="mc-n">02</span><span class="mc-title">Why use Northing</span><span class="mc-d">What it saves you, and what you can’t get elsewhere.</span></span><span class="mc-g mc-g2"><svg class="g-why" viewBox="0 0 120 100" aria-hidden="true"><path d="M30 8 H90 L112 34 H8 Z" fill="#3A353B"/><path d="M8 34 H112 L60 96 Z" fill="#2E3337"/>
+<path d="M44 8 H76 L84 34 H36 Z" fill="#5B2E40"/><path d="M36 34 H84 L60 96 Z" fill="#D9335F"/><path d="M30 8 L44 8 L36 34 L8 34 Z" fill="#45404A"/></svg></span><svg class="mc-chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.5 5l5 5-5 5"/></svg><span class="tiles" aria-hidden="true">__WHY_TILES__</span></button></h3>
 <div class="mc-p" id="mcp-process" role="region" aria-labelledby="mcb-process"><div class="mc-in"><div class="mc-body">
 <div class="px"><div class="px-tabs" role="tablist" aria-label="Why use Northing">__WHY_TABS__</div><div class="px-panes">__WHY_PANES__</div></div>
 </div></div></div>
@@ -930,7 +958,7 @@ __MAP_SVG__<div class="tq tq1" id="tq1"><svg class="tp-ping" width="18" height="
 </div></section>
 
 <section id="faq" aria-labelledby="h-faq"><div class="wrap">
-<h2 id="h-faq">Questions</h2>
+<h2 id="h-faq">Questions</h2><p class="faq-sub">Short answers on the data, the method and access.</p>
 <div class="faq">
 <details><summary>Where does the data come from?</summary><p>Annual accounts filed at Companies House, usually three or four years per company, and the register of people with significant control. Recent deals not yet on the register are added by hand with a source.</p></details>
 <details><summary>How often is it refreshed?</summary><p>Every Monday. New filings are read on the first of each month, so each company’s accounts stay current.</p></details>
@@ -938,7 +966,7 @@ __MAP_SVG__<div class="tq tq1" id="tq1"><svg class="tp-ping" width="18" height="
 <details><summary>Why are only the top 10 in depth?</summary><p>Deep dives take hand checks against the filings. They start with the strongest targets and widen over time.</p></details>
 <details><summary>Can the thesis be tailored?</summary><p>Each sector runs on one settings file: size band, weights, business types and price ranges. A fund's own thesis could be set up the same way; this is part of the plan for the platform rather than a service offered today.</p></details>
 <details><summary>Is this investment advice?</summary><p>No. It is information drawn from public filings, with sources, to help decide where to look.</p></details>
-<details><summary>Is there a charge?</summary><p>No. Access is complimentary for now.</p></details>
+<details class="faq-cost"><summary>What does it cost?</summary><p>Nothing. Access is complimentary for now.</p></details>
 </div>
 </div></section>
 
