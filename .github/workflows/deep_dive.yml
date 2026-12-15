@@ -338,7 +338,9 @@ jobs:
           CH_API_KEY: ${{ secrets.CH_API_KEY }}
           STAGE: score
           SECTORS: ${{ inputs.sectors }}
-        run: python scripts/first_pass.py 2>&1 | tee data/sectors/score_log.txt
+        run: |
+          set -o pipefail
+          python scripts/first_pass.py 2>&1 | tee data/sectors/score_log.txt
       - name: Save the results to this branch
         run: |
           git config user.name "screener-bot"

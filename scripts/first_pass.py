@@ -209,7 +209,7 @@ def score_sector(sector):
         print(f'PFI list: {before} -> {len(U)} companies after exact name or number matching', flush=True)
     parts = [pd.read_csv(p, dtype={'CompanyNumber': str}) for p in sorted(glob.glob(f'{BASE}/{sector}/financials_*.csv'))]
     F = pd.concat(parts, ignore_index=True).drop_duplicates('CompanyNumber')
-    F = F.drop(columns=[c for c in F.columns if c in ('CompanyName',)]).merge(U, on='CompanyNumber', how='left')
+    F = F.drop(columns=[c for c in F.columns if c in ('CompanyName',)]).merge(U, on='CompanyNumber', how='inner')
     funnel = {'sector': sector, 'universe': len(U), 'accounts_read': int(F['turnover'].notna().sum()),
               'status': F['status'].value_counts().to_dict()}
     D = F[F['status'].isin(['Shortlist', 'Watchlist (loss-making)', 'In band, EBITDA unknown'])].copy().reset_index(drop=True)
