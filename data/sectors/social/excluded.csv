@@ -1,17 +1,7 @@
 CompanyName,CompanyNumber,segment,turnover,excluded_reason
-HEALTH MANAGEMENT (CARLISLE) LIMITED,02804172,PFI/PF2: Department of Health and Social Care (DHSC),29131000.0,Duplicate of HEALTH MANAGEMENT (CARLISLE) HOLDINGS LIMITED
-CONSORT HEALTHCARE (DURHAM) LIMITED,03475720,PFI/PF2: Department of Health and Social Care (DHSC),19268251.0,Duplicate of CONSORT HEALTHCARE (DURHAM) HOLDINGS LIMITED
 AGECROFT PRISON MANAGEMENT LIMITED,03509050,PFI/PF2: Ministry of Justice (MOJ),57107000.0,Foreign-owned subsidiary (not buyable on its own): Cca (Uk) Limited
 MERCIA WASTE MANAGEMENT LIMITED,03525188,"PFI/PF2: Department for Environment, Food and Rural Affairs (DEFRA)",74224000.0,Foreign-owned subsidiary (not buyable on its own): Fcc Recycling (Uk) Limited
-ASHFORD PRISON SERVICES LIMITED,04334205,PFI/PF2: Ministry of Justice (MOJ),45547000.0,Duplicate of ASHFORD PRISON SERVICES HOLDINGS LIMITED
-PETERBOROUGH PRISON MANAGEMENT LIMITED,04350276,PFI/PF2: Ministry of Justice (MOJ),57862000.0,Duplicate of PETERBOROUGH PRISON MANAGEMENT HOLDINGS LIMITED
-HEALTHCARE SUPPORT (NEWCASTLE) LIMITED,04401832,PFI/PF2: Department of Health and Social Care (DHSC),24721000.0,Duplicate of HEALTHCARE SUPPORT (NEWCASTLE) HOLDINGS LIMITED
-ROAD MANAGEMENT SERVICES (DARRINGTON) LIMITED,04612119,PFI/PF2: Department for Transport (DfT),38943000.0,Duplicate of ROAD MANAGEMENT SERVICES (DARRINGTON) HOLDINGS LIMITED
 LIGHTING FOR STAFFORDSHIRE LIMITED,04636331,PFI/PF2: Department for Transport (DfT),10605553.0,Foreign-owned subsidiary (not buyable on its own): Lighting For Staffordshire Holdings Limited
-FALCON SUPPORT SERVICES LIMITED,04980216,PFI/PF2: Ministry of Defence (MOD),26058000.0,Duplicate of FALCON SUPPORT SERVICES (HOLDINGS) LIMITED
 INVESTORS IN THE COMMUNITY (LEEDS SCHOOLS) LIMITED,05338686,PFI/PF2: Department for Education (DfE),11865000.0,Foreign-owned subsidiary (not buyable on its own): Investors In The Community (Leeds Schools) Holding Company Limited
 RE3 LIMITED,05663734,"PFI/PF2: Department for Environment, Food and Rural Affairs (DEFRA)",30932000.0,Foreign-owned subsidiary (not buyable on its own): Re3 Holding Limited
-FORTH HEALTH LIMITED,05986479,PFI/PF2: Scottish Government,49342000.0,Duplicate of FORTH HEALTH HOLDINGS LIMITED
-FORTH HEALTH HOLDINGS LIMITED,05986955,PFI/PF2: Scottish Government,49342000.0,Foreign-owned subsidiary (not buyable on its own): Palio (No 11) Limited
-INTEQ SERVICES LTD.,06554511,PFI/PF2: Ministry of Defence (MOD),23577000.0,Duplicate of INTEQ SERVICES (HOLDINGS) LTD
-GLASGOW HEALTHCARE FACILITIES LIMITED,SC290719,PFI/PF2: Scottish Government,11290000.0,Duplicate of GLASGOW HEALTHCARE FACILITIES (HOLDINGS) LIMITED
+FORTH HEALTH LIMITED,05986479,PFI/PF2: Scottish Government,49342000.0,Foreign-owned subsidiary (not buyable on its own): Forth Health Holdings Limited

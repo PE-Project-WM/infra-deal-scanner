@@ -188,25 +188,70 @@
 PFI list columns used: {'name': 'SPV Name', 'number': 'SPV Company Number', 'project': 'Project Name', 'department': 'Department', 'end': 'Contract expiry date'}
 PFI list: 654 projects with an SPV name
 PFI list: 970 -> 618 companies after exact name or number matching
-Traceback (most recent call last):
-  File "/home/runner/work/infra-deal-scanner/infra-deal-scanner/scripts/first_pass.py", line 442, in <module>
-    score_sector(s)
-  File "/home/runner/work/infra-deal-scanner/infra-deal-scanner/scripts/first_pass.py", line 279, in score_sector
-    D['excluded_reason'] = D.apply(exclusion, axis=1)
-                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/core/frame.py", line 15427, in apply
-    return op.apply().__finalize__(self, method="apply")
-           ^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/core/apply.py", line 1106, in apply
-    return self.apply_standard()
-           ^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/core/apply.py", line 1334, in apply_standard
-    results, res_index = self.apply_series_generator()
-                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/core/apply.py", line 1350, in apply_series_generator
-    results[i] = self.func(v, *self.args, **self.kwargs)
-                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/infra-deal-scanner/infra-deal-scanner/scripts/first_pass.py", line 275, in exclusion
-    return 'Duplicate of ' + r['duplicate_of']
-           ~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~
-TypeError: can only concatenate str (not "float") to str
+{
+ "sector": "social",
+ "universe": 618,
+ "accounts_read": 134,
+ "status": {
+  "PDF scan (check by hand or OCR later)": 464,
+  "Outside size band": 104,
+  "Shortlist": 29,
+  "Digital accounts, turnover not found": 16,
+  "No accounts found": 4,
+  "Watchlist (loss-making)": 1
+ },
+ "in_size_band": 30,
+ "after_sector_call_and_cleaning": 24,
+ "profitable_ranked": 23,
+ "needs_sector_check": 0,
+ "loss_making": 1,
+ "realistic_targets": 23,
+ "realistic_in_thesis": 23,
+ "by_ownership": {
+  "Likely sponsor-owned (check)": 20,
+  "UK group, owner-managed": 3
+ },
+ "by_type": {
+  "project_company": 23
+ },
+ "by_segment": {
+  "PFI/PF2: Scottish Government": 8,
+  "PFI/PF2: Department of Health and Social Care (DHSC)": 5,
+  "PFI/PF2: Ministry of Defence (MOD)": 4,
+  "PFI/PF2: Department for Transport (DfT)": 2,
+  "PFI/PF2: Ministry of Justice (MOJ)": 2,
+  "PFI/PF2: Department for Work and Pensions (DWP)": 1,
+  "PFI/PF2: Department for Education (DfE)": 1
+ },
+ "confidence": {
+  "Low": 21,
+  "Medium": 2
+ },
+ "built": "2026-12-15"
+}
+ rank                                      CompanyName  score   business_type relevance confidence                                           accessibility
+    1           HEALTHCARE SUPPORT (NEWCASTLE) LIMITED   90.0 project_company        IN        Low                  Medium: owned via a UK holding company
+    2    ROAD MANAGEMENT SERVICES (DARRINGTON) LIMITED   88.5 project_company        IN        Low Medium: sponsor-owned, sale timing depends on hold year
+    3 GLASGOW HEALTHCARE FACILITIES (HOLDINGS) LIMITED   84.8 project_company        IN        Low Medium: sponsor-owned, sale timing depends on hold year
+    4      KENT AND EAST SUSSEX WEALD HOSPITAL LIMITED   84.7 project_company        IN        Low                  Medium: owned via a UK holding company
+    5      INVESTORS IN THE COMMUNITY (BUXTON) LIMITED   82.6 project_company        IN        Low Medium: sponsor-owned, sale timing depends on hold year
+    6                    INNOVATE EAST LOTHIAN LIMITED   77.7 project_company        IN        Low                  Medium: owned via a UK holding company
+    7               SUMMIT HEALTHCARE (DUDLEY) LIMITED   77.4 project_company        IN        Low Medium: sponsor-owned, sale timing depends on hold year
+    8                     ALERT COMMUNICATIONS LIMITED   77.0 project_company        IN     Medium Medium: sponsor-owned, sale timing depends on hold year
+    9            PPP SERVICES (NORTH AYRSHIRE) LIMITED   76.6 project_company        IN        Low Medium: sponsor-owned, sale timing depends on hold year
+   10              CONSORT HEALTHCARE (DURHAM) LIMITED   75.8 project_company        IN        Low Medium: sponsor-owned, sale timing depends on hold year
+   11               SUMMIT HEALTHCARE (WISHAW) LIMITED   74.2 project_company        IN        Low Medium: sponsor-owned, sale timing depends on hold year
+   12                            CATCHMENT TAY LIMITED   74.0 project_company        IN        Low Medium: sponsor-owned, sale timing depends on hold year
+   13                              BRISTOL PFI LIMITED   73.9 project_company        IN        Low Medium: sponsor-owned, sale timing depends on hold year
+   14           PETERBOROUGH PRISON MANAGEMENT LIMITED   72.5 project_company        IN        Low Medium: sponsor-owned, sale timing depends on hold year
+   15             HEALTH MANAGEMENT (CARLISLE) LIMITED   71.8 project_company        IN        Low Medium: sponsor-owned, sale timing depends on hold year
+# First pass: new sectors (provisional)
+
+Built 2026-12-15. Same scoring as digital (method v4) with each sector's settings in config/thesis/. Nothing checked by hand: one year of accounts, automatic sector calls, ownership from the register. Realistic targets = ranked companies whose ownership reads founder-owned, sponsor-owned or owned through a UK holding company.
+
+| Sector | Companies under the codes | Accounts read | In the £10-250m band | Ranked (profitable, in sector) | Realistic targets | of which IN the thesis | Loss-making | Needs a sector check |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| grid_heat | 2190 | 509 | 306 | 9 | 8 | 7 | 1 | 0 |
+| water_waste | 858 | 390 | 308 | 196 | 177 | 111 | 20 | 0 |
+| transport | 989 | 383 | 303 | 120 | 112 | 13 | 11 | 0 |
+| social | 618 | 134 | 30 | 23 | 23 | 23 | 1 | 0 |

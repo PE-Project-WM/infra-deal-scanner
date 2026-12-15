@@ -1,42 +1,40 @@
 {
  "sector": "social",
- "universe": 970,
- "accounts_read": 160,
+ "universe": 618,
+ "accounts_read": 134,
  "status": {
-  "PDF scan (check by hand or OCR later)": 724,
-  "Outside size band": 119,
-  "Digital accounts, turnover not found": 75,
-  "Shortlist": 40,
-  "No accounts found": 11,
+  "PDF scan (check by hand or OCR later)": 464,
+  "Outside size band": 104,
+  "Shortlist": 29,
+  "Digital accounts, turnover not found": 16,
+  "No accounts found": 4,
   "Watchlist (loss-making)": 1
  },
- "in_size_band": 41,
- "after_sector_call_and_cleaning": 25,
- "profitable_ranked": 24,
+ "in_size_band": 30,
+ "after_sector_call_and_cleaning": 24,
+ "profitable_ranked": 23,
  "needs_sector_check": 0,
  "loss_making": 1,
- "realistic_targets": 24,
- "realistic_in_thesis": 24,
+ "realistic_targets": 23,
+ "realistic_in_thesis": 23,
  "by_ownership": {
   "Likely sponsor-owned (check)": 20,
-  "UK group, owner-managed": 3,
-  "Founder or family-owned": 1
+  "UK group, owner-managed": 3
  },
  "by_type": {
-  "project_company": 24
+  "project_company": 23
  },
  "by_segment": {
   "PFI/PF2: Scottish Government": 8,
   "PFI/PF2: Department of Health and Social Care (DHSC)": 5,
   "PFI/PF2: Ministry of Defence (MOD)": 4,
-  "PFI/PF2: Ministry of Justice (MOJ)": 2,
   "PFI/PF2: Department for Transport (DfT)": 2,
-  "PFI/PF2: Ministry of Housing, Communities and Local Government (MHCLG)": 1,
+  "PFI/PF2: Ministry of Justice (MOJ)": 2,
   "PFI/PF2: Department for Work and Pensions (DWP)": 1,
   "PFI/PF2: Department for Education (DfE)": 1
  },
  "confidence": {
-  "Low": 22,
+  "Low": 21,
   "Medium": 2
  },
  "built": "2026-12-15"
