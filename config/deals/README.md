@@ -22,3 +22,11 @@ codes or add the deal targets by name in the deep pass.
   about 0.24x sales while loss-making (Dec 2026).
 - PFI equity: valued by DCF; listed funds' weighted discount rates 7.6% (BBGI, Dec 2024), 8.4–8.5% (HICL, Mar 2025
   and Mar 2026), 9.1% (INPP, FY25); secondary sales at or above carrying value.
+
+## Where the bought companies are registered (data/sectors/deal_codes.csv, 16 Dec 2026)
+41 of the 65 targets were found on the register by name. 20 of those 41 are registered under a code the sector lists
+already cover; most of the other 21 are holding companies (70100 head office activities, 64209 holding companies,
+82990 business support), not companies under a missing operating code. So the fix is not more industry codes but
+climbing from each listed operating company to its UK holding company (the register walk already finds the parent
+numbers) and ranking the group where the holding company files group accounts. Social: the PFI list names project
+companies, while deals are struck at fund or holding level, so matches need the project name, not the buyer.
