@@ -49,3 +49,190 @@ Companies with a number to check: 41
 1221                             MERIT INCENTIVES EUROPE LTD   14367533.0  2.676800e+04          0.002           -0.017                  FROM TEXT, check                EBITDA margin under 0.5% (check scale)
 1231                  WORLDLINE MERCHANT SERVICES UK LIMITED   15997301.0  1.800369e+06          0.113          518.342                            Tagged                            turnover growth above 300%
 1240                                             CALITII LTD   24147588.0  3.739111e+06          0.155            6.739                  FROM TEXT, check                            turnover growth above 300%
+25/1308 | 0.5 min
+50/1308 | 0.9 min
+75/1308 | 1.3 min
+100/1308 | 1.7 min
+125/1308 | 2.2 min
+150/1308 | 2.6 min
+175/1308 | 3.1 min
+200/1308 | 6.5 min
+225/1308 | 7.0 min
+250/1308 | 7.5 min
+275/1308 | 8.0 min
+300/1308 | 8.5 min
+325/1308 | 9.0 min
+350/1308 | 11.4 min
+375/1308 | 11.8 min
+400/1308 | 12.2 min
+425/1308 | 12.7 min
+450/1308 | 17.2 min
+475/1308 | 17.6 min
+500/1308 | 18.0 min
+525/1308 | 18.5 min
+550/1308 | 18.8 min
+575/1308 | 22.2 min
+600/1308 | 22.6 min
+625/1308 | 23.1 min
+650/1308 | 23.5 min
+675/1308 | 28.0 min
+700/1308 | 28.5 min
+725/1308 | 28.9 min
+750/1308 | 29.3 min
+775/1308 | 32.8 min
+800/1308 | 33.3 min
+825/1308 | 33.7 min
+850/1308 | 34.1 min
+875/1308 | 38.7 min
+900/1308 | 39.1 min
+925/1308 | 39.5 min
+950/1308 | 40.0 min
+975/1308 | 43.4 min
+1000/1308 | 43.7 min
+1025/1308 | 44.1 min
+1050/1308 | 44.4 min
+1075/1308 | 44.8 min
+1100/1308 | 45.0 min
+1125/1308 | 49.4 min
+1150/1308 | 49.7 min
+1175/1308 | 50.0 min
+1200/1308 | 50.4 min
+1225/1308 | 50.6 min
+1250/1308 | 54.0 min
+1275/1308 | 54.4 min
+1300/1308 | 54.8 min
+1308/1308 | 54.9 min
+Ownership overrides applied: 45
+
+ownership
+UK group, owner-managed          287
+Founder or family-owned          278
+Foreign-owned subsidiary         267
+Unknown                          219
+Likely sponsor-owned (check)     218
+Employee-owned (EOT)              25
+Part of a larger group            10
+Sponsor-owned, recent entry        3
+Foreign parent, founder group      1
+Duplicates found: 97
+                                            CompanyName                                            duplicate_of     turnover
+40                 APPLIED SATELLITE TECHNOLOGY LIMITED                             APPLIED SATELLITE GROUP LTD   47991820.0
+55                        BACKOFFICE ASSOCIATES LIMITED               BACKOFFICE ASSOCIATES EUROPE (UK) LIMITED   36178500.0
+62                                          BISTECH PLC                                       BISTECH GROUP PLC   23160860.0
+85                           CITYFIBRE HOLDINGS LIMITED               CITYFIBRE INFRASTRUCTURE HOLDINGS LIMITED   14260000.0
+87                                    CITYFIBRE LIMITED               CITYFIBRE INFRASTRUCTURE HOLDINGS LIMITED  113695000.0
+88                     CITYFIBRE METRO NETWORKS LIMITED               CITYFIBRE INFRASTRUCTURE HOLDINGS LIMITED   13474000.0
+105                                CONTENT GURU LIMITED                          REDWOOD TECHNOLOGIES GROUP LTD   46142900.0
+108                        CONVERGENCE HOLDINGS LIMITED           CONVERGENCE GROUP (WIRELESS) NETWORKS LIMITED   38503000.0
+120                                      DATATONIC LTD.                                  DATATONIC HOLDINGS LTD   21029436.0
+130                      DYNAMIC MOBILE BILLING LIMITED                          OXYGEN8 COMMUNICATIONS LIMITED   28568000.0
+153                       EVERO ENERGY HOLDINGS LIMITED                              EVERO ENERGY GROUP LIMITED   73524000.0
+154                       EVERO ENERGY SERVICES LIMITED                              EVERO ENERGY GROUP LIMITED   15702000.0
+160                                 FIBRUS NETWORKS LTD                                              FIBRUS LTD   24397985.0
+166                                FOUNDEVER GB LIMITED                                FOUNDEVER EUROPE LIMITED  139202000.0
+177                GLOBAL RADIODATA COMMUNICATIONS LTD.        GLOBAL RADIODATA COMMUNICATIONS HOLDINGS LIMITED   27406209.0
+221                               KCOM HOLDINGS LIMITED                                      KCOM GROUP LIMITED   96203000.0
+230                       LINE MANAGEMENT GROUP LIMITED                                           LMGIQ LIMITED   29622687.0
+246              MIDLANDS RADIOTELEPHONE CENTRE LIMITED                                THE BADGER GROUP LIMITED   12573185.0
+253                             MONTY UK GLOBAL LIMITED                                    MONTY MOBILE LIMITED   96265933.0
+261                                    NANCLACH LIMITED                              BREEZE BIDCO (TNC) LIMITED   16778000.0
+301                                 PROCO PRINT LIMITED                      PRECISION PROCO (HOLDINGS) LIMITED   29486551.0
+310                        REDWOOD TECHNOLOGIES LIMITED                          REDWOOD TECHNOLOGIES GROUP LTD   31026574.0
+313                                            RETN LTD                                       RETN NETWORKS LTD   17998908.0
+316                            ROC TECHNOLOGIES LIMITED                   ROC TRANSFORMATION (HOLDINGS) LIMITED   57062000.0
+340                                    SONOVATE LIMITED                 SONOVATE INTERNATIONAL HOLDINGS LIMITED   18618933.0
+357                            TARGET SERVICING LIMITED                                    TARGET GROUP LIMITED   26789000.0
+368                              TERRASTAR GNSS LIMITED                                         VERIPOS LIMITED   10530150.0
+376                                        TOOB LIMITED                                          TT2026 LIMITED   26057000.0
+400                                 VIBEROPTIX OPCO LTD                                              FIBRUS LTD   46804004.0
+403                                VOICE MOBILE LIMITED                               DAISY COMMUNICATIONS LTD.   10549000.0
+416                                 X-ON HEALTH LIMITED                                     SAINT TOPCO LIMITED   30399814.0
+417                                    XLN TELECOM LTD.                               DAISY COMMUNICATIONS LTD.   40642000.0
+451                               MAZUMA MOBILE LIMITED                        LANCASTER GROUP HOLDINGS LIMITED   46014275.0
+456                             HENEGHAN & SONS LIMITED                               HENEGHAN HOLDINGS LIMITED   41668711.0
+477                                   ONESTREAM LIMITED                                  RIDOWN CAPITAL LIMITED   28996086.0
+485                                         WANSTOR LTD                                       WANSTOR GROUP LTD   26932437.0
+492                                   PADERO SOLAER LTD                                             SUMANDO LTD   25490037.0
+502                   SPITFIRE NETWORK SERVICES LIMITED                    SPITFIRE TECHNOLOGY HOLDINGS LIMITED   22378763.0
+514                                  ABZORB SYSTEMS LTD                                        ABZORB GROUP LTD   19614543.0
+519                            UNILINK SOFTWARE LIMITED                               THE UNILINK GROUP LIMITED   18420146.0
+522                 THE NETWORKING PEOPLE (TNP) LIMITED                                   THE WIGGETT GROUP LTD   18099102.0
+533                               ELITETELE.COM LIMITED                       NEW TECHNOLOGY GROUP HOLDINGS PLC   16889840.0
+537                    TAILOR MADE TECHNOLOGIES LIMITED                         GLOBAL 4 COMMUNICATIONS LIMITED   15663157.0
+539                      HUTCHISON TECHNOLOGIES LIMITED                                       HUTCHISON LIMITED   15444387.0
+561                        ASSET SERVICES GROUP LIMITED                                   PROJECT PENNY LIMITED   12836723.0
+569                               TALK STRAIGHT LIMITED                          TALK STRAIGHT HOLDINGS LIMITED   12319667.0
+572                 MMX COMMUNICATIONS SERVICES LIMITED                                         TXO SYSTEMS LTD   11872782.0
+583                    TALKTALK BUSINESS DIRECT LIMITED                                    TFP TELECOMS LIMITED   78040000.0
+624                        BETHELL CONSTRUCTION LIMITED                              BETHELL GROUP HOLDINGS LTD   70092784.0
+633                                  VALLECTRIC LIMITED                           VALLECTRIC (HOLDINGS) LIMITED   10781391.0
+642                  CHEETHAM HILL CONSTRUCTION LIMITED                                       DRILLWAVE LIMITED   27149440.0
+651                      TRUSTLAND CONSTRUCTION LIMITED                              TRUSTLAND HOLDINGS LIMITED   15030004.0
+672                         HEYROD CONSTRUCTION LIMITED                                     HEYROD HOLDINGS LTD   24426850.0
+674                                   WRIGHT BUILD LTD.                      JOHN TURNER CONSTRUCTION GROUP LTD   10662742.0
+676                  SIGHT AND SOUND TECHNOLOGY LIMITED                                     SECKLOE 402 LIMITED   33979538.0
+694                        KIRKMAN AND JOURDAIN LIMITED               KIRKMAN AND JOURDAIN CONSTRUCTION LIMITED   25464893.0
+715      INFORMATION AND DATA NETWORKS SUPPLIES LIMITED                                   IDNS HOLDINGS LIMITED   19723988.0
+719               PBS CONSTRUCTION (NORTH EAST) LIMITED                              PBS CONSTRUCTION GROUP LTD   26674320.0
+720                                      NVIRON LIMITED                                        NVIRON GROUP LTD   15579375.0
+722                           EAST WEST CONNECT LIMITED                                 EAST WEST GROUP LIMITED   52414870.0
+732                                        CEMA LIMITED                                          CEMA GROUP LTD   31871739.0
+757              BRIDGES (ELECTRICAL ENGINEERS) LIMITED                                   BRIDGES TOPCO LIMITED   50007448.0
+765                             THE CONFIG TEAM LIMITED                                             TC TEAM LTD   22179216.0
+771                                     OPENBET LIMITED                            OPENBET TECHNOLOGIES LIMITED   59107000.0
+805              HARLAXTON ENGINEERING SERVICES LIMITED                              HARLAXTON HOLDINGS LIMITED   17603787.0
+820                                          UNRVLD LTD                                 UNRVLD HOLDINGS LIMITED   18201334.0
+824                                  SWITCHSHOP LIMITED                             SWITCHSHOP HOLDINGS LIMITED   30214047.0
+832                                  GIVING.COM LIMITED                                    BLACKBAUD GLOBAL LTD   67582058.0
+836                                    CISILION LIMITED                                CISILION (GROUP) LIMITED   74828442.0
+857                         MWAY COMMUNICATIONS LIMITED                                           NOTUL LIMITED   23754681.0
+873                          UBDS IT CONSULTING LIMITED                                 UBDS GROUP HOLDINGS LTD   28189190.0
+893                EVOLUTION TECHNICAL SERVICES LIMITED            EVOLUTION TECHNICAL SERVICES (GROUP) LIMITED   10568474.0
+898                  SLEAFORD BUILDING SERVICES LIMITED                      SLEAFORD BUILDING HOLDINGS LIMITED   12844387.0
+916                              TPT FIRE PROJECTS LTD.                             TPT FIRE SYSTEMS GROUP LTD.   23099129.0
+955                STERLING SERVICES (NORTHERN) LIMITED                      STERLING SERVICES HOLDINGS LIMITED   14415303.0
+959                               ATECH SUPPORT LIMITED                                        IOMART GROUP PLC   44408804.0
+997                        ELECTRACOM PROJECTS (UK) LTD                                   IKAN PROJECTS LIMITED   25988912.0
+1001                          IKONIC TECHNOLOGY LIMITED                      IKONIC TECHNOLOGY HOLDINGS LIMITED   70372552.0
+1003                        TRIPLEPLAY SERVICES LIMITED                    TRIPLEPLAY SERVICES HOLDINGS LIMITED   21895328.0
+1019                         MISCO TECHNOLOGIES LIMITED                                 THE MISCO GROUP LIMITED  119328709.0
+1032                        THE INFORMATION LAB LIMITED                         THE INFORMATION LAB HOLDING LTD   39215064.0
+1033                          TOTUS ENGINEERING LIMITED                TOTUS ENGINEERING GROUP HOLDINGS LIMITED   39737009.0
+1043                                GLOSTER MEP LIMITED                                               MAYA5 LTD   45193785.0
+1070  THE CASTLE BUILDING SERVICES ORGANISATION LIMITED                                 THE FISER GROUP LIMITED   66294923.0
+1079                   SOFYNE ACTIVE TECHNOLOGY LIMITED                                   CALIX HOLDING LIMITED   14691935.0
+1125                   HSO ENTERPRISE SOLUTIONS LIMITED                                  HSO UK HOLDING LIMITED   56623594.0
+1144                                CDS SUPPORT LIMITED                     CORPORATE DOCUMENT SERVICES LIMITED   20656364.0
+1202                       THE CONSTRUCTION HUB LIMITED                               THE UNILINK GROUP LIMITED   19732123.0
+1207                     MIDA CIVIL ENGINEERING LIMITED                                   MIDA HOLDINGS LIMITED  110733127.0
+1238                         CLOUDCLEVR INVESTMENTS LTD                             CLOUDCLEVR HOLDINGS LIMITED   31149980.0
+1240                                        CALITII LTD                                       SYNECHRON LIMITED   24147588.0
+1250                                          P MCK LTD                                   PMCK HOLDINGS LIMITED   16850070.0
+1256            LAGAN AVIATION & INFRASTRUCTURE LIMITED  LAGAN AVIATION & INFRASTRUCTURE GROUP HOLDINGS LIMITED  105025953.0
+1265                         TOUGH CONSTRUCTION LIMITED                         TOUGH CIVIL ENGINEERING LIMITED   61528646.0
+1280             ORIGO SECURE INTERNET SERVICES LIMITED                                  ORIGO SERVICES LIMITED   17425000.0
+1291                  SYNERGY CIVIL ENGINEERING LIMITED                     SYNERGY HOLDINGS (SCOTLAND) LIMITED   19441189.0
+1301                         EQUATOR (SCOTLAND) LIMITED                          EQUATOR GROUP HOLDINGS LIMITED   15602885.0
+relevance
+OUT         936
+UNSURE      196
+ADJACENT    102
+IN           74
+Candidates: 1308 | going forward: 155 | excluded: 1153
+
+Going forward, by status:
+status
+Shortlist                  100
+Watchlist (loss-making)     32
+In band, EBITDA unknown     23
+
+Shortlist going forward, by relevance and ownership:
+ownership  Employee-owned (EOT)  Foreign parent, founder group  Founder or family-owned  Likely sponsor-owned (check)  Sponsor-owned, recent entry  UK group, owner-managed  Unknown  All
+relevance                                                                                                                                                                                
+ADJACENT                      1                              0                       19                            17                            1                       11        8   57
+IN                            2                              1                        8                             5                            1                        5        1   23
+UNSURE                        0                              0                        6                             4                            0                        7        3   20
+All                           3                              1                       33                            26                            2                       23       12  100
+
+PLCs to check are not listed: ['BISTECH GROUP PLC', 'NEW TECHNOLOGY GROUP HOLDINGS PLC']
+Saved candidates_clean.csv and excluded_log.csv to data/outputs
