@@ -106,14 +106,10 @@
       "net_debt_comfort_x": 5.0,
       "visibility_default": 0.8,
       "price_range": {
-        "low": 12.0,
-        "mid": 15.0,
-        "high": 18.0,
-        "why": "Digital price ranges carried over for the first pass; to be set from deals in this sector in the deep pass.",
-        "sources": [
-          "https://mobileworldlive.com/network-tech/liberty-global-dumps-vodafoneziggo-tower-assets",
-          "https://www.sorainen.com/?p=116246"
-        ]
+        "low": 9.0,
+        "mid": 11.0,
+        "high": 13.0,
+        "why": "Owners of water networks and waste treatment assets (energy from waste, landfill, treatment plants): water deals worldwide averaged about 10.8x EBITDA in 2025 (Roland Berger, May 2026, small sample); infrastructure funds bought UK waste treatment platforms (Enva by I Squared, Apr 2023, over £600m; Augean by Ancala and Fiera). Below digital network owners (12-18x) because of volume and commodity exposure. Water deep pass, 16 Dec 2026."
       },
       "debt_turns": 5.0,
       "hurdle_irr": 0.12
@@ -134,7 +130,7 @@
         "low": 6.0,
         "mid": 7.0,
         "high": 8.0,
-        "why": "Digital price ranges carried over for the first pass; to be set from deals in this sector in the deep pass."
+        "why": "Waste collection and recycling services: listed European specialty-waste companies traded at 5.5-6.6x 2025E EV/EBITDA, median 6.1x, 5-year average 7.4x (Raymond James, Fall 2025); a control premium puts private deals around 6-8x. Water deep pass, 16 Dec 2026."
       },
       "debt_turns": 3.0,
       "hurdle_irr": 0.2
@@ -155,7 +151,7 @@
         "low": 5.0,
         "mid": 6.0,
         "high": 7.0,
-        "why": "Digital price ranges carried over for the first pass; to be set from deals in this sector in the deep pass."
+        "why": "Water and drainage contractors: UK network contractor deals at about 3.8x (Mitie / ESM Power, 2024) to about 8.7x (Renew / Excalon, 2024); water civils platforms bought by sponsors (M Group / BGEN, Adler & Allan / Glanville) at undisclosed prices. Water deep pass, 16 Dec 2026."
       },
       "debt_turns": 2.5,
       "hurdle_irr": 0.2
@@ -234,7 +230,8 @@
         "relevance": "IN",
         "type": "contractor"
       }
-    }
+    },
+    "_deep_pass": "Deep pass started 16 Dec 2026 (William): hand sector calls in config/sectors/water_waste_calls.csv; price ranges set from water and waste benchmarks (config/deals/README.md)."
   },
   "visibility_rules": [
     [
