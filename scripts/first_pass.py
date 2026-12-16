@@ -242,6 +242,14 @@ def score_sector(sector):
              for _, r in D.iterrows()]
     D['relevance'] = [c[0] for c in calls]
     D['relevance_reason'] = [c[1] for c in calls]
+    MC = f'{ROOT}/config/sectors/{sector}_calls.csv'   # sector calls made by hand (deep pass) override the automatic call
+    if os.path.exists(MC):
+        M = pd.read_csv(MC, dtype={'CompanyNumber': str}).drop_duplicates('CompanyNumber', keep='last').set_index('CompanyNumber')
+        for i in D.index[D['CompanyNumber'].isin(M.index)]:
+            m = M.loc[D.at[i, 'CompanyNumber']]
+            D.at[i, 'relevance'] = 'UNSURE' if m['call'] == 'CHECK' else m['call']
+            D.at[i, 'relevance_reason'] = f"{m['reason']} (call checked by hand, {m['checked_on']})"
+        print(f'{sector}: {D["CompanyNumber"].isin(M.index).sum()} sector calls made by hand', flush=True)
     if 'project' in D.columns:
         has = D['project'].fillna('').astype(str).str.len() > 0
         D.loc[has, 'relevance_reason'] = 'PFI/PF2 project company: ' + D.loc[has, 'project'].astype(str) + ' (HM Treasury list of current projects, March 2025)'
