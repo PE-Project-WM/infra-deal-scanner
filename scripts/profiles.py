@@ -18,7 +18,14 @@ HS = pd.read_csv(f'{OUT}/history_summary.csv', dtype={'CompanyNumber': str}).set
 BS = pd.read_csv(f'{CFG}/balance_sheet.csv', dtype={'CompanyNumber': str}).set_index('CompanyNumber') if os.path.exists(f'{CFG}/balance_sheet.csv') else pd.DataFrame()
 RM = pd.read_csv(f'{CFG}/revenue_mix.csv', dtype={'CompanyNumber': str}).set_index('CompanyNumber') if os.path.exists(f'{CFG}/revenue_mix.csv') else pd.DataFrame()
 _V = f'{os.path.dirname(OUT)}/ocr/verified.csv'
-OCR_CHECKED = pd.read_csv(_V, dtype={'CompanyNumber': str}).set_index('CompanyNumber')['result'].to_dict() if os.path.exists(_V) else {}
+_VC = pd.read_csv(_V, dtype={'CompanyNumber': str}).sort_values('checked_on').drop_duplicates('CompanyNumber', keep='last') if os.path.exists(_V) else pd.DataFrame(columns=['CompanyNumber', 'result', 'checked_on'])
+OCR_CHECKED = _VC.set_index('CompanyNumber')['result'].to_dict()
+CHECKED_ON = _VC.set_index('CompanyNumber')['checked_on'].astype(str).to_dict()
+
+
+def still_checked(num, filed):
+    """A check covers the filing that was latest when it was made; a newer filing is not covered."""
+    return num in OCR_CHECKED and (pd.isna(filed) or str(filed)[:10] <= CHECKED_ON.get(num, '')[:10])
 _IT = f'{OUT}/infra_test_latest.csv'   # infrastructure test (v4.1): shown, not scored
 IT = pd.read_csv(_IT, dtype={'CompanyNumber': str}).fillna('').set_index('CompanyNumber') if os.path.exists(_IT) else pd.DataFrame()
 NOTES = pd.read_csv(f'{CFG}/company_notes.csv', dtype={'CompanyNumber': str}) if os.path.exists(f'{CFG}/company_notes.csv') else pd.DataFrame(columns=['CompanyNumber', 'check'])
@@ -92,11 +99,11 @@ def checks(r):
             out.append(f"Sales up {pct(cagr if cagr is not None else g)} {'a year' if cagr is not None else 'in one year'}: check how much came from acquisitions or one-off contracts")
     if str(r['ebitda_basis']).startswith('ESTIMATE'):
         out.append('EBITDA is estimated because depreciation is not tagged: confirm from the accounts')
-    if str(r['figures_source']).startswith('OCR') and num in OCR_CHECKED:
+    if str(r['figures_source']).startswith('OCR') and still_checked(num, r.get('accounts_filed')):
         out.append('Figures were read by OCR and checked against the filing: ' + OCR_CHECKED[num])
     elif str(r['figures_source']).startswith('OCR'):
         out.append('Figures were read by OCR from scanned accounts: check every number against the filing')
-    elif str(r['figures_source']) != 'Tagged' and num in OCR_CHECKED:
+    elif str(r['figures_source']) != 'Tagged' and still_checked(num, r.get('accounts_filed')):
         out.append('Figures were read from the text of the accounts and checked against the filing: ' + OCR_CHECKED[num])
     elif str(r['figures_source']) != 'Tagged':
         out.append('Figures were read from the text of the accounts: check them against the filing')
