@@ -215,7 +215,7 @@ def score_sector(sector):
     U = pd.read_csv(f'{BASE}/{sector}/universe.csv', dtype={'CompanyNumber': str})
     U = pfi_filter(U, t)
     parts = [pd.read_csv(p, dtype={'CompanyNumber': str}) for p in sorted(glob.glob(f'{BASE}/{sector}/financials_*.csv'))]
-    F = pd.concat(parts, ignore_index=True).drop_duplicates('CompanyNumber')
+    F = pd.concat(parts, ignore_index=True).drop_duplicates('CompanyNumber', keep='last')   # financials_updates.csv (weekly refresh) sorts last and wins
     F = F.drop(columns=[c for c in F.columns if c in ('CompanyName',)]).merge(U, on='CompanyNumber', how='inner')
     if os.path.exists(OCR_FIN):   # scanned accounts read by OCR (STAGE=ocr_fetch, ocr_parse): fill their figures and activity
         import ocr_apply
@@ -586,6 +586,135 @@ def history_build():
     run_script('history.py')
 
 
+# ---------------------------------------------------------------- weekly refresh (scripts run by .github/workflows/sectors_weekly.yml)
+def read_one(num):
+    """Latest accounts of one company, as the read stage does; a scan is read by OCR straight away."""
+    import accounts as A
+    from universe_extend import activity
+    row = {'CompanyNumber': num}
+    item, err = A.latest_accounts(num)
+    if item:
+        row.update(accounts_type=item.get('type'), accounts_filed=item.get('date'),
+                   accounts_kind=(item.get('description') or '').replace('accounts-with-accounts-type-', ''))
+        raw, fmt, err = A.fetch_document(item['links']['document_metadata'])
+        row['format'] = fmt
+        if raw:
+            try:
+                row.update(A.parse_ixbrl(raw))
+                if row.get('turnover') is None:
+                    for k, v in A.from_text(raw).items():
+                        if row.get(k) is None:
+                            row[k] = v
+                else:
+                    row['figures_source'] = 'Tagged'
+                row['currency'] = A.currency_of(raw)
+                row['activity_text'] = activity(raw)
+            except Exception as e:
+                err = f'parse error: {e}'
+    row['error'] = err
+    return A.classify(A.add_ebitda(row))
+
+
+def refresh():
+    """Every company in the new sectors' lists: new accounts filed since they were last read are read again
+    (scans by OCR); then exit signals for the ranked companies. Run weekly, before the rescore."""
+    import accounts as A
+    since = (datetime.date.today() - datetime.timedelta(days=int(os.environ.get('LOOKBACK_DAYS', '8')))).isoformat()
+    log, todo_ocr = [], []
+    for s in NEW:
+        os.environ['SECTOR'] = s
+        U = pfi_filter(pd.read_csv(f'{BASE}/{s}/universe.csv', dtype={'CompanyNumber': str}), thesis(s))
+        F = pd.concat([pd.read_csv(p, dtype={'CompanyNumber': str}) for p in sorted(glob.glob(f'{BASE}/{s}/financials_*.csv'))])
+        last = F.drop_duplicates('CompanyNumber', keep='last').set_index('CompanyNumber')['accounts_filed'].astype(str).to_dict()
+        new = []
+        for num in U['CompanyNumber']:
+            r = A.get(f'{A.API}/company/{num}/filing-history', params={'category': 'accounts', 'items_per_page': 5})
+            items = [i for i in (r.json().get('items', []) if r is not None and r.status_code == 200 else []) if i.get('type') == 'AA']
+            if items and str(items[0].get('date')) > str(last.get(num, ''))[:10]:
+                new.append(num)
+        rows = [read_one(n) for n in new]
+        if rows:
+            up = f'{BASE}/{s}/financials_updates.csv'
+            old = pd.read_csv(up, dtype={'CompanyNumber': str}) if os.path.exists(up) else pd.DataFrame()
+            R = pd.DataFrame(rows)
+            pd.concat([old[~old['CompanyNumber'].isin(R['CompanyNumber'])] if len(old) else old, R]).to_csv(up, index=False)
+            todo_ocr += [r['CompanyNumber'] for r in rows if r.get('format') == 'pdf']
+        names = dict(zip(U['CompanyNumber'], U['CompanyName']))
+        log += [{'sector': s, 'CompanyNumber': n, 'CompanyName': names.get(n), 'event': 'new accounts filed'} for n in new]
+        print(f'{s}: {len(new)} companies filed new accounts', flush=True)
+    if todo_ocr:   # read the new scans now, then parse every scan again
+        import tempfile, ocr_fetch as O
+        os.makedirs(OCR_DIR, exist_ok=True)
+        for num in todo_ocr:
+            item, _ = A.latest_accounts(num)
+            if not item:
+                continue
+            doc_id = item['links']['document_metadata'].rstrip('/').split('/')[-1]
+            r = A.get(A.DOC_API + doc_id + '/content', headers={'Accept': 'application/pdf'})
+            if r is None or r.status_code != 200 or not r.content.startswith(b'%PDF'):
+                continue
+            with tempfile.NamedTemporaryFile(suffix='.pdf') as f:
+                f.write(r.content)
+                f.flush()
+                n = O.pages_in(f.name)
+                layer = O.text_layer(f.name, n)
+                pages = layer if sum(len(x.strip()) for x in layer) > 300 * max(1, min(n, 5)) else O.ocr_pages(f.name, n)
+            open(f"{OCR_DIR}/{num}_{item.get('date')}.txt", 'w').write(''.join(f'=== page {i + 1} ===\n{x}\n' for i, x in enumerate(pages) if x.strip()))
+        ocr_parse_all()
+    log += exit_signals(since)
+    pd.DataFrame(log, columns=['sector', 'CompanyNumber', 'CompanyName', 'event']).to_csv(f'{BASE}/weekly_events.csv', index=False)
+
+
+def exit_signals(since):
+    """Reasons to look (not proof), for ranked companies: a new owner on the register, or a new charge (bank or fund debt)."""
+    import accounts as A
+    own = ownership_lookup()
+    out = []
+    for s in NEW:
+        p = f'{BASE}/{s}/ranking_provisional.csv'
+        if not os.path.exists(p):
+            continue
+        R = pd.read_csv(p, dtype={'CompanyNumber': str})
+        for _, r in R.iterrows():
+            num = r['CompanyNumber']
+            kind, chain, _, _ = own(num)
+            if chain and ' > '.join(chain) != str(r.get('owner_chain') or ''):
+                out.append({'sector': s, 'CompanyNumber': num, 'CompanyName': r['CompanyName'], 'event': f'owner changed on the register: now {chain[0]}'})
+            c = A.get(f'{A.API}/company/{num}/charges', params={'items_per_page': 10})
+            for ch in (c.json().get('items', []) if c is not None and c.status_code == 200 else []):
+                if str(ch.get('created_on') or '') >= since:
+                    who = ', '.join(x.get('name', '') for x in ch.get('persons_entitled', []))
+                    out.append({'sector': s, 'CompanyNumber': num, 'CompanyName': r['CompanyName'], 'event': f'new charge registered in favour of {who}'})
+    print(f'{len(out)} exit signals', flush=True)
+    return out
+
+
+def weekly_note():
+    """data/sectors/updates/update_<date>.md: new filings, exit signals and top 10 moves per sector since the last ranking."""
+    today = datetime.date.today().isoformat()
+    os.makedirs(f'{BASE}/updates', exist_ok=True)
+    E = pd.read_csv(f'{BASE}/weekly_events.csv', dtype={'CompanyNumber': str}) if os.path.exists(f'{BASE}/weekly_events.csv') else pd.DataFrame(columns=['sector', 'CompanyName', 'event'])
+    lines = [f'# New sectors: weekly update {today} (provisional rankings)', '']
+    for s in NEW:
+        p = f'{BASE}/{s}/ranking_provisional.csv'
+        if not os.path.exists(p):
+            continue
+        R = pd.read_csv(p, dtype={'CompanyNumber': str})
+        prev_p = sorted(glob.glob(f'{BASE}/{s}/rankings/ranking_*.csv'))
+        prev = pd.read_csv(prev_p[-1], dtype={'CompanyNumber': str}) if prev_p else R
+        top, ptop = set(R.head(10)['CompanyName']), set(prev.head(10)['CompanyName'])
+        lines += [f'## {thesis(s)["sub_sector"]}', '',
+                  f'Top 10 entries: {", ".join(sorted(top - ptop)) or "none"}. Exits: {", ".join(sorted(ptop - top)) or "none"}.', '']
+        ev = E[E['sector'] == s]
+        lines += [f'- {r.CompanyName}: {r.event}' for r in ev.itertuples()] or ['- No new filings or signals.']
+        lines.append('')
+        os.makedirs(f'{BASE}/{s}/rankings', exist_ok=True)
+        R.to_csv(f'{BASE}/{s}/rankings/ranking_{today}.csv', index=False)
+    lines.append('*Signals are reasons to look, not proof. Names of individuals are left out.*')
+    open(f'{BASE}/updates/update_{today}.md', 'w').write('\n'.join(lines) + '\n')
+    print('\n'.join(lines))
+
+
 # ---------------------------------------------------------------- summary
 def summary():
     lines = ['# First pass: new sectors (provisional)', '',
@@ -628,3 +757,7 @@ if __name__ == '__main__':
         run_script('history_fetch.py')
     elif STAGE == 'history_build':
         history_build()
+    elif STAGE == 'refresh':
+        refresh()
+    elif STAGE == 'weekly_note':
+        weekly_note()
