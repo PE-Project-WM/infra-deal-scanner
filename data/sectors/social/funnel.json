@@ -1,41 +1,55 @@
 {
  "sector": "social",
  "universe": 618,
- "accounts_read": 134,
+ "accounts_read": 534,
+ "read_by_ocr": 400,
  "status": {
-  "PDF scan (check by hand or OCR later)": 464,
-  "Outside size band": 104,
-  "Shortlist": 29,
+  "Outside size band": 382,
+  "Shortlist": 113,
+  "PDF scan, OCR could not read the figures": 61,
+  "In band, EBITDA unknown": 28,
   "Digital accounts, turnover not found": 16,
+  "Watchlist (loss-making)": 11,
   "No accounts found": 4,
-  "Watchlist (loss-making)": 1
+  "PDF scan (check by hand or OCR later)": 3
  },
- "in_size_band": 30,
- "after_sector_call_and_cleaning": 24,
- "profitable_ranked": 23,
+ "in_size_band": 152,
+ "after_sector_call_and_cleaning": 123,
+ "profitable_ranked": 90,
  "needs_sector_check": 0,
- "loss_making": 1,
- "realistic_targets": 23,
- "realistic_in_thesis": 23,
+ "loss_making": 9,
+ "realistic_targets": 89,
+ "realistic_in_thesis": 89,
  "by_ownership": {
-  "Likely sponsor-owned (check)": 20,
-  "UK group, owner-managed": 3
+  "Likely sponsor-owned (check)": 67,
+  "UK group, owner-managed": 21,
+  "Founder or family-owned": 1,
+  "Unknown": 1
  },
  "by_type": {
-  "project_company": 23
+  "project_company": 90
  },
  "by_segment": {
-  "PFI/PF2: Scottish Government": 8,
-  "PFI/PF2: Department of Health and Social Care (DHSC)": 5,
-  "PFI/PF2: Ministry of Defence (MOD)": 4,
-  "PFI/PF2: Department for Transport (DfT)": 2,
-  "PFI/PF2: Ministry of Justice (MOJ)": 2,
+  "PFI/PF2: Department of Health and Social Care (DHSC)": 24,
+  "PFI/PF2: Scottish Government": 18,
+  "PFI/PF2: Department for Environment, Food and Rural Affairs (DEFRA)": 10,
+  "PFI/PF2: Ministry of Defence (MOD)": 7,
+  "PFI/PF2: Department for Education (DfE)": 7,
+  "PFI/PF2: Department for Transport (DfT)": 6,
+  "PFI/PF2: Ministry of Justice (MOJ)": 4,
+  "PFI/PF2: Northern Ireland Executive (NI Executive)": 4,
+  "PFI/PF2: Ministry of Housing, Communities and Local Government (MHCLG)": 3,
+  "PFI/PF2: Cabinet Office (CO)": 2,
   "PFI/PF2: Department for Work and Pensions (DWP)": 1,
-  "PFI/PF2: Department for Education (DfE)": 1
+  "PFI/PF2: Security and Intelligence Agencies (SIA)": 1,
+  "PFI/PF2 project company": 1,
+  "PFI/PF2: Welsh Government": 1,
+  "PFI/PF2: Home Office (HO)": 1
  },
  "confidence": {
-  "Low": 21,
-  "Medium": 2
+  "Low": 88,
+  "High": 1,
+  "Medium": 1
  },
- "built": "2026-12-15"
+ "built": "2026-12-16"
 }

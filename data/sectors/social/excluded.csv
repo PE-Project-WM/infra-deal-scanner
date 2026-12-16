@@ -1,7 +1,30 @@
 CompanyName,CompanyNumber,segment,turnover,excluded_reason
+VEOLIA ENERGY & UTILITY SERVICES UK LIMITED,02585759,PFI/PF2: Welsh Government,129754000.0,Foreign-owned subsidiary (not buyable on its own): Veolia Energy Uk Limited
+CAE AIRCREW TRAINING SERVICES PLC,03330163,PFI/PF2: Ministry of Defence (MOD),15756000.0,Foreign-owned subsidiary (not buyable on its own): Cae Inc.
 AGECROFT PRISON MANAGEMENT LIMITED,03509050,PFI/PF2: Ministry of Justice (MOJ),57107000.0,Foreign-owned subsidiary (not buyable on its own): Cca (Uk) Limited
 MERCIA WASTE MANAGEMENT LIMITED,03525188,"PFI/PF2: Department for Environment, Food and Rural Affairs (DEFRA)",74224000.0,Foreign-owned subsidiary (not buyable on its own): Fcc Recycling (Uk) Limited
+UK HIGHWAYS A55 LIMITED,03600964,PFI/PF2: Welsh Government,13985000.0,Foreign-owned subsidiary (not buyable on its own): Uk Highways A55 (Holdings) Limited
+WORCESTERSHIRE HOSPITAL SPC PLC,03649489,PFI/PF2: Department of Health and Social Care (DHSC),64407000.0,Foreign-owned subsidiary (not buyable on its own): Worcestershire Hospital Spc Holdings Ltd
+SCOTIA WATER DALMUIR LIMITED,03726270,PFI/PF2: Scottish Government,22948000.0,Foreign-owned subsidiary (not buyable on its own): Scotia Water Dalmuir (Holdings) Limited
+ROAD MANAGEMENT SERVICES (A13) PLC,03917644,PFI/PF2: Department for Transport (DfT),49936000.0,Foreign-owned subsidiary (not buyable on its own): Road Management Services (A13) Holdings Limited
+ROEHAMPTON HOSPITAL LIMITED,04057595,PFI/PF2: Department of Health and Social Care (DHSC),12865000.0,Foreign-owned subsidiary (not buyable on its own): Roehampton Hospital Holdings Limited
+EXCHEQUER PARTNERSHIP (NO.2) PLC,04426513,PFI/PF2: Cabinet Office (CO),24675000.0,Foreign-owned subsidiary (not buyable on its own): Exchequer Partnership (No. 2) Holdings Limited
+BIFFA LEICESTER LIMITED,04602279,"PFI/PF2: Department for Environment, Food and Rural Affairs (DEFRA)",25590000.0,Foreign-owned subsidiary (not buyable on its own): Biffa Corporate Holdings Ltd
 LIGHTING FOR STAFFORDSHIRE LIMITED,04636331,PFI/PF2: Department for Transport (DfT),10605553.0,Foreign-owned subsidiary (not buyable on its own): Lighting For Staffordshire Holdings Limited
+CATALYST HEALTHCARE (ROMFORD) LIMITED,04793636,PFI/PF2: Department of Health and Social Care (DHSC),88923000.0,Foreign-owned subsidiary (not buyable on its own): Catalyst Healthcare (Romford) Holdings Limited
+VEOLIA WATER NEVIS LIMITED,05025648,PFI/PF2: Ministry of Defence (MOD),18161000.0,Foreign-owned subsidiary (not buyable on its own): Veolia Water Enterprise Limited
+ST JAMES'S ONCOLOGY SPC LTD,05113572,PFI/PF2: Department of Health and Social Care (DHSC),32302000.0,Foreign-owned subsidiary (not buyable on its own): St James's Oncology Financing Plc
+ENSIGN HIGHWAYS LIMITED,05133561,PFI/PF2: Department for Transport (DfT),35229885.0,Foreign-owned subsidiary (not buyable on its own): Ensign Highways Holdings Limited
+COMMUNITY VENTURES (LEEDS) LIMITED,05150835,"PFI/PF2: Ministry of Housing, Communities and Local Government (MHCLG)",11649841.0,Foreign-owned subsidiary (not buyable on its own): Community Health Partnerships Limited
 INVESTORS IN THE COMMUNITY (LEEDS SCHOOLS) LIMITED,05338686,PFI/PF2: Department for Education (DfE),11865000.0,Foreign-owned subsidiary (not buyable on its own): Investors In The Community (Leeds Schools) Holding Company Limited
 RE3 LIMITED,05663734,"PFI/PF2: Department for Environment, Food and Rural Affairs (DEFRA)",30932000.0,Foreign-owned subsidiary (not buyable on its own): Re3 Holding Limited
 FORTH HEALTH LIMITED,05986479,PFI/PF2: Scottish Government,49342000.0,Foreign-owned subsidiary (not buyable on its own): Forth Health Holdings Limited
+INTEGRATED BRADFORD SPV TWO LIMITED,06939512,PFI/PF2: Department for Education (DfE),18097000.0,Foreign-owned subsidiary (not buyable on its own): Integrated Bradford Hold Co Two Limited
+VEOLIA ES STAFFORDSHIRE LIMITED,07258863,"PFI/PF2: Department for Environment, Food and Rural Affairs (DEFRA)",53510000.0,Duplicate of VEOLIA ES SOUTHWARK LIMITED
+MVV ENVIRONMENT DEVONPORT LIMITED,07412959,"PFI/PF2: Department for Environment, Food and Rural Affairs (DEFRA)",19894078.0,Foreign-owned subsidiary (not buyable on its own): Mvv Environment Limited
+SOUTH TYNE & WEAR ENERGY RECOVERY LTD,07417700,"PFI/PF2: Department for Environment, Food and Rural Affairs (DEFRA)",31069000.0,Foreign-owned subsidiary (not buyable on its own): South Tyne & Wear Energy Recovery Holdings Ltd
+AMEY HALLAM HIGHWAYS LIMITED,08121168,PFI/PF2: Department for Transport (DfT),61826000.0,Foreign-owned subsidiary (not buyable on its own): Amey Hallam Highways Holdings Limited
+NPH HEALTHCARE LIMITED,09310041,PFI/PF2: Department of Health and Social Care (DHSC),12843891.0,Foreign-owned subsidiary (not buyable on its own): Nph Healthcare (Intermediate) Limited
+CALEDONIAN ENVIRONMENTAL SERVICES PLC,SC156608,PFI/PF2: Scottish Government,18856000.0,Foreign-owned subsidiary (not buyable on its own): Caledonian Environmental Services Holdings Limited
+CRAWLEY SCHOOLS LIMITED,SC248330,PFI/PF2: Department for Education (DfE),11675000.0,Foreign-owned subsidiary (not buyable on its own): Smbc Bank International Plc
+THE RENFREWSHIRE SCHOOLS PARTNERSHIP LIMITED,SC257330,PFI/PF2: Scottish Government,14311000.0,Foreign-owned subsidiary (not buyable on its own): Rsp (Holdings) Limited

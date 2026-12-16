@@ -1,103 +1,121 @@
+OCR: figures filled for 359 scanned filings; 161 could not be read
+Hand corrections applied to 4 filings
 {
  "sector": "grid_heat",
  "universe": 2190,
- "accounts_read": 509,
+ "accounts_read": 868,
+ "read_by_ocr": 359,
  "status": {
-  "PDF scan (check by hand or OCR later)": 1529,
-  "Shortlist": 273,
-  "Outside size band": 203,
+  "PDF scan (check by hand or OCR later)": 1009,
+  "Shortlist": 456,
+  "Outside size band": 329,
+  "PDF scan, OCR could not read the figures": 161,
   "Digital accounts, turnover not found": 151,
-  "In band, EBITDA unknown": 22,
-  "Watchlist (loss-making)": 11,
+  "In band, EBITDA unknown": 53,
+  "Watchlist (loss-making)": 30,
   "No accounts found": 1
  },
- "in_size_band": 306,
- "after_sector_call_and_cleaning": 10,
- "profitable_ranked": 9,
+ "in_size_band": 539,
+ "after_sector_call_and_cleaning": 56,
+ "profitable_ranked": 44,
  "needs_sector_check": 0,
- "loss_making": 1,
- "realistic_targets": 8,
- "realistic_in_thesis": 7,
+ "loss_making": 5,
+ "realistic_targets": 35,
+ "realistic_in_thesis": 29,
  "by_ownership": {
-  "UK group, owner-managed": 4,
-  "Founder or family-owned": 3,
-  "Unknown": 1,
-  "Likely sponsor-owned (check)": 1
+  "Likely sponsor-owned (check)": 15,
+  "UK group, owner-managed": 15,
+  "Unknown": 9,
+  "Founder or family-owned": 5
  },
  "by_type": {
-  "contractor": 8,
-  "network_owner": 1
+  "contractor": 21,
+  "network_owner": 15,
+  "project_company": 8
  },
  "by_segment": {
-  "Electrical installation for networks": 4,
-  "Building electricity networks": 4,
-  "Gas distribution networks": 1
+  "Electrical installation for networks": 11,
+  "Building electricity networks": 10,
+  "Electricity distribution networks": 8,
+  "Electricity transmission (incl. offshore transmission owners)": 8,
+  "Gas distribution networks": 7
  },
  "confidence": {
-  "Low": 5,
-  "Medium": 4
+  "Low": 40,
+  "Medium": 3,
+  "High": 1
  },
- "built": "2026-12-15"
+ "built": "2026-12-16"
 }
  rank                          CompanyName  score business_type relevance confidence                                           accessibility
     1  GLOBAL SUBSTATION SOLUTIONS LIMITED   95.0    contractor        IN     Medium                              Check: ownership not found
     2                          AVIDETY LTD   92.0    contractor        IN        Low      High: founder-owned, proprietary approach possible
     3                 GAMMA ENERGY LIMITED   86.5    contractor        IN        Low      High: founder-owned, proprietary approach possible
     4    SINEWAVE ENERGY SOLUTIONS LIMITED   79.7    contractor        IN        Low Medium: sponsor-owned, sale timing depends on hold year
-    5           PRESTIGE PIPELAYING JV LTD   74.9 network_owner  ADJACENT     Medium                  Medium: owned via a UK holding company
-    6              FERNS SURFACING LIMITED   70.8    contractor        IN     Medium                  Medium: owned via a UK holding company
+    5              FERNS SURFACING LIMITED   78.4    contractor        IN       High                  Medium: owned via a UK holding company
+    6           PRESTIGE PIPELAYING JV LTD   74.9 network_owner  ADJACENT     Medium                  Medium: owned via a UK holding company
     7 C. & P. ENGINEERING SERVICES LIMITED   61.3    contractor        IN        Low                  Medium: owned via a UK holding company
-    8              AMEON UTILITIES LIMITED   52.6    contractor        IN        Low                  Medium: owned via a UK holding company
-    9               AES SMART METERING LTD   50.2    contractor        IN     Medium      High: founder-owned, proprietary approach possible
+    8                    INSTAVOLT LIMITED   58.5 network_owner        IN        Low Medium: sponsor-owned, sale timing depends on hold year
+    9            UK ENERGY RESERVE LIMITED   56.0 network_owner        IN        Low Medium: sponsor-owned, sale timing depends on hold year
+   10        LAST MILE ELECTRICITY LIMITED   54.0 network_owner        IN        Low Medium: sponsor-owned, sale timing depends on hold year
+   11    INDIGO PIPELINES HOLDCO 1 LIMITED   53.5 network_owner        IN        Low Medium: sponsor-owned, sale timing depends on hold year
+   12              AMEON UTILITIES LIMITED   52.6    contractor        IN        Low                  Medium: owned via a UK holding company
+   13            YÜ ENERGY HOLDING LIMITED   52.5 network_owner  ADJACENT        Low                  Medium: owned via a UK holding company
+   14               AES SMART METERING LTD   50.2    contractor        IN     Medium      High: founder-owned, proprietary approach possible
+   15               CLARKSON EVANS LIMITED   50.0    contractor        IN        Low                              Check: ownership not found
+OCR: figures filled for 353 scanned filings; 91 could not be read
+Hand corrections applied to 0 filings
 {
  "sector": "water_waste",
  "universe": 858,
- "accounts_read": 390,
+ "accounts_read": 743,
+ "read_by_ocr": 353,
  "status": {
-  "PDF scan (check by hand or OCR later)": 447,
-  "Shortlist": 250,
-  "Outside size band": 82,
-  "Watchlist (loss-making)": 34,
-  "In band, EBITDA unknown": 24,
-  "Digital accounts, turnover not found": 21
+  "Shortlist": 465,
+  "Outside size band": 152,
+  "PDF scan, OCR could not read the figures": 91,
+  "In band, EBITDA unknown": 67,
+  "Watchlist (loss-making)": 59,
+  "Digital accounts, turnover not found": 21,
+  "PDF scan (check by hand or OCR later)": 3
  },
- "in_size_band": 308,
- "after_sector_call_and_cleaning": 234,
- "profitable_ranked": 196,
+ "in_size_band": 591,
+ "after_sector_call_and_cleaning": 437,
+ "profitable_ranked": 352,
  "needs_sector_check": 0,
- "loss_making": 20,
- "realistic_targets": 177,
- "realistic_in_thesis": 111,
+ "loss_making": 36,
+ "realistic_targets": 312,
+ "realistic_in_thesis": 218,
  "by_ownership": {
-  "UK group, owner-managed": 86,
-  "Founder or family-owned": 66,
-  "Likely sponsor-owned (check)": 25,
-  "Unknown": 17,
+  "UK group, owner-managed": 154,
+  "Founder or family-owned": 93,
+  "Likely sponsor-owned (check)": 65,
+  "Unknown": 38,
   "Employee-owned (EOT)": 2
  },
  "by_type": {
-  "recurring_services": 100,
-  "network_owner": 54,
-  "contractor": 42
+  "recurring_services": 181,
+  "network_owner": 103,
+  "contractor": 68
  },
  "by_segment": {
-  "Waste collection": 52,
-  "Recycling (recovery of sorted materials)": 45,
-  "Waste treatment and disposal": 34,
-  "Remediation": 28,
-  "Water projects": 12,
-  "Sewerage": 7,
-  "Water supply networks": 7,
-  "Hazardous waste treatment": 6,
-  "Hazardous waste collection": 3,
-  "Building water and pipeline networks": 2
+  "Waste collection": 106,
+  "Recycling (recovery of sorted materials)": 71,
+  "Waste treatment and disposal": 59,
+  "Remediation": 42,
+  "Water projects": 22,
+  "Water supply networks": 21,
+  "Sewerage": 12,
+  "Hazardous waste treatment": 11,
+  "Building water and pipeline networks": 4,
+  "Hazardous waste collection": 4
  },
  "confidence": {
-  "Low": 122,
-  "Medium": 73,
+  "Low": 279,
+  "Medium": 72,
   "High": 1
  },
- "built": "2026-12-15"
+ "built": "2026-12-16"
 }
  rank                         CompanyName  score      business_type relevance confidence                                           accessibility
     1              PH HULL & SONS LIMITED   86.9 recurring_services        IN     Medium Medium: sponsor-owned, sale timing depends on hold year
@@ -105,69 +123,76 @@
     3                 K.G. NORMAN LIMITED   84.0         contractor        IN        Low      High: founder-owned, proprietary approach possible
     4    CLARET CIVIL ENGINEERING LIMITED   84.0         contractor        IN     Medium Medium: sponsor-owned, sale timing depends on hold year
     5 D A MACDONALD (CONTRACTORS) LIMITED   84.0         contractor        IN        Low                  Medium: owned via a UK holding company
-    6        IRISH WASTE SERVICES LIMITED   82.1 recurring_services        IN     Medium Medium: sponsor-owned, sale timing depends on hold year
-    7    WASTENOTTS (RECLAMATION) LIMITED   81.7      network_owner        IN     Medium                  Medium: owned via a UK holding company
-    8       VALLEY WATER SERVICES LIMITED   81.5         contractor        IN        Low      High: founder-owned, proprietary approach possible
-    9             MCALLISTER BROS LIMITED   81.0      network_owner        IN     Medium                              Check: ownership not found
-   10         FCC BUCKINGHAMSHIRE LIMITED   80.8      network_owner        IN     Medium Medium: sponsor-owned, sale timing depends on hold year
-   11       BSG CIVIL ENGINEERING LIMITED   80.3         contractor        IN        Low Medium: sponsor-owned, sale timing depends on hold year
-   12                     ANYJUNK LIMITED   80.3 recurring_services        IN     Medium      High: founder-owned, proprietary approach possible
-   13    LONDON MINING ASSOCIATES LIMITED   78.8      network_owner        IN        Low                  Medium: owned via a UK holding company
-   14              ASH GROUP (UK) LIMITED   78.7 recurring_services        IN        Low                              Check: ownership not found
+    6    WASTENOTTS (RECLAMATION) LIMITED   81.7      network_owner        IN     Medium                  Medium: owned via a UK holding company
+    7       VALLEY WATER SERVICES LIMITED   81.5         contractor        IN        Low      High: founder-owned, proprietary approach possible
+    8             MCALLISTER BROS LIMITED   81.0      network_owner        IN     Medium                              Check: ownership not found
+    9         FCC BUCKINGHAMSHIRE LIMITED   80.8      network_owner        IN     Medium Medium: sponsor-owned, sale timing depends on hold year
+   10       BSG CIVIL ENGINEERING LIMITED   80.3         contractor        IN        Low Medium: sponsor-owned, sale timing depends on hold year
+   11                     ANYJUNK LIMITED   80.3 recurring_services        IN     Medium      High: founder-owned, proprietary approach possible
+   12    LONDON MINING ASSOCIATES LIMITED   78.8      network_owner        IN        Low                  Medium: owned via a UK holding company
+   13              ASH GROUP (UK) LIMITED   78.7 recurring_services        IN        Low                              Check: ownership not found
+   14            ROCK REMEDIATION LIMITED   78.0         contractor  ADJACENT        Low                  Medium: owned via a UK holding company
    15           PROVECTUS REMEDIATION LTD   78.0         contractor  ADJACENT        Low                              Check: ownership not found
+OCR: figures filled for 465 scanned filings; 121 could not be read
+Hand corrections applied to 1 filings
 {
  "sector": "transport",
  "universe": 989,
- "accounts_read": 383,
+ "accounts_read": 848,
+ "read_by_ocr": 465,
  "status": {
-  "PDF scan (check by hand or OCR later)": 587,
-  "Shortlist": 258,
-  "Outside size band": 80,
-  "In band, EBITDA unknown": 25,
-  "Watchlist (loss-making)": 20,
+  "Shortlist": 506,
+  "Outside size band": 224,
+  "PDF scan, OCR could not read the figures": 121,
+  "In band, EBITDA unknown": 74,
+  "Watchlist (loss-making)": 44,
   "Digital accounts, turnover not found": 18,
+  "PDF scan (check by hand or OCR later)": 1,
   "No accounts found": 1
  },
- "in_size_band": 303,
- "after_sector_call_and_cleaning": 141,
- "profitable_ranked": 120,
+ "in_size_band": 624,
+ "after_sector_call_and_cleaning": 274,
+ "profitable_ranked": 229,
  "needs_sector_check": 0,
- "loss_making": 11,
- "realistic_targets": 112,
- "realistic_in_thesis": 13,
+ "loss_making": 21,
+ "realistic_targets": 196,
+ "realistic_in_thesis": 35,
  "by_ownership": {
-  "UK group, owner-managed": 50,
-  "Founder or family-owned": 47,
-  "Likely sponsor-owned (check)": 15,
-  "Unknown": 7,
-  "Employee-owned (EOT)": 1
+  "UK group, owner-managed": 92,
+  "Founder or family-owned": 69,
+  "Likely sponsor-owned (check)": 35,
+  "Unknown": 29,
+  "Employee-owned (EOT)": 4
  },
  "by_type": {
-  "contractor": 73,
-  "recurring_services": 27,
-  "network_owner": 20
+  "contractor": 123,
+  "recurring_services": 64,
+  "network_owner": 42
  },
  "by_segment": {
-  "Building roads": 63,
-  "Warehousing and cold storage": 16,
-  "Port storage": 10,
-  "Building bridges and tunnels": 6,
-  "Cargo handling at ports": 5,
-  "Building railways": 4,
-  "Rail freight": 4,
-  "Airport storage": 3,
+  "Building roads": 100,
+  "Warehousing and cold storage": 28,
+  "Building bridges and tunnels": 13,
+  "Cargo handling at ports": 12,
+  "Port storage": 11,
+  "Rail freight": 11,
+  "Building railways": 10,
+  "Airport storage": 9,
+  "Airports and air transport services": 7,
+  "Pipelines": 6,
+  "Cargo handling at airports": 6,
+  "Ports and harbours": 5,
+  "Car parks, toll roads and other land transport services": 4,
   "Bus and coach stations": 3,
-  "Airports and air transport services": 2,
-  "Ports and harbours": 1,
-  "Cargo handling at airports": 1,
-  "Railway stations": 1,
-  "Cargo handling on land": 1
+  "Cargo handling on land": 3,
+  "Railway stations": 1
  },
  "confidence": {
-  "Low": 79,
-  "Medium": 41
+  "Low": 188,
+  "Medium": 40,
+  "High": 1
  },
- "built": "2026-12-15"
+ "built": "2026-12-16"
 }
  rank                              CompanyName  score      business_type relevance confidence                                           accessibility
     1      SWIETELSKY CONSTRUCTION COMPANY LTD   88.5         contractor        IN     Medium      High: founder-owned, proprietary approach possible
@@ -182,52 +207,68 @@
    10                 VICTORIA WHARVES LIMITED   74.6 recurring_services  ADJACENT        Low Medium: sponsor-owned, sale timing depends on hold year
    11             HAZELL AND JEFFERIES LIMITED   72.6         contractor  ADJACENT        Low                  Medium: owned via a UK holding company
    12        ROAD MAINTENANCE SERVICES LIMITED   72.4         contractor  ADJACENT        Low                  Medium: owned via a UK holding company
-   13         S&JD ROBERTSON NORTH AIR LIMITED   71.4      network_owner        IN     Medium                              Check: ownership not found
-   14                    BEAR SCOTLAND LIMITED   70.1         contractor  ADJACENT        Low Medium: sponsor-owned, sale timing depends on hold year
-   15   EDWARDS TRANSPORT (SHROPSHIRE) LIMITED   70.0 recurring_services  ADJACENT        Low      High: founder-owned, proprietary approach possible
+   13                  FERNS SURFACING LIMITED   72.4         contractor  ADJACENT       High                  Medium: owned via a UK holding company
+   14         S&JD ROBERTSON NORTH AIR LIMITED   71.4      network_owner        IN     Medium                              Check: ownership not found
+   15                    BEAR SCOTLAND LIMITED   70.1         contractor  ADJACENT        Low Medium: sponsor-owned, sale timing depends on hold year
 PFI list columns used: {'name': 'SPV Name', 'number': 'SPV Company Number', 'project': 'Project Name', 'department': 'Department', 'end': 'Contract expiry date'}
 PFI list: 654 projects with an SPV name
 PFI list: 970 -> 618 companies after exact name or number matching
+OCR: figures filled for 400 scanned filings; 61 could not be read
+Hand corrections applied to 1 filings
 {
  "sector": "social",
  "universe": 618,
- "accounts_read": 134,
+ "accounts_read": 534,
+ "read_by_ocr": 400,
  "status": {
-  "PDF scan (check by hand or OCR later)": 464,
-  "Outside size band": 104,
-  "Shortlist": 29,
+  "Outside size band": 382,
+  "Shortlist": 113,
+  "PDF scan, OCR could not read the figures": 61,
+  "In band, EBITDA unknown": 28,
   "Digital accounts, turnover not found": 16,
+  "Watchlist (loss-making)": 11,
   "No accounts found": 4,
-  "Watchlist (loss-making)": 1
+  "PDF scan (check by hand or OCR later)": 3
  },
- "in_size_band": 30,
- "after_sector_call_and_cleaning": 24,
- "profitable_ranked": 23,
+ "in_size_band": 152,
+ "after_sector_call_and_cleaning": 123,
+ "profitable_ranked": 90,
  "needs_sector_check": 0,
- "loss_making": 1,
- "realistic_targets": 23,
- "realistic_in_thesis": 23,
+ "loss_making": 9,
+ "realistic_targets": 89,
+ "realistic_in_thesis": 89,
  "by_ownership": {
-  "Likely sponsor-owned (check)": 20,
-  "UK group, owner-managed": 3
+  "Likely sponsor-owned (check)": 67,
+  "UK group, owner-managed": 21,
+  "Founder or family-owned": 1,
+  "Unknown": 1
  },
  "by_type": {
-  "project_company": 23
+  "project_company": 90
  },
  "by_segment": {
-  "PFI/PF2: Scottish Government": 8,
-  "PFI/PF2: Department of Health and Social Care (DHSC)": 5,
-  "PFI/PF2: Ministry of Defence (MOD)": 4,
-  "PFI/PF2: Department for Transport (DfT)": 2,
-  "PFI/PF2: Ministry of Justice (MOJ)": 2,
+  "PFI/PF2: Department of Health and Social Care (DHSC)": 24,
+  "PFI/PF2: Scottish Government": 18,
+  "PFI/PF2: Department for Environment, Food and Rural Affairs (DEFRA)": 10,
+  "PFI/PF2: Ministry of Defence (MOD)": 7,
+  "PFI/PF2: Department for Education (DfE)": 7,
+  "PFI/PF2: Department for Transport (DfT)": 6,
+  "PFI/PF2: Ministry of Justice (MOJ)": 4,
+  "PFI/PF2: Northern Ireland Executive (NI Executive)": 4,
+  "PFI/PF2: Ministry of Housing, Communities and Local Government (MHCLG)": 3,
+  "PFI/PF2: Cabinet Office (CO)": 2,
   "PFI/PF2: Department for Work and Pensions (DWP)": 1,
-  "PFI/PF2: Department for Education (DfE)": 1
+  "PFI/PF2: Security and Intelligence Agencies (SIA)": 1,
+  "PFI/PF2 project company": 1,
+  "PFI/PF2: Welsh Government": 1,
+  "PFI/PF2: Home Office (HO)": 1
  },
  "confidence": {
-  "Low": 21,
-  "Medium": 2
+  "Low": 88,
+  "High": 1,
+  "Medium": 1
  },
- "built": "2026-12-15"
+ "built": "2026-12-16"
 }
  rank                                      CompanyName  score   business_type relevance confidence                                           accessibility
     1           HEALTHCARE SUPPORT (NEWCASTLE) LIMITED   90.0 project_company        IN        Low                  Medium: owned via a UK holding company
@@ -235,9 +276,9 @@ PFI list: 970 -> 618 companies after exact name or number matching
     3 GLASGOW HEALTHCARE FACILITIES (HOLDINGS) LIMITED   84.8 project_company        IN        Low Medium: sponsor-owned, sale timing depends on hold year
     4      KENT AND EAST SUSSEX WEALD HOSPITAL LIMITED   84.7 project_company        IN        Low                  Medium: owned via a UK holding company
     5      INVESTORS IN THE COMMUNITY (BUXTON) LIMITED   82.6 project_company        IN        Low Medium: sponsor-owned, sale timing depends on hold year
-    6                    INNOVATE EAST LOTHIAN LIMITED   77.7 project_company        IN        Low                  Medium: owned via a UK holding company
-    7               SUMMIT HEALTHCARE (DUDLEY) LIMITED   77.4 project_company        IN        Low Medium: sponsor-owned, sale timing depends on hold year
-    8                     ALERT COMMUNICATIONS LIMITED   77.0 project_company        IN     Medium Medium: sponsor-owned, sale timing depends on hold year
+    6                     ALERT COMMUNICATIONS LIMITED   82.1 project_company        IN       High Medium: sponsor-owned, sale timing depends on hold year
+    7                    INNOVATE EAST LOTHIAN LIMITED   77.7 project_company        IN        Low                  Medium: owned via a UK holding company
+    8               SUMMIT HEALTHCARE (DUDLEY) LIMITED   77.4 project_company        IN        Low Medium: sponsor-owned, sale timing depends on hold year
     9            PPP SERVICES (NORTH AYRSHIRE) LIMITED   76.6 project_company        IN        Low Medium: sponsor-owned, sale timing depends on hold year
    10              CONSORT HEALTHCARE (DURHAM) LIMITED   75.8 project_company        IN        Low Medium: sponsor-owned, sale timing depends on hold year
    11               SUMMIT HEALTHCARE (WISHAW) LIMITED   74.2 project_company        IN        Low Medium: sponsor-owned, sale timing depends on hold year
@@ -247,11 +288,11 @@ PFI list: 970 -> 618 companies after exact name or number matching
    15             HEALTH MANAGEMENT (CARLISLE) LIMITED   71.8 project_company        IN        Low Medium: sponsor-owned, sale timing depends on hold year
 # First pass: new sectors (provisional)
 
-Built 2026-12-15. Same scoring as digital (method v4) with each sector's settings in config/thesis/. Nothing checked by hand: one year of accounts, automatic sector calls, ownership from the register. Realistic targets = ranked companies whose ownership reads founder-owned, sponsor-owned or owned through a UK holding company.
+Built 2026-12-16. Same scoring as digital (method v4) with each sector's settings in config/thesis/. Nothing checked by hand: one year of accounts, automatic sector calls, ownership from the register. Realistic targets = ranked companies whose ownership reads founder-owned, sponsor-owned or owned through a UK holding company.
 
-| Sector | Companies under the codes | Accounts read | In the £10-250m band | Ranked (profitable, in sector) | Realistic targets | of which IN the thesis | Loss-making | Needs a sector check |
+| Sector | Companies under the codes | Accounts read (of which by OCR) | In the £10-250m band | Ranked (profitable, in sector) | Realistic targets | of which IN the thesis | Loss-making | Needs a sector check |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| grid_heat | 2190 | 509 | 306 | 9 | 8 | 7 | 1 | 0 |
-| water_waste | 858 | 390 | 308 | 196 | 177 | 111 | 20 | 0 |
-| transport | 989 | 383 | 303 | 120 | 112 | 13 | 11 | 0 |
-| social | 618 | 134 | 30 | 23 | 23 | 23 | 1 | 0 |
+| grid_heat | 2190 | 868 (359) | 539 | 44 | 35 | 29 | 5 | 0 |
+| water_waste | 858 | 743 (353) | 591 | 352 | 312 | 218 | 36 | 0 |
+| transport | 989 | 848 (465) | 624 | 229 | 196 | 35 | 21 | 0 |
+| social | 618 | 534 (400) | 152 | 90 | 89 | 89 | 9 | 0 |

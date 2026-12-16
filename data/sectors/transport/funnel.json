@@ -1,54 +1,59 @@
 {
  "sector": "transport",
  "universe": 989,
- "accounts_read": 383,
+ "accounts_read": 848,
+ "read_by_ocr": 465,
  "status": {
-  "PDF scan (check by hand or OCR later)": 587,
-  "Shortlist": 258,
-  "Outside size band": 80,
-  "In band, EBITDA unknown": 25,
-  "Watchlist (loss-making)": 20,
+  "Shortlist": 506,
+  "Outside size band": 224,
+  "PDF scan, OCR could not read the figures": 121,
+  "In band, EBITDA unknown": 74,
+  "Watchlist (loss-making)": 44,
   "Digital accounts, turnover not found": 18,
+  "PDF scan (check by hand or OCR later)": 1,
   "No accounts found": 1
  },
- "in_size_band": 303,
- "after_sector_call_and_cleaning": 141,
- "profitable_ranked": 120,
+ "in_size_band": 624,
+ "after_sector_call_and_cleaning": 274,
+ "profitable_ranked": 229,
  "needs_sector_check": 0,
- "loss_making": 11,
- "realistic_targets": 112,
- "realistic_in_thesis": 13,
+ "loss_making": 21,
+ "realistic_targets": 196,
+ "realistic_in_thesis": 35,
  "by_ownership": {
-  "UK group, owner-managed": 50,
-  "Founder or family-owned": 47,
-  "Likely sponsor-owned (check)": 15,
-  "Unknown": 7,
-  "Employee-owned (EOT)": 1
+  "UK group, owner-managed": 92,
+  "Founder or family-owned": 69,
+  "Likely sponsor-owned (check)": 35,
+  "Unknown": 29,
+  "Employee-owned (EOT)": 4
  },
  "by_type": {
-  "contractor": 73,
-  "recurring_services": 27,
-  "network_owner": 20
+  "contractor": 123,
+  "recurring_services": 64,
+  "network_owner": 42
  },
  "by_segment": {
-  "Building roads": 63,
-  "Warehousing and cold storage": 16,
-  "Port storage": 10,
-  "Building bridges and tunnels": 6,
-  "Cargo handling at ports": 5,
-  "Building railways": 4,
-  "Rail freight": 4,
-  "Airport storage": 3,
+  "Building roads": 100,
+  "Warehousing and cold storage": 28,
+  "Building bridges and tunnels": 13,
+  "Cargo handling at ports": 12,
+  "Port storage": 11,
+  "Rail freight": 11,
+  "Building railways": 10,
+  "Airport storage": 9,
+  "Airports and air transport services": 7,
+  "Pipelines": 6,
+  "Cargo handling at airports": 6,
+  "Ports and harbours": 5,
+  "Car parks, toll roads and other land transport services": 4,
   "Bus and coach stations": 3,
-  "Airports and air transport services": 2,
-  "Ports and harbours": 1,
-  "Cargo handling at airports": 1,
-  "Railway stations": 1,
-  "Cargo handling on land": 1
+  "Cargo handling on land": 3,
+  "Railway stations": 1
  },
  "confidence": {
-  "Low": 79,
-  "Medium": 41
+  "Low": 188,
+  "Medium": 40,
+  "High": 1
  },
- "built": "2026-12-15"
+ "built": "2026-12-16"
 }

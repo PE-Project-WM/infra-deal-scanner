@@ -1,50 +1,52 @@
 {
  "sector": "water_waste",
  "universe": 858,
- "accounts_read": 390,
+ "accounts_read": 743,
+ "read_by_ocr": 353,
  "status": {
-  "PDF scan (check by hand or OCR later)": 447,
-  "Shortlist": 250,
-  "Outside size band": 82,
-  "Watchlist (loss-making)": 34,
-  "In band, EBITDA unknown": 24,
-  "Digital accounts, turnover not found": 21
+  "Shortlist": 465,
+  "Outside size band": 152,
+  "PDF scan, OCR could not read the figures": 91,
+  "In band, EBITDA unknown": 67,
+  "Watchlist (loss-making)": 59,
+  "Digital accounts, turnover not found": 21,
+  "PDF scan (check by hand or OCR later)": 3
  },
- "in_size_band": 308,
- "after_sector_call_and_cleaning": 234,
- "profitable_ranked": 196,
+ "in_size_band": 591,
+ "after_sector_call_and_cleaning": 437,
+ "profitable_ranked": 352,
  "needs_sector_check": 0,
- "loss_making": 20,
- "realistic_targets": 177,
- "realistic_in_thesis": 111,
+ "loss_making": 36,
+ "realistic_targets": 312,
+ "realistic_in_thesis": 218,
  "by_ownership": {
-  "UK group, owner-managed": 86,
-  "Founder or family-owned": 66,
-  "Likely sponsor-owned (check)": 25,
-  "Unknown": 17,
+  "UK group, owner-managed": 154,
+  "Founder or family-owned": 93,
+  "Likely sponsor-owned (check)": 65,
+  "Unknown": 38,
   "Employee-owned (EOT)": 2
  },
  "by_type": {
-  "recurring_services": 100,
-  "network_owner": 54,
-  "contractor": 42
+  "recurring_services": 181,
+  "network_owner": 103,
+  "contractor": 68
  },
  "by_segment": {
-  "Waste collection": 52,
-  "Recycling (recovery of sorted materials)": 45,
-  "Waste treatment and disposal": 34,
-  "Remediation": 28,
-  "Water projects": 12,
-  "Sewerage": 7,
-  "Water supply networks": 7,
-  "Hazardous waste treatment": 6,
-  "Hazardous waste collection": 3,
-  "Building water and pipeline networks": 2
+  "Waste collection": 106,
+  "Recycling (recovery of sorted materials)": 71,
+  "Waste treatment and disposal": 59,
+  "Remediation": 42,
+  "Water projects": 22,
+  "Water supply networks": 21,
+  "Sewerage": 12,
+  "Hazardous waste treatment": 11,
+  "Building water and pipeline networks": 4,
+  "Hazardous waste collection": 4
  },
  "confidence": {
-  "Low": 122,
-  "Medium": 73,
+  "Low": 279,
+  "Medium": 72,
   "High": 1
  },
- "built": "2026-12-15"
+ "built": "2026-12-16"
 }
