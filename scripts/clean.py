@@ -179,7 +179,9 @@ D['duplicate_of_number'] = ''
 
 # Group rule (method v4, rulebook section 3): rank the company whose accounts cover the whole sale perimeter, once.
 # 1. config/group_structure.csv (checked by hand) wins: 'group' = counted under its group company,
-#    'larger_group' = part of a group that is not in the universe or far bigger, so not buyable on its own.
+#    'larger_group' = part of a group that is not in the universe or far bigger: ranked, labelled a carve-out
+#    (William, 16 Dec 2026: carve-outs stay ranked); 'not_separable' = sister companies run as one business, a group
+#    sold or merged whole, or a listed group's trading company: excluded.
 GS = pd.read_csv(f'{CFG}/group_structure.csv', dtype=str) if os.path.exists(f'{CFG}/group_structure.csv') else pd.DataFrame(columns=['CompanyNumber'])
 GS = GS.set_index('CompanyNumber')
 for idx, r in D.iterrows():
@@ -189,8 +191,8 @@ for idx, r in D.iterrows():
         if g['action'] == 'group' and g['group_number'] in in_list:
             D.at[idx, 'duplicate_of'] = name_of[g['group_number']]
             D.at[idx, 'duplicate_of_number'] = g['group_number']
-        elif g['action'] == 'larger_group':
-            D.at[idx, 'ownership'] = 'Part of a larger group'
+        elif g['action'] in ('larger_group', 'not_separable'):
+            D.at[idx, 'ownership'] = 'Part of a larger group' if g['action'] == 'larger_group' else 'Not separable'
             D.at[idx, 'owner_chain'] = f"{g['group_name']} (group rule: {g['reason']})"
         continue
     # 2. a UK parent on the register that is itself in the universe files the group accounts: count the parent
@@ -251,10 +253,9 @@ def exclusion(r):
         return 'Not digital infrastructure: ' + r['relevance_reason'].split(' (draft')[0].split(' (web-checked')[0].split(' (checked')[0]
     if r['duplicate_of']:
         return 'Duplicate of ' + r['duplicate_of']
-    if r['ownership'] == 'Foreign-owned subsidiary':
-        return 'Foreign-owned subsidiary (not buyable on its own): ' + str(r['owner_chain']).split(' > ')[0]
-    if r['ownership'] == 'Part of a larger group':
-        return 'Part of a much larger group (not buyable on its own): ' + str(r['owner_chain']).split(' (web-checked')[0]
+    # foreign-owned subsidiaries and parts of larger groups stay ranked, labelled as carve-outs (William, 16 Dec 2026)
+    if r['ownership'] == 'Not separable':
+        return 'Not separable from its group (merged, sold whole, run as one business, or a joint venture): ' + str(r['owner_chain']).split(' (web-checked')[0]
     return ''
 
 D['excluded_reason'] = D.apply(exclusion, axis=1)

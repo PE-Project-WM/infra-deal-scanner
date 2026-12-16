@@ -23,7 +23,7 @@ print(f'Checking for changes since {since}')
 R = pd.read_csv(f'{ROOT}/data/outputs/ranking_latest.csv', dtype={'CompanyNumber': str})
 FIN_PATH = f'{ROOT}/data/inputs/financials_all.csv'
 FIN = pd.read_csv(FIN_PATH, dtype={'CompanyNumber': str})
-events, updated = [], []
+events, updated, unread = [], [], []
 
 def ev(num, name, kind, date, detail):
     events.append({'CompanyNumber': num, 'CompanyName': name, 'event': kind, 'date': date, 'detail': detail})
@@ -61,6 +61,8 @@ for _, co in R.iterrows():
                     detail += f" [reported in {row['currency']}: check before comparing]"
             else:
                 detail = 'New accounts filed, but figures could not be read (PDF or untagged)'
+                unread.append({'CompanyNumber': num, 'CompanyName': name, 'filed': aa[0]['date'],
+                               'made_up_to': aa[0].get('description_values', {}).get('made_up_date'), 'noted_on': today.isoformat()})
             ev(num, name, 'New accounts', aa[0]['date'], detail)
     # owners
     for p in items(f'{num}/persons-with-significant-control', items_per_page=25).get('items', []):
@@ -93,3 +95,10 @@ json.dump({'last_check': today.isoformat(), 'checked_since': since, 'companies_c
            'accounts_updated': updated}, open(STATE, 'w'), indent=1)
 print(f'Companies checked: {len(R)} | events: {len(E)} | accounts re-read: {len(updated)}')
 print(E.groupby('event').size().to_string() if len(E) else 'No changes')
+
+# newer accounts that could not be read: score.py lowers confidence and says so until they are read
+if unread:
+    UP = f'{MON}/unread_accounts.csv'
+    old = pd.read_csv(UP, dtype={'CompanyNumber': str}) if os.path.exists(UP) else pd.DataFrame(columns=['CompanyNumber', 'filed'])
+    pd.concat([old, pd.DataFrame(unread)]).drop_duplicates(['CompanyNumber', 'filed'], keep='last').to_csv(UP, index=False)
+    print(f'{len(unread)} new filings could not be read: listed in unread_accounts.csv')
