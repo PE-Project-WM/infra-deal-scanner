@@ -199,7 +199,9 @@ for idx, r in D.iterrows():
         D.at[idx, 'duplicate_of'] = name_of[parents[-1]]
         D.at[idx, 'duplicate_of_number'] = parents[-1]
 
-first_word = D['CompanyName'].str.upper().str.split().str[0]
+# first significant word of the name ('The Networking People' and 'The Wiggett Group' must not match on 'THE')
+_STOP = {'THE', 'A', 'AN'}
+first_word = D['CompanyName'].str.upper().str.split().map(lambda w: next((x for x in w if x not in _STOP), '') if isinstance(w, list) else '')
 for a in D.index:
     if D.at[a, 'CompanyNumber'] in GS.index:
         continue
