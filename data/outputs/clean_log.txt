@@ -1,134 +1,51 @@
+Universe widened by 2858 companies under the extra industry codes
 OCR: figures filled for 605 scanned filings; 234 could not be read
 Hand corrections applied to 28 filings
-Candidates to clean: 620
+Candidates to clean: 1308
 status
-Shortlist                  442
-Watchlist (loss-making)     95
-In band, EBITDA unknown     83
-Companies with a number to check: 19
-                                  CompanyName    turnover       ebitda  ebitda_margin  turnover_growth                    figures_source                                            data_flags
-52                       AVANTI SPACE LIMITED  18089972.8   13228453.6          0.731           -0.199   OCR, check (converted from USD)                               EBITDA margin above 60%
-67                 BREEZE BIDCO (TNC) LIMITED  16778000.0   13673000.0          0.815           -0.187                        OCR, check                               EBITDA margin above 60%
-88           CITYFIBRE METRO NETWORKS LIMITED  13474000.0   13197000.0          0.979            0.272                        OCR, check                               EBITDA margin above 60%
-97          COMMSCOPE CONNECTIVITY UK LIMITED  66491376.0      64949.0          0.001            0.071                        OCR, check                EBITDA margin under 0.5% (check scale)
-114                         CUDO VENTURES LTD  74821974.0   -2859627.0         -0.038            3.963                        OCR, check                            turnover growth above 300%
-125               DIGITAL SPACE GROUP LIMITED  45221000.0      78000.0          0.002            0.302                        OCR, check                EBITDA margin under 0.5% (check scale)
-128                 DORENELL WINDFARM LIMITED  62203000.0   43965000.0          0.707           -0.079                        OCR, check                               EBITDA margin above 60%
-178           GLOBAL SWITCH ESTATES 1 LIMITED  26560000.0   17142000.0          0.645            0.008                        OCR, check                               EBITDA margin above 60%
-221                     KCOM HOLDINGS LIMITED  96203000.0   58817000.0          0.611           -0.056                        OCR, check                               EBITDA margin above 60%
-237     M GROUP ENERGY (DATA INSIGHT) LIMITED  25042000.0   15388000.0          0.614            0.095                        OCR, check                               EBITDA margin above 60%
-261                          NANCLACH LIMITED  16778000.0   13753000.0          0.820           -0.187                        OCR, check                               EBITDA margin above 60%
-355                        TALKMOBILE LIMITED  73305000.0   55235000.0          0.753            0.276                        OCR, check                               EBITDA margin above 60%
-398               VIASAT TECHNOLOGIES LIMITED  41269502.4   27384209.6          0.664           -0.137   OCR, check (converted from USD)                               EBITDA margin above 60%
-492                         PADERO SOLAER LTD  25490037.0   36792652.0          1.443            2.005                            Tagged  EBITDA margin above 60%; EBITDA bigger than turnover
-509                               SUMANDO LTD  20875588.0   34358045.0          1.646            1.528                  FROM TEXT, check  EBITDA margin above 60%; EBITDA bigger than turnover
-529          MARITIME CARGO PROCESSING P.L.C.  17622891.0   12593219.0          0.715            0.005                  FROM TEXT, check                               EBITDA margin above 60%
-555                                SYSDIG LTD  13621000.0  659336850.0         48.406           -0.034  FROM TEXT, check (read as £000s)  EBITDA margin above 60%; EBITDA bigger than turnover
-558  ABACUS INFORMATION TECHNOLOGY UK LIMITED  13256290.0      14824.0          0.001            1.445                  FROM TEXT, check                EBITDA margin under 0.5% (check scale)
-561              ASSET SERVICES GROUP LIMITED  12836723.0      37367.0          0.003           -0.037                  FROM TEXT, check                EBITDA margin under 0.5% (check scale)
-25/620 | 0.5 min
-50/620 | 0.9 min
-75/620 | 1.3 min
-100/620 | 1.7 min
-125/620 | 2.2 min
-150/620 | 2.6 min
-175/620 | 3.1 min
-200/620 | 3.5 min
-225/620 | 4.0 min
-250/620 | 4.5 min
-275/620 | 5.1 min
-300/620 | 5.5 min
-325/620 | 6.0 min
-350/620 | 6.4 min
-375/620 | 6.8 min
-400/620 | 7.2 min
-425/620 | 7.7 min
-450/620 | 8.1 min
-475/620 | 8.5 min
-500/620 | 9.0 min
-525/620 | 9.4 min
-550/620 | 9.7 min
-575/620 | 10.1 min
-600/620 | 10.5 min
-620/620 | 10.9 min
-Ownership overrides applied: 45
-
-ownership
-Foreign-owned subsidiary         168
-Likely sponsor-owned (check)     135
-Unknown                          108
-UK group, owner-managed           98
-Founder or family-owned           93
-Part of a larger group            10
-Employee-owned (EOT)               4
-Sponsor-owned, recent entry        3
-Foreign parent, founder group      1
-Duplicates found: 44
-                                CompanyName                                      duplicate_of     turnover
-40     APPLIED SATELLITE TECHNOLOGY LIMITED                       APPLIED SATELLITE GROUP LTD   47991820.0
-55            BACKOFFICE ASSOCIATES LIMITED         BACKOFFICE ASSOCIATES EUROPE (UK) LIMITED   36178500.0
-62                              BISTECH PLC                                 BISTECH GROUP PLC   23160860.0
-85               CITYFIBRE HOLDINGS LIMITED         CITYFIBRE INFRASTRUCTURE HOLDINGS LIMITED   14260000.0
-87                        CITYFIBRE LIMITED         CITYFIBRE INFRASTRUCTURE HOLDINGS LIMITED  113695000.0
-88         CITYFIBRE METRO NETWORKS LIMITED         CITYFIBRE INFRASTRUCTURE HOLDINGS LIMITED   13474000.0
-105                    CONTENT GURU LIMITED                    REDWOOD TECHNOLOGIES GROUP LTD   46142900.0
-108            CONVERGENCE HOLDINGS LIMITED     CONVERGENCE GROUP (WIRELESS) NETWORKS LIMITED   38503000.0
-130          DYNAMIC MOBILE BILLING LIMITED                    OXYGEN8 COMMUNICATIONS LIMITED   28568000.0
-153           EVERO ENERGY HOLDINGS LIMITED                        EVERO ENERGY GROUP LIMITED   73524000.0
-154           EVERO ENERGY SERVICES LIMITED                        EVERO ENERGY GROUP LIMITED   15702000.0
-160                     FIBRUS NETWORKS LTD                                        FIBRUS LTD   24397985.0
-166                    FOUNDEVER GB LIMITED                          FOUNDEVER EUROPE LIMITED  139202000.0
-177    GLOBAL RADIODATA COMMUNICATIONS LTD.  GLOBAL RADIODATA COMMUNICATIONS HOLDINGS LIMITED   27406209.0
-221                   KCOM HOLDINGS LIMITED                                KCOM GROUP LIMITED   96203000.0
-230           LINE MANAGEMENT GROUP LIMITED                                     LMGIQ LIMITED   29622687.0
-246  MIDLANDS RADIOTELEPHONE CENTRE LIMITED                          THE BADGER GROUP LIMITED   12573185.0
-253                 MONTY UK GLOBAL LIMITED                              MONTY MOBILE LIMITED   96265933.0
-261                        NANCLACH LIMITED                        BREEZE BIDCO (TNC) LIMITED   16778000.0
-301                     PROCO PRINT LIMITED                PRECISION PROCO (HOLDINGS) LIMITED   29486551.0
-310            REDWOOD TECHNOLOGIES LIMITED                    REDWOOD TECHNOLOGIES GROUP LTD   31026574.0
-313                                RETN LTD                                 RETN NETWORKS LTD   17998908.0
-316                ROC TECHNOLOGIES LIMITED             ROC TRANSFORMATION (HOLDINGS) LIMITED   57062000.0
-340                        SONOVATE LIMITED           SONOVATE INTERNATIONAL HOLDINGS LIMITED   18618933.0
-357                TARGET SERVICING LIMITED                              TARGET GROUP LIMITED   26789000.0
-368                  TERRASTAR GNSS LIMITED                                   VERIPOS LIMITED   10530150.0
-376                            TOOB LIMITED                                    TT2026 LIMITED   26057000.0
-400                     VIBEROPTIX OPCO LTD                                        FIBRUS LTD   46804004.0
-403                    VOICE MOBILE LIMITED                         DAISY COMMUNICATIONS LTD.   10549000.0
-416                     X-ON HEALTH LIMITED                               SAINT TOPCO LIMITED   30399814.0
-417                        XLN TELECOM LTD.                         DAISY COMMUNICATIONS LTD.   40642000.0
-451                   MAZUMA MOBILE LIMITED                  LANCASTER GROUP HOLDINGS LIMITED   46014275.0
-456                 HENEGHAN & SONS LIMITED                         HENEGHAN HOLDINGS LIMITED   41668711.0
-477                       ONESTREAM LIMITED                            RIDOWN CAPITAL LIMITED   28996086.0
-492                       PADERO SOLAER LTD                                       SUMANDO LTD   25490037.0
-502       SPITFIRE NETWORK SERVICES LIMITED              SPITFIRE TECHNOLOGY HOLDINGS LIMITED   22378763.0
-514                      ABZORB SYSTEMS LTD                                  ABZORB GROUP LTD   19614543.0
-533                   ELITETELE.COM LIMITED                 NEW TECHNOLOGY GROUP HOLDINGS PLC   16889840.0
-537        TAILOR MADE TECHNOLOGIES LIMITED                   GLOBAL 4 COMMUNICATIONS LIMITED   15663157.0
-539          HUTCHISON TECHNOLOGIES LIMITED                                 HUTCHISON LIMITED   15444387.0
-561            ASSET SERVICES GROUP LIMITED                             PROJECT PENNY LIMITED   12836723.0
-569                   TALK STRAIGHT LIMITED                    TALK STRAIGHT HOLDINGS LIMITED   12319667.0
-572     MMX COMMUNICATIONS SERVICES LIMITED                                   TXO SYSTEMS LTD   11872782.0
-583        TALKTALK BUSINESS DIRECT LIMITED                              TFP TELECOMS LIMITED   78040000.0
-relevance
-OUT         279
-UNSURE      165
-ADJACENT    102
-IN           74
-Candidates: 620 | going forward: 134 | excluded: 486
-
-Going forward, by status:
-status
-Shortlist                  83
-Watchlist (loss-making)    30
-In band, EBITDA unknown    21
-
-Shortlist going forward, by relevance and ownership:
-ownership  Employee-owned (EOT)  Foreign parent, founder group  Founder or family-owned  Likely sponsor-owned (check)  Sponsor-owned, recent entry  UK group, owner-managed  Unknown  All
-relevance                                                                                                                                                                                
-ADJACENT                      1                              0                       19                            17                            1                       11        8   57
-IN                            2                              1                        8                             5                            2                        5        1   24
-UNSURE                        0                              0                        1                             0                            0                        1        0    2
-All                           3                              1                       28                            22                            3                       17        9   83
-
-PLCs to check are not listed: ['BISTECH GROUP PLC', 'NEW TECHNOLOGY GROUP HOLDINGS PLC']
-Saved candidates_clean.csv and excluded_log.csv to data/outputs
+Shortlist                  1014
+In band, EBITDA unknown     147
+Watchlist (loss-making)     147
+Companies with a number to check: 41
+                                                 CompanyName     turnover        ebitda  ebitda_margin  turnover_growth                    figures_source                                            data_flags
+52                                      AVANTI SPACE LIMITED   18089972.8  1.322845e+07          0.731           -0.199   OCR, check (converted from USD)                               EBITDA margin above 60%
+67                                BREEZE BIDCO (TNC) LIMITED   16778000.0  1.367300e+07          0.815           -0.187                        OCR, check                               EBITDA margin above 60%
+88                          CITYFIBRE METRO NETWORKS LIMITED   13474000.0  1.319700e+07          0.979            0.272                        OCR, check                               EBITDA margin above 60%
+97                         COMMSCOPE CONNECTIVITY UK LIMITED   66491376.0  6.494900e+04          0.001            0.071                        OCR, check                EBITDA margin under 0.5% (check scale)
+114                                        CUDO VENTURES LTD   74821974.0 -2.859627e+06         -0.038            3.963                        OCR, check                            turnover growth above 300%
+125                              DIGITAL SPACE GROUP LIMITED   45221000.0  7.800000e+04          0.002            0.302                        OCR, check                EBITDA margin under 0.5% (check scale)
+128                                DORENELL WINDFARM LIMITED   62203000.0  4.396500e+07          0.707           -0.079                        OCR, check                               EBITDA margin above 60%
+178                          GLOBAL SWITCH ESTATES 1 LIMITED   26560000.0  1.714200e+07          0.645            0.008                        OCR, check                               EBITDA margin above 60%
+221                                    KCOM HOLDINGS LIMITED   96203000.0  5.881700e+07          0.611           -0.056                        OCR, check                               EBITDA margin above 60%
+237                    M GROUP ENERGY (DATA INSIGHT) LIMITED   25042000.0  1.538800e+07          0.614            0.095                        OCR, check                               EBITDA margin above 60%
+261                                         NANCLACH LIMITED   16778000.0  1.375300e+07          0.820           -0.187                        OCR, check                               EBITDA margin above 60%
+355                                       TALKMOBILE LIMITED   73305000.0  5.523500e+07          0.753            0.276                        OCR, check                               EBITDA margin above 60%
+398                              VIASAT TECHNOLOGIES LIMITED   41269502.4  2.738421e+07          0.664           -0.137   OCR, check (converted from USD)                               EBITDA margin above 60%
+492                                        PADERO SOLAER LTD   25490037.0  3.679265e+07          1.443            2.005                            Tagged  EBITDA margin above 60%; EBITDA bigger than turnover
+509                                              SUMANDO LTD   20875588.0  3.435804e+07          1.646            1.528                  FROM TEXT, check  EBITDA margin above 60%; EBITDA bigger than turnover
+529                         MARITIME CARGO PROCESSING P.L.C.   17622891.0  1.259322e+07          0.715            0.005                  FROM TEXT, check                               EBITDA margin above 60%
+555                                               SYSDIG LTD   13621000.0  6.593368e+08         48.406           -0.034  FROM TEXT, check (read as £000s)  EBITDA margin above 60%; EBITDA bigger than turnover
+558                 ABACUS INFORMATION TECHNOLOGY UK LIMITED   13256290.0  1.482400e+04          0.001            1.445                  FROM TEXT, check                EBITDA margin under 0.5% (check scale)
+561                             ASSET SERVICES GROUP LIMITED   12836723.0  3.736700e+04          0.003           -0.037                  FROM TEXT, check                EBITDA margin under 0.5% (check scale)
+623                                 J.T.MACKLEY & CO.LIMITED   48194000.0  3.363200e+08          6.978           -0.038  FROM TEXT, check (read as £000s)  EBITDA margin above 60%; EBITDA bigger than turnover
+639            SOUTH WALES SPORTS GROUND CONTRACTORS LIMITED   15104000.0  4.346470e+08         28.777           -0.068  FROM TEXT, check (read as £000s)  EBITDA margin above 60%; EBITDA bigger than turnover
+650                             FRENCON CONSTRUCTION LIMITED   30847990.0  5.804800e+04          0.002            0.156                  FROM TEXT, check                EBITDA margin under 0.5% (check scale)
+687                       MICRO COMPUTER CONSULTANTS LIMITED   40633000.0  1.902266e+08          4.682           -0.194  FROM TEXT, check (read as £000s)  EBITDA margin above 60%; EBITDA bigger than turnover
+709                                  VALCON GROUP UK LIMITED   37238803.0  1.097970e+05          0.003            0.030                  FROM TEXT, check                EBITDA margin under 0.5% (check scale)
+748                                     WALTERS U.K. LIMITED  157063000.0  4.930489e+09         31.392            0.305  FROM TEXT, check (read as £000s)  EBITDA margin above 60%; EBITDA bigger than turnover
+869                                  ESPIRE INFOLABS LIMITED   29506831.0  1.017150e+05          0.003            0.064                            Tagged                EBITDA margin under 0.5% (check scale)
+909   THAMES VALLEY CONSTRUCTION & CIVIL ENGINEERING LIMITED   17724000.0  8.056310e+08         45.454              NaN  FROM TEXT, check (read as £000s)  EBITDA margin above 60%; EBITDA bigger than turnover
+946                              HEALTHLINE MEDIA UK LIMITED   12978244.0  9.853507e+06          0.759            0.023                            Tagged                               EBITDA margin above 60%
+955                     STERLING SERVICES (NORTHERN) LIMITED   14415303.0  2.410000e+04          0.002           -0.041                  FROM TEXT, check                EBITDA margin under 0.5% (check scale)
+972                                           CALROM LIMITED   10514545.0  1.418800e+04          0.001            0.090                  FROM TEXT, check                EBITDA margin under 0.5% (check scale)
+992                                     IGLOO VISION LIMITED   15649107.0  2.885500e+04          0.002            0.082                  FROM TEXT, check                EBITDA margin under 0.5% (check scale)
+1015                                    BLACKBAUD GLOBAL LTD   46376000.0  4.635600e+07          1.000            0.332                            Tagged                               EBITDA margin above 60%
+1025                             CILANTRO ENGINEERING UK LTD   23003000.0  3.343091e+09        145.333            0.226  FROM TEXT, check (read as £000s)  EBITDA margin above 60%; EBITDA bigger than turnover
+1035                                    UNBIASED EC1 LIMITED   17939000.0  2.420498e+09        134.929            0.299  FROM TEXT, check (read as £000s)  EBITDA margin above 60%; EBITDA bigger than turnover
+1099                                       SARAGOSSA LIMITED   28370188.0  5.031100e+05          0.018            8.320                  FROM TEXT, check                            turnover growth above 300%
+1190                                 THE MISCO GROUP LIMITED  121928000.0  8.902080e+09         73.011            0.360  FROM TEXT, check (read as £000s)  EBITDA margin above 60%; EBITDA bigger than turnover
+1194                                  DATATONIC HOLDINGS LTD   29325131.0  2.607310e+06          0.089           10.585                  FROM TEXT, check                            turnover growth above 300%
+1211                                 UNRVLD HOLDINGS LIMITED   18201334.0  2.107400e+04          0.001           -0.016                  FROM TEXT, check                EBITDA margin under 0.5% (check scale)
+1221                             MERIT INCENTIVES EUROPE LTD   14367533.0  2.676800e+04          0.002           -0.017                  FROM TEXT, check                EBITDA margin under 0.5% (check scale)
+1231                  WORLDLINE MERCHANT SERVICES UK LIMITED   15997301.0  1.800369e+06          0.113          518.342                            Tagged                            turnover growth above 300%
+1240                                             CALITII LTD   24147588.0  3.739111e+06          0.155            6.739                  FROM TEXT, check                            turnover growth above 300%
