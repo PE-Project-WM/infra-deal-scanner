@@ -285,6 +285,44 @@ def score_sector(sector):
                 gb = bool(re.search(r'HOLDING|GROUP|TOPCO', D.at[b, 'CompanyName'].upper()))
                 keep, drop = (a, b) if (ga if ga != gb else ta >= tb) else (b, a)
                 D.at[drop, 'duplicate_of'] = D.at[keep, 'CompanyName']
+    # groups (STAGE=groups): where a company's UK holding company files group accounts, the group is the buyable
+    # perimeter, so it is ranked in the company's place; a group with sales above the band is part of a larger group.
+    GP = f'{BASE}/{sector}/groups.csv'
+    funnel['groups_added'] = 0
+    if os.path.exists(GP):
+        G = pd.read_csv(GP, dtype={'CompanyNumber': str}).drop_duplicates('CompanyNumber', keep='last').set_index('CompanyNumber')
+        band, new = t['size_band_gbp'], {}
+        for i, r in D.iterrows():
+            if r['duplicate_of'] or r['relevance'] not in ('IN', 'ADJACENT'):
+                continue
+            chain = [x for x in str(r['parent_numbers'] or '').split('|') if x and x in G.index]
+            for p in reversed(chain):   # the top-most UK holding company first
+                g = G.loc[p]
+                if 'group' not in str(g.get('accounts_kind', '')).lower() or pd.isna(g.get('turnover')):
+                    continue
+                if g['turnover'] > band['turnover_max']:
+                    D.at[i, 'ownership'] = 'Part of a larger group'
+                    D.at[i, 'owner_chain'] = f"{str(g['CompanyName']).title()} (group sales above the band)"
+                    break
+                if g['turnover'] < band['turnover_min']:
+                    continue
+                if p not in new or (r['relevance'] == 'IN' and new[p]['relevance'] != 'IN'):
+                    row = r.to_dict()
+                    for k in G.columns:
+                        row[k] = g[k]
+                    row.update(CompanyNumber=p, CompanyName=g['CompanyName'], duplicate_of='',
+                               parent_numbers='|'.join(chain[chain.index(p) + 1:]),
+                               relevance_reason=f"{r['relevance_reason']} (ranked as the group: UK holding company of {str(r['CompanyName']).title()})")
+                    new[p] = row
+                D.at[i, 'duplicate_of'] = str(g['CompanyName'])
+                break
+        if new:
+            N = pd.DataFrame(list(new.values()))
+            N['data_flags'] = N.apply(flags, axis=1)
+            N['numbers_ok'] = N['data_flags'] == ''
+            D = pd.concat([D[~D['CompanyNumber'].isin(N['CompanyNumber'])], N], ignore_index=True)
+        funnel['groups_added'] = len(new)
+        print(f'{sector}: {len(new)} groups ranked in place of their trading companies', flush=True)
 
     def exclusion(r):
         if r['relevance'] == 'OUT':
@@ -293,6 +331,8 @@ def score_sector(sector):
             return 'Duplicate of ' + r['duplicate_of']
         if r['ownership'] == 'Foreign-owned subsidiary':
             return 'Foreign-owned subsidiary (not buyable on its own): ' + str(r['owner_chain']).split(' > ')[0]
+        if r['ownership'] == 'Part of a larger group':
+            return 'Part of a larger group (not buyable on its own): ' + str(r['owner_chain'])
         return ''
     D['excluded_reason'] = D.apply(exclusion, axis=1)
     D['goes_forward'] = D['excluded_reason'] == ''
@@ -717,6 +757,58 @@ def weekly_note():
     print('\n'.join(lines))
 
 
+# ---------------------------------------------------------------- groups: read the UK holding companies' accounts
+def groups():
+    """Every UK holding company above a company going forward (parent numbers from the register walk in the last
+    score run): name and latest accounts, scans by OCR. Saved to data/sectors/<sector>/groups.csv; companies read
+    before are not read again unless they filed since."""
+    import tempfile, accounts as A, ocr_fetch as O
+    for s in NEW:
+        os.environ['SECTOR'] = s
+        p = f'{BASE}/{s}/candidates.csv'
+        if not os.path.exists(p):
+            continue
+        C = pd.read_csv(p, dtype={'CompanyNumber': str, 'parent_numbers': str})
+        C = C[C['relevance'].isin(['IN', 'ADJACENT'])]
+        parents = sorted({x for v in C['parent_numbers'].fillna('') for x in v.split('|') if x})
+        GP = f'{BASE}/{s}/groups.csv'
+        old = pd.read_csv(GP, dtype={'CompanyNumber': str}) if os.path.exists(GP) else pd.DataFrame(columns=['CompanyNumber'])
+        rows = []
+        for num in parents:
+            prof = A.get(f'{A.API}/company/{num}')
+            pj = prof.json() if prof is not None and prof.status_code == 200 else {}
+            filed = ((pj.get('accounts') or {}).get('last_accounts') or {}).get('made_up_to')
+            prev = old[old['CompanyNumber'] == num]
+            if len(prev) and str(prev.iloc[-1].get('made_up_to')) == str(filed):
+                continue
+            row = read_one(num)
+            row.update(CompanyName=pj.get('company_name', ''), made_up_to=filed)
+            if row.get('format') == 'pdf':
+                item, _ = A.latest_accounts(num)
+                if item:
+                    doc_id = item['links']['document_metadata'].rstrip('/').split('/')[-1]
+                    r = A.get(A.DOC_API + doc_id + '/content', headers={'Accept': 'application/pdf'})
+                    if r is not None and r.status_code == 200 and r.content.startswith(b'%PDF'):
+                        os.makedirs(OCR_DIR, exist_ok=True)
+                        with tempfile.NamedTemporaryFile(suffix='.pdf') as f:
+                            f.write(r.content)
+                            f.flush()
+                            n = O.pages_in(f.name)
+                            layer = O.text_layer(f.name, n)
+                            pages = layer if sum(len(x.strip()) for x in layer) > 300 * max(1, min(n, 5)) else O.ocr_pages(f.name, n)
+                        open(f"{OCR_DIR}/{num}_{item.get('date')}.txt", 'w').write(''.join(f'=== page {i + 1} ===\n{x}\n' for i, x in enumerate(pages) if x.strip()))
+            rows.append(row)
+        G = pd.concat([old[~old['CompanyNumber'].isin([r['CompanyNumber'] for r in rows])], pd.DataFrame(rows)], ignore_index=True)
+        if (G.get('format') == 'pdf').any():   # fill the figures of scanned group accounts
+            ocr_parse_all()
+            import ocr_apply
+            ocr_apply.OCR = OCR_FIN
+            G = ocr_apply.apply_ocr(G)
+        G.to_csv(GP, index=False)
+        kinds = G['accounts_kind'].fillna('').str.contains('group').sum() if 'accounts_kind' in G else 0
+        print(f'{s}: {len(parents)} UK holding companies, {len(rows)} read now, {kinds} file group accounts', flush=True)
+
+
 # ---------------------------------------------------------------- where real deal targets are registered
 def deal_codes():
     """For each deal in config/deals/<sector>.csv without a company number: search Companies House by name, take the
@@ -807,3 +899,5 @@ if __name__ == '__main__':
         weekly_note()
     elif STAGE == 'deal_codes':
         deal_codes()
+    elif STAGE == 'groups':
+        groups()
