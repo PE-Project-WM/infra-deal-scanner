@@ -57,7 +57,7 @@ def why(r):
     if frac.get('balance_sheet', 0) >= 0.85:
         out.append(f"Cash of {m(r['cash'])} and net assets of {m(r['net_assets'])}")
     if str(r['accessibility']).startswith('High'):
-        out.append('Founder-owned, so a direct approach is possible')
+        out.append('Owned by individuals, so a direct approach is possible')
     if frac.get('revenue_visibility', 0) >= 0.85:
         out.append('Most sales repeat (read from the accounts)' if r['CompanyNumber'] in RM.index else 'A type of business that usually earns repeat revenue (estimated)')
     return out[:4]
