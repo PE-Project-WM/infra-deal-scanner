@@ -21,6 +21,6 @@ Companies to score: 115 (88 more need a sector check first); network owners stil
    18                  JSM GROUP SERVICES LIMITED   77.0         contractor       High        IN   143.6m         12.0%
    19                  SIP COMMUNICATIONS LIMITED   76.7 recurring_services        Low  ADJACENT    14.7m         54.0%
    20                            TAYLOR PLANT LTD   76.1         contractor       High  ADJACENT    13.5m         21.0%
-Confidence: {'High': 66, 'Medium': 36, 'Low': 13}
+Confidence: {'High': 66, 'Medium': 35, 'Low': 14}
 
 Saved ranking_latest.csv, building_latest.csv, a dated copy in data/outputs/rankings/ and sector_check.csv
