@@ -683,7 +683,9 @@ def exit_signals(since):
             c = A.get(f'{A.API}/company/{num}/charges', params={'items_per_page': 10})
             for ch in (c.json().get('items', []) if c is not None and c.status_code == 200 else []):
                 if str(ch.get('created_on') or '') >= since:
-                    who = ', '.join(x.get('name', '') for x in ch.get('persons_entitled', []))
+                    firms = [x.get('name', '') for x in ch.get('persons_entitled', [])
+                             if re.search(r'\b(LIMITED|LTD|PLC|LLP|L\.?P\.?|BANK|TRUSTEES?|CAPITAL|FUND|S\.?A\.?|N\.?V\.?|AG|GMBH|INC)\b', x.get('name', '').upper())]
+                    who = ', '.join(firms) or 'a lender (name not shown)'   # individuals are never named
                     out.append({'sector': s, 'CompanyNumber': num, 'CompanyName': r['CompanyName'], 'event': f'new charge registered in favour of {who}'})
     print(f'{len(out)} exit signals', flush=True)
     return out
