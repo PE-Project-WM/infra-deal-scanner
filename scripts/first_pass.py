@@ -304,6 +304,14 @@ def score_sector(sector):
     # scoring: digital v4 functions with this sector's settings
     import score as SC
     importlib.reload(SC)
+    hs = f'{HROOT}/data/outputs/history_summary.csv'
+    if os.path.exists(hs):   # three years read: growth, margin stability, interest cover and confidence use them
+        SC.HS = pd.read_csv(hs, dtype={'CompanyNumber': str}).set_index('CompanyNumber')
+        tf = f'{HROOT}/data/history/text_figures.csv'
+        if os.path.exists(tf):
+            X = pd.read_csv(tf, dtype={'CompanyNumber': str})
+            SC.TXT = X[X['problem'].fillna('') == ''].sort_values('filed').drop_duplicates('CompanyNumber', keep='last').set_index('CompanyNumber')
+        print(f'History: {SC.HS.index.isin(D["CompanyNumber"]).sum()} companies with years read', flush=True)
     if 'contract_end_year' in D.columns:   # PFI contracts: years left score growth for project companies
         for _, r in D[D['contract_end_year'].notna()].iterrows():
             SC.BT.loc[r['CompanyNumber'], 'contract_end_year'] = int(r['contract_end_year'])
@@ -337,6 +345,7 @@ def score_sector(sector):
     check[keep].to_csv(f'{BASE}/{sector}/sector_check.csv', index=False)
     building[keep].to_csv(f'{BASE}/{sector}/loss_making.csv', index=False)
     D[~D['goes_forward']][['CompanyName', 'CompanyNumber', 'segment', 'turnover', 'excluded_reason']].to_csv(f'{BASE}/{sector}/excluded.csv', index=False)
+    D[D['goes_forward']].to_csv(f'{BASE}/{sector}/candidates.csv', index=False)   # full figures, for the three-year read
     real = S[S['accessibility'].str.startswith(('High', 'Medium'))]
     funnel.update(realistic_targets=int(len(real)), realistic_in_thesis=int((real['relevance'] == 'IN').sum()),
                   by_ownership=S['ownership'].value_counts().to_dict(), by_type=S['business_type'].value_counts().to_dict(),
@@ -517,6 +526,62 @@ def ocr_parse_all():
           f'activity for {R["activity_text"].notna().sum()}')
 
 
+# ---------------------------------------------------------------- three years of accounts (machine half of the deep pass)
+HROOT = f'{BASE}/history_root'
+
+
+def hist_sandbox():
+    """A small copy of the repository layout so the digital history scripts (history_fetch, history_parse, history)
+    run unchanged on the new sectors: same code, but their data/ folder is data/sectors/history_root/data."""
+    import shutil
+    os.makedirs(f'{HROOT}/data/outputs', exist_ok=True)
+    os.makedirs(f'{HROOT}/data/history/text', exist_ok=True)
+    os.makedirs(f'{HROOT}/data/deep_dive', exist_ok=True)
+    shutil.copytree(f'{ROOT}/scripts', f'{HROOT}/scripts', dirs_exist_ok=True, ignore=shutil.ignore_patterns('__pycache__'))
+    if not os.path.lexists(f'{HROOT}/config'):
+        os.symlink(os.path.relpath(f'{ROOT}/config', HROOT), f'{HROOT}/config')
+    os.makedirs(OCR_DIR, exist_ok=True)
+    if not os.path.lexists(f'{HROOT}/data/ocr'):
+        os.makedirs(f'{HROOT}/data', exist_ok=True)
+        os.makedirs(f'{BASE}/ocr', exist_ok=True)
+        os.symlink(os.path.relpath(f'{BASE}/ocr', f'{HROOT}/data'), f'{HROOT}/data/ocr')   # scans already read are not downloaded again
+
+
+def history_prep():
+    """Companies whose three years are read: every ranked or loss-making company in a new sector."""
+    hist_sandbox()
+    rows = []
+    for s in NEW:
+        p = f'{BASE}/{s}/candidates.csv'
+        if os.path.exists(p):
+            d = pd.read_csv(p, dtype={'CompanyNumber': str})
+            d = d[d['relevance'].isin(['IN', 'ADJACENT']) & d['status'].isin(['Shortlist', 'Watchlist (loss-making)'])]
+            rows.append(d.assign(sector=s))
+    C = pd.concat(rows).drop_duplicates('CompanyNumber')
+    C['goes_forward'] = True
+    C.to_csv(f'{HROOT}/data/outputs/candidates_clean.csv', index=False)
+    print(f'{len(C)} companies to read three years for:', C['sector'].value_counts().to_dict(), flush=True)
+
+
+def run_script(name):
+    import subprocess
+    r = subprocess.run([sys.executable, f'{HROOT}/scripts/{name}'], env=os.environ.copy())
+    if r.returncode:
+        raise SystemExit(f'{name} failed')
+
+
+def history_build():
+    hist_sandbox()
+    for kind in ('facts', 'filings'):
+        parts = [pd.read_csv(p, dtype={'CompanyNumber': str}) for p in sorted(glob.glob(f'{HROOT}/data/history/{kind}_*.csv')) if os.path.getsize(p) > 2]
+        if parts:
+            pd.concat(parts, ignore_index=True).to_csv(f'{HROOT}/data/history/{kind}.csv', index=False)
+        for p in glob.glob(f'{HROOT}/data/history/{kind}_*.csv'):
+            os.remove(p)
+    run_script('history_parse.py')
+    run_script('history.py')
+
+
 # ---------------------------------------------------------------- summary
 def summary():
     lines = ['# First pass: new sectors (provisional)', '',
@@ -552,3 +617,10 @@ if __name__ == '__main__':
         ocr_fetch_shard()
     elif STAGE == 'ocr_parse':
         ocr_parse_all()
+    elif STAGE == 'history_prep':
+        history_prep()
+    elif STAGE == 'history_fetch':
+        hist_sandbox()
+        run_script('history_fetch.py')
+    elif STAGE == 'history_build':
+        history_build()
