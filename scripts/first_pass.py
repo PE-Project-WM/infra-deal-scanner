@@ -302,7 +302,7 @@ def score_sector(sector):
                     continue
                 if g['turnover'] > band['turnover_max']:
                     D.at[i, 'ownership'] = 'Part of a larger group'
-                    D.at[i, 'owner_chain'] = f"{str(g['CompanyName']).title()} (group sales above the band)"
+                    D.at[i, 'owner_chain'] = f"{str(g['CompanyName']).title()} (group sales above the band; buyable only as a carve-out)"
                     break
                 if g['turnover'] < band['turnover_min']:
                     continue
@@ -329,10 +329,7 @@ def score_sector(sector):
             return 'Not in this sector: ' + r['relevance_reason']
         if r['duplicate_of']:
             return 'Duplicate of ' + r['duplicate_of']
-        if r['ownership'] == 'Foreign-owned subsidiary':
-            return 'Foreign-owned subsidiary (not buyable on its own): ' + str(r['owner_chain']).split(' > ')[0]
-        if r['ownership'] == 'Part of a larger group':
-            return 'Part of a larger group (not buyable on its own): ' + str(r['owner_chain'])
+        # foreign-owned subsidiaries and parts of larger groups stay ranked, labelled as carve-outs (William, 16 Dec 2026)
         return ''
     D['excluded_reason'] = D.apply(exclusion, axis=1)
     D['goes_forward'] = D['excluded_reason'] == ''

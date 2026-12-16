@@ -13,8 +13,9 @@ automatic, and ownership comes from the Companies House register.
 - Scoring: method v4, unchanged. Six criteria and weights: revenue visibility 20, growth 15, strategy fit 15, size 15,
   margin quality 20, balance sheet 15. What counts as a good size, margin or debt level depends on the business type
   (network owner, recurring services, contractor, project company).
-- Size band: £10–250m of sales. Ranked: profitable (EBITDA above zero), in the sector, not a foreign-owned subsidiary
-  and not counted twice (a parent in the list files the group accounts).
+- Size band: £10–250m of sales. Ranked: profitable (EBITDA above zero), in the sector, and not counted twice (a parent
+  in the list files the group accounts). Subsidiaries of larger UK or foreign groups stay ranked, labelled "buyable only
+  as a carve-out" with the parent named (same rule as digital, December 2026).
 - Confidence and accessibility (ownership) are shown beside the score and never added to it.
 - One change for social infrastructure: PFI project companies are normally 85–90% debt-funded, so the debt level a
   project company can carry before it is marked down is raised from 5x to 10x EBITDA in that sector.

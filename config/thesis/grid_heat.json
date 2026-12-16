@@ -62,6 +62,8 @@
     "UK group, owner-managed": "Medium: owned via a UK holding company",
     "Employee-owned (EOT)": "Low: employee-owned, rarely for sale",
     "Foreign parent, founder group": "Low-Medium: UK arm of an overseas founder group, carve-out needed",
+    "Part of a larger group": "Low: part of a larger UK group, buyable only as a carve-out",
+    "Foreign-owned subsidiary": "Low: UK arm of a foreign group, buyable only as a carve-out",
     "Sponsor-owned, recent entry": "Low: sponsor bought in the last 2 years, unlikely to sell soon",
     "Unknown": "Check: ownership not found"
   },
