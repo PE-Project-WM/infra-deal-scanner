@@ -197,6 +197,11 @@ def balance(r):
 
 # Confidence (not scored): how far the inputs can be trusted
 CF = C['confidence']
+# newer accounts filed that the weekly monitor could not read (scan, untagged or another currency): the ranked figures
+# are a year old until they are read, so confidence drops and the reason says so (data/monitor/unread_accounts.csv)
+_U = f'{ROOT}/data/monitor/unread_accounts.csv'
+UNREAD = (pd.read_csv(_U, dtype={'CompanyNumber': str}).sort_values('filed').drop_duplicates('CompanyNumber', keep='last')
+          .set_index('CompanyNumber')['filed'].astype(str).to_dict() if os.path.exists(_U) else {})
 
 
 def confidence(r):
@@ -241,6 +246,9 @@ def confidence(r):
         reasons.append('recurring revenue estimated')
     if label(num):
         reasons.append(label(num))
+    if num in UNREAD and UNREAD[num][:10] > str(r.get('accounts_filed'))[:10]:
+        c -= 0.25
+        reasons.append(f'newer accounts filed {UNREAD[num][:10]}, not yet read: figures are from the previous accounts')
     level = 'High' if c >= CF['high'] - 1e-9 else 'Medium' if c >= CF['medium'] - 1e-9 else 'Low'
     return level, '; '.join(reasons), round(c, 2)
 
