@@ -1,0 +1,24 @@
+# Deal history for the new sectors (first pass, 16 Dec 2026)
+
+UK deals from January 2023 to December 2026, one file per sector, each with a source page that states the deal
+(web research, 16 Dec 2026). `CompanyNumber` is filled where the target (or its operating company) is in that
+sector's company list (data/sectors/<sector>/universe.csv); blank means the target is registered under an industry
+code the first pass does not cover, or as a holding company outside the list.
+
+Only 10 of 65 deals match a company in the lists. Most targets are registered under other codes (contractors under
+general construction or engineering codes, airports and car parks under property or holding-company codes), so the
+industry-code net misses many of the companies buyers actually bought. A back-test needs more matches: widen the
+codes or add the deal targets by name in the deep pass.
+
+## Valuation benchmarks found (for the deep pass price ranges)
+- Grid contractors: EV/EBITDA about 3.8x (Mitie / ESM Power, stated by business-sale.com) to about 8.7x (Renew /
+  Excalon: up to £26m on an EBITDA floor of £3m, own arithmetic from the Yorkshire Post report).
+- Heat networks: about £0.52m per MW of heat (£225m for Equans' 12 networks, 432MW of heat; rough, the price also
+  covers cooling and electricity). Smart meters: about £333 per installed meter (£900m for 2.7m, Iberdrola).
+- Waste: listed European specialty-waste companies at 5.5–6.6x 2025E EV/EBITDA, median 6.1x (Raymond James,
+  Fall 2025). Water deals worldwide averaged about 10.8x EBITDA in 2025 (Roland Berger, May 2026; small sample).
+- Airports: Bristol and Birmingham stakes reported at about 16x EBITDA (Macquarie, June 2025, Infralogic).
+- Rail and road contractors: no published multiple; Octavius EBITDA margin under 3% (FY24); Babcock rail sold for
+  about 0.24x sales while loss-making (Dec 2026).
+- PFI equity: valued by DCF; listed funds' weighted discount rates 7.6% (BBGI, Dec 2024), 8.4–8.5% (HICL, Mar 2025
+  and Mar 2026), 9.1% (INPP, FY25); secondary sales at or above carrying value.
