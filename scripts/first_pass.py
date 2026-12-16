@@ -717,6 +717,48 @@ def weekly_note():
     print('\n'.join(lines))
 
 
+# ---------------------------------------------------------------- where real deal targets are registered
+def deal_codes():
+    """For each deal in config/deals/<sector>.csv without a company number: search Companies House by name, take the
+    best active match and record its industry codes. Shows which codes the sector lists miss (data/sectors/deal_codes.csv)."""
+    import accounts as A
+    out = []
+    for s in NEW:
+        p = f'{ROOT}/config/deals/{s}.csv'
+        if not os.path.exists(p):
+            continue
+        codes = set(thesis(s)['first_pass']['codes'])
+        D = pd.read_csv(p, dtype=str).fillna('')
+        for _, d in D.iterrows():
+            names = [n.strip() for n in d['registered_name'].split(';') if n.strip()] or [re.sub(r'\s*\(.*$', '', d['target']).strip()]
+            best = None
+            for q in names:
+                r = A.get(f'{A.API}/search/companies', params={'q': q, 'items_per_page': 10})
+                items = r.json().get('items', []) if r is not None and r.status_code == 200 else []
+                want = [w for w in norm_name(q).split() if w not in ('GROUP', 'HOLDINGS', 'HOLDING', 'UK', 'SERVICES')][:2]
+                for it in items:
+                    title = norm_name(it.get('title', ''))
+                    if it.get('company_status') == 'active' and want and all(w in title.split() for w in want):
+                        best = it
+                        break
+                if best:
+                    break
+            row = {'sector': s, 'target': d['target'], 'deal_number': d.get('CompanyNumber', ''), 'buyer_type': d.get('buyer_type', '')}
+            if best:
+                prof = A.get(f"{A.API}/company/{best['company_number']}")
+                sic = (prof.json().get('sic_codes', []) if prof is not None and prof.status_code == 200 else [])
+                row.update(found_name=best.get('title'), found_number=best['company_number'], sic_codes=' '.join(sic),
+                           in_sector_codes=any(c in codes for c in sic))
+            else:
+                row.update(found_name='', found_number='', sic_codes='', in_sector_codes='')
+            out.append(row)
+    O = pd.DataFrame(out)
+    O.to_csv(f'{BASE}/deal_codes.csv', index=False)
+    miss = O[(O['in_sector_codes'] == False) & (O['sic_codes'] != '')]
+    print(f'{len(O)} deals: {(O["found_number"] != "").sum()} found on the register, {len(miss)} registered under codes the sector lists do not cover')
+    print('Codes the lists miss, most common first:', pd.Series(' '.join(miss['sic_codes']).split()).value_counts().head(15).to_dict())
+
+
 # ---------------------------------------------------------------- summary
 def summary():
     lines = ['# First pass: new sectors (provisional)', '',
@@ -763,3 +805,5 @@ if __name__ == '__main__':
         refresh()
     elif STAGE == 'weekly_note':
         weekly_note()
+    elif STAGE == 'deal_codes':
+        deal_codes()
