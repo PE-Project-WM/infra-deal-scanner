@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'top10 = last 3 tagged accounts of the top 10; history = last 3 accounts (tagged and scanned) of every company going forward; universe = add companies under the extra industry codes'
+        description: 'top10 = last 3 tagged accounts of the top 10; history = last 3 accounts (tagged and scanned) of every company going forward; universe = add companies under the extra industry codes; register_check = rescore with the corrections, then check the top 30 against the live register'
         required: false
         default: 'top10'
       shards:
@@ -226,3 +226,32 @@ jobs:
           git commit -m "Universe widened to extra industry codes $(date -u +%Y-%m-%dT%H:%MZ)" || echo "Nothing to commit"
           git pull --rebase -X theirs
           git push
+
+  # ---------- accuracy: rescore with the corrections on this branch, then a live register check of the top 30
+  register-check:
+    if: ${{ inputs.mode == 'register_check' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas requests beautifulsoup4 lxml
+      - name: Rescore, then check the top 30 on the live register
+        env:
+          CH_API_KEY: ${{ secrets.CH_API_KEY }}
+        run: |
+          set -o pipefail
+          python scripts/clean.py > /dev/null
+          cd scripts && python history.py > /dev/null && python normalise.py > /dev/null && python score.py > /dev/null && cd ..
+          python scripts/register_check.py data/outputs/ranking_latest.csv 30 data/verify/register_check
+      - name: Save the check (not the rescored outputs) to this branch
+        run: |
+          git config user.name "screener-bot"
+          git config user.email "screener-bot@users.noreply.github.com"
+          git add data/verify
+          git commit -m "Live register check $(date -u +%Y-%m-%dT%H:%MZ)" || echo "Nothing to commit"
+          git stash -u || true
+          git pull --rebase -X theirs origin ${{ github.ref_name }}
+          git push origin HEAD:${{ github.ref_name }}
