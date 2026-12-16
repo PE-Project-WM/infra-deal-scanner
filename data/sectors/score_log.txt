@@ -1,5 +1,6 @@
 OCR: figures filled for 359 scanned filings; 161 could not be read
 Hand corrections applied to 4 filings
+History: 249 companies with years read
 {
  "sector": "grid_heat",
  "universe": 2190,
@@ -43,29 +44,30 @@ Hand corrections applied to 4 filings
  },
  "confidence": {
   "Low": 40,
-  "Medium": 3,
-  "High": 1
+  "High": 3,
+  "Medium": 1
  },
  "built": "2026-12-16"
 }
- rank                          CompanyName  score business_type relevance confidence                                           accessibility
-    1  GLOBAL SUBSTATION SOLUTIONS LIMITED   95.0    contractor        IN     Medium                              Check: ownership not found
-    2                          AVIDETY LTD   92.0    contractor        IN        Low      High: founder-owned, proprietary approach possible
-    3                 GAMMA ENERGY LIMITED   86.5    contractor        IN        Low      High: founder-owned, proprietary approach possible
-    4    SINEWAVE ENERGY SOLUTIONS LIMITED   79.7    contractor        IN        Low Medium: sponsor-owned, sale timing depends on hold year
-    5              FERNS SURFACING LIMITED   78.4    contractor        IN       High                  Medium: owned via a UK holding company
-    6           PRESTIGE PIPELAYING JV LTD   74.9 network_owner  ADJACENT     Medium                  Medium: owned via a UK holding company
-    7 C. & P. ENGINEERING SERVICES LIMITED   61.3    contractor        IN        Low                  Medium: owned via a UK holding company
-    8                    INSTAVOLT LIMITED   58.5 network_owner        IN        Low Medium: sponsor-owned, sale timing depends on hold year
-    9            UK ENERGY RESERVE LIMITED   56.0 network_owner        IN        Low Medium: sponsor-owned, sale timing depends on hold year
-   10        LAST MILE ELECTRICITY LIMITED   54.0 network_owner        IN        Low Medium: sponsor-owned, sale timing depends on hold year
-   11    INDIGO PIPELINES HOLDCO 1 LIMITED   53.5 network_owner        IN        Low Medium: sponsor-owned, sale timing depends on hold year
-   12              AMEON UTILITIES LIMITED   52.6    contractor        IN        Low                  Medium: owned via a UK holding company
-   13            YÜ ENERGY HOLDING LIMITED   52.5 network_owner  ADJACENT        Low                  Medium: owned via a UK holding company
-   14               AES SMART METERING LTD   50.2    contractor        IN     Medium      High: founder-owned, proprietary approach possible
-   15               CLARKSON EVANS LIMITED   50.0    contractor        IN        Low                              Check: ownership not found
+ rank                          CompanyName  score business_type relevance confidence                                                  accessibility
+    1  GLOBAL SUBSTATION SOLUTIONS LIMITED   95.0    contractor        IN     Medium                                     Check: ownership not found
+    2                          AVIDETY LTD   92.0    contractor        IN        Low High: privately owned by individuals, direct approach possible
+    3                 GAMMA ENERGY LIMITED   86.5    contractor        IN        Low High: privately owned by individuals, direct approach possible
+    4    SINEWAVE ENERGY SOLUTIONS LIMITED   79.7    contractor        IN        Low        Medium: sponsor-owned, sale timing depends on hold year
+    5           PRESTIGE PIPELAYING JV LTD   74.9 network_owner  ADJACENT       High                         Medium: owned via a UK holding company
+    6              FERNS SURFACING LIMITED   66.9    contractor        IN       High                         Medium: owned via a UK holding company
+    7 C. & P. ENGINEERING SERVICES LIMITED   61.3    contractor        IN        Low                         Medium: owned via a UK holding company
+    8                    INSTAVOLT LIMITED   58.5 network_owner        IN        Low        Medium: sponsor-owned, sale timing depends on hold year
+    9            UK ENERGY RESERVE LIMITED   56.0 network_owner        IN        Low        Medium: sponsor-owned, sale timing depends on hold year
+   10        LAST MILE ELECTRICITY LIMITED   54.0 network_owner        IN        Low        Medium: sponsor-owned, sale timing depends on hold year
+   11    INDIGO PIPELINES HOLDCO 1 LIMITED   53.6 network_owner        IN        Low        Medium: sponsor-owned, sale timing depends on hold year
+   12              AMEON UTILITIES LIMITED   52.6    contractor        IN        Low                         Medium: owned via a UK holding company
+   13            YÜ ENERGY HOLDING LIMITED   52.5 network_owner  ADJACENT        Low                         Medium: owned via a UK holding company
+   14               AES SMART METERING LTD   50.2    contractor        IN       High High: privately owned by individuals, direct approach possible
+   15               CLARKSON EVANS LIMITED   50.0    contractor        IN        Low                                     Check: ownership not found
 OCR: figures filled for 353 scanned filings; 91 could not be read
 Hand corrections applied to 0 filings
+History: 502 companies with years read
 {
  "sector": "water_waste",
  "universe": 858,
@@ -86,13 +88,13 @@ Hand corrections applied to 0 filings
  "profitable_ranked": 352,
  "needs_sector_check": 0,
  "loss_making": 36,
- "realistic_targets": 312,
- "realistic_in_thesis": 218,
+ "realistic_targets": 310,
+ "realistic_in_thesis": 216,
  "by_ownership": {
   "UK group, owner-managed": 154,
-  "Founder or family-owned": 93,
-  "Likely sponsor-owned (check)": 65,
-  "Unknown": 38,
+  "Founder or family-owned": 92,
+  "Likely sponsor-owned (check)": 64,
+  "Unknown": 40,
   "Employee-owned (EOT)": 2
  },
  "by_type": {
@@ -113,30 +115,31 @@ Hand corrections applied to 0 filings
   "Hazardous waste collection": 4
  },
  "confidence": {
-  "Low": 279,
-  "Medium": 72,
-  "High": 1
+  "Low": 261,
+  "High": 60,
+  "Medium": 31
  },
  "built": "2026-12-16"
 }
- rank                         CompanyName  score      business_type relevance confidence                                           accessibility
-    1              PH HULL & SONS LIMITED   86.9 recurring_services        IN     Medium Medium: sponsor-owned, sale timing depends on hold year
-    2         WRIGHTS OF TWYCROSS LIMITED   85.3      network_owner        IN        Low                  Medium: owned via a UK holding company
-    3                 K.G. NORMAN LIMITED   84.0         contractor        IN        Low      High: founder-owned, proprietary approach possible
-    4    CLARET CIVIL ENGINEERING LIMITED   84.0         contractor        IN     Medium Medium: sponsor-owned, sale timing depends on hold year
-    5 D A MACDONALD (CONTRACTORS) LIMITED   84.0         contractor        IN        Low                  Medium: owned via a UK holding company
-    6    WASTENOTTS (RECLAMATION) LIMITED   81.7      network_owner        IN     Medium                  Medium: owned via a UK holding company
-    7       VALLEY WATER SERVICES LIMITED   81.5         contractor        IN        Low      High: founder-owned, proprietary approach possible
-    8             MCALLISTER BROS LIMITED   81.0      network_owner        IN     Medium                              Check: ownership not found
-    9         FCC BUCKINGHAMSHIRE LIMITED   80.8      network_owner        IN     Medium Medium: sponsor-owned, sale timing depends on hold year
-   10                     ANYJUNK LIMITED   80.3 recurring_services        IN     Medium      High: founder-owned, proprietary approach possible
-   11       BSG CIVIL ENGINEERING LIMITED   80.3         contractor        IN        Low Medium: sponsor-owned, sale timing depends on hold year
-   12    LONDON MINING ASSOCIATES LIMITED   78.8      network_owner        IN        Low                  Medium: owned via a UK holding company
-   13              ASH GROUP (UK) LIMITED   78.7 recurring_services        IN        Low                              Check: ownership not found
-   14           PROVECTUS REMEDIATION LTD   78.0         contractor  ADJACENT        Low                              Check: ownership not found
-   15            ROCK REMEDIATION LIMITED   78.0         contractor  ADJACENT        Low                  Medium: owned via a UK holding company
+ rank                         CompanyName  score      business_type relevance confidence                                                  accessibility
+    1              PH HULL & SONS LIMITED   86.9 recurring_services        IN       High        Medium: sponsor-owned, sale timing depends on hold year
+    2         WRIGHTS OF TWYCROSS LIMITED   85.3      network_owner        IN        Low                         Medium: owned via a UK holding company
+    3                 K.G. NORMAN LIMITED   84.0         contractor        IN        Low High: privately owned by individuals, direct approach possible
+    4    CLARET CIVIL ENGINEERING LIMITED   84.0         contractor        IN       High        Medium: sponsor-owned, sale timing depends on hold year
+    5 D A MACDONALD (CONTRACTORS) LIMITED   84.0         contractor        IN        Low                         Medium: owned via a UK holding company
+    6    WASTENOTTS (RECLAMATION) LIMITED   81.7      network_owner        IN       High                         Medium: owned via a UK holding company
+    7       VALLEY WATER SERVICES LIMITED   81.5         contractor        IN        Low High: privately owned by individuals, direct approach possible
+    8             MCALLISTER BROS LIMITED   81.0      network_owner        IN       High                                     Check: ownership not found
+    9         FCC BUCKINGHAMSHIRE LIMITED   80.8      network_owner        IN       High        Medium: sponsor-owned, sale timing depends on hold year
+   10       BSG CIVIL ENGINEERING LIMITED   80.4         contractor        IN        Low        Medium: sponsor-owned, sale timing depends on hold year
+   11                     ANYJUNK LIMITED   80.3 recurring_services        IN       High High: privately owned by individuals, direct approach possible
+   12    LONDON MINING ASSOCIATES LIMITED   78.8      network_owner        IN        Low                         Medium: owned via a UK holding company
+   13              ASH GROUP (UK) LIMITED   78.7 recurring_services        IN        Low                                     Check: ownership not found
+   14           PROVECTUS REMEDIATION LTD   78.0         contractor  ADJACENT        Low                                     Check: ownership not found
+   15            ROCK REMEDIATION LIMITED   78.0         contractor  ADJACENT        Low                         Medium: owned via a UK holding company
 OCR: figures filled for 465 scanned filings; 121 could not be read
 Hand corrections applied to 1 filings
+History: 453 companies with years read
 {
  "sector": "transport",
  "universe": 989,
@@ -191,33 +194,34 @@ Hand corrections applied to 1 filings
   "Railway stations": 1
  },
  "confidence": {
-  "Low": 188,
-  "Medium": 40,
-  "High": 1
+  "Low": 161,
+  "Medium": 34,
+  "High": 34
  },
  "built": "2026-12-16"
 }
- rank                              CompanyName  score      business_type relevance confidence                                           accessibility
-    1      SWIETELSKY CONSTRUCTION COMPANY LTD   88.5         contractor        IN     Medium      High: founder-owned, proprietary approach possible
-    2                       GILL GROUP LIMITED   85.0         contractor  ADJACENT        Low      High: founder-owned, proprietary approach possible
-    3                    OIKOS STORAGE LIMITED   84.9      network_owner  ADJACENT     Medium Medium: sponsor-owned, sale timing depends on hold year
-    4                               RORCON LTD   81.3         contractor        IN     Medium                  Medium: owned via a UK holding company
-    5               SPEDITION SERVICES LIMITED   78.7 recurring_services  ADJACENT     Medium      High: founder-owned, proprietary approach possible
-    6 CONNOR CONSTRUCTION (SOUTH WEST) LIMITED   78.6         contractor  ADJACENT     Medium      High: founder-owned, proprietary approach possible
-    7                ACTIVE TUNNELLING LIMITED   78.0         contractor        IN        Low                  Medium: owned via a UK holding company
-    8          UK STORAGE COMPANY (SW) LIMITED   75.7 recurring_services  ADJACENT     Medium      High: founder-owned, proprietary approach possible
-    9                          DENVERN LIMITED   74.8 recurring_services  ADJACENT        Low      High: founder-owned, proprietary approach possible
-   10                 VICTORIA WHARVES LIMITED   74.6 recurring_services  ADJACENT        Low Medium: sponsor-owned, sale timing depends on hold year
-   11             HAZELL AND JEFFERIES LIMITED   72.6         contractor  ADJACENT        Low                  Medium: owned via a UK holding company
-   12        ROAD MAINTENANCE SERVICES LIMITED   72.4         contractor  ADJACENT        Low                  Medium: owned via a UK holding company
-   13                  FERNS SURFACING LIMITED   72.4         contractor  ADJACENT       High                  Medium: owned via a UK holding company
-   14         S&JD ROBERTSON NORTH AIR LIMITED   71.4      network_owner        IN     Medium                              Check: ownership not found
-   15                    BEAR SCOTLAND LIMITED   70.1         contractor  ADJACENT        Low Medium: sponsor-owned, sale timing depends on hold year
+ rank                              CompanyName  score      business_type relevance confidence                                                  accessibility
+    1      SWIETELSKY CONSTRUCTION COMPANY LTD   88.5         contractor        IN     Medium High: privately owned by individuals, direct approach possible
+    2                       GILL GROUP LIMITED   85.0         contractor  ADJACENT        Low High: privately owned by individuals, direct approach possible
+    3                    OIKOS STORAGE LIMITED   84.9      network_owner  ADJACENT       High        Medium: sponsor-owned, sale timing depends on hold year
+    4                               RORCON LTD   81.3         contractor        IN       High                         Medium: owned via a UK holding company
+    5               SPEDITION SERVICES LIMITED   78.7 recurring_services  ADJACENT       High High: privately owned by individuals, direct approach possible
+    6 CONNOR CONSTRUCTION (SOUTH WEST) LIMITED   78.6         contractor  ADJACENT       High High: privately owned by individuals, direct approach possible
+    7                ACTIVE TUNNELLING LIMITED   78.0         contractor        IN        Low                         Medium: owned via a UK holding company
+    8          UK STORAGE COMPANY (SW) LIMITED   75.7 recurring_services  ADJACENT       High High: privately owned by individuals, direct approach possible
+    9                          DENVERN LIMITED   74.8 recurring_services  ADJACENT        Low High: privately owned by individuals, direct approach possible
+   10                 VICTORIA WHARVES LIMITED   74.6 recurring_services  ADJACENT     Medium        Medium: sponsor-owned, sale timing depends on hold year
+   11             HAZELL AND JEFFERIES LIMITED   72.6         contractor  ADJACENT     Medium                         Medium: owned via a UK holding company
+   12        ROAD MAINTENANCE SERVICES LIMITED   72.4         contractor  ADJACENT     Medium                         Medium: owned via a UK holding company
+   13         S&JD ROBERTSON NORTH AIR LIMITED   71.4      network_owner        IN       High                                     Check: ownership not found
+   14                    BEAR SCOTLAND LIMITED   70.1         contractor  ADJACENT        Low        Medium: sponsor-owned, sale timing depends on hold year
+   15   EDWARDS TRANSPORT (SHROPSHIRE) LIMITED   70.0 recurring_services  ADJACENT        Low High: privately owned by individuals, direct approach possible
 PFI list columns used: {'name': 'SPV Name', 'number': 'SPV Company Number', 'project': 'Project Name', 'department': 'Department', 'end': 'Contract expiry date'}
 PFI list: 654 projects with an SPV name
 PFI list: 970 -> 618 companies after exact name or number matching
 OCR: figures filled for 400 scanned filings; 61 could not be read
 Hand corrections applied to 1 filings
+History: 146 companies with years read
 {
  "sector": "social",
  "universe": 618,
@@ -279,8 +283,8 @@ Hand corrections applied to 1 filings
     2    ROAD MANAGEMENT SERVICES (DARRINGTON) LIMITED   88.5 project_company        IN        Low Medium: sponsor-owned, sale timing depends on hold year
     3 GLASGOW HEALTHCARE FACILITIES (HOLDINGS) LIMITED   84.8 project_company        IN        Low Medium: sponsor-owned, sale timing depends on hold year
     4      KENT AND EAST SUSSEX WEALD HOSPITAL LIMITED   84.7 project_company        IN        Low                  Medium: owned via a UK holding company
-    5      INVESTORS IN THE COMMUNITY (BUXTON) LIMITED   82.6 project_company        IN        Low Medium: sponsor-owned, sale timing depends on hold year
-    6                     ALERT COMMUNICATIONS LIMITED   82.1 project_company        IN       High Medium: sponsor-owned, sale timing depends on hold year
+    5                     ALERT COMMUNICATIONS LIMITED   83.2 project_company        IN       High Medium: sponsor-owned, sale timing depends on hold year
+    6      INVESTORS IN THE COMMUNITY (BUXTON) LIMITED   82.6 project_company        IN        Low Medium: sponsor-owned, sale timing depends on hold year
     7                    INNOVATE EAST LOTHIAN LIMITED   77.7 project_company        IN        Low                  Medium: owned via a UK holding company
     8               SUMMIT HEALTHCARE (DUDLEY) LIMITED   77.4 project_company        IN        Low Medium: sponsor-owned, sale timing depends on hold year
     9            PPP SERVICES (NORTH AYRSHIRE) LIMITED   76.6 project_company        IN        Low Medium: sponsor-owned, sale timing depends on hold year
@@ -292,11 +296,11 @@ Hand corrections applied to 1 filings
    15             HEALTH MANAGEMENT (CARLISLE) LIMITED   71.8 project_company        IN        Low Medium: sponsor-owned, sale timing depends on hold year
 # First pass: new sectors (provisional)
 
-Built 2026-12-16. Same scoring as digital (method v4) with each sector's settings in config/thesis/. Nothing checked by hand: one year of accounts, automatic sector calls, ownership from the register. Realistic targets = ranked companies whose ownership reads founder-owned, sponsor-owned or owned through a UK holding company.
+Built 2026-12-16. Same scoring as digital (method v4) with each sector's settings in config/thesis/. Nothing checked by hand: one year of accounts, automatic sector calls, ownership from the register. Realistic targets = ranked companies whose ownership reads privately owned by individuals, sponsor-owned or owned through a UK holding company.
 
 | Sector | Companies under the codes | Accounts read (of which by OCR) | In the £10-250m band | Ranked (profitable, in sector) | Realistic targets | of which IN the thesis | Loss-making | Needs a sector check |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | grid_heat | 2190 | 868 (359) | 539 | 44 | 35 | 29 | 5 | 0 |
-| water_waste | 858 | 743 (353) | 591 | 352 | 312 | 218 | 36 | 0 |
+| water_waste | 858 | 743 (353) | 591 | 352 | 310 | 216 | 36 | 0 |
 | transport | 989 | 848 (465) | 624 | 229 | 195 | 35 | 21 | 0 |
 | social | 618 | 534 (400) | 152 | 90 | 89 | 89 | 9 | 0 |
