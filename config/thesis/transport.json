@@ -90,7 +90,7 @@
   "sub_sector": "UK transport and logistics (first pass)",
   "version": "2026-12-15",
   "method_version": "v4-first-pass (15 Dec 2026): digital v4 scoring applied to a new sector, provisional",
-  "scope": "Ports, airports, rail and bus stations, rail freight terminals, car parks and toll roads, pipelines, cargo handling and storage, and the contractors that build rail, bridges and roads. Airlines, shipping lines, train operators, bus operators and haulage are left out: they run vehicles, not infrastructure.",
+  "scope": "Ports, airports, rail and bus stations, rail freight terminals, car parks and toll roads, pipelines, cargo handling and storage, and the contractors that build rail, bridges and roads. Airlines, shipping lines, train operators, bus operators and haulage are left out: they run vehicles, not infrastructure. Warehousing, cold storage and road builders stay as adjacent (confirmed by William, 16 Dec 2026).",
   "business_types": {
     "_rule": "Each company gets one type (config/business_type.csv, else the default for its sector below). The type sets the size sweet spot, what counts as a good margin, how much debt is comfortable, the price range and the debt a buyer would raise.",
     "network_owner": {

@@ -90,7 +90,7 @@
   "sub_sector": "UK grid and heat (energy transition, first pass)",
   "version": "2026-12-15",
   "method_version": "v4-first-pass (15 Dec 2026): digital v4 scoring applied to a new sector, provisional",
-  "scope": "Heat networks, last-mile electricity (connections, independent distribution and transmission networks), grid-deferral batteries under network contracts. Generation and smart-grid software are left out of this sector (Claude's suggestion of 15 Dec 2026, to be confirmed by William).",
+  "scope": "Heat networks, last-mile electricity (connections, independent distribution and transmission networks), grid-deferral batteries under network contracts. Generation and smart-grid software are left out of this sector (confirmed by William, 16 Dec 2026). Batteries only where income is contracted with a network operator or under long-term contract (William, 16 Dec 2026).",
   "business_types": {
     "_rule": "Each company gets one type (config/business_type.csv, else the default for its sector below). The type sets the size sweet spot, what counts as a good margin, how much debt is comfortable, the price range and the debt a buyer would raise.",
     "network_owner": {
@@ -207,16 +207,19 @@
         "segment": "Electricity trading, charging and flexibility",
         "relevance": "GATE",
         "type": "recurring_services",
-        "in_words": "charging|charge ?point|electric vehicle|\\bev\\b|battery|energy storage|flexibility services|demand response|metering|smart meter|distribution network|network operator",
-        "out_words": "supplier|supply of (gas|electricity) to|retail|trading of energy|energy trading"
+        "in_words": "charging|charge ?point|electric vehicle|\\bev\\b|metering|smart meter|distribution network|network operator|((battery|energy storage).*(network operator|\\bdno\\b|distribution network|grid services|contracted|under contract|long[- ]term contract|capacity market|tolling))|((network operator|\\bdno\\b|distribution network|grid services|contracted|under contract|long[- ]term contract|capacity market|tolling).*(battery|energy storage))",
+        "out_words": "supplier|supply of (gas|electricity) to|retail|trading of energy|energy trading|software|platform|\\bsaas\\b|\\bapp\\b",
+        "unsure_words": "battery|energy storage"
       },
       "35110": {
         "segment": "Battery storage (generation codes, storage only)",
         "relevance": "GATE",
         "type": "project_company",
         "gate_to": "ADJACENT",
-        "in_words": "battery|energy storage|grid balancing|flexibility services",
-        "out_words": "solar|wind|biomass|hydro|anaerobic|landfill gas|generation of electricity from"
+        "in_words": "((battery|energy storage).*(network operator|\\bdno\\b|distribution network|grid services|contracted|under contract|long[- ]term contract|capacity market|tolling))|((network operator|\\bdno\\b|distribution network|grid services|contracted|under contract|long[- ]term contract|capacity market|tolling).*(battery|energy storage))",
+        "out_words": "solar|wind|biomass|hydro|anaerobic|landfill gas|generation of electricity from",
+        "unsure_words": "battery|energy storage",
+        "_rule": "Batteries count only where income is contracted with a network operator or under long-term contract (William, 16 Dec 2026); battery companies whose accounts do not say so need a check by hand and are not ranked."
       },
       "42220": {
         "segment": "Building electricity networks",

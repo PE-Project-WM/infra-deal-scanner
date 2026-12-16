@@ -189,6 +189,8 @@ def sector_call(r, cfg):
         return 'OUT', f"{cfg['segment']}: accounts describe other work (automatic call): {act}"
     if cfg.get('in_words') and re.search(cfg['in_words'], text):
         return cfg.get('gate_to', 'IN'), f"{cfg['segment']} (matched the sector's words, automatic call): {act}"
+    if cfg.get('unsure_words') and re.search(cfg['unsure_words'], text):
+        return 'UNSURE', f"{cfg['segment']}: the accounts do not show whether the income is contracted (needs a check by hand): {act}"
     return 'OUT', f"Registered under a broad code ({r['code']}) and the accounts describe no {cfg['segment'].lower()} work (automatic call): {act}"
 
 
@@ -214,6 +216,9 @@ def score_sector(sector):
     codes = t['first_pass']['codes']
     U = pd.read_csv(f'{BASE}/{sector}/universe.csv', dtype={'CompanyNumber': str})
     U = pfi_filter(U, t)
+    drop = t['first_pass'].get('exclude_numbers', {})
+    if drop:
+        U = U[~U['CompanyNumber'].isin(drop)]
     parts = [pd.read_csv(p, dtype={'CompanyNumber': str}) for p in sorted(glob.glob(f'{BASE}/{sector}/financials_*.csv'))]
     F = pd.concat(parts, ignore_index=True).drop_duplicates('CompanyNumber', keep='last')   # financials_updates.csv (weekly refresh) sorts last and wins
     F = F.drop(columns=[c for c in F.columns if c in ('CompanyName',)]).merge(U, on='CompanyNumber', how='inner')

@@ -8,6 +8,9 @@ history, valuations) follows only for the sectors that hold real targets.
 Every score in a first pass is **provisional**: figures are read automatically and not checked by hand, sector calls are
 automatic, and ownership comes from the Companies House register.
 
+Scope confirmed by William on 16 December 2026: batteries only with contracted income, smart-grid software out,
+warehousing, cold storage and road builders kept as adjacent in transport, housing associations removed from the PFI list.
+
 ## Same method as digital
 
 - Scoring: method v4, unchanged. Six criteria and weights: revenue visibility 20, growth 15, strategy fit 15, size 15,
@@ -24,7 +27,7 @@ automatic, and ownership comes from the Companies House register.
 
 | Sector | In | Left out |
 | --- | --- | --- |
-| Grid and heat | Heat networks; electricity distribution and transmission (including offshore transmission owners); gas distribution (adjacent); battery storage; EV charging and metering; contractors that build electricity networks | Solar and wind generation; smart-grid software |
+| Grid and heat | Heat networks; electricity distribution and transmission (including offshore transmission owners); gas distribution (adjacent); battery storage; EV charging and metering; contractors that build electricity networks | Solar and wind generation; smart-grid software; battery storage whose income is not contracted (trading-led batteries need a check by hand) |
 | Water and waste | Water supply and sewerage networks; waste collection, treatment and disposal; recycling and remediation (adjacent); contractors that build water networks | The large regulated water companies (above the size band) |
 | Transport | Ports, airports, rail and bus stations, rail freight terminals, car parks and toll roads, pipelines; cargo handling, storage and rail freight (adjacent); rail, bridge and tunnel contractors; road builders (adjacent) | Airlines, shipping lines, train and bus operators, haulage |
 | Social infrastructure | Project companies on the government list of current PFI and PF2 projects (HM Treasury, March 2025) | Housing associations and other registered societies that are partners in a project |

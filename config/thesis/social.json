@@ -183,7 +183,12 @@
   "first_pass": {
     "_rule": "Each industry code has a default sector call. IN and ADJACENT apply to every company under the code. GATE codes are broad: the company is IN (or the gate_to call) only if its principal activity or name matches in_words, OUT if it matches out_words or nothing, so a general electrician or a solar farm is not ranked as grid infrastructure.",
     "codes": {},
-    "pfi_list": "https://assets.publishing.service.gov.uk/media/69c14bc7d588c92c483e4ba3/Current-PFI-PF2-projects-as-at-31-March-2025-OFFICIAL.ods"
+    "pfi_list": "https://assets.publishing.service.gov.uk/media/69c14bc7d588c92c483e4ba3/Current-PFI-PF2-projects-as-at-31-March-2025-OFFICIAL.ods",
+    "exclude_numbers": {
+      "11481247": "The Riverside Group: a housing association group, a partner in the project, not the project company",
+      "16364672": "Riverside Holdings Group: housing association group company"
+    },
+    "_exclude_rule": "Housing associations and other registered societies are project partners, not project companies, and are not for sale (William, 16 Dec 2026). Registered societies (IP/RS numbers) are dropped automatically; others are listed here."
   },
   "visibility_rules": [
     [
