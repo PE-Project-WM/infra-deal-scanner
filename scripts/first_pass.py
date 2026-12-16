@@ -192,6 +192,20 @@ def sector_call(r, cfg):
     return 'OUT', f"Registered under a broad code ({r['code']}) and the accounts describe no {cfg['segment'].lower()} work (automatic call): {act}"
 
 
+def pfi_filter(U, t):
+    """Social: keep exact matches to an SPV name or number on the government list; drop registered societies (housing associations)."""
+    if not t['first_pass'].get('pfi_list'):
+        return U
+    P = pfi_projects(t['first_pass']['pfi_list'])
+    nums = set(P['spv_number'].astype(str).str.replace(r'\.0$', '', regex=True).str.strip().str.upper().map(lambda x: x.zfill(8) if x.isdigit() else x))
+    names = set(P['spv_name'].map(norm_name))
+    before = len(U)
+    U = U[U['CompanyNumber'].isin(nums) | U['CompanyName'].map(norm_name).isin(names)]
+    U = U[~U['CompanyNumber'].str.match(r'^(IP|RS)')]
+    print(f'PFI list: {before} -> {len(U)} companies after exact name or number matching', flush=True)
+    return U
+
+
 def score_sector(sector):
     os.environ['SECTOR'] = sector
     import importlib, settings
@@ -199,18 +213,22 @@ def score_sector(sector):
     t = thesis(sector)
     codes = t['first_pass']['codes']
     U = pd.read_csv(f'{BASE}/{sector}/universe.csv', dtype={'CompanyNumber': str})
-    if t['first_pass'].get('pfi_list'):   # keep exact matches to an SPV name or number on the government list
-        P = pfi_projects(t['first_pass']['pfi_list'])
-        nums = set(P['spv_number'].astype(str).str.replace(r'\.0$', '', regex=True).str.strip().str.upper().map(lambda x: x.zfill(8) if x.isdigit() else x))
-        names = set(P['spv_name'].map(norm_name))
-        before = len(U)
-        U = U[U['CompanyNumber'].isin(nums) | U['CompanyName'].map(norm_name).isin(names)]
-        U = U[~U['CompanyNumber'].str.match(r'^(IP|RS)')]   # registered societies (housing associations) are partners, not project companies
-        print(f'PFI list: {before} -> {len(U)} companies after exact name or number matching', flush=True)
+    U = pfi_filter(U, t)
     parts = [pd.read_csv(p, dtype={'CompanyNumber': str}) for p in sorted(glob.glob(f'{BASE}/{sector}/financials_*.csv'))]
     F = pd.concat(parts, ignore_index=True).drop_duplicates('CompanyNumber')
     F = F.drop(columns=[c for c in F.columns if c in ('CompanyName',)]).merge(U, on='CompanyNumber', how='inner')
+    if os.path.exists(OCR_FIN):   # scanned accounts read by OCR (STAGE=ocr_fetch, ocr_parse): fill their figures and activity
+        import ocr_apply
+        ocr_apply.OCR = OCR_FIN
+        F = ocr_apply.apply_ocr(F)
+        act = pd.read_csv(OCR_FIN, dtype={'CompanyNumber': str}).dropna(subset=['activity_text']).drop_duplicates('CompanyNumber', keep='last')
+        act = dict(zip(act['CompanyNumber'], act['activity_text']))
+        if 'activity_text' not in F.columns:
+            F['activity_text'] = None
+        miss = F['activity_text'].isna()
+        F.loc[miss, 'activity_text'] = F.loc[miss, 'CompanyNumber'].map(act)
     funnel = {'sector': sector, 'universe': len(U), 'accounts_read': int(F['turnover'].notna().sum()),
+              'read_by_ocr': int(F['figures_source'].fillna('').str.startswith('OCR').sum()),
               'status': F['status'].value_counts().to_dict()}
     D = F[F['status'].isin(['Shortlist', 'Watchlist (loss-making)', 'In band, EBITDA unknown'])].copy().reset_index(drop=True)
     funnel['in_size_band'] = len(D)
@@ -412,13 +430,100 @@ def ownership_lookup():
     return own
 
 
+# ---------------------------------------------------------------- scanned accounts (OCR)
+OCR_DIR = f'{BASE}/ocr/text'
+OCR_FIN = f'{BASE}/ocr/ocr_financials.csv'
+
+
+def ocr_todo():
+    """Scanned (PDF) latest accounts in every new sector, once per company; codes listed in a thesis's ocr_skip_codes are left out."""
+    rows = []
+    for s in NEW:
+        t = thesis(s)
+        skip = set(t['first_pass'].get('ocr_skip_codes', []))
+        U = pfi_filter(pd.read_csv(f'{BASE}/{s}/universe.csv', dtype={'CompanyNumber': str, 'code': str}), t)
+        for p in glob.glob(f'{BASE}/{s}/financials_*.csv'):
+            F = pd.read_csv(p, dtype={'CompanyNumber': str})
+            F = F[F['format'] == 'pdf'].merge(U[['CompanyNumber', 'CompanyName', 'code']], on='CompanyNumber')
+            rows.append(F[~F['code'].isin(skip)][['CompanyNumber', 'CompanyName', 'accounts_filed']])
+    return pd.concat(rows).drop_duplicates('CompanyNumber').sort_values('CompanyNumber').reset_index(drop=True)
+
+
+def ocr_fetch_shard():
+    import tempfile, time
+    import ocr_fetch as O
+    A = O.A
+    os.makedirs(OCR_DIR, exist_ok=True)
+    todo = ocr_todo()
+    print(f'{len(todo)} scanned filings across {", ".join(NEW)}', flush=True)
+    todo = todo[todo.index % SHARDS == SHARD]
+    print(f'Shard {SHARD + 1} of {SHARDS}: {len(todo)}', flush=True)
+    for _, co in todo.iterrows():
+        num, t0 = co['CompanyNumber'], time.time()
+        item, err = A.latest_accounts(num)
+        if not item:
+            continue
+        path = f"{OCR_DIR}/{num}_{item.get('date')}.txt"
+        if os.path.exists(path):
+            continue
+        doc_id = item['links']['document_metadata'].rstrip('/').split('/')[-1]
+        r = A.get(A.DOC_API + doc_id + '/content', headers={'Accept': 'application/pdf'})
+        if r is None or r.status_code != 200 or not r.content.startswith(b'%PDF'):
+            continue
+        with tempfile.NamedTemporaryFile(suffix='.pdf') as f:
+            f.write(r.content)
+            f.flush()
+            n = O.pages_in(f.name)
+            layer = O.text_layer(f.name, n)
+            if sum(len(x.strip()) for x in layer) > 300 * max(1, min(n, 5)):
+                pages, how = layer, 'text layer'
+            else:
+                pages, how = O.ocr_pages(f.name, n), 'OCR'
+        open(path, 'w').write(''.join(f'=== page {i + 1} ===\n{x}\n' for i, x in enumerate(pages) if x.strip()))
+        print(f"{co['CompanyName']}: {how}, {n} pages, {round(time.time() - t0)}s", flush=True)
+
+
+ACTIVITY = re.compile(r'principal activit(?:y|ies)[^.]{0,40}?(?:is|was|were|are|continued to be|consists? of|comprises?)\s*([^.]{10,300})', re.I)
+
+
+def ocr_parse_all():
+    """Figures from the saved text (ocr_parse.py rules and checks), plus the principal activity sentence."""
+    import ocr_parse as P
+    rows = []
+    for path in sorted(glob.glob(f'{OCR_DIR}/*.txt')):
+        num, filed = os.path.basename(path)[:-4].rsplit('_', 1)
+        text = open(path, errors='ignore').read()
+        o = P.parse(text)
+        o.update({'CompanyNumber': num, 'filed': filed})
+        o['currency'] = o.pop('page_currency', None) or P.currency_of(text)
+        if 'problem' not in o:
+            o['problem'] = P.checks(o)
+        op, da = o.get('operating_profit'), o.get('da_total')
+        if op is not None and da:
+            o['ebitda'], o['ebitda_basis'] = op + da, 'Operating profit + D&A (OCR)'
+        elif op is not None:
+            o['ebitda'], o['ebitda_basis'] = op, 'ESTIMATE: operating profit only (OCR, no D&A found)'
+        o['figures_source'] = 'OCR, check'
+        m = ACTIVITY.search(re.sub(r'\s+', ' ', text))
+        o['activity_text'] = m.group(1).strip()[:300] if m else None
+        rows.append(o)
+    cols = ['CompanyNumber', 'filed', 'period_text', 'currency', 'unit', 'turnover', 'turnover_prior', 'operating_profit',
+            'profit_before_tax', 'depreciation', 'amortisation', 'da_total', 'ebitda', 'ebitda_basis', 'cash', 'net_assets',
+            'figures_source', 'problem', 'activity_text']
+    R = pd.DataFrame(rows).reindex(columns=cols)
+    R.to_csv(OCR_FIN, index=False)
+    ok = R[R['problem'].fillna('') == '']
+    print(f'Read {len(R)} scanned filings: turnover for {len(ok)}, operating profit for {ok["operating_profit"].notna().sum()}, '
+          f'activity for {R["activity_text"].notna().sum()}')
+
+
 # ---------------------------------------------------------------- summary
 def summary():
     lines = ['# First pass: new sectors (provisional)', '',
              f'Built {datetime.date.today().isoformat()}. Same scoring as digital (method v4) with each sector\'s settings in config/thesis/. '
              'Nothing checked by hand: one year of accounts, automatic sector calls, ownership from the register. '
              'Realistic targets = ranked companies whose ownership reads founder-owned, sponsor-owned or owned through a UK holding company.', '',
-             '| Sector | Companies under the codes | Accounts read | In the £10-250m band | Ranked (profitable, in sector) | Realistic targets | of which IN the thesis | Loss-making | Needs a sector check |',
+             '| Sector | Companies under the codes | Accounts read (of which by OCR) | In the £10-250m band | Ranked (profitable, in sector) | Realistic targets | of which IN the thesis | Loss-making | Needs a sector check |',
              '| --- | --- | --- | --- | --- | --- | --- | --- | --- |']
     for s in NEW:
         p = f'{BASE}/{s}/funnel.json'
@@ -426,7 +531,7 @@ def summary():
             lines.append(f'| {s} | not run | | | | | | | |')
             continue
         f = json.load(open(p))
-        lines.append(f"| {s} | {f['universe']} | {f['accounts_read']} | {f['in_size_band']} | {f['profitable_ranked']} | {f['realistic_targets']} | "
+        lines.append(f"| {s} | {f['universe']} | {f['accounts_read']} ({f.get('read_by_ocr', 0)}) | {f['in_size_band']} | {f['profitable_ranked']} | {f['realistic_targets']} | "
                      f"{f['realistic_in_thesis']} | {f['loss_making']} | {f['needs_sector_check']} |")
     open(f'{BASE}/first_pass_summary.md', 'w').write('\n'.join(lines) + '\n')
     print('\n'.join(lines))
@@ -443,3 +548,7 @@ if __name__ == '__main__':
         summary()
     elif STAGE == 'summary':
         summary()
+    elif STAGE == 'ocr_fetch':
+        ocr_fetch_shard()
+    elif STAGE == 'ocr_parse':
+        ocr_parse_all()

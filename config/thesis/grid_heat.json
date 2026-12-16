@@ -228,7 +228,11 @@
         "type": "contractor",
         "in_words": "grid|substation|high voltage|\\bhv\\b|\\bev\\b|electric vehicle|charging|charge ?point|grid connection|independent connection|distribution network|network operator|idno|independent distribution|transmission|ofto|heat network|district heat|battery|energy storage|flexibility services|demand response|smart meter|metering|power cable|cable laying|overhead line|power network|utility|utilities"
       }
-    }
+    },
+    "ocr_skip_codes": [
+      "35110"
+    ],
+    "_ocr": "Scanned accounts are read by OCR for every code except these: the ~1,000 scanned filings under 35110 are almost all solar and wind farms, which the battery gate would drop anyway."
   },
   "visibility_rules": [
     [

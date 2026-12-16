@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'top10 = last 3 tagged accounts of the top 10; history = last 3 accounts (tagged and scanned) of every company going forward; universe = add companies under the extra industry codes; first_pass = company list, latest accounts and provisional ranking for the new sectors; first_pass_score = rescore the new sectors from the files already on the branch'
+        description: 'top10 = last 3 tagged accounts of the top 10; history = last 3 accounts (tagged and scanned) of every company going forward; universe = add companies under the extra industry codes; first_pass = company list, latest accounts and provisional ranking for the new sectors; first_pass_score = rescore the new sectors from the files already on the branch; first_pass_ocr = read the scanned accounts of the new sectors, then rescore'
         required: false
         default: 'top10'
       shards:
@@ -306,7 +306,7 @@ jobs:
 
   fp-score:
     needs: [fp-list, fp-read]
-    if: ${{ always() && (needs.fp-list.result == 'success' || inputs.mode == 'first_pass_score') }}
+    if: ${{ always() && (needs.fp-list.result == 'success' || inputs.mode == 'first_pass_score') && inputs.mode != 'first_pass_ocr' }}
     runs-on: ubuntu-latest
     timeout-minutes: 240
     steps:
@@ -347,5 +347,71 @@ jobs:
           git config user.email "screener-bot@users.noreply.github.com"
           git add data/sectors
           git commit -m "First pass for new sectors $(date -u +%Y-%m-%dT%H:%MZ)" || echo "Nothing to commit"
+          git pull --rebase -X theirs origin ${{ github.ref_name }}
+          git push origin HEAD:${{ github.ref_name }}
+
+  # ---------- scanned accounts of the new sectors: OCR in parallel jobs, then parse and rescore
+  fp-ocr-read:
+    if: ${{ inputs.mode == 'first_pass_ocr' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq tesseract-ocr poppler-utils
+          pip install pandas requests beautifulsoup4 lxml odfpy
+      - name: Download and read this job's scanned filings
+        env:
+          CH_API_KEY: ${{ secrets.CH_API_KEY }}
+          STAGE: ocr_fetch
+          SECTORS: ${{ inputs.sectors }}
+          SHARD: ${{ matrix.shard }}
+          SHARDS: '12'
+        run: python scripts/first_pass.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fp-ocr-${{ matrix.shard }}
+          path: data/sectors/ocr/text
+          retention-days: 7
+
+  fp-ocr-score:
+    needs: fp-ocr-read
+    if: ${{ always() && inputs.mode == 'first_pass_ocr' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas requests beautifulsoup4 lxml odfpy
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: fp-ocr-*
+          path: data/sectors/ocr/text
+          merge-multiple: true
+      - name: Read the figures from the text, then rescore every sector
+        env:
+          CH_API_KEY: ${{ secrets.CH_API_KEY }}
+          SECTORS: ${{ inputs.sectors }}
+        run: |
+          set -o pipefail
+          STAGE=ocr_parse python scripts/first_pass.py 2>&1 | tee data/sectors/ocr_log.txt
+          STAGE=score python scripts/first_pass.py 2>&1 | tee data/sectors/score_log.txt
+      - name: Save the results to this branch
+        run: |
+          git config user.name "screener-bot"
+          git config user.email "screener-bot@users.noreply.github.com"
+          git add data/sectors
+          git commit -m "First pass: scanned accounts read, sectors rescored $(date -u +%Y-%m-%dT%H:%MZ)" || echo "Nothing to commit"
           git pull --rebase -X theirs origin ${{ github.ref_name }}
           git push origin HEAD:${{ github.ref_name }}
