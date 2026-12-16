@@ -1,26 +1,26 @@
 SATCOM GLOBAL LIMITED: converted from USD at 1.32 per £
-Companies to score: 84 (2 more need a sector check first); network owners still building: 8
+Companies to score: 115 (88 more need a sector check first); network owners still building: 8
  rank                                 CompanyName  score      business_type confidence relevance turnover ebitda_margin
     1 THE WIRELESS INFRASTRUCTURE COMPANY LIMITED   92.9      network_owner       High        IN    38.9m         59.0%
     2                            WIFINITY LIMITED   89.7      network_owner       High        IN    39.8m         42.0%
     3                           VEA GROUP LIMITED   87.4         contractor       High        IN    32.6m         23.0%
-    4         THE NETWORKING PEOPLE (TNP) LIMITED   82.1 recurring_services       High        IN    18.1m         13.0%
-    5              REDWOOD TECHNOLOGIES GROUP LTD   81.8 recurring_services       High  ADJACENT    80.3m         16.0%
-    6                 OPEN FIBRE NETWORKS LIMITED   81.5      network_owner     Medium        IN    27.8m         51.0%
-    7                     CLARUS NETWORKS LIMITED   81.4 recurring_services       High        IN    26.7m         12.0%
-    8              COMMUNICATE TECHNOLOGY LIMITED   79.5 recurring_services     Medium  ADJACENT    13.8m         16.0%
-    9                 RAPID RESPONSE TELECOMS LTD   79.2         contractor       High        IN    33.1m         16.0%
-   10                ALERT COMMUNICATIONS LIMITED   79.1    project_company       High  ADJACENT    10.8m         50.0%
-   11                    THE BADGER GROUP LIMITED   78.7 recurring_services       High  ADJACENT    13.6m         33.0%
-   12                                KNTC LIMITED   78.6         contractor       High        IN    21.5m         14.0%
-   13                  JSM GROUP SERVICES LIMITED   77.0         contractor       High        IN   143.6m         12.0%
-   14                            TAYLOR PLANT LTD   76.1         contractor       High  ADJACENT    13.5m         21.0%
-   15       BEACON COMMUNICATION SERVICES LIMITED   76.0         contractor       High        IN    31.8m         19.0%
-   16                        OCU NETTWORX LIMITED   75.7         contractor     Medium  ADJACENT    27.9m         13.0%
-   17                     WINDSOR TELECOM LIMITED   75.5 recurring_services     Medium  ADJACENT    15.4m         18.0%
-   18       TELECOMMUNICATIONS MANAGEMENT LIMITED   74.7 recurring_services     Medium  ADJACENT    10.6m         20.0%
-   19                BARCLAY DIGITAL SERVICES LTD   74.6 recurring_services     Medium  ADJACENT    17.5m         22.0%
-   20                       SATCOM GLOBAL LIMITED   73.5 recurring_services       High        IN    27.5m         17.0%
-Confidence: {'High': 56, 'Medium': 28}
+    4                             VYSIION LIMITED   85.1 recurring_services       High        IN    33.1m         15.0%
+    5         THE NETWORKING PEOPLE (TNP) LIMITED   82.1 recurring_services       High        IN    18.1m         13.0%
+    6              REDWOOD TECHNOLOGIES GROUP LTD   81.8 recurring_services       High  ADJACENT    80.3m         16.0%
+    7                 OPEN FIBRE NETWORKS LIMITED   81.5      network_owner     Medium        IN    27.8m         51.0%
+    8                     CLARUS NETWORKS LIMITED   81.4 recurring_services       High        IN    26.7m         12.0%
+    9                    11:11 SYSTEMS UK LIMITED   80.3      network_owner       High        IN    22.6m         17.0%
+   10              COMMUNICATE TECHNOLOGY LIMITED   79.5 recurring_services     Medium  ADJACENT    13.8m         16.0%
+   11                 RAPID RESPONSE TELECOMS LTD   79.2         contractor       High        IN    33.1m         16.0%
+   12                ALERT COMMUNICATIONS LIMITED   79.1    project_company       High  ADJACENT    10.8m         50.0%
+   13                    THE BADGER GROUP LIMITED   78.7 recurring_services       High  ADJACENT    13.6m         33.0%
+   14                                KNTC LIMITED   78.6         contractor       High        IN    21.5m         14.0%
+   15               GLOBAL MARINE SYSTEMS LIMITED   78.0 recurring_services       High        IN   167.3m         32.0%
+   16        COLT DATA CENTRE SERVICES UK LIMITED   78.0      network_owner        Low        IN   122.3m         24.0%
+   17     LUMEN TECHNOLOGIES SOLUTIONS UK LIMITED   77.9      network_owner       High        IN    12.9m         16.0%
+   18                  JSM GROUP SERVICES LIMITED   77.0         contractor       High        IN   143.6m         12.0%
+   19                  SIP COMMUNICATIONS LIMITED   76.7 recurring_services        Low  ADJACENT    14.7m         54.0%
+   20                            TAYLOR PLANT LTD   76.1         contractor       High  ADJACENT    13.5m         21.0%
+Confidence: {'High': 66, 'Medium': 36, 'Low': 13}
 
 Saved ranking_latest.csv, building_latest.csv, a dated copy in data/outputs/rankings/ and sector_check.csv

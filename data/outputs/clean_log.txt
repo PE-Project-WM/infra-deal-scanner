@@ -1,5 +1,5 @@
-OCR: figures filled for 605 scanned filings; 234 could not be read
-Hand corrections applied to 28 filings
+OCR: figures filled for 604 scanned filings; 234 could not be read
+Hand corrections applied to 30 filings
 Candidates to clean: 620
 status
 Shortlist                  442
@@ -36,34 +36,36 @@ Companies with a number to check: 19
 200/620 | 3.5 min
 225/620 | 4.0 min
 250/620 | 4.5 min
-275/620 | 5.1 min
+275/620 | 5.0 min
 300/620 | 5.5 min
 325/620 | 6.0 min
-350/620 | 6.4 min
+350/620 | 6.3 min
 375/620 | 6.8 min
 400/620 | 7.2 min
 425/620 | 7.7 min
 450/620 | 8.1 min
 475/620 | 8.5 min
-500/620 | 9.0 min
-525/620 | 9.4 min
+500/620 | 8.9 min
+525/620 | 9.3 min
 550/620 | 9.7 min
 575/620 | 10.1 min
 600/620 | 10.5 min
-620/620 | 10.9 min
-Ownership overrides applied: 45
+620/620 | 10.8 min
+Ownership overrides applied: 52
 
 ownership
-Foreign-owned subsidiary         168
-Likely sponsor-owned (check)     135
-Unknown                          108
-UK group, owner-managed           98
-Founder or family-owned           93
-Part of a larger group            10
-Employee-owned (EOT)               4
-Sponsor-owned, recent entry        3
-Foreign parent, founder group      1
-Duplicates found: 44
+Foreign-owned subsidiary          166
+Likely sponsor-owned (check)      133
+Unknown                           105
+UK group, owner-managed            96
+Founder or family-owned            93
+Part of a larger group             10
+Not separable                       7
+Employee-owned (EOT)                4
+Sponsor-owned, recent entry         3
+Founder-led, minority investor      2
+Foreign parent, founder group       1
+Duplicates found: 45
                                 CompanyName                                      duplicate_of     turnover
 40     APPLIED SATELLITE TECHNOLOGY LIMITED                       APPLIED SATELLITE GROUP LTD   47991820.0
 55            BACKOFFICE ASSOCIATES LIMITED         BACKOFFICE ASSOCIATES EUROPE (UK) LIMITED   36178500.0
@@ -84,6 +86,7 @@ Duplicates found: 44
 246  MIDLANDS RADIOTELEPHONE CENTRE LIMITED                          THE BADGER GROUP LIMITED   12573185.0
 253                 MONTY UK GLOBAL LIMITED                              MONTY MOBILE LIMITED   96265933.0
 261                        NANCLACH LIMITED                        BREEZE BIDCO (TNC) LIMITED   16778000.0
+264           NATIONAL MILK RECORDS LIMITED                    NATIONAL GRID TELECOMS LIMITED   27256000.0
 301                     PROCO PRINT LIMITED                PRECISION PROCO (HOLDINGS) LIMITED   29486551.0
 310            REDWOOD TECHNOLOGIES LIMITED                    REDWOOD TECHNOLOGIES GROUP LTD   31026574.0
 313                                RETN LTD                                 RETN NETWORKS LTD   17998908.0
@@ -114,21 +117,21 @@ OUT         279
 UNSURE      165
 ADJACENT    102
 IN           74
-Candidates: 620 | going forward: 134 | excluded: 486
+Candidates: 620 | going forward: 283 | excluded: 337
 
 Going forward, by status:
 status
-Shortlist                  83
-Watchlist (loss-making)    30
-In band, EBITDA unknown    21
+Shortlist                  199
+Watchlist (loss-making)     43
+In band, EBITDA unknown     41
 
 Shortlist going forward, by relevance and ownership:
-ownership  Employee-owned (EOT)  Foreign parent, founder group  Founder or family-owned  Likely sponsor-owned (check)  Sponsor-owned, recent entry  UK group, owner-managed  Unknown  All
-relevance                                                                                                                                                                                
-ADJACENT                      1                              0                       19                            17                            1                       11        8   57
-IN                            2                              1                        8                             5                            2                        5        1   24
-UNSURE                        0                              0                        1                             0                            0                        1        0    2
-All                           3                              1                       28                            22                            3                       17        9   83
+ownership  Employee-owned (EOT)  Foreign parent, founder group  Foreign-owned subsidiary  Founder or family-owned  Founder-led, minority investor  Likely sponsor-owned (check)  Part of a larger group  Sponsor-owned, recent entry  UK group, owner-managed  Unknown  All
+relevance                                                                                                                                                                                                                                                                  
+ADJACENT                      1                              0                        14                       20                               1                            15                       5                            1                       11        5   73
+IN                            2                              1                        13                        7                               1                             5                       4                            2                        3        1   39
+UNSURE                        0                              0                        85                        1                               0                             0                       0                            0                        1        0   87
+All                           3                              1                       112                       28                               2                            20                       9                            3                       15        6  199
 
 PLCs to check are not listed: ['BISTECH GROUP PLC', 'NEW TECHNOLOGY GROUP HOLDINGS PLC']
 Saved candidates_clean.csv and excluded_log.csv to data/outputs
