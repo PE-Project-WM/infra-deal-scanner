@@ -14,17 +14,18 @@
   "No accounts found": 1
  },
  "in_size_band": 624,
+ "groups_added": 0,
  "after_sector_call_and_cleaning": 274,
  "profitable_ranked": 229,
  "needs_sector_check": 0,
  "loss_making": 21,
- "realistic_targets": 196,
+ "realistic_targets": 195,
  "realistic_in_thesis": 35,
  "by_ownership": {
-  "UK group, owner-managed": 92,
+  "UK group, owner-managed": 91,
   "Founder or family-owned": 69,
   "Likely sponsor-owned (check)": 35,
-  "Unknown": 29,
+  "Unknown": 30,
   "Employee-owned (EOT)": 4
  },
  "by_type": {

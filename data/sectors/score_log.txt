@@ -16,6 +16,7 @@ Hand corrections applied to 4 filings
   "No accounts found": 1
  },
  "in_size_band": 539,
+ "groups_added": 0,
  "after_sector_call_and_cleaning": 56,
  "profitable_ranked": 44,
  "needs_sector_check": 0,
@@ -80,6 +81,7 @@ Hand corrections applied to 0 filings
   "PDF scan (check by hand or OCR later)": 3
  },
  "in_size_band": 591,
+ "groups_added": 0,
  "after_sector_call_and_cleaning": 437,
  "profitable_ranked": 352,
  "needs_sector_check": 0,
@@ -127,12 +129,12 @@ Hand corrections applied to 0 filings
     7       VALLEY WATER SERVICES LIMITED   81.5         contractor        IN        Low      High: founder-owned, proprietary approach possible
     8             MCALLISTER BROS LIMITED   81.0      network_owner        IN     Medium                              Check: ownership not found
     9         FCC BUCKINGHAMSHIRE LIMITED   80.8      network_owner        IN     Medium Medium: sponsor-owned, sale timing depends on hold year
-   10       BSG CIVIL ENGINEERING LIMITED   80.3         contractor        IN        Low Medium: sponsor-owned, sale timing depends on hold year
-   11                     ANYJUNK LIMITED   80.3 recurring_services        IN     Medium      High: founder-owned, proprietary approach possible
+   10                     ANYJUNK LIMITED   80.3 recurring_services        IN     Medium      High: founder-owned, proprietary approach possible
+   11       BSG CIVIL ENGINEERING LIMITED   80.3         contractor        IN        Low Medium: sponsor-owned, sale timing depends on hold year
    12    LONDON MINING ASSOCIATES LIMITED   78.8      network_owner        IN        Low                  Medium: owned via a UK holding company
    13              ASH GROUP (UK) LIMITED   78.7 recurring_services        IN        Low                              Check: ownership not found
-   14            ROCK REMEDIATION LIMITED   78.0         contractor  ADJACENT        Low                  Medium: owned via a UK holding company
-   15           PROVECTUS REMEDIATION LTD   78.0         contractor  ADJACENT        Low                              Check: ownership not found
+   14           PROVECTUS REMEDIATION LTD   78.0         contractor  ADJACENT        Low                              Check: ownership not found
+   15            ROCK REMEDIATION LIMITED   78.0         contractor  ADJACENT        Low                  Medium: owned via a UK holding company
 OCR: figures filled for 465 scanned filings; 121 could not be read
 Hand corrections applied to 1 filings
 {
@@ -151,17 +153,18 @@ Hand corrections applied to 1 filings
   "No accounts found": 1
  },
  "in_size_band": 624,
+ "groups_added": 0,
  "after_sector_call_and_cleaning": 274,
  "profitable_ranked": 229,
  "needs_sector_check": 0,
  "loss_making": 21,
- "realistic_targets": 196,
+ "realistic_targets": 195,
  "realistic_in_thesis": 35,
  "by_ownership": {
-  "UK group, owner-managed": 92,
+  "UK group, owner-managed": 91,
   "Founder or family-owned": 69,
   "Likely sponsor-owned (check)": 35,
-  "Unknown": 29,
+  "Unknown": 30,
   "Employee-owned (EOT)": 4
  },
  "by_type": {
@@ -231,6 +234,7 @@ Hand corrections applied to 1 filings
   "PDF scan (check by hand or OCR later)": 3
  },
  "in_size_band": 152,
+ "groups_added": 0,
  "after_sector_call_and_cleaning": 123,
  "profitable_ranked": 90,
  "needs_sector_check": 0,
@@ -294,5 +298,5 @@ Built 2026-12-16. Same scoring as digital (method v4) with each sector's setting
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | grid_heat | 2190 | 868 (359) | 539 | 44 | 35 | 29 | 5 | 0 |
 | water_waste | 858 | 743 (353) | 591 | 352 | 312 | 218 | 36 | 0 |
-| transport | 989 | 848 (465) | 624 | 229 | 196 | 35 | 21 | 0 |
+| transport | 989 | 848 (465) | 624 | 229 | 195 | 35 | 21 | 0 |
 | social | 618 | 534 (400) | 152 | 90 | 89 | 89 | 9 | 0 |
