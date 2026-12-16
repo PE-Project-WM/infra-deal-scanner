@@ -6,19 +6,19 @@ CompanyNumber,CompanyName,action,group_number,group_name,reason
 07326283,MMX COMMUNICATIONS SERVICES LIMITED,group,05479601,TXO SYSTEMS LTD,MMX is owned by TXO Systems (register)
 NI612703,FIBRUS NETWORKS LTD,group,NI655901,FIBRUS LTD,Fibrus Networks is owned by Fibrus Ltd (register)
 NI666759,VIBEROPTIX OPCO LTD,group,NI655901,FIBRUS LTD,Viberoptix Opco is owned by Fibrus Ltd (register)
-05238375,INTELLIGENT COMMUNICATIONS SOLUTIONS LIMITED,larger_group,,Whistler Bidco group (WHP Telecoms),Sister company of WHP Telecoms (about £145m turnover) and Sitec under Whistler Bidco; the group is the sale perimeter and its accounts are not in the universe
-06378151,SITEC INFRASTRUCTURE SERVICES LTD,larger_group,,Whistler Bidco group (WHP Telecoms),Sister company of WHP Telecoms under Whistler Bidco
+05238375,INTELLIGENT COMMUNICATIONS SOLUTIONS LIMITED,not_separable,,Whistler Bidco group (WHP Telecoms),Sister company of WHP Telecoms (about £145m turnover) and Sitec under Whistler Bidco; the group is the sale perimeter and its accounts are not in the universe
+06378151,SITEC INFRASTRUCTURE SERVICES LTD,not_separable,,Whistler Bidco group (WHP Telecoms),Sister company of WHP Telecoms under Whistler Bidco
 06472696,4COM NETWORK SERVICES LIMITED,larger_group,,O2 Daisy (Virgin Media O2),"Owned via 4com Group > Daisy Midco > O2 Business Holdings (register): part of O2 Daisy, about £1.4bn revenue"
 08380630,PIONEER BUSINESS SYSTEMS LIMITED,larger_group,,O2 Daisy (Virgin Media O2),Owned via 4com Group > Daisy Midco > O2 Business Holdings (register)
-03958887,AVANTI BROADBAND LIMITED,larger_group,,Avanti Communications group,One of several Avanti subsidiaries under Avanti Communications Infrastructure (register); the satellite operator is run as one group and is not sold in parts
-05316540,AVANTI SPACE LIMITED,larger_group,,Avanti Communications group,One of several Avanti subsidiaries under Avanti Communications Infrastructure (register)
-07072502,AVANTI HYLAS 2 LIMITED,larger_group,,Avanti Communications group,One of several Avanti subsidiaries (register)
-SC275629,IOMART MANAGED SERVICES LIMITED,larger_group,,iomart Group plc (AIM-listed),Subsidiary of a listed group
-03405586,EASYSPACE LIMITED,larger_group,,iomart Group plc (AIM-listed),Subsidiary of a listed group
-04754200,SYSGROUP TRADING LIMITED,larger_group,,SysGroup plc (AIM-listed),Subsidiary of a listed group
-12008248,NETOMNIA LIMITED,larger_group,,Substantial Group (nexfibre deal),Part of Substantial Group with YouFibre and Brsk; nexfibre agreed to buy the group for about £2bn (Feb 2026)
-12359292,YOUFIBRE LIMITED,larger_group,,Substantial Group (nexfibre deal),Part of Substantial Group with Netomnia and Brsk
-12792126,BRSK LIMITED,larger_group,,Substantial Group (nexfibre deal),Part of Substantial Group with Netomnia and YouFibre
+03958887,AVANTI BROADBAND LIMITED,not_separable,,Avanti Communications group,One of several Avanti subsidiaries under Avanti Communications Infrastructure (register); the satellite operator is run as one group and is not sold in parts
+05316540,AVANTI SPACE LIMITED,not_separable,,Avanti Communications group,One of several Avanti subsidiaries under Avanti Communications Infrastructure (register)
+07072502,AVANTI HYLAS 2 LIMITED,not_separable,,Avanti Communications group,One of several Avanti subsidiaries (register)
+SC275629,IOMART MANAGED SERVICES LIMITED,not_separable,,iomart Group plc (AIM-listed),Subsidiary of a listed group
+03405586,EASYSPACE LIMITED,not_separable,,iomart Group plc (AIM-listed),Subsidiary of a listed group
+04754200,SYSGROUP TRADING LIMITED,not_separable,,SysGroup plc (AIM-listed),Subsidiary of a listed group
+12008248,NETOMNIA LIMITED,not_separable,,Substantial Group (nexfibre deal),Part of Substantial Group with YouFibre and Brsk; nexfibre agreed to buy the group for about £2bn (Feb 2026)
+12359292,YOUFIBRE LIMITED,not_separable,,Substantial Group (nexfibre deal),Part of Substantial Group with Netomnia and Brsk
+12792126,BRSK LIMITED,not_separable,,Substantial Group (nexfibre deal),Part of Substantial Group with Netomnia and YouFibre
 09642938,EVERO ENERGY HOLDINGS LIMITED,group,09279808,EVERO ENERGY GROUP LIMITED,"Owned by the group company on the register, or the same business filed twice (found by the online cleaning run, 25 Nov 2026)"
 07579363,ROC TECHNOLOGIES LIMITED,group,10963005,ROC TRANSFORMATION (HOLDINGS) LIMITED,"Owned by the group company on the register, or the same business filed twice (found by the online cleaning run, 25 Nov 2026)"
 02153172,APPLIED SATELLITE TECHNOLOGY LIMITED,group,13692788,APPLIED SATELLITE GROUP LTD,"Owned by the group company on the register, or the same business filed twice (found by the online cleaning run, 25 Nov 2026)"

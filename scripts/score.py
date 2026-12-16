@@ -30,7 +30,13 @@ RM = _load(f'{CFG}/revenue_mix.csv')           # revenue mix read from the accou
 NM = _load(f'{OUT}/ebitda_normalised.csv')     # normalise.py: the EBITDA rules
 BT = _load(f'{CFG}/business_type.csv')
 _V = f'{ROOT}/data/ocr/verified.csv'           # figures checked by eye against the filing
-CHECKED = set(pd.read_csv(_V, dtype={'CompanyNumber': str})['CompanyNumber']) if os.path.exists(_V) else set()
+# company -> date of its latest check; a check covers only filings made on or before that date (a newer filing is unchecked)
+CHECKED = (pd.read_csv(_V, dtype={'CompanyNumber': str}).groupby('CompanyNumber')['checked_on'].max().astype(str).to_dict()
+           if os.path.exists(_V) else {})
+
+
+def checked(num, filed):
+    return num in CHECKED and (pd.isna(filed) or str(filed)[:10] <= CHECKED[num][:10])
 TF = f'{ROOT}/data/history/text_figures.csv'
 TXT = pd.read_csv(TF, dtype={'CompanyNumber': str}) if os.path.exists(TF) else pd.DataFrame(columns=['CompanyNumber', 'filed', 'problem'])
 TXT = TXT[TXT['problem'].fillna('') == ''].sort_values('filed').drop_duplicates('CompanyNumber', keep='last').set_index('CompanyNumber')
@@ -191,6 +197,11 @@ def balance(r):
 
 # Confidence (not scored): how far the inputs can be trusted
 CF = C['confidence']
+# newer accounts filed that the weekly monitor could not read (scan, untagged or another currency): the ranked figures
+# are a year old until they are read, so confidence drops and the reason says so (data/monitor/unread_accounts.csv)
+_U = f'{ROOT}/data/monitor/unread_accounts.csv'
+UNREAD = (pd.read_csv(_U, dtype={'CompanyNumber': str}).sort_values('filed').drop_duplicates('CompanyNumber', keep='last')
+          .set_index('CompanyNumber')['filed'].astype(str).to_dict() if os.path.exists(_U) else {})
 
 
 def confidence(r):
@@ -200,7 +211,7 @@ def confidence(r):
     reasons = []
     if src == 'Tagged':
         c = CF['source']['tagged']
-    elif num in CHECKED or 'corrected by hand' in src:
+    elif checked(num, r.get('accounts_filed')) or 'corrected by hand' in src:
         c = CF['source']['checked_against_filing']
         reasons.append('figures checked against the filing')
     elif hist(num, 'latest_line_confirmed'):
@@ -235,6 +246,9 @@ def confidence(r):
         reasons.append('recurring revenue estimated')
     if label(num):
         reasons.append(label(num))
+    if num in UNREAD and UNREAD[num][:10] > str(r.get('accounts_filed'))[:10]:
+        c -= 0.25
+        reasons.append(f'newer accounts filed {UNREAD[num][:10]}, not yet read: figures are from the previous accounts')
     level = 'High' if c >= CF['high'] - 1e-9 else 'Medium' if c >= CF['medium'] - 1e-9 else 'Low'
     return level, '; '.join(reasons), round(c, 2)
 
