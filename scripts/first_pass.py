@@ -856,7 +856,7 @@ def summary():
     lines = ['# First pass: new sectors (provisional)', '',
              f'Built {datetime.date.today().isoformat()}. Same scoring as digital (method v4) with each sector\'s settings in config/thesis/. '
              'Nothing checked by hand: one year of accounts, automatic sector calls, ownership from the register. '
-             'Realistic targets = ranked companies whose ownership reads founder-owned, sponsor-owned or owned through a UK holding company.', '',
+             'Realistic targets = ranked companies whose ownership reads privately owned by individuals, sponsor-owned or owned through a UK holding company.', '',
              '| Sector | Companies under the codes | Accounts read (of which by OCR) | In the £10-250m band | Ranked (profitable, in sector) | Realistic targets | of which IN the thesis | Loss-making | Needs a sector check |',
              '| --- | --- | --- | --- | --- | --- | --- | --- | --- |']
     for s in NEW:
