@@ -527,7 +527,8 @@ def ocr_parse_all():
 
 
 # ---------------------------------------------------------------- three years of accounts (machine half of the deep pass)
-HROOT = f'{BASE}/history_root'
+HROOT = os.environ.get('FP_HIST') or f'{BASE}/history_root'   # data/sectors/history_long for the longer read of the top companies
+TOP_N = int(os.environ.get('TOP_N', '0') or 0)   # history_prep: only the top N ranked companies per sector (0 = all ranked and loss-making)
 
 
 def hist_sandbox():
@@ -556,6 +557,9 @@ def history_prep():
         if os.path.exists(p):
             d = pd.read_csv(p, dtype={'CompanyNumber': str})
             d = d[d['relevance'].isin(['IN', 'ADJACENT']) & d['status'].isin(['Shortlist', 'Watchlist (loss-making)'])]
+            if TOP_N:
+                top = pd.read_csv(f'{BASE}/{s}/ranking_provisional.csv', dtype={'CompanyNumber': str}).head(TOP_N)['CompanyNumber']
+                d = d[d['CompanyNumber'].isin(top)]
             rows.append(d.assign(sector=s))
     C = pd.concat(rows).drop_duplicates('CompanyNumber')
     C['goes_forward'] = True

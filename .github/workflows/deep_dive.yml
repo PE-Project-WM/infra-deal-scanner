@@ -15,6 +15,10 @@ on:
         description: 'first_pass mode only: comma-separated sectors (config/thesis/<name>.json)'
         required: false
         default: 'grid_heat,water_waste,transport,social'
+      years:
+        description: 'first_pass_history only: filings per company (3 = every ranked company, used in the score; more = top 20 per sector only, shown not scored)'
+        required: false
+        default: '3'
       numbers:
         description: 'History mode only: comma-separated company numbers for a top-up run (blank = every company going forward)'
         required: false
@@ -434,12 +438,15 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq tesseract-ocr poppler-utils
           pip install pandas requests beautifulsoup4 lxml odfpy
-      - name: Read the last three accounts of each company in this job
+      - name: Read the last accounts of each company in this job
         env:
           CH_API_KEY: ${{ secrets.CH_API_KEY }}
           SECTORS: ${{ inputs.sectors }}
           SHARD: ${{ matrix.shard }}
           SHARDS: '4'
+          YEARS: ${{ inputs.years || '3' }}
+          TOP_N: ${{ (inputs.years || '3') == '3' && '0' || '20' }}
+          FP_HIST: ${{ (inputs.years || '3') == '3' && 'data/sectors/history_root' || 'data/sectors/history_long' }}
         run: |
           STAGE=history_prep python scripts/first_pass.py
           STAGE=history_fetch python scripts/first_pass.py
@@ -447,7 +454,7 @@ jobs:
         if: always()
         with:
           name: fp-hist-${{ matrix.shard }}
-          path: data/sectors/history_root/data/history
+          path: ${{ (inputs.years || '3') == '3' && 'data/sectors/history_root' || 'data/sectors/history_long' }}/data/history
           retention-days: 7
 
   fp-hist-score:
@@ -464,17 +471,19 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           pattern: fp-hist-*
-          path: data/sectors/history_root/data/history
+          path: ${{ (inputs.years || '3') == '3' && 'data/sectors/history_root' || 'data/sectors/history_long' }}/data/history
           merge-multiple: true
-      - name: Combine the years, then rescore every sector
+      - name: Combine the years, then rescore every sector (the longer read of the top 20 is shown, not scored)
         env:
           CH_API_KEY: ${{ secrets.CH_API_KEY }}
           SECTORS: ${{ inputs.sectors }}
+          TOP_N: ${{ (inputs.years || '3') == '3' && '0' || '20' }}
+          FP_HIST: ${{ (inputs.years || '3') == '3' && 'data/sectors/history_root' || 'data/sectors/history_long' }}
         run: |
           set -o pipefail
           STAGE=history_prep python scripts/first_pass.py
           STAGE=history_build python scripts/first_pass.py 2>&1 | tee data/sectors/history_log.txt
-          STAGE=score python scripts/first_pass.py 2>&1 | tee data/sectors/score_log.txt
+          if [ "$TOP_N" = "0" ]; then FP_HIST= STAGE=score python scripts/first_pass.py 2>&1 | tee data/sectors/score_log.txt; fi
       - name: Save the results to this branch
         run: |
           git config user.name "screener-bot"
