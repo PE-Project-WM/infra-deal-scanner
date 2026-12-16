@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'top10 = last 3 tagged accounts of the top 10; history = last 3 accounts (tagged and scanned) of every company going forward; universe = add companies under the extra industry codes; fetch_filings = fetch the latest accounts of the companies in input numbers for a check by hand; register_check = rescore with the corrections, then check the top 30 against the live register'
+        description: 'top10 = last 3 tagged accounts of the top 10; history = last 3 accounts (tagged and scanned) of every company going forward; universe = add companies under the extra industry codes; fetch_filings = fetch the latest accounts of the companies in input numbers for a check by hand; register_check = rescore with the corrections, then check every ranked company against the live register'
         required: false
         default: 'top10'
       shards:
@@ -245,7 +245,7 @@ jobs:
           set -o pipefail
           python scripts/clean.py > /dev/null
           cd scripts && python history.py > /dev/null && python normalise.py > /dev/null && python score.py > /dev/null && cd ..
-          python scripts/register_check.py data/outputs/ranking_latest.csv 30 data/verify/register_check
+          python scripts/register_check.py data/outputs/ranking_latest.csv 200 data/verify/register_check
       - name: Save the check (not the rescored outputs) to this branch
         run: |
           git config user.name "screener-bot"
