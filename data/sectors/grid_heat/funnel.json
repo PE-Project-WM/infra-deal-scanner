@@ -15,36 +15,37 @@
  },
  "in_size_band": 543,
  "groups_added": 13,
- "after_sector_call_and_cleaning": 69,
- "profitable_ranked": 57,
- "needs_sector_check": 0,
+ "after_sector_call_and_cleaning": 57,
+ "profitable_ranked": 42,
+ "needs_sector_check": 3,
  "loss_making": 7,
- "realistic_targets": 34,
- "realistic_in_thesis": 28,
+ "realistic_targets": 21,
+ "realistic_in_thesis": 13,
  "by_ownership": {
-  "Likely sponsor-owned (check)": 15,
-  "UK group, owner-managed": 14,
-  "Foreign-owned subsidiary": 11,
-  "Unknown": 10,
-  "Founder or family-owned": 5,
-  "Part of a larger group": 2
+  "Likely sponsor-owned (check)": 9,
+  "UK group, owner-managed": 9,
+  "Foreign-owned subsidiary": 8,
+  "Part of a larger group": 8,
+  "Unknown": 3,
+  "Founder or family-owned": 3,
+  "Sponsor-owned, recent entry": 2
  },
  "by_type": {
-  "contractor": 28,
-  "network_owner": 19,
-  "project_company": 10
+  "contractor": 22,
+  "network_owner": 12,
+  "project_company": 8
  },
  "by_segment": {
-  "Electrical installation for networks": 15,
-  "Building electricity networks": 13,
-  "Gas distribution networks": 9,
-  "Electricity distribution networks": 9,
-  "Electricity transmission (incl. offshore transmission owners)": 9,
+  "Electrical installation for networks": 11,
+  "Building electricity networks": 11,
+  "Electricity transmission (incl. offshore transmission owners)": 7,
+  "Gas distribution networks": 6,
+  "Electricity distribution networks": 5,
   "Heat networks and cooling": 2
  },
  "confidence": {
-  "Low": 49,
-  "Medium": 4,
+  "Low": 33,
+  "Medium": 5,
   "High": 4
  },
  "built": "2026-12-17"

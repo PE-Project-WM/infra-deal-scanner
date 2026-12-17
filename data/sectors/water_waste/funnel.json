@@ -14,14 +14,14 @@
  },
  "in_size_band": 592,
  "groups_added": 117,
- "after_sector_call_and_cleaning": 448,
- "profitable_ranked": 347,
+ "after_sector_call_and_cleaning": 447,
+ "profitable_ranked": 346,
  "needs_sector_check": 0,
  "loss_making": 45,
- "realistic_targets": 227,
- "realistic_in_thesis": 128,
+ "realistic_targets": 226,
+ "realistic_in_thesis": 127,
  "by_ownership": {
-  "UK group, owner-managed": 114,
+  "UK group, owner-managed": 113,
   "Founder or family-owned": 72,
   "Foreign-owned subsidiary": 63,
   "Likely sponsor-owned (check)": 40,
@@ -33,12 +33,12 @@
  },
  "by_type": {
   "recurring_services": 159,
-  "network_owner": 113,
+  "network_owner": 112,
   "contractor": 75
  },
  "by_segment": {
   "Waste collection": 98,
-  "Waste treatment and disposal": 64,
+  "Waste treatment and disposal": 63,
   "Recycling (recovery of sorted materials)": 58,
   "Remediation": 42,
   "Water supply networks": 24,
@@ -51,7 +51,7 @@
  "confidence": {
   "Low": 238,
   "High": 55,
-  "Medium": 54
+  "Medium": 53
  },
  "built": "2026-12-17"
 }
