@@ -2,82 +2,124 @@ rank,CompanyName,CompanyNumber,flags,status,latest_accounts_filed,controllers
 1,THE WIRELESS INFRASTRUCTURE COMPANY LIMITED,03307001,,active,2026-11-03,The Wireless Resources Company Limited
 2,WIFINITY LIMITED,03921568,,active,2026-06-26,Wifinity Networks Limited
 3,VEA GROUP LIMITED,13433533,"we say ""Foreign parent, founder group"", but the register shows only individuals in control (check the chain above them)",active,2026-06-30,6 individual(s)
-4,THE NETWORKING PEOPLE (TNP) LIMITED,07667393,,active,2026-10-16,The Networking People Bidco Ltd
-5,REDWOOD TECHNOLOGIES GROUP LTD,09228224,,active,2026-05-13,2 individual(s)
-6,OPEN FIBRE NETWORKS LIMITED,05412813,,active,2026-09-21,Inexus Group (Holdings) Limited
-7,CLARUS NETWORKS LIMITED,SC492820,,active,2026-09-30,The Clarus Networks Group Limited; 2 individual(s)
-8,COMMUNICATE TECHNOLOGY LIMITED,07867043,,active,2026-09-30,Bamburgh Bidco Limited
-9,RAPID RESPONSE TELECOMS LTD,11480193,1 charge(s) created since 2026-06-19,active,2026-07-24,1 individual(s)
-10,ALERT COMMUNICATIONS LIMITED,03912906,,active,2026-11-24,Alert Communications (Holdings) Limited
-11,THE BADGER GROUP LIMITED,10902222,,active,2026-02-05,2 individual(s)
-12,KNTC LIMITED,07800863,,active,2026-10-02,Kntc Eot Limited
-13,JSM GROUP SERVICES LIMITED,03591105,,active,2026-10-07,Jsm Group Holdings Limited
-14,TAYLOR PLANT LTD,05556360,,active,2026-11-03,no-individual-or-entity-with-signficant-control
-15,BEACON COMMUNICATION SERVICES LIMITED,04186486,,active,2025-12-27,2 individual(s)
-16,WINDSOR TELECOM LIMITED,03752620,,active,2026-08-17,Wtl Eot Limited
-17,NATIONAL GRID TELECOMS LIMITED,02386327,,active,2026-11-24,National Grid Electricity Distribution Network Holdings Limited
-18,BARCLAY DIGITAL SERVICES LTD,NI624500,,active,2025-09-12,1 individual(s)
-19,ABZORB GROUP LTD,10779280,,active,2026-07-17,1 individual(s)
-20,FERNS SURFACING LIMITED,03193093,,active,2026-02-26,Ferns Group Limited
-21,4NET TECHNOLOGIES LTD,05448638,3 charge(s) created since 2026-06-19,active,2026-05-26,4net Holdings Ltd
-22,5G COMMUNICATIONS LIMITED,03513467,,active,2026-06-23,1 individual(s)
-23,OPUS TECH LIMITED,12520403,,active,2026-02-10,2 individual(s)
-24,HENEGHAN HOLDINGS LIMITED,09956206,,active,2025-11-05,Heneghan Trustees Limited
-25,ONECOM LIMITED,04031272,,active,2026-09-24,Onecom Technology Group Limited
-26,TELA TECHNOLOGY LIMITED,07974624,,active,2026-02-20,1 individual(s)
-27,PARADIGM COMMUNICATION SYSTEMS LIMITED,03425054,,active,2026-09-22,1 individual(s)
-28,KCOM GROUP LIMITED,02150618,,active,2026-04-10,Kcom Holdco 3 Limited
-29,REDCENTRIC SOLUTIONS LIMITED,08322856,newer accounts filed 2026-12-08 than the ones ranked (2026-04-02); 1 charge(s) created since 2026-06-19,active,2026-12-08,Redcentric Plc
-30,NETWORK PLANNING SOLUTIONS LTD.,08709631,,active,2026-10-29,no-individual-or-entity-with-signficant-control
-31,BISTECH GROUP PLC,06797181,,active,2026-12-14,2 individual(s)
-32,I.P. INTEGRATION LIMITED,04210561,,active,2026-06-30,Ip Integration Group Limited
-33,CENTERCOMMS LIMITED,06391276,,active,2026-04-18,2 individual(s)
-34,NATILIK LIMITED,05954905,,active,2025-12-31,Natilik Operations Limited
-35,NETS INTERNATIONAL LIMITED,12421328,,active,2026-07-09,Nets International Holdings Ltd
-36,WINGNUT UTILITIES LIMITED,03368473,,active,2025-12-17,2 individual(s)
-37,RADIOCOMS SYSTEMS LIMITED,04544886,insolvency history on the register,active,2026-02-24,Radiocoms Holdings Limited
-38,CROFT COMMUNICATIONS LIMITED,09585068,,active,2026-03-30,Grantcroft Ihc Limited
-39,NANO FIBRE UK LIMITED,10174559,,active,2026-10-15,2 individual(s)
-40,NATTERBOX LIMITED,06968249,,active,2026-10-06,N2jb Limited
-41,FLR SPECTRON LIMITED,04085164,,active,2026-02-03,2 individual(s)
-42,BABBLE CLOUD LIMITED,04213760,,active,2026-06-30,Babble Cloud Holdings Limited
-43,GLIDE STUDENT & RESIDENTIAL LIMITED,03188615,,active,2026-07-18,Gibson Midco Ltd
-44,CONNECT MANAGED SERVICES (UK) LIMITED,02557464,,active,2026-05-16,Conn3ct Limited
-45,COMMUNITY FIBRE LIMITED,07413288,"we say ""Likely sponsor-owned (check)"", but the register shows only individuals in control (check the chain above them)",active,2026-07-06,1 individual(s)
-46,C.A. TELECOM UK LIMITED,06011062,,active,2025-07-30,C.A. Telecom Uk Holdings Limited
-47,GCU (UK) LIMITED,NI620995,,active,2026-11-11,Gallagher Properties (S) Ltd
-48,MAP GROUP (UK) LIMITED,02853596,,active,2026-06-26,The Map Group (Uk) Employee Ownership Trustee Limited; 1 individual(s)
-49,AERIAL DIRECT LIMITED,08043921,,active,2026-05-17,Aerial Group Limited
-50,NORTH PB LIMITED,05217343,,active,2026-02-02,Perth Bidco Limited
-51,ZEN INTERNET LIMITED,03101568,,active,2026-04-22,1 individual(s)
-52,JOHN HENRY GROUP LIMITED,02763306,1 charge(s) created since 2026-06-19,active,2026-11-06,John Henry & Sons (Holdings) Limited
-53,MAINTEL EUROPE LIMITED,02665837,,active,2026-07-20,Maintel Holdings Plc
-54,GROUND CONTROL TECHNOLOGIES UK LTD,05240202,,active,2026-06-25,Radio Bidco Limited
-55,SATCOM GLOBAL LIMITED,05208041,,active,2026-11-26,2 individual(s)
-56,SAINT TOPCO LIMITED,13567332,,active,2025-12-27,Saint Pep Bidco Limited
-57,GLOBAL 4 COMMUNICATIONS LIMITED,03526932,,active,2026-06-25,Hml Ventures Limited
-58,CHARTERHOUSE VOICE & DATA LIMITED,02804354,,active,2026-04-11,Caretidy Two Limited
-59,PAGEONE COMMUNICATIONS LIMITED,04560277,,active,2026-06-23,Thorgreen Holdings Limited
-60,RIDOWN CAPITAL LIMITED,06521296,,active,2026-09-28,2 individual(s)
-61,SPITFIRE TECHNOLOGY HOLDINGS LIMITED,11641366,,active,2026-10-13,2 individual(s)
-62,CHESS LIMITED,02797895,,active,2026-01-29,1 individual(s)
-63,LILY COMMUNICATIONS LTD.,07020016,,active,2026-07-15,2 individual(s)
-64,BDR VOICE & DATA SOLUTIONS LTD,02652955,1 charge(s) created since 2026-06-19,active,2026-06-19,Bdr Group Holdings Limited (11666361)
-65,HIGHLANDS BIDCO LIMITED,SC646446,,active,2026-07-30,Ldc (Nominees) Limited; Ldc Gp Llp
-66,AVOIRA LIMITED,01763970,,active,2026-08-27,1 individual(s)
-67,INTERCITY TECHNOLOGY LIMITED,01938625,,active,2026-10-08,Intercity Technology Holdings Limited
-68,VANCO UK LIMITED,02296733,,active,2026-01-02,Vanco Group Limited
-69,ELECTRICITYWORX LTD,NI624452,,active,2026-08-03,Aureos Energy Limited
-70,M & M CONTRACTORS (EUROPE) LTD,NI614374,,active,2026-12-08,2 individual(s)
-71,TELAPPLIANT LIMITED,04632756,,active,2026-09-23,2 individual(s)
-72,TALK STRAIGHT HOLDINGS LIMITED,14354114,,active,2026-02-26,1 individual(s)
-73,ERH COMMUNICATIONS LIMITED,02697046,,active,2026-02-25,Centregreat Construction Limited
-74,NEW TECHNOLOGY GROUP HOLDINGS PLC,04503928,,active,2026-01-29,2 individual(s)
-75,VCG TECHNOLOGY SERVICES LIMITED,04380546,,active,2025-12-11,Vodat Communications Group (Vcg) Holding Ltd
-76,YORK TELECOM LIMITED,05942331,,active,2026-06-21,Kinly Uk Ltd
-77,TELIGENT LIMITED,02893478,,active,2026-08-20,1 individual(s)
-78,MEDHURST COMMUNICATIONS LIMITED,03868503,,active,2026-07-30,2 individual(s)
-79,FOURWAY COMMUNICATION LIMITED,00714431,,active,2026-12-04,The Fourway Group Limited
-80,ICE TELECOMMUNICATIONS LTD,09180490,,active,2025-08-13,Ice Comms Holdings Ltd
-81,PELION IOT LIMITED,SC211701,,active,2025-12-22,Tennant Bidco Limited
-82,CORPORATE DIRECT (EUROPE) LTD,02946493,,active,2026-09-04,Corporate Telecommunications (Uk) Limited
+4,VYSIION LIMITED,03208975,,active,2026-07-01,Exponential-E Limited
+5,THE NETWORKING PEOPLE (TNP) LIMITED,07667393,,active,2026-10-16,The Networking People Bidco Ltd
+6,REDWOOD TECHNOLOGIES GROUP LTD,09228224,,active,2026-05-13,2 individual(s)
+7,OPEN FIBRE NETWORKS LIMITED,05412813,,active,2026-09-21,Inexus Group (Holdings) Limited
+8,CLARUS NETWORKS LIMITED,SC492820,,active,2026-09-30,The Clarus Networks Group Limited; 2 individual(s)
+9,11:11 SYSTEMS UK LIMITED,06366153,3 charge(s) created since 2026-06-20,active,2026-09-25,no-individual-or-entity-with-signficant-control
+10,COMMUNICATE TECHNOLOGY LIMITED,07867043,,active,2026-09-30,Bamburgh Bidco Limited
+11,RAPID RESPONSE TELECOMS LTD,11480193,1 charge(s) created since 2026-06-20,active,2026-07-24,1 individual(s)
+12,ALERT COMMUNICATIONS LIMITED,03912906,,active,2026-11-24,Alert Communications (Holdings) Limited
+13,THE BADGER GROUP LIMITED,10902222,,active,2026-02-05,2 individual(s)
+14,KNTC LIMITED,07800863,,active,2026-10-02,Kntc Eot Limited
+15,COLT DATA CENTRE SERVICES UK LIMITED,07306352,,active,2026-08-09,no-individual-or-entity-with-signficant-control
+16,GLOBAL MARINE SYSTEMS LIMITED,01708481,insolvency history on the register,active,2026-09-14,Global Marine Holdings Limited
+17,LUMEN TECHNOLOGIES SOLUTIONS UK LIMITED,14849638,,active,2026-01-31,Lumen Technologies Europe Holdings Limited
+18,JSM GROUP SERVICES LIMITED,03591105,,active,2026-10-07,Jsm Group Holdings Limited
+19,SIP COMMUNICATIONS LIMITED,05759363,,active,2025-09-17,Advania Uk Limited
+20,TAYLOR PLANT LTD,05556360,,active,2026-11-03,no-individual-or-entity-with-signficant-control
+21,BEACON COMMUNICATION SERVICES LIMITED,04186486,,active,2025-12-27,2 individual(s)
+22,OCU NETTWORX LIMITED,NI612801,,active,2026-01-28,Ocu Services Limited
+23,WINDSOR TELECOM LIMITED,03752620,,active,2026-08-17,Wtl Eot Limited
+24,NATIONAL GRID TELECOMS LIMITED,02386327,,active,2026-11-24,National Grid Electricity Distribution Network Holdings Limited
+25,DAMOCO BIDCO LIMITED,09317188,,active,2026-10-01,Super Finco Limited
+26,TELECOMMUNICATIONS MANAGEMENT LIMITED,03592271,newer accounts filed 2026-12-15 than the ones ranked (2025-12-23),active,2026-12-15,Utility Warehouse Limited
+27,BARCLAY DIGITAL SERVICES LTD,NI624500,,active,2025-09-12,1 individual(s)
+28,NOMAD DIGITAL LIMITED,04536010,,active,2026-11-10,Nomad Holdings Limited
+29,DSTNY GLOBAL SERVICES UK LTD,08414530,,active,2026-10-13,no-individual-or-entity-with-signficant-control
+30,GLENELLY INFRASTRUCTURE SOLUTIONS LIMITED,10021562,,active,2025-12-30,Ui Telecoms & Power Holdco Limited
+31,ABZORB GROUP LTD,10779280,,active,2026-07-17,1 individual(s)
+32,FERNS SURFACING LIMITED,03193093,,active,2026-02-26,Ferns Group Limited
+33,4NET TECHNOLOGIES LTD,05448638,3 charge(s) created since 2026-06-20,active,2026-05-26,4net Holdings Ltd
+34,TEAM BLUE INTERNET SERVICES UK LIMITED,03913408,"we say ""Foreign-owned subsidiary"", but the register shows only individuals in control (check the chain above them)",active,2025-08-20,1 individual(s)
+35,TELSTRA UK LIMITED,03830643,,active,2026-06-23,Telstra Global Limited
+36,5G COMMUNICATIONS LIMITED,03513467,,active,2026-06-23,1 individual(s)
+37,BSO NETWORK SOLUTIONS LIMITED,06457839,,active,2026-09-08,Bso Ireland Limited
+38,OPUS TECH LIMITED,12520403,,active,2026-02-10,2 individual(s)
+39,HENEGHAN HOLDINGS LIMITED,09956206,,active,2025-11-05,Heneghan Trustees Limited
+40,ONECOM LIMITED,04031272,,active,2026-09-24,Onecom Technology Group Limited
+41,TELA TECHNOLOGY LIMITED,07974624,,active,2026-02-20,1 individual(s)
+42,PARADIGM COMMUNICATION SYSTEMS LIMITED,03425054,,active,2026-09-22,1 individual(s)
+43,SYSTAL TECHNOLOGY SOLUTIONS LIMITED,SC345442,,active,2026-09-30,Systal Holdings Limited
+44,A-2-SEA SOLUTIONS LIMITED,03223673,"we say ""Foreign-owned subsidiary"", but the register shows only individuals in control (check the chain above them)",active,2026-06-17,2 individual(s)
+45,KCOM GROUP LIMITED,02150618,,active,2026-04-10,Kcom Holdco 3 Limited
+46,NETWORK PLANNING SOLUTIONS LTD.,08709631,,active,2026-10-29,no-individual-or-entity-with-signficant-control
+47,"SORACOM CORPORATION, LTD.",12311887,,active,2026-04-17,"Soracom, Inc."
+48,BISTECH GROUP PLC,06797181,,active,2026-12-14,2 individual(s)
+49,CENTERCOMMS LIMITED,06391276,,active,2026-04-18,2 individual(s)
+50,I.P. INTEGRATION LIMITED,04210561,,active,2026-06-30,Ip Integration Group Limited
+51,NATILIK LIMITED,05954905,,active,2025-12-31,Natilik Operations Limited
+52,NETS INTERNATIONAL LIMITED,12421328,,active,2026-07-09,Nets International Holdings Ltd
+53,WINGNUT UTILITIES LIMITED,03368473,,active,2025-12-17,2 individual(s)
+54,RADIOCOMS SYSTEMS LIMITED,04544886,insolvency history on the register,active,2026-02-24,Radiocoms Holdings Limited
+55,CROFT COMMUNICATIONS LIMITED,09585068,,active,2026-03-30,Grantcroft Ihc Limited
+56,NANO FIBRE UK LIMITED,10174559,,active,2026-10-15,2 individual(s)
+57,NATTERBOX LIMITED,06968249,,active,2026-10-06,N2jb Limited
+58,BABBLE CLOUD LIMITED,04213760,,active,2026-06-30,Babble Cloud Holdings Limited
+59,FLR SPECTRON LIMITED,04085164,,active,2026-02-03,2 individual(s)
+60,GLIDE STUDENT & RESIDENTIAL LIMITED,03188615,,active,2026-07-18,Gibson Midco Ltd
+61,CONNECT MANAGED SERVICES (UK) LIMITED,02557464,,active,2026-05-16,Conn3ct Limited
+62,TAMPNET UK LIMITED,08979990,,active,2026-08-10,3i Investments Plc; Colombo Bidco Limited; 3i Infrastructure Plc
+63,COMMUNITY FIBRE LIMITED,07413288,"we say ""Likely sponsor-owned (check)"", but the register shows only individuals in control (check the chain above them)",active,2026-07-06,1 individual(s)
+64,C.A. TELECOM UK LIMITED,06011062,,active,2025-07-30,C.A. Telecom Uk Holdings Limited
+65,GCU (UK) LIMITED,NI620995,,active,2026-11-11,Gallagher Properties (S) Ltd
+66,4COM NETWORK SERVICES LIMITED,06472696,,active,2026-04-12,4com Group Limited
+67,MAP GROUP (UK) LIMITED,02853596,,active,2026-06-26,The Map Group (Uk) Employee Ownership Trustee Limited; 1 individual(s)
+68,AERIAL DIRECT LIMITED,08043921,,active,2026-05-17,Aerial Group Limited
+69,TRANSACTION NETWORK SERVICES (UK) LIMITED,02952557,,active,2026-07-24,Tns Transxpress Holding Company (U.K.) Limited
+70,NORTH PB LIMITED,05217343,,active,2026-02-02,Perth Bidco Limited
+71,ZEN INTERNET LIMITED,03101568,,active,2026-04-22,1 individual(s)
+72,JOHN HENRY GROUP LIMITED,02763306,1 charge(s) created since 2026-06-20,active,2026-11-06,John Henry & Sons (Holdings) Limited
+73,CAMEO COMPUTER SERVICES (UK) LIMITED,02641951,,active,2026-11-10,Cameo Holdings Limited
+74,MAINTEL EUROPE LIMITED,02665837,,active,2026-07-20,Maintel Holdings Plc
+75,HFD DATAVITA LIMITED,SC467509,5 charge(s) created since 2026-06-20,active,2026-03-07,Hfd Technology Group Limited
+76,GROUND CONTROL TECHNOLOGIES UK LTD,05240202,,active,2026-06-25,Radio Bidco Limited
+77,NOVO TECHNOLOGIES LTD,10305880,,active,2025-12-23,Novo Group Holdco Ltd
+78,ARQIVA SMART METERING LIMITED,08682562,,active,2025-12-18,Arqiva Smart Parent Limited
+79,CENTRAL TECHNOLOGY LIMITED,04579191,,active,2026-12-08,Raveningham Technology Holdings Limited
+80,DURKIN AND SONS LIMITED,01729334,,active,2026-07-31,Trident Trust Company (Uk) Limited
+81,SATCOM GLOBAL LIMITED,05208041,,active,2026-11-26,2 individual(s)
+82,I.T. PROFESSIONAL SERVICES LIMITED,03930001,1 charge(s) created since 2026-06-20,active,2025-12-16,Itps (Holdings) Limited
+83,SAINT TOPCO LIMITED,13567332,,active,2025-12-27,Saint Pep Bidco Limited
+84,SITEGROUND HOSTING LTD.,09348602,"we say ""Foreign-owned subsidiary"", but the register shows only individuals in control (check the chain above them)",active,2026-09-16,1 individual(s)
+85,GLOBAL 4 COMMUNICATIONS LIMITED,03526932,,active,2026-06-25,Hml Ventures Limited
+86,WESTBASE TECHNOLOGY LIMITED,02328219,,active,2026-09-28,Westbase Group Ltd
+87,ICOMERA UK LIMITED,06089258,,active,2025-12-23,Bouygues Sa
+88,CHARTERHOUSE VOICE & DATA LIMITED,02804354,,active,2026-04-11,Caretidy Two Limited
+89,NOMIOS UK&I LIMITED,05787755,newer accounts filed 2026-12-09 than the ones ranked (2025-09-29),active,2026-12-09,Nomios Uk&I Holding Limited
+90,PAGEONE COMMUNICATIONS LIMITED,04560277,,active,2026-06-23,Thorgreen Holdings Limited
+91,SPITFIRE TECHNOLOGY HOLDINGS LIMITED,11641366,,active,2026-10-13,2 individual(s)
+92,RIDOWN CAPITAL LIMITED,06521296,,active,2026-09-28,2 individual(s)
+93,SPLICEGROUP EUROPE LIMITED,02622534,,active,2026-09-18,1 individual(s)
+94,CHESS LIMITED,02797895,,active,2026-01-29,1 individual(s)
+95,LILY COMMUNICATIONS LTD.,07020016,,active,2026-07-15,2 individual(s)
+96,BDR VOICE & DATA SOLUTIONS LTD,02652955,1 charge(s) created since 2026-06-20,active,2026-06-19,Bdr Group Holdings Limited (11666361)
+97,DIGITALOCEAN DROPLET LIMITED,13315180,,active,2026-07-15,Digitalocean Holdings Inc
+98,HIGHLANDS BIDCO LIMITED,SC646446,,active,2026-07-30,Ldc (Nominees) Limited; Ldc Gp Llp
+99,NG BAILEY IT SERVICES LIMITED,02338401,,active,2026-07-14,Ng Bailey Limited
+100,PURE IP LIMITED,05024088,,active,2026-03-30,Bcm One Uk International Limited
+101,ARELION UK LTD,02796345,newer accounts filed 2026-12-15 than the ones ranked (2025-07-16),active,2026-12-15,Arelion Holding Uk Ltd
+102,TATA COMMUNICATIONS (UK) LIMITED,05272339,,active,2026-11-12,no-individual-or-entity-with-signficant-control
+103,AVOIRA LIMITED,01763970,,active,2026-08-27,1 individual(s)
+104,INTERCITY TECHNOLOGY LIMITED,01938625,,active,2026-10-08,Intercity Technology Holdings Limited
+105,VANCO UK LIMITED,02296733,,active,2026-01-02,Vanco Group Limited
+106,ELECTRICITYWORX LTD,NI624452,,active,2026-08-03,Aureos Energy Limited
+107,M & M CONTRACTORS (EUROPE) LTD,NI614374,,active,2026-12-08,2 individual(s)
+108,TELAPPLIANT LIMITED,04632756,,active,2026-09-23,2 individual(s)
+109,TALK STRAIGHT HOLDINGS LIMITED,14354114,,active,2026-02-26,1 individual(s)
+110,PING NETWORK SOLUTIONS LIMITED,SC365069,,active,2026-06-05,Sword Charteris Limited
+111,HEXATRONIC UK LTD,06329180,,active,2026-08-20,Hexatronic Group Ab (Publ)
+112,ABACUS INFORMATION TECHNOLOGY UK LIMITED,08824522,,active,2025-09-19,no-individual-or-entity-with-signficant-control
+113,ERH COMMUNICATIONS LIMITED,02697046,,active,2026-02-25,Centregreat Construction Limited
+114,NEW TECHNOLOGY GROUP HOLDINGS PLC,04503928,,active,2026-01-29,2 individual(s)
+115,VCG TECHNOLOGY SERVICES LIMITED,04380546,,active,2025-12-11,Vodat Communications Group (Vcg) Holding Ltd
+116,YORK TELECOM LIMITED,05942331,,active,2026-06-21,Kinly Uk Ltd
+117,TELIGENT LIMITED,02893478,,active,2026-08-20,1 individual(s)
+118,ALAN DICK COMMUNICATIONS LIMITED,07780713,,active,2026-08-19,Mutares Holding-25 Gmbh
+119,MEDHURST COMMUNICATIONS LIMITED,03868503,,active,2026-07-30,2 individual(s)
+120,FOURWAY COMMUNICATION LIMITED,00714431,,active,2026-12-04,The Fourway Group Limited
+121,ICE TELECOMMUNICATIONS LTD,09180490,,active,2025-08-13,Ice Comms Holdings Ltd
+122,PELION IOT LIMITED,SC211701,,active,2025-12-22,Tennant Bidco Limited
+123,TRATOS CAVI UK LTD.,03971894,,active,2026-08-28,Tratos Cavi Spa
+124,CORPORATE DIRECT (EUROPE) LTD,02946493,,active,2026-09-04,Corporate Telecommunications (Uk) Limited
