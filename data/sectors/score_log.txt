@@ -47,7 +47,7 @@ History: 263 companies with years read
   "Heat networks and cooling": 2
  },
  "confidence": {
-  "Low": 47,
+  "Low": 49,
   "Medium": 4,
   "High": 4
  },
@@ -71,82 +71,85 @@ History: 263 companies with years read
    15                  AMEON UTILITIES (GROUP) LIMITED   55.5    contractor        IN     Medium                         Medium: owned via a UK holding company
 OCR: figures filled for 353 scanned filings; 91 could not be read
 Hand corrections applied to 0 filings
-water_waste: 352 sector calls made by hand
+water_waste: figures read by hand for 3 rows
+water_waste: 355 sector calls made by hand
+water_waste: figures read by hand for 1 rows
 water_waste: 117 groups ranked in place of their trading companies
 History: 527 companies with years read
-water_waste: 20 owners checked by hand
+water_waste: 25 owners checked by hand
 {
  "sector": "water_waste",
  "universe": 858,
- "accounts_read": 743,
- "read_by_ocr": 353,
+ "accounts_read": 744,
+ "read_by_ocr": 352,
  "status": {
-  "Shortlist": 465,
+  "Shortlist": 467,
   "Outside size band": 152,
-  "PDF scan, OCR could not read the figures": 91,
-  "In band, EBITDA unknown": 67,
+  "PDF scan, OCR could not read the figures": 90,
+  "In band, EBITDA unknown": 66,
   "Watchlist (loss-making)": 59,
   "Digital accounts, turnover not found": 21,
   "PDF scan (check by hand or OCR later)": 3
  },
- "in_size_band": 591,
+ "in_size_band": 592,
  "groups_added": 117,
- "after_sector_call_and_cleaning": 444,
- "profitable_ranked": 343,
+ "after_sector_call_and_cleaning": 448,
+ "profitable_ranked": 347,
  "needs_sector_check": 0,
- "loss_making": 44,
- "realistic_targets": 224,
- "realistic_in_thesis": 124,
+ "loss_making": 45,
+ "realistic_targets": 227,
+ "realistic_in_thesis": 128,
  "by_ownership": {
-  "UK group, owner-managed": 110,
-  "Founder or family-owned": 71,
+  "UK group, owner-managed": 114,
+  "Founder or family-owned": 72,
   "Foreign-owned subsidiary": 63,
-  "Likely sponsor-owned (check)": 42,
-  "Part of a larger group": 32,
-  "Unknown": 21,
+  "Likely sponsor-owned (check)": 40,
+  "Part of a larger group": 33,
+  "Unknown": 20,
   "Employee-owned (EOT)": 3,
-  "Fund-owned project company": 1
+  "Fund-owned project company": 1,
+  "Sponsor-owned, recent entry": 1
  },
  "by_type": {
-  "recurring_services": 160,
+  "recurring_services": 159,
   "network_owner": 113,
-  "contractor": 70
+  "contractor": 75
  },
  "by_segment": {
   "Waste collection": 98,
-  "Waste treatment and disposal": 63,
-  "Recycling (recovery of sorted materials)": 59,
+  "Waste treatment and disposal": 64,
+  "Recycling (recovery of sorted materials)": 58,
   "Remediation": 42,
-  "Water supply networks": 25,
-  "Water projects": 24,
+  "Water supply networks": 24,
+  "Water projects": 23,
   "Sewerage": 14,
   "Hazardous waste treatment": 11,
-  "Building water and pipeline networks": 4,
+  "Building water and pipeline networks": 10,
   "Hazardous waste collection": 3
  },
  "confidence": {
-  "Low": 235,
-  "High": 56,
-  "Medium": 52
+  "Low": 238,
+  "High": 55,
+  "Medium": 54
  },
  "built": "2026-12-17"
 }
- rank                       CompanyName  score      business_type relevance confidence                                                  accessibility
-    1            PH HULL & SONS LIMITED   89.5 recurring_services        IN       High High: privately owned by individuals, direct approach possible
-    2  WASTENOTTS (RECLAMATION) LIMITED   88.4      network_owner        IN       High    Low: UK arm of a foreign group, buyable only as a carve-out
-    3  CLARET CIVIL ENGINEERING LIMITED   85.6         contractor        IN       High    Low: part of a larger UK group, buyable only as a carve-out
-    4 AUGER SITE INVESTIGATIONS LIMITED   83.2      network_owner        IN     Medium    Low: UK arm of a foreign group, buyable only as a carve-out
-    5         P A WRIGHT & SONS LIMITED   82.7      network_owner        IN     Medium                         Medium: owned via a UK holding company
-    6  WATER TREATMENT PRODUCTS LIMITED   82.6      network_owner        IN     Medium    Low: UK arm of a foreign group, buyable only as a carve-out
-    7                   SHARP GROUP LTD   81.9      network_owner        IN     Medium                         Medium: owned via a UK holding company
-    8     VALLEY WATER SERVICES LIMITED   81.5         contractor        IN       High High: privately owned by individuals, direct approach possible
-    9           MCALLISTER BROS LIMITED   81.2      network_owner        IN       High    Low: UK arm of a foreign group, buyable only as a carve-out
-   10       FCC BUCKINGHAMSHIRE LIMITED   80.3      network_owner        IN       High    Low: UK arm of a foreign group, buyable only as a carve-out
-   11            ASH GROUP (UK) LIMITED   80.3 recurring_services        IN     Medium                         Medium: owned via a UK holding company
-   12          KENT ENVIROPOWER LIMITED   79.7      network_owner        IN       High    Low: UK arm of a foreign group, buyable only as a carve-out
-   13     JOHN DOHERTY HOLDINGS LIMITED   79.4         contractor        IN     Medium High: privately owned by individuals, direct approach possible
-   14          N&P CRAYFORD MRF LIMITED   79.1 recurring_services        IN     Medium    Low: UK arm of a foreign group, buyable only as a carve-out
-   15        MCFADDEN UTILITIES LIMITED   79.1         contractor        IN       High High: privately owned by individuals, direct approach possible
+ rank                      CompanyName  score      business_type relevance confidence                                                  accessibility
+    1           PH HULL & SONS LIMITED   89.5 recurring_services        IN       High High: privately owned by individuals, direct approach possible
+    2 WASTENOTTS (RECLAMATION) LIMITED   88.4      network_owner        IN       High    Low: UK arm of a foreign group, buyable only as a carve-out
+    3 CLARET CIVIL ENGINEERING LIMITED   85.6         contractor        IN       High    Low: part of a larger UK group, buyable only as a carve-out
+    4          MCALLISTER BROS LIMITED   84.6         contractor        IN       High    Low: UK arm of a foreign group, buyable only as a carve-out
+    5        P A WRIGHT & SONS LIMITED   83.3 recurring_services        IN     Medium                         Medium: owned via a UK holding company
+    6                  SHARP GROUP LTD   82.5 recurring_services        IN     Medium                         Medium: owned via a UK holding company
+    7    VALLEY WATER SERVICES LIMITED   81.5         contractor        IN       High High: privately owned by individuals, direct approach possible
+    8              PETER DUFFY LIMITED   80.5         contractor        IN     Medium    Low: part of a larger UK group, buyable only as a carve-out
+    9           ASH GROUP (UK) LIMITED   80.3 recurring_services        IN     Medium                         Medium: owned via a UK holding company
+   10      FCC BUCKINGHAMSHIRE LIMITED   80.3      network_owner        IN       High    Low: UK arm of a foreign group, buyable only as a carve-out
+   11         KENT ENVIROPOWER LIMITED   79.7      network_owner        IN       High    Low: UK arm of a foreign group, buyable only as a carve-out
+   12    JOHN DOHERTY HOLDINGS LIMITED   79.4         contractor        IN     Medium High: privately owned by individuals, direct approach possible
+   13       MCFADDEN UTILITIES LIMITED   79.1         contractor        IN       High High: privately owned by individuals, direct approach possible
+   14         ENVAR COMPOSTING LIMITED   77.5      network_owner        IN     Medium                         Medium: owned via a UK holding company
+   15               A E STUART LIMITED   77.2 recurring_services        IN     Medium                         Medium: owned via a UK holding company
 OCR: figures filled for 465 scanned filings; 121 could not be read
 Hand corrections applied to 1 filings
 transport: 87 groups ranked in place of their trading companies
@@ -317,3 +320,6 @@ Built 2026-12-17. Same scoring as digital (method v4) with each sector's setting
 | Sector | Companies under the codes | Accounts read (of which by OCR) | In the £10-250m band | Ranked (profitable, in sector) | Realistic targets | of which IN the thesis | Loss-making | Needs a sector check |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | grid_heat | 2190 | 889 (380) | 543 | 57 | 34 | 28 | 7 | 0 |
+| water_waste | 858 | 744 (352) | 592 | 347 | 227 | 128 | 45 | 0 |
+| transport | 989 | 848 (465) | 624 | 279 | 190 | 34 | 29 | 0 |
+| social | 618 | 534 (400) | 152 | 112 | 82 | 82 | 11 | 0 |

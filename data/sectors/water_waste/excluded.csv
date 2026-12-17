@@ -21,7 +21,6 @@ FCC WASTE SERVICES (UK) LIMITED,00988844,Waste treatment and disposal,163441000.
 TOM MARTIN & COMPANY LIMITED,00990667,Recycling (recovery of sorted materials),58786545.0,"Not in this sector: Non-ferrous metals processor, mainly aerospace alloy scrap (web: https://www.aerospace.co.uk/capability-guide/tom-martin-company-ltd/) (call checked by hand, 2026-12-16)"
 A. & V. SQUIRES PLANT CO. LIMITED,01000918,Waste treatment and disposal,11652960.0,Duplicate of A & V SQUIRES HOLDINGS LIMITED
 HAZELL AND JEFFERIES LIMITED,01029519,Recycling (recovery of sorted materials),30748836.0,Duplicate of HAZELL AND JEFFERIES (TARMAC) LIMITED
-PETER DUFFY LIMITED,01051852,Building water and pipeline networks,32388983.0,Not in this sector: Registered under a broad code (42210) and the accounts describe no building water and pipeline networks work (automatic call): the provision of civil engineering and utility services
 TIMBERPAK PEARCE LIMITED,01105882,Waste collection,21886792.0,Duplicate of PEARCE HOLDINGS ST ALBANS LIMITED
 DARLOW  LLOYD & SONS LIMITED,01132524,Waste collection,24487211.0,Duplicate of DARLOW LLOYD HOLDINGS LIMITED
 TOM WHITE WASTE LIMITED,01201361,Waste collection,35265007.0,Duplicate of COVENTRY MUNICIPAL HOLDINGS LIMITED
@@ -64,6 +63,7 @@ VEOLIA ES BIRMINGHAM LIMITED,02692681,Waste collection,76715000.0,Duplicate of V
 M. & M. SKIP HIRE LIMITED,02693780,Waste collection,12150235.0,Duplicate of THRIFT DEVELOPMENTS LIMITED
 LEADING SOLVENT SUPPLIES LIMITED,02699869,Waste collection,28297736.0,"Not in this sector: Supplies industrial solvents and chemicals (accounts) (call checked by hand, 2026-12-16)"
 LONDONENERGY LTD,02732548,Waste treatment and disposal,96082000.0,"Not in this sector: Owned by the North London Waste Authority (local authority company): not for sale (call checked by hand, 2026-12-16)"
+G & A M LAWSON LIMITED,02753264,Waste collection,16253380.0,"Not in this sector: Plant hire, haulage, civils, property development and loan finance; no water or waste activity named (accounts) (checked against the filing) (call checked by hand, 2026-12-17)"
 CELTIC RECYCLING LTD.,02765374,Waste treatment and disposal,21973895.0,Duplicate of CELTIC UTILITIES GROUP LIMITED
 ENOVERT NORTH LIMITED,02773558,Waste treatment and disposal,34967000.0,Duplicate of ENOVERT MANAGEMENT LIMITED
 S & B WASTE MANAGEMENT & RECYCLING LIMITED,02780778,Waste treatment and disposal,12327506.0,Duplicate of S & B INDUSTRIAL INVESTMENTS LIMITED
@@ -94,24 +94,26 @@ CARA CONSTRUCTION LIMITED,03469311,Building water and pipeline networks,14112483
 THANET WASTE SERVICES LIMITED,03501825,Recycling (recovery of sorted materials),17256481.0,Duplicate of 1948 GROUP LIMITED
 UBU ENVIRONMENTAL LTD,03507933,Waste treatment and disposal,17046317.0,Duplicate of THE BIG WHITE SHED LIMITED
 MERCIA WASTE MANAGEMENT LIMITED,03525188,Waste treatment and disposal,74224000.0,Duplicate of FCC RECYCLING (UK) LIMITED
+K.G. NORMAN LIMITED,03557927,Water projects,14141297.0,"Not in this sector: Designs, makes and supplies pumping systems and water equipment: equipment, not infrastructure (accounts) (checked against the filing) (call checked by hand, 2026-12-17)"
 J & G ENVIRONMENTAL LIMITED,03580355,Recycling (recovery of sorted materials),22388573.0,Duplicate of CLEANSING SERVICE GROUP LIMITED
 HEVERIN HAULAGE LIMITED,03580959,Remediation,14342982.0,"Not in this sector: Waste and recycling haulage fleet only (web: https://www.scrapmonster.com/company/heverin-haulage-ltd/105985) (call checked by hand, 2026-12-16)"
 SEVERN WASTE SERVICES LIMITED,03618688,Waste treatment and disposal,48182000.0,Duplicate of FCC RECYCLING (UK) LIMITED
 AUGEAN NORTH LIMITED,03652506,Waste collection,45383000.0,Duplicate of ELEIA LIMITED
 SCOTIA WATER DALMUIR LIMITED,03726270,Water supply networks,22948000.0,Duplicate of SCOTIA WATER DALMUIR (HOLDINGS) LIMITED
+FUTURE INDUSTRIAL SERVICES LIMITED,03734986,Remediation,37412000.0,Duplicate of ELEIA LIMITED
 BOLTON BROTHERS LIMITED,03745354,Waste collection,12675795.0,Duplicate of BOLTONS RECYCLING LIMITED
 WHITES RECYCLING LTD.,03765361,Waste collection,23118289.0,Duplicate of RENECO LTD
 WRAP LTD,03800600,Recycling (recovery of sorted materials),54608872.0,"Not in this sector: Selling books (accounts) (call checked by hand, 2026-12-16)"
 KENNY WASTE MANAGEMENT LTD.,03849027,Waste collection,45811061.0,Duplicate of KENNY WASTE MANAGEMENT (HOLDINGS) LIMITED
 LAKESIDE ENERGY FROM WASTE LIMITED,03861722,Waste treatment and disposal,70008858.0,Duplicate of LAKESIDE ENERGY FROM WASTE HOLDINGS LIMITED
 CRJ SERVICES LIMITED,03872602,Recycling (recovery of sorted materials),26821023.0,Duplicate of CRJ SERVICES HOLDINGS LTD
+WATER TREATMENT PRODUCTS LIMITED,03896797,Water supply networks,12432652.0,"Not in this sector: Chemical production and technical consultancy: products, not water infrastructure (accounts) (checked against the filing) (call checked by hand, 2026-12-17)"
 AMENTUM (UK) LTD.,03909808,Remediation,157519000.0,"Not in this sector: Programme, engineering and construction management services (accounts) (call checked by hand, 2026-12-16)"
 TOTAL RECLAIMS DEMOLITION LIMITED,03921753,Waste collection,16372347.0,Duplicate of TOTAL RECLAIMS HOLDINGS LIMITED
 DANAHER & WALSH (CIVIL ENGINEERING) LIMITED,03951818,Water projects,33365654.0,Duplicate of DANAHER & WALSH GROUP LIMITED
 AUGEAN TREATMENT LIMITED,04062656,Waste collection,28153000.0,Duplicate of ELEIA LIMITED
 URM (UK) LIMITED,04084246,Waste collection,85905720.0,Duplicate of REUSE GLASS UK LIMITED
 A & A RECYCLING SERVICES LIMITED,04269422,Recycling (recovery of sorted materials),14425561.0,Duplicate of A.W. JENKINSON HOLDINGS LIMITED
-ENVAR COMPOSTING LIMITED,04272075,Waste treatment and disposal,24976034.0,Duplicate of HEATHCOTE HOLDINGS LIMITED
 ACE LIFTAWAY LIMITED,04297480,Waste collection,10568392.0,Duplicate of LIDDELL HOLDINGS (WESSEX) LIMITED
 BIOWISE LIMITED,04305295,Waste treatment and disposal,12542000.0,Duplicate of FCC WASTE MANAGEMENT LIMITED
 BIFFA MUNICIPAL LIMITED,04321212,Waste collection,151552000.0,Duplicate of BIFFA TREATMENT SERVICES LIMITED
@@ -120,7 +122,6 @@ INZTEC LIMITED,04353930,Remediation,27762676.0,Duplicate of LINCOLN PROTEIN HOLD
 SWM & WASTE RECYCLING LIMITED,04364685,Waste collection,17414506.0,Duplicate of P & A (SWM) HOLDINGS LIMITED
 PROVECTUS REMEDIATION LTD,04418196,Remediation,17508181.0,Duplicate of THE BROWNFIELD HOLDING CO LTD
 J C THOMAS & SONS LIMITED,04468731,Remediation,21412770.0,"Not in this sector: Scrap metal processor and exporter (web: https://www.recycleinme.com/rim-thoamsmet/home) (call checked by hand, 2026-12-16)"
-INFRASTRUCTURE GATEWAY LIMITED,04546642,Building water and pipeline networks,25977007.0,Not in this sector: Registered under a broad code (42210) and the accounts describe no building water and pipeline networks work (automatic call): that of the connection of utilities in construction
 K A ANDERSON (METAL RECYCLERS) LIMITED,04568252,Recycling (recovery of sorted materials),18774296.0,"Not in this sector: Buying and selling scrap materials (accounts) (call checked by hand, 2026-12-16)"
 ANCALA WATER SERVICES (DEFENCE) LIMITED,04617059,Sewerage,65565000.0,Duplicate of ANCALA WATER SERVICES MIDCO2 LIMITED
 ANCALA WATER SERVICES (ESTATES) LIMITED,04617130,Sewerage,72567000.0,Duplicate of ANCALA WATER SERVICES MIDCO2 LIMITED
@@ -138,7 +139,6 @@ GTA INTERIOR LIMITED,05065859,Building water and pipeline networks,21956567.0,No
 COUNTRYSTYLE RECYCLING LIMITED,05103813,Waste treatment and disposal,103953775.0,Duplicate of HEATHCOTE HOLDINGS LIMITED
 SEVERN TRENT SERVICES DEFENCE LIMITED,05112092,Water supply networks,61352000.0,Duplicate of SEVERN TRENT SERVICES OPERATIONS UK LIMITED
 T J WASTE & RECYCLING LIMITED,05117867,Waste treatment and disposal,15244613.0,Duplicate of T J TRANSPORT GROUP HOLDINGS LIMITED
-J. ANDERSON & SON LIMITED,05177049,Building water and pipeline networks,18001087.0,Not in this sector: Registered under a broad code (42210) and the accounts describe no building water and pipeline networks work (automatic call): that of civil engineering contractors and builders in the utilities sector
 PINDEN LIMITED,05195416,Waste collection,10691354.0,Duplicate of WATCH IT COME DOWN LIMITED
 RED INDUSTRIES (STOKE) LIMITED,05202754,Waste treatment and disposal,18721529.0,Duplicate of RED INDUSTRIES HOLDINGS LTD
 P A MOODY RECYCLING LIMITED,05423299,Waste treatment and disposal,13198903.0,Duplicate of GAP GROUP NORTH EAST LIMITED
@@ -165,7 +165,6 @@ GLJ RECYCLING LIMITED,06345633,Recycling (recovery of sorted materials),22306800
 RIVERSIDE (THAMES) LTD,06427503,Waste collection,12515000.0,Duplicate of CORY RIVERSIDE (HOLDINGS) LTD
 KAS METAL TRADING LTD,06464009,Recycling (recovery of sorted materials),76311006.0,"Not in this sector: Buying and selling industrial scrap metal (accounts) (call checked by hand, 2026-12-16)"
 PARRY AND EVANS LIMITED,06501567,Waste collection,12140421.0,Duplicate of PARRY AND EVANS HOLDING LTD
-PROMEC ENGINEERING LTD,06724413,Building water and pipeline networks,13757002.0,Not in this sector: Registered under a broad code (42210) and the accounts describe no building water and pipeline networks work (automatic call): that of construction of utility projects for fluids
 EMS WASTE SERVICES LIMITED,06777757,Waste collection,26059004.0,Duplicate of A E STUART LIMITED
 COMPLETE MOLING SERVICES (SOUTH EAST) LIMITED,06803978,Building water and pipeline networks,25330945.0,Not in this sector: Registered under a broad code (42210) and the accounts describe no building water and pipeline networks work (automatic call): nan
 COOMBES FORESTRY LIMITED,06844342,Water projects,25126277.0,Duplicate of COOMBES GROUP LIMITED
@@ -175,12 +174,12 @@ BLANCOMET RECYCLING UK LIMITED,06989663,Recycling (recovery of sorted materials)
 J T W METALS LIMITED,07069990,Remediation,23418786.0,"Not in this sector: Scrap metal buyer and seller (web: https://www.jtwmetals.co.uk/) (call checked by hand, 2026-12-16)"
 NORTHWOOD RECYCLING LIMITED,07089478,Recycling (recovery of sorted materials),14505363.0,"Not in this sector: Sources recycled paper for its own group's paper mills: captive feedstock trading (accounts, 2025) (checked against the filing) (call checked by hand, 2026-12-17)"
 ALLWOOD RECYCLING SOLUTIONS LIMITED,07155029,Waste collection,24511271.0,Duplicate of PAPILO LIMITED
+VICTORIAN HOUSE (SALES) LTD,07258551,Recycling (recovery of sorted materials),31734646.0,"Not in this sector: Manufacturer of sash windows (principal activity in the filed accounts) (call checked by hand, 2026-12-17)"
 VEOLIA ES STAFFORDSHIRE LIMITED,07258863,Waste collection,53510000.0,Duplicate of VEOLIA ES SOUTHWARK LIMITED
 LANCASHIRE WASTE RECYCLING LIMITED,07383636,Recycling (recovery of sorted materials),45393069.0,Duplicate of LANCASHIRE WASTE RECYCLING (HOLDINGS) LIMITED
 HYKEHAM O & M SERVICES LIMITED,07418624,Waste treatment and disposal,11073000.0,Duplicate of FCC RECYCLING (UK) LIMITED
 DYNAMIC GROUND SOLUTIONS LIMITED,07574432,Remediation,28841054.0,Duplicate of REGENERATIVE GROUP HOLDINGS LIMITED
 GOLD STAR METAL TRADERS LTD,07622021,Recycling (recovery of sorted materials),41906947.0,Duplicate of GSMT HOLDINGS LIMITED
-TOTAL UTILITY CONNECTIONS LTD,07655073,Building water and pipeline networks,10401209.0,Not in this sector: Registered under a broad code (42210) and the accounts describe no building water and pipeline networks work (automatic call): nan
 COASTAL RECYCLING SERVICES LIMITED,07704562,Recycling (recovery of sorted materials),21671753.0,Duplicate of COASTAL RECYCLING HOLDINGS LIMITED
 CITY METALS RECYCLING LTD,07719785,Recycling (recovery of sorted materials),40976379.0,"Not in this sector: Metal recycling (name): commodity trading (call checked by hand, 2026-12-16)"
 ENVIROFUEL (SRF) LTD,07732679,Recycling (recovery of sorted materials),18347094.0,Duplicate of LANCASHIRE WASTE RECYCLING LIMITED
@@ -217,14 +216,12 @@ HIGHFIELD ENVIRONMENTAL LIMITED,10438194,Waste treatment and disposal,20037000.0
 ICD EUROPE LTD.,10449697,Recycling (recovery of sorted materials),153960531.0,"Not in this sector: Specialist metals and alloys trading (web: https://icdeurope.com/) (call checked by hand, 2026-12-16)"
 MICK GEORGE RECYCLING LIMITED,10611481,Remediation,18331991.0,Duplicate of MICK GEORGE LIMITED
 ANCALA BIOENERGY LIMITED,10697363,Waste treatment and disposal,62554000.0,Duplicate of ANCALA BIOENERGY HOLDCO LIMITED
-DARKE ENGINEERING HOLDINGS LIMITED,10982600,Building water and pipeline networks,24694038.0,Not in this sector: Registered under a broad code (42210) and the accounts describe no building water and pipeline networks work (automatic call): that of the construction of utility products for fluids
 LCM ENVIRONMENTAL SERVICES HOLDINGS LIMITED,11313708,Waste collection,17674000.0,"Not in this sector: Fuel, energy and infrastructure services despite a waste code (web: https://www.lancashirebusinessview.co.uk/latest-news-and-features/boost-scale-up-support-helps-lcm-environment-services-with-rebranding-and-launching-recruitment-drive) (call checked by hand, 2026-12-16)"
 PLASTERBOARD RECYCLING GROUP LTD,12028555,Recycling (recovery of sorted materials),17402406.0,Duplicate of EVB HOLDINGS LTD
 BALAENA LTD,12030661,Water projects,36372281.0,"Not in this sector: Holding company of a ship-repair yard and consulting businesses (accounts, 2025) (checked against the filing) (call checked by hand, 2026-12-17)"
 BETTS GROUP LIMITED,12092493,Recycling (recovery of sorted materials),48733812.0,"Not in this sector: Precious metal refining and bullion dealing (accounts) (call checked by hand, 2026-12-16)"
 GREENER EALING LTD,12136927,Waste collection,30985984.0,"Not in this sector: Owned by Ealing Council (local authority company): not for sale (call checked by hand, 2026-12-16)"
 SWISCO LIMITED,12213029,Waste collection,24895221.0,"Not in this sector: Owned by Torbay Council (local authority company): not for sale (web: https://www.torbay.gov.uk/news/pr8087) (call checked by hand, 2026-12-16)"
-AIS UTILITIES LIMITED,12362426,Building water and pipeline networks,16912815.0,"Not in this sector: Registered under a broad code (42210) and the accounts describe no building water and pipeline networks work (automatic call): that of an Independent Connection Provider (ICP), delivering utility infrastructure solutions for residential, commercial and mixed-use deve"
 GWELLA CONTRACTING SERVICES LTD,12395729,Remediation,17052486.0,Duplicate of VIRTUE HOLDINGS (SW) LTD
 TCC PLANT LTD,12465567,Remediation,23623735.0,"Not in this sector: Construction machinery hire, civils and aggregates sales (accounts) (call checked by hand, 2026-12-16)"
 C. SOAR & SONS HOLDINGS LIMITED,13705036,Recycling (recovery of sorted materials),17691678.0,Duplicate of SOAR FUTURE HOLDINGS LIMITED
