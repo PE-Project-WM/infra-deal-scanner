@@ -183,6 +183,9 @@ def sector_call(r, cfg):
     text = f"{r.get('activity_text') or ''} {r.get('CompanyName') or ''}".lower()
     act = str(r.get('activity_text') or '').strip()[:140] or 'no principal activity found'
     call = cfg.get('relevance', 'UNSURE')
+    for alt in cfg.get('also', []):   # another segment hiding under this code (e.g. heat networks under generation)
+        if re.search(alt['words'], text) and not (alt.get('out_words') and re.search(alt['out_words'], text)):
+            return alt.get('call', 'IN'), f"{alt['segment']} (matched the sector's words, automatic call): {act}", alt['segment']
     if call != 'GATE':
         return call, f"{cfg['segment']} (industry code {r['code']}, automatic call): {act}"
     if cfg.get('out_words') and re.search(cfg['out_words'], text):
@@ -242,6 +245,9 @@ def score_sector(sector):
              for _, r in D.iterrows()]
     D['relevance'] = [c[0] for c in calls]
     D['relevance_reason'] = [c[1] for c in calls]
+    for i, c in enumerate(calls):
+        if len(c) > 2:
+            D.at[i, 'segment'] = c[2]
     FC = f'{ROOT}/config/sectors/{sector}_checked.csv'   # figures checked by hand against the filing; only that filing counts
     if os.path.exists(FC):
         K = pd.read_csv(FC, dtype={'CompanyNumber': str, 'filed': str})
@@ -521,7 +527,10 @@ def ocr_todo():
         for p in glob.glob(f'{BASE}/{s}/financials_*.csv'):
             F = pd.read_csv(p, dtype={'CompanyNumber': str})
             F = F[F['format'] == 'pdf'].merge(U[['CompanyNumber', 'CompanyName', 'code']], on='CompanyNumber')
-            rows.append(F[~F['code'].isin(skip)][['CompanyNumber', 'CompanyName', 'accounts_filed']])
+            keep = ~F['code'].isin(skip)
+            if t['first_pass'].get('ocr_include_names'):   # a skipped code still read when the name points into the sector
+                keep |= F['CompanyName'].str.contains(t['first_pass']['ocr_include_names'], case=False, regex=True, na=False)
+            rows.append(F[keep][['CompanyNumber', 'CompanyName', 'accounts_filed']])
     return pd.concat(rows).drop_duplicates('CompanyNumber').sort_values('CompanyNumber').reset_index(drop=True)
 
 

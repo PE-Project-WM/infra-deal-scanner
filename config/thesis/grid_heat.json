@@ -188,7 +188,7 @@
         "segment": "Heat networks and cooling",
         "relevance": "GATE",
         "type": "network_owner",
-        "in_words": "heat network|district heat|communal heat|energy centre|heat supply|supply of heat|steam supply|supply of steam|heating network"
+        "in_words": "heat network|district heat|communal heat|heat and power|heat & power|energy centre|heat supply|supply of heat|supply heat|steam supply|supply of steam|heating network|\\bchp\\b|combined heat"
       },
       "35130": {
         "segment": "Electricity distribution networks",
@@ -211,7 +211,15 @@
         "type": "recurring_services",
         "in_words": "charging|charge ?point|electric vehicle|\\bev\\b|metering|smart meter|distribution network|network operator|((battery|energy storage).*(network operator|\\bdno\\b|distribution network|grid services|contracted|under contract|long[- ]term contract|capacity market|tolling))|((network operator|\\bdno\\b|distribution network|grid services|contracted|under contract|long[- ]term contract|capacity market|tolling).*(battery|energy storage))",
         "out_words": "supplier|supply of (gas|electricity) to|retail|trading of energy|energy trading|software|platform|\\bsaas\\b|\\bapp\\b",
-        "unsure_words": "battery|energy storage"
+        "unsure_words": "battery|energy storage",
+        "also": [
+          {
+            "words": "heat network|district heat|communal heat|heat and power|heat & power|energy centre|heat supply|supply of heat|supply heat|steam supply|supply of steam|heating network|\\bchp\\b|combined heat",
+            "segment": "Heat networks and cooling",
+            "call": "IN",
+            "out_words": "heat pump install|plumbing|boiler install|domestic heating"
+          }
+        ]
       },
       "35110": {
         "segment": "Battery storage (generation codes, storage only)",
@@ -221,26 +229,52 @@
         "in_words": "((battery|energy storage).*(network operator|\\bdno\\b|distribution network|grid services|contracted|under contract|long[- ]term contract|capacity market|tolling))|((network operator|\\bdno\\b|distribution network|grid services|contracted|under contract|long[- ]term contract|capacity market|tolling).*(battery|energy storage))",
         "out_words": "solar|wind|biomass|hydro|anaerobic|landfill gas|generation of electricity from",
         "unsure_words": "battery|energy storage",
-        "_rule": "Batteries count only where income is contracted with a network operator or under long-term contract (William, 16 Dec 2026); battery companies whose accounts do not say so need a check by hand and are not ranked."
+        "_rule": "Batteries count only where income is contracted with a network operator or under long-term contract (William, 16 Dec 2026); battery companies whose accounts do not say so need a check by hand and are not ranked.",
+        "also": [
+          {
+            "words": "heat network|district heat|communal heat|heat and power|heat & power|energy centre|heat supply|supply of heat|supply heat|steam supply|supply of steam|heating network|\\bchp\\b|combined heat",
+            "segment": "Heat networks and cooling",
+            "call": "IN",
+            "out_words": "heat pump install|plumbing|boiler install|domestic heating"
+          }
+        ]
       },
       "42220": {
         "segment": "Building electricity networks",
         "relevance": "GATE",
         "type": "contractor",
         "in_words": "grid|substation|high voltage|\\bhv\\b|\\bev\\b|electric vehicle|charging|charge ?point|grid connection|independent connection|distribution network|network operator|idno|independent distribution|transmission|ofto|heat network|district heat|battery|energy storage|flexibility services|demand response|smart meter|metering|power cable|cable laying|overhead line|power network|utility|utilities",
-        "out_words": "telecom|fibre|broadband|mobile|mast"
+        "out_words": "telecom|fibre|broadband|mobile|mast",
+        "also": [
+          {
+            "words": "heat network|district heat|communal heat|heat and power|heat & power|energy centre|heat supply|supply of heat|supply heat|steam supply|supply of steam|heating network|\\bchp\\b|combined heat",
+            "segment": "Heat networks and cooling",
+            "call": "ADJACENT",
+            "out_words": "heat pump install|plumbing|boiler install|domestic heating"
+          }
+        ]
       },
       "43210": {
         "segment": "Electrical installation for networks",
         "relevance": "GATE",
         "type": "contractor",
-        "in_words": "grid|substation|high voltage|\\bhv\\b|\\bev\\b|electric vehicle|charging|charge ?point|grid connection|independent connection|distribution network|network operator|idno|independent distribution|transmission|ofto|heat network|district heat|battery|energy storage|flexibility services|demand response|smart meter|metering|power cable|cable laying|overhead line|power network|utility|utilities"
+        "in_words": "grid|substation|high voltage|\\bhv\\b|\\bev\\b|electric vehicle|charging|charge ?point|grid connection|independent connection|distribution network|network operator|idno|independent distribution|transmission|ofto|heat network|district heat|battery|energy storage|flexibility services|demand response|smart meter|metering|power cable|cable laying|overhead line|power network|utility|utilities",
+        "also": [
+          {
+            "words": "heat network|district heat|communal heat|heat and power|heat & power|energy centre|heat supply|supply of heat|supply heat|steam supply|supply of steam|heating network|\\bchp\\b|combined heat",
+            "segment": "Heat networks and cooling",
+            "call": "ADJACENT",
+            "out_words": "heat pump install|plumbing|boiler install|domestic heating"
+          }
+        ]
       }
     },
     "ocr_skip_codes": [
       "35110"
     ],
-    "_ocr": "Scanned accounts are read by OCR for every code except these: the ~1,000 scanned filings under 35110 are almost all solar and wind farms, which the battery gate would drop anyway."
+    "_ocr": "Scanned accounts are read by OCR for every code except these: the ~1,000 scanned filings under 35110 are almost all solar and wind farms, which the battery gate would drop anyway.",
+    "ocr_include_names": "storage|batter|\\bbess\\b|flexib|grid|heat|steam|\\bchp\\b",
+    "_heat_note": "Heat networks also register under generation (35110), trading (35140) and contractor codes; those are found by heat words in the accounts (17 Dec 2026)."
   },
   "visibility_rules": [
     [
