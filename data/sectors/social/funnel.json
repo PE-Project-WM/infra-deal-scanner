@@ -14,27 +14,27 @@
   "PDF scan (check by hand or OCR later)": 3
  },
  "in_size_band": 152,
- "groups_added": 63,
+ "groups_added": 68,
  "after_sector_call_and_cleaning": 143,
- "profitable_ranked": 112,
+ "profitable_ranked": 111,
  "needs_sector_check": 0,
  "loss_making": 11,
  "realistic_targets": 82,
  "realistic_in_thesis": 82,
  "by_ownership": {
   "Likely sponsor-owned (check)": 65,
-  "Foreign-owned subsidiary": 23,
+  "Foreign-owned subsidiary": 20,
   "UK group, owner-managed": 16,
-  "Part of a larger group": 6,
+  "Part of a larger group": 8,
   "Founder or family-owned": 1,
   "Unknown": 1
  },
  "by_type": {
-  "project_company": 112
+  "project_company": 111
  },
  "by_segment": {
   "PFI/PF2: Department of Health and Social Care (DHSC)": 28,
-  "PFI/PF2: Scottish Government": 21,
+  "PFI/PF2: Scottish Government": 20,
   "PFI/PF2: Department for Environment, Food and Rural Affairs (DEFRA)": 13,
   "PFI/PF2: Department for Education (DfE)": 10,
   "PFI/PF2: Department for Transport (DfT)": 9,
@@ -50,7 +50,7 @@
   "PFI/PF2: Home Office (HO)": 1
  },
  "confidence": {
-  "Low": 97,
+  "Low": 96,
   "Medium": 10,
   "High": 5
  },

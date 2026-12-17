@@ -13,9 +13,9 @@
   "PDF scan (check by hand or OCR later)": 3
  },
  "in_size_band": 592,
- "groups_added": 117,
+ "groups_added": 123,
  "after_sector_call_and_cleaning": 446,
- "profitable_ranked": 345,
+ "profitable_ranked": 344,
  "needs_sector_check": 0,
  "loss_making": 45,
  "realistic_targets": 225,
@@ -23,7 +23,7 @@
  "by_ownership": {
   "UK group, owner-managed": 112,
   "Founder or family-owned": 72,
-  "Foreign-owned subsidiary": 63,
+  "Foreign-owned subsidiary": 62,
   "Likely sponsor-owned (check)": 40,
   "Part of a larger group": 33,
   "Unknown": 20,
@@ -33,7 +33,7 @@
  },
  "by_type": {
   "recurring_services": 158,
-  "network_owner": 112,
+  "network_owner": 111,
   "contractor": 75
  },
  "by_segment": {
@@ -43,15 +43,15 @@
   "Remediation": 42,
   "Water supply networks": 24,
   "Water projects": 23,
-  "Sewerage": 14,
+  "Sewerage": 13,
   "Hazardous waste treatment": 11,
   "Building water and pipeline networks": 10,
   "Hazardous waste collection": 3
  },
  "confidence": {
-  "Low": 238,
-  "High": 55,
-  "Medium": 52
+  "Low": 237,
+  "High": 57,
+  "Medium": 50
  },
  "built": "2026-12-17"
 }

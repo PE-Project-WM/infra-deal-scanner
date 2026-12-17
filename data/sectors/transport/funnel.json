@@ -14,29 +14,29 @@
   "No accounts found": 1
  },
  "in_size_band": 624,
- "groups_added": 87,
+ "groups_added": 93,
  "after_sector_call_and_cleaning": 346,
- "profitable_ranked": 279,
+ "profitable_ranked": 281,
  "needs_sector_check": 0,
- "loss_making": 29,
+ "loss_making": 28,
  "realistic_targets": 190,
  "realistic_in_thesis": 34,
  "by_ownership": {
   "UK group, owner-managed": 88,
   "Founder or family-owned": 69,
-  "Foreign-owned subsidiary": 52,
+  "Foreign-owned subsidiary": 54,
   "Likely sponsor-owned (check)": 33,
   "Unknown": 27,
   "Part of a larger group": 6,
   "Employee-owned (EOT)": 4
  },
  "by_type": {
-  "contractor": 149,
-  "recurring_services": 78,
+  "contractor": 150,
+  "recurring_services": 79,
   "network_owner": 52
  },
  "by_segment": {
-  "Building roads": 120,
+  "Building roads": 121,
   "Warehousing and cold storage": 35,
   "Port storage": 16,
   "Building railways": 15,
@@ -48,15 +48,15 @@
   "Airports and air transport services": 9,
   "Pipelines": 6,
   "Ports and harbours": 5,
-  "Car parks, toll roads and other land transport services": 4,
+  "Car parks, toll roads and other land transport services": 5,
   "Bus and coach stations": 3,
   "Cargo handling on land": 3,
   "Railway stations": 1
  },
  "confidence": {
-  "Low": 214,
+  "Low": 217,
   "Medium": 33,
-  "High": 32
+  "High": 31
  },
  "built": "2026-12-17"
 }
