@@ -444,7 +444,7 @@ SC204560,"UK group, owner-managed",Gresham House Asset Management Limited > Gres
 02925653,Foreign-owned subsidiary,Graphic Plates Limited,,2024-10-01
 NI064545,Unknown,Adman Group Limited,NI644789,2017-05-09
 05787755,"UK group, owner-managed",Nomios Uk&I Holding Limited,15996018,2025-09-08
-02436537,Unknown,Ip Telecom Limited > Ip Telecom (Holdings) Limited > Getech Trustee Limited,03968109|08242486|13686104,2016-06-30
+02436537,"UK group, owner-managed",Ip Telecom Limited > Ip Telecom (Holdings) Limited > Getech Trustee Limited,03968109|08242486|13686104,2016-06-30
 09348602,Founder or family-owned,,,2020-12-22
 07413253,"UK group, owner-managed",Hvss Group Limited > M Group Energy (Network Infrastructure) Limited > M Group Energy Limited > M Group (Services) Limited,13198327|00245626|13753095|10260164,2024-03-28
 SC064492,"UK group, owner-managed",Mulholland Holdings Ltd,SC079540,2016-04-06
@@ -872,7 +872,7 @@ SC161678,Unknown,Brightsolid Online Innovation Limited > Dc Thomson & Company Li
 04318632,Unknown,,,
 04323212,"UK group, owner-managed",Orton Electrical & Mechanical Group Limited,08894793,2016-06-30
 04325260,Unknown,Nationwide Group (Uk) Limited > Nationwide Air Conditioning Trustees Limited,06818723|13967817,2020-02-17
-04330005,Unknown,Ubds Group Holdings Ltd,13598503,2021-11-29
+04330005,Likely sponsor-owned (check),Ubds Group Holdings Ltd > Relevare Bidco Limited > Relevare Midco Limited > Relevare Topco Limited,13598503|17129720|17130507|17130523,2021-11-29
 04332565,"UK group, owner-managed",Dataart London Ltd,12254248,2019-12-11
 04338092,Founder or family-owned,,,2019-09-17
 04357481,Founder or family-owned,,,2026-04-01
@@ -1227,7 +1227,7 @@ SC161678,Unknown,Brightsolid Online Innovation Limited > Dc Thomson & Company Li
 13427173,Likely sponsor-owned (check),Irq Group Limited > Heligan Private Equity I Lp,16104324,2025-11-01
 13429789,Founder or family-owned,,,2021-05-31
 13512767,Likely sponsor-owned (check),Beech Tree Gp Iii Limited > Beech Tree Pe Holdco Limited > Beech Tree Pe Holdco Limited,12807102|10438058,2021-07-15
-13598503,Unknown,,,
+13598503,Likely sponsor-owned (check),Relevare Bidco Limited > Relevare Midco Limited > Relevare Topco Limited > Ldc Gp Llp,17129720|17130507|17130523|SO303717,2026-06-19
 13698536,Founder or family-owned,,,2021-10-22
 13729000,Founder or family-owned,,,2021-11-08
 14162517,Foreign-owned subsidiary,Worldline Sa,,2022-06-09

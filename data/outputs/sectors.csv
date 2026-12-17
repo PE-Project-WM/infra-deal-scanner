@@ -19,7 +19,9 @@ SC145376,satellite,checked,"Main activity from the sector call (rulebook, 26 Nov
 01951792,wireless,industry code,"Industry code 61200 only, not yet checked"
 11816413,services,checked,"Main activity from the sector call (rulebook, 26 Nov 2026)"
 13803408,services,checked,"Main activity from the sector call (rulebook, 26 Nov 2026)"
+03893436,,industry code,No sector
 SC359548,services,industry code,"Industry code 61900 only, not yet checked"
+02568250,,industry code,No sector
 07065896,build,checked,"Main activity from the sector call (rulebook, 26 Nov 2026)"
 08325675,services,industry code,"Industry code 61900 only, not yet checked"
 14208234,services,industry code,"Industry code 61900 only, not yet checked"
@@ -45,6 +47,7 @@ SC291250,services,industry code,"Industry code 61900 only, not yet checked"
 04162863,datacentres,industry code,"Industry code 63110 only, not yet checked"
 02776038,fibre,industry code,"Industry code 61100 only, not yet checked"
 NI034635,build,industry code,"Industry code 42220 only, not yet checked"
+01316437,,industry code,No sector
 04031272,services,checked,Main activity from the checked company description (25 Nov 2026)
 03283032,services,industry code,"Industry code 61900 only, not yet checked"
 12977086,datacentres,industry code,"Industry code 63110 only, not yet checked"
@@ -55,6 +58,8 @@ NI034635,build,industry code,"Industry code 42220 only, not yet checked"
 03517639,datacentres,industry code,"Industry code 63110 only, not yet checked"
 08802718,services,industry code,"Industry code 61900 only, not yet checked"
 03591105,build,checked,"Main activity from the sector call (rulebook, 26 Nov 2026)"
+02081940,,industry code,No sector
+02743776,,industry code,No sector
 03422231,services,industry code,"Industry code 61900 only, not yet checked"
 02585759,build,industry code,"Industry code 42220 only, not yet checked"
 03101568,services,checked,Main activity from the checked company description (25 Nov 2026)
@@ -80,10 +85,12 @@ NI034635,build,industry code,"Industry code 42220 only, not yet checked"
 02853596,build,checked,Main activity from the checked company description (25 Nov 2026)
 10082985,build,industry code,"Industry code 42220 only, not yet checked"
 03754597,datacentres,industry code,"Industry code 63110 only, not yet checked"
+04051544,,industry code,No sector
 03107702,fibre,industry code,"Industry code 61100 only, not yet checked"
 03951860,services,industry code,"Industry code 61900 only, not yet checked"
 02804354,services,checked,Main activity from the checked company description (25 Nov 2026)
 06521296,services,checked,Main activity from the checked company description (25 Nov 2026)
+SC345442,,industry code,No sector
 07945978,services,industry code,"Industry code 61900 only, not yet checked"
 14786486,fibre,industry code,"Industry code 61100 only, not yet checked"
 SC621874,build,industry code,"Industry code 42220 only, not yet checked"
@@ -107,6 +114,7 @@ SC621874,build,industry code,"Industry code 42220 only, not yet checked"
 04768546,datacentres,industry code,"Industry code 63110 only, not yet checked"
 03322447,fibre,industry code,"Industry code 61100 only, not yet checked"
 09956206,build,checked,Main activity from the checked company description (25 Nov 2026)
+05531233,,industry code,No sector
 08678572,satellite,industry code,"Industry code 61300 only, not yet checked"
 11864247,services,industry code,"Industry code 61900 only, not yet checked"
 08338473,services,industry code,"Industry code 61900 only, not yet checked"
@@ -119,6 +127,7 @@ SC493745,satellite,industry code,"Industry code 61300 only, not yet checked"
 03307001,towers,checked,Main activity from the checked company description (25 Nov 2026)
 04544886,critical,checked,Main activity from the checked company description (25 Nov 2026)
 08979990,services,industry code,"Industry code 61900 only, not yet checked"
+11983031,,industry code,No sector
 12520403,services,checked,Main activity from the checked company description (25 Nov 2026)
 04536010,wireless,industry code,"Industry code 61200 only, not yet checked"
 SC646446,services,checked,Main activity from the checked company description (25 Nov 2026)
@@ -129,8 +138,10 @@ SC646446,services,checked,Main activity from the checked company description (25
 00173103,services,industry code,"Industry code 61900 only, not yet checked"
 11480193,build,checked,Main activity from the checked company description (25 Nov 2026)
 03208975,services,checked,"Main activity from the sector call (rulebook, 26 Nov 2026)"
+02220263,,industry code,No sector
 02796345,fibre,industry code,"Industry code 61100 only, not yet checked"
 13433533,build,checked,Main activity from the checked company description (25 Nov 2026)
+14236061,,industry code,No sector
 09585068,services,checked,Main activity from the checked company description (25 Nov 2026)
 07443511,services,industry code,"Industry code 61900 only, not yet checked"
 04186486,build,checked,Main activity from the checked company description (25 Nov 2026)
@@ -150,32 +161,37 @@ NI612801,build,checked,Main activity from the checked company description (25 No
 03692609,satellite,industry code,"Industry code 61300 only, not yet checked"
 05141256,services,industry code,"Industry code 61900 only, not yet checked"
 04503928,services,checked,Main activity from the checked company description (25 Nov 2026)
-04524830,fibre,industry code,"Industry code 61100 only, not yet checked"
 03913408,datacentres,industry code,"Industry code 63110 only, not yet checked"
 SC492820,services,checked,Main activity from the checked company description (25 Nov 2026)
 04729732,datacentres,industry code,"Industry code 63110 only, not yet checked"
+02328219,,industry code,No sector
 01763970,critical,checked,Main activity from the checked company description (25 Nov 2026)
+07985439,,industry code,No sector
 04546642,build,industry code,"Industry code 42220 only, not yet checked"
+SC365069,,industry code,No sector
 04449144,datacentres,industry code,"Industry code 63110 only, not yet checked"
+05013101,,industry code,No sector
 10021562,build,checked,Main activity from the checked company description (25 Nov 2026)
 03271981,datacentres,industry code,"Industry code 63110 only, not yet checked"
 NI614374,build,checked,Main activity from the checked company description (25 Nov 2026)
 10174559,build,checked,Main activity from the checked company description (25 Nov 2026)
 15272646,datacentres,industry code,"Industry code 63110 only, not yet checked"
-10263467,services,industry code,"Industry code 61900 only, not yet checked"
 03650275,datacentres,industry code,"Industry code 63110 only, not yet checked"
 05044979,services,industry code,"Industry code 61900 only, not yet checked"
 07974624,services,checked,Main activity from the checked company description (25 Nov 2026)
 04388973,wireless,industry code,"Industry code 61200 only, not yet checked"
 06797181,services,checked,Main activity from the checked company description (25 Nov 2026)
 04014628,services,industry code,"Industry code 61900 only, not yet checked"
+01729334,,industry code,No sector
 06366153,datacentres,industry code,"Industry code 63110 only, not yet checked"
 00714431,build,checked,Main activity from the checked company description (25 Nov 2026)
+02263085,,industry code,No sector
 10779280,services,checked,Main activity from the checked company description (25 Nov 2026)
 05942331,services,checked,Main activity from the checked company description (25 Nov 2026)
 07395042,wireless,industry code,"Industry code 61200 only, not yet checked"
 01487125,datacentres,industry code,"Industry code 63110 only, not yet checked"
 13723044,datacentres,industry code,"Industry code 63110 only, not yet checked"
+12311887,,industry code,No sector
 06089258,services,industry code,"Industry code 61900 only, not yet checked"
 07800863,build,checked,Main activity from the checked company description (25 Nov 2026)
 05035404,build,industry code,"Industry code 42220 only, not yet checked"
@@ -183,6 +199,8 @@ NI614374,build,checked,Main activity from the checked company description (25 No
 03513467,services,checked,Main activity from the checked company description (25 Nov 2026)
 06391276,build,checked,Main activity from the checked company description (25 Nov 2026)
 06518721,datacentres,industry code,"Industry code 63110 only, not yet checked"
+09631875,,industry code,No sector
+03930001,,industry code,No sector
 02652955,services,checked,Main activity from the checked company description (25 Nov 2026)
 09180490,services,checked,Main activity from the checked company description (25 Nov 2026)
 06968249,services,checked,Main activity from the checked company description (25 Nov 2026)
@@ -206,6 +224,7 @@ NI624500,services,checked,Main activity from the checked company description (25
 12421328,build,checked,Main activity from the checked company description (25 Nov 2026)
 06242658,datacentres,industry code,"Industry code 63110 only, not yet checked"
 05435857,datacentres,industry code,"Industry code 63110 only, not yet checked"
+10230390,,industry code,No sector
 03752620,services,checked,Main activity from the checked company description (25 Nov 2026)
 03425054,satellite,industry code,"Industry code 61300 only, not yet checked"
 03223673,services,industry code,"Industry code 61900 only, not yet checked"
@@ -213,7 +232,10 @@ SC138846,datacentres,industry code,"Industry code 63110 only, not yet checked"
 SC211701,wireless,checked,Main activity from the checked company description (25 Nov 2026)
 05759363,services,industry code,"Industry code 61900 only, not yet checked"
 02697046,build,checked,Main activity from the checked company description (25 Nov 2026)
+02641951,,industry code,No sector
 05024088,services,industry code,"Industry code 61900 only, not yet checked"
+04579191,,industry code,No sector
+00203301,,industry code,No sector
 09317188,services,industry code,"Industry code 61900 only, not yet checked"
 11393386,datacentres,industry code,"Industry code 63110 only, not yet checked"
 10902222,critical,checked,Main activity from the checked company description (25 Nov 2026)
@@ -230,17 +252,22 @@ SC211701,wireless,checked,Main activity from the checked company description (25
 07020016,services,checked,Main activity from the checked company description (25 Nov 2026)
 SC208148,datacentres,industry code,"Industry code 63110 only, not yet checked"
 04632756,services,checked,Main activity from the checked company description (25 Nov 2026)
+SC467509,,industry code,No sector
+02622534,,industry code,No sector
 06710006,datacentres,industry code,"Industry code 63110 only, not yet checked"
 04498125,wireless,industry code,"Industry code 61200 only, not yet checked"
 03971894,fibre,industry code,"Industry code 61100 only, not yet checked"
 06496829,wireless,industry code,"Industry code 61200 only, not yet checked"
 14354114,services,checked,Main activity from the checked company description (25 Nov 2026)
 03912906,critical,checked,Main activity from the checked company description (25 Nov 2026)
+06444980,,industry code,No sector
 07129922,wireless,industry code,"Industry code 61200 only, not yet checked"
 03592271,services,checked,Main activity from the checked company description (25 Nov 2026)
+01302655,,industry code,No sector
 12576807,datacentres,industry code,"Industry code 63110 only, not yet checked"
 07222543,fibre,checked,"Main activity from the sector call (rulebook, 26 Nov 2026)"
 05083841,services,industry code,"Industry code 61900 only, not yet checked"
+10285711,,industry code,No sector
 11065412,datacentres,checked,"Main activity from the sector call (rulebook, 26 Nov 2026)"
 04239332,datacentres,industry code,"Industry code 63110 only, not yet checked"
 07476617,fibre,checked,"Main activity from the sector call (rulebook, 26 Nov 2026)"
@@ -269,6 +296,7 @@ NI655901,fibre,checked,"Main activity from the sector call (rulebook, 26 Nov 202
 05940742,services,industry code,"Industry code 61900 only, not yet checked"
 09931232,wireless,checked,"Main activity from the sector call (rulebook, 26 Nov 2026)"
 09980752,services,checked,"Main activity from the sector call (rulebook, 26 Nov 2026)"
+10480375,,industry code,No sector
 03829923,wireless,industry code,"Industry code 61200 only, not yet checked"
 04047798,services,industry code,"Industry code 61900 only, not yet checked"
 07867043,services,checked,"Main activity from the sector call (rulebook, 26 Nov 2026)"
@@ -282,340 +310,1000 @@ SC161678,datacentres,checked,"Main activity from the sector call (rulebook, 26 N
 02346249,services,industry code,"Industry code 61900 only, not yet checked"
 02097097,services,checked,"Main activity from the sector call (rulebook, 26 Nov 2026)"
 01375726,critical,checked,"Main activity from the sector call (rulebook, 26 Nov 2026)"
+00983459,,industry code,No sector
+06145639,,industry code,No sector
 02862960,datacentres,industry code,"Industry code 63110 only, not yet checked"
+12109077,,industry code,No sector
+11679776,,industry code,No sector
 SC275629,datacentres,industry code,"Industry code 63110 only, not yet checked"
 09279808,build,industry code,"Industry code 42220 only, not yet checked"
 09642938,build,industry code,"Industry code 42220 only, not yet checked"
+10714236,,industry code,No sector
 13996538,datacentres,industry code,"Industry code 63110 only, not yet checked"
 04217235,datacentres,industry code,"Industry code 63110 only, not yet checked"
 10963005,fibre,industry code,"Industry code 61100 only, not yet checked"
+12046718,,industry code,No sector
 07579363,fibre,industry code,"Industry code 61100 only, not yet checked"
+06442227,,industry code,No sector
+05975777,,industry code,No sector
 02153172,satellite,industry code,"Industry code 61300 only, not yet checked"
 13804777,datacentres,industry code,"Industry code 63110 only, not yet checked"
 05361794,wireless,checked,"Main activity from the sector call (rulebook, 26 Nov 2026)"
+03911918,,industry code,No sector
 03902543,fibre,industry code,"Industry code 61100 only, not yet checked"
+08223675,,industry code,No sector
+03242704,,industry code,No sector
+08634777,,industry code,No sector
+11112020,,industry code,No sector
 05882576,wireless,industry code,"Industry code 61200 only, not yet checked"
+10866941,,industry code,No sector
+11313260,,industry code,No sector
 05479601,services,checked,"Main activity from the sector call (rulebook, 26 Nov 2026)"
 13455360,datacentres,industry code,"Industry code 63110 only, not yet checked"
 02698057,datacentres,industry code,"Industry code 63110 only, not yet checked"
+SC378926,,industry code,No sector
 02831215,services,industry code,"Industry code 61900 only, not yet checked"
+00936149,,industry code,No sector
 04215303,services,industry code,"Industry code 61900 only, not yet checked"
+05541084,,industry code,No sector
 01429915,services,industry code,"Industry code 61900 only, not yet checked"
 03246779,satellite,industry code,"Industry code 61300 only, not yet checked"
+01131322,,industry code,No sector
 02151319,datacentres,industry code,"Industry code 63110 only, not yet checked"
+12575756,,industry code,No sector
+06844342,,industry code,No sector
+00531815,,industry code,No sector
 NI612703,services,industry code,"Industry code 61900 only, not yet checked"
 05815806,datacentres,industry code,"Industry code 63110 only, not yet checked"
+07611818,,industry code,No sector
+03347263,,industry code,No sector
 02267331,services,industry code,"Industry code 61900 only, not yet checked"
+09822653,,industry code,No sector
+07482128,,industry code,No sector
+04414965,,industry code,No sector
+04222727,,industry code,No sector
+05724979,,industry code,No sector
+15107860,,industry code,No sector
+03443568,,industry code,No sector
+03240088,,industry code,No sector
 03159322,datacentres,industry code,"Industry code 63110 only, not yet checked"
+SC201466,,industry code,No sector
+SC100720,,industry code,No sector
 03501881,wireless,industry code,"Industry code 61200 only, not yet checked"
+10688793,,industry code,No sector
+08007563,,industry code,No sector
+11921555,,industry code,No sector
 03745080,services,industry code,"Industry code 61900 only, not yet checked"
 07072502,satellite,industry code,"Industry code 61300 only, not yet checked"
+SC198148,,industry code,No sector
+03997988,,industry code,No sector
+SC435086,,industry code,No sector
+01160845,,industry code,No sector
 14296933,services,industry code,"Industry code 61900 only, not yet checked"
+06440931,,industry code,No sector
 03504225,datacentres,industry code,"Industry code 63110 only, not yet checked"
+04049314,,industry code,No sector
+04836027,,industry code,No sector
 06378151,services,industry code,"Industry code 61900 only, not yet checked"
 07488363,services,industry code,"Industry code 61900 only, not yet checked"
 04754200,datacentres,industry code,"Industry code 63110 only, not yet checked"
+06403282,,industry code,No sector
+04047568,,industry code,No sector
+04388827,,industry code,No sector
 10197219,datacentres,industry code,"Industry code 63110 only, not yet checked"
+03686185,,industry code,No sector
 03659692,datacentres,industry code,"Industry code 63110 only, not yet checked"
 05568337,datacentres,industry code,"Industry code 63110 only, not yet checked"
 10374382,wireless,industry code,"Industry code 61200 only, not yet checked"
 11326942,services,industry code,"Industry code 61900 only, not yet checked"
+02704890,,industry code,No sector
+06317215,,industry code,No sector
+13427173,,industry code,No sector
+08301170,,industry code,No sector
 05712338,services,industry code,"Industry code 61900 only, not yet checked"
+04212442,,industry code,No sector
 12792126,fibre,industry code,"Industry code 61100 only, not yet checked"
+10571363,,industry code,No sector
+03787259,,industry code,No sector
 03823061,wireless,industry code,"Industry code 61200 only, not yet checked"
+13087191,,industry code,No sector
+06727566,,industry code,No sector
+05846208,,industry code,No sector
+06648693,,industry code,No sector
 SC440089,services,industry code,"Industry code 61900 only, not yet checked"
+09702362,,industry code,No sector
+06734695,,industry code,No sector
+03959037,,industry code,No sector
 01460224,build,industry code,"Industry code 42220 only, not yet checked"
 07489096,datacentres,industry code,"Industry code 63110 only, not yet checked"
 03707664,services,industry code,"Industry code 61900 only, not yet checked"
+06191086,,industry code,No sector
 03330283,services,industry code,"Industry code 61900 only, not yet checked"
 07836562,datacentres,industry code,"Industry code 63110 only, not yet checked"
 11101645,build,industry code,"Industry code 42220 only, not yet checked"
 04145329,services,industry code,"Industry code 61900 only, not yet checked"
 03049312,wireless,industry code,"Industry code 61200 only, not yet checked"
 05903820,services,industry code,"Industry code 61900 only, not yet checked"
+06132144,,industry code,No sector
+03194152,,industry code,No sector
+00045916,,industry code,No sector
 01649776,datacentres,industry code,"Industry code 63110 only, not yet checked"
 03961870,datacentres,industry code,"Industry code 63110 only, not yet checked"
+08670888,,industry code,No sector
+12744812,,industry code,No sector
 08235914,build,checked,Main activity from the checked company description (25 Nov 2026)
+SC057943,,industry code,No sector
+02707042,,industry code,No sector
+01168783,,industry code,No sector
 SC204560,datacentres,industry code,"Industry code 63110 only, not yet checked"
+01179878,,industry code,No sector
 00267550,datacentres,industry code,"Industry code 63110 only, not yet checked"
+03525651,,industry code,No sector
 04295981,services,industry code,"Industry code 61900 only, not yet checked"
+07201905,,industry code,No sector
+03647007,,industry code,No sector
+12817556,,industry code,No sector
+02002335,,industry code,No sector
 03450786,services,industry code,"Industry code 61900 only, not yet checked"
+10103103,,industry code,No sector
+04771037,,industry code,No sector
 04771242,services,industry code,"Industry code 61900 only, not yet checked"
+12702837,,industry code,No sector
 08098450,datacentres,industry code,"Industry code 63110 only, not yet checked"
 06737634,services,industry code,"Industry code 61900 only, not yet checked"
 01876587,services,industry code,"Industry code 61900 only, not yet checked"
 01777183,datacentres,industry code,"Industry code 63110 only, not yet checked"
 01587537,datacentres,industry code,"Industry code 63110 only, not yet checked"
+03797518,,industry code,No sector
 12980683,services,industry code,"Industry code 61900 only, not yet checked"
 03829230,datacentres,industry code,"Industry code 63110 only, not yet checked"
 08322856,services,checked,Managed IT and network services; its eight data centres were sold to Stellanor in May 2026 (checked 25 Nov 2026)
+03026268,,industry code,No sector
+10504189,,industry code,No sector
+11962051,,industry code,No sector
+06504536,,industry code,No sector
+08939139,,industry code,No sector
 02756274,services,industry code,"Industry code 61900 only, not yet checked"
+07105367,,industry code,No sector
 07371283,wireless,industry code,"Industry code 61200 only, not yet checked"
 02343859,datacentres,industry code,"Industry code 63110 only, not yet checked"
+NI646852,,industry code,No sector
+08313280,,industry code,No sector
 06046810,services,industry code,"Industry code 61900 only, not yet checked"
+12707028,,industry code,No sector
 06375220,services,industry code,"Industry code 61900 only, not yet checked"
+01856955,,industry code,No sector
+01886477,,industry code,No sector
+NI627818,,industry code,No sector
+04332565,,industry code,No sector
 09365923,datacentres,industry code,"Industry code 63110 only, not yet checked"
+00415632,,industry code,No sector
+02907123,,industry code,No sector
 03199675,datacentres,industry code,"Industry code 63110 only, not yet checked"
 04217280,services,industry code,"Industry code 61900 only, not yet checked"
 08632740,services,industry code,"Industry code 61900 only, not yet checked"
 03317871,services,industry code,"Industry code 61900 only, not yet checked"
+10953103,,industry code,No sector
 00769274,build,industry code,"Industry code 42220 only, not yet checked"
+SC251886,,industry code,No sector
 04713606,datacentres,industry code,"Industry code 63110 only, not yet checked"
+03610363,,industry code,No sector
+07143062,,industry code,No sector
+03165591,,industry code,No sector
 09625186,datacentres,industry code,"Industry code 63110 only, not yet checked"
 05322244,datacentres,industry code,"Industry code 63110 only, not yet checked"
 08229264,datacentres,industry code,"Industry code 63110 only, not yet checked"
+02343739,,industry code,No sector
+SC040891,,industry code,No sector
 12361880,datacentres,industry code,"Industry code 63110 only, not yet checked"
 06074771,datacentres,industry code,"Industry code 63110 only, not yet checked"
+08550128,,industry code,No sector
+09484059,,industry code,No sector
+02426466,,industry code,No sector
+04091619,,industry code,No sector
 05876322,datacentres,industry code,"Industry code 63110 only, not yet checked"
 03880663,wireless,industry code,"Industry code 61200 only, not yet checked"
+05244419,,industry code,No sector
+07830865,,industry code,No sector
+03295160,,industry code,No sector
+03921897,,industry code,No sector
+03902228,,industry code,No sector
+09877239,,industry code,No sector
 04154716,services,industry code,"Industry code 61900 only, not yet checked"
 00444313,build,industry code,"Industry code 42220 only, not yet checked"
 05843091,datacentres,industry code,"Industry code 63110 only, not yet checked"
+01534161,,industry code,No sector
 15096985,datacentres,industry code,"Industry code 63110 only, not yet checked"
+05999991,,industry code,No sector
+06752963,,industry code,No sector
+02485577,,industry code,No sector
+00264322,,industry code,No sector
 05643503,services,checked,Main activity from the checked company description (25 Nov 2026)
+06056699,,industry code,No sector
 04450846,build,industry code,"Industry code 42220 only, not yet checked"
 03672592,datacentres,industry code,"Industry code 63110 only, not yet checked"
+04933374,,industry code,No sector
+09815206,,industry code,No sector
+02954206,,industry code,No sector
+03871904,,industry code,No sector
+NI606238,,industry code,No sector
+08331581,,industry code,No sector
+07102496,,industry code,No sector
+03128029,,industry code,No sector
+01776666,,industry code,No sector
+01074356,,industry code,No sector
+06979090,,industry code,No sector
 06040998,fibre,industry code,"Industry code 61100 only, not yet checked"
+04050972,,industry code,No sector
 05628395,build,industry code,"Industry code 42220 only, not yet checked"
+02062057,,industry code,No sector
+SC055889,,industry code,No sector
+SC307360,,industry code,No sector
+03299063,,industry code,No sector
 04073354,datacentres,industry code,"Industry code 63110 only, not yet checked"
+00504927,,industry code,No sector
+05839797,,industry code,No sector
+14455715,,industry code,No sector
+02663485,,industry code,No sector
+03376202,,industry code,No sector
 09171042,services,industry code,"Industry code 61900 only, not yet checked"
 01716891,datacentres,industry code,"Industry code 63110 only, not yet checked"
+01249197,,industry code,No sector
 11375501,datacentres,industry code,"Industry code 63110 only, not yet checked"
 11190451,services,industry code,"Industry code 61900 only, not yet checked"
 06518181,datacentres,industry code,"Industry code 63110 only, not yet checked"
 01349036,fibre,industry code,"Industry code 61100 only, not yet checked"
 10527034,build,industry code,"Industry code 42220 only, not yet checked"
+07562971,,industry code,No sector
+04455319,,industry code,No sector
+NI609229,,industry code,No sector
+09908607,,industry code,No sector
+09910591,,industry code,No sector
+04235243,,industry code,No sector
+01394970,,industry code,No sector
+09874998,,industry code,No sector
 02712443,services,industry code,"Industry code 61900 only, not yet checked"
+09293085,,industry code,No sector
+01092127,,industry code,No sector
+01008089,,industry code,No sector
 04068979,datacentres,industry code,"Industry code 63110 only, not yet checked"
+10344956,,industry code,No sector
 02925653,datacentres,industry code,"Industry code 63110 only, not yet checked"
+04433925,,industry code,No sector
+SC073177,,industry code,No sector
+SC243618,,industry code,No sector
+01772349,,industry code,No sector
 08226456,wireless,industry code,"Industry code 61200 only, not yet checked"
 NI064545,build,industry code,"Industry code 42220 only, not yet checked"
+SC265415,,industry code,No sector
+02321487,,industry code,No sector
 02436537,fibre,industry code,"Industry code 61100 only, not yet checked"
+05765539,,industry code,No sector
+05437347,,industry code,No sector
+08517371,,industry code,No sector
+03574904,,industry code,No sector
+NI034252,,industry code,No sector
+03986368,,industry code,No sector
+05412266,,industry code,No sector
+01450799,,industry code,No sector
+02842232,,industry code,No sector
+13698536,,industry code,No sector
+02837204,,industry code,No sector
+09371849,,industry code,No sector
 05965784,build,industry code,"Industry code 42220 only, not yet checked"
 07413253,build,industry code,"Industry code 42220 only, not yet checked"
+00258810,,industry code,No sector
 07918226,datacentres,industry code,"Industry code 63110 only, not yet checked"
 SC064492,build,industry code,"Industry code 42220 only, not yet checked"
+12453957,,industry code,No sector
 NI666759,build,industry code,"Industry code 42220 only, not yet checked"
+09221477,,industry code,No sector
 08301089,services,industry code,"Industry code 61900 only, not yet checked"
+06995397,,industry code,No sector
 05653869,services,industry code,"Industry code 61900 only, not yet checked"
 05909550,services,industry code,"Industry code 61900 only, not yet checked"
 03254222,datacentres,industry code,"Industry code 63110 only, not yet checked"
 09472870,services,industry code,"Industry code 61900 only, not yet checked"
+03167223,,industry code,No sector
+09611416,,industry code,No sector
 SC351010,wireless,industry code,"Industry code 61200 only, not yet checked"
+07769221,,industry code,No sector
 06467245,datacentres,industry code,"Industry code 63110 only, not yet checked"
+03538529,,industry code,No sector
+06712030,,industry code,No sector
 02329112,services,industry code,"Industry code 61900 only, not yet checked"
+06021756,,industry code,No sector
+02444909,,industry code,No sector
+SC073414,,industry code,No sector
+08949189,,industry code,No sector
+07556187,,industry code,No sector
+05341813,,industry code,No sector
+SC281061,,industry code,No sector
+01012629,,industry code,No sector
+SC343232,,industry code,No sector
+01343317,,industry code,No sector
+10258206,,industry code,No sector
+01688008,,industry code,No sector
+03917286,,industry code,No sector
+01486338,,industry code,No sector
+04080835,,industry code,No sector
+02376420,,industry code,No sector
+04357481,,industry code,No sector
 09836502,datacentres,industry code,"Industry code 63110 only, not yet checked"
 04416972,build,industry code,"Industry code 42220 only, not yet checked"
+NI029339,,industry code,No sector
+03305853,,industry code,No sector
+10343084,,industry code,No sector
+01569004,,industry code,No sector
 04013134,services,industry code,"Industry code 61900 only, not yet checked"
+04234499,,industry code,No sector
 04022569,datacentres,industry code,"Industry code 63110 only, not yet checked"
+08120509,,industry code,No sector
+07400403,,industry code,No sector
+12973605,,industry code,No sector
+05113241,,industry code,No sector
+02799428,,industry code,No sector
+11283634,,industry code,No sector
 06729435,datacentres,industry code,"Industry code 63110 only, not yet checked"
+07389833,,industry code,No sector
+SC235672,,industry code,No sector
+10802176,,industry code,No sector
+01073245,,industry code,No sector
+07998183,,industry code,No sector
+01553486,,industry code,No sector
+02262602,,industry code,No sector
 10609040,services,industry code,"Industry code 61900 only, not yet checked"
+11307972,,industry code,No sector
+05755983,,industry code,No sector
 08281689,services,industry code,"Industry code 61900 only, not yet checked"
+05018700,,industry code,No sector
+03829537,,industry code,No sector
 04006349,datacentres,industry code,"Industry code 63110 only, not yet checked"
+04285573,,industry code,No sector
+06176843,,industry code,No sector
+00999233,,industry code,No sector
+02123343,,industry code,No sector
+05296935,,industry code,No sector
 04051023,build,industry code,"Industry code 42220 only, not yet checked"
 09030972,datacentres,industry code,"Industry code 63110 only, not yet checked"
 13535125,datacentres,industry code,"Industry code 63110 only, not yet checked"
+02069640,,industry code,No sector
+08689898,,industry code,No sector
 09980940,services,industry code,"Industry code 61900 only, not yet checked"
 07155824,datacentres,industry code,"Industry code 63110 only, not yet checked"
 03854965,services,industry code,"Industry code 61900 only, not yet checked"
+06619349,,industry code,No sector
+02645354,,industry code,No sector
+00795798,,industry code,No sector
+08907826,,industry code,No sector
 02685135,datacentres,industry code,"Industry code 63110 only, not yet checked"
+03329074,,industry code,No sector
+05533824,,industry code,No sector
+05635308,,industry code,No sector
+02460613,,industry code,No sector
+04254616,,industry code,No sector
+01408275,,industry code,No sector
 05454622,datacentres,industry code,"Industry code 63110 only, not yet checked"
+11553738,,industry code,No sector
+10051136,,industry code,No sector
 00282704,services,industry code,"Industry code 61900 only, not yet checked"
+00714476,,industry code,No sector
+07380035,,industry code,No sector
+SC458759,,industry code,No sector
+11121433,,industry code,No sector
+05086611,,industry code,No sector
 02760731,satellite,industry code,"Industry code 61300 only, not yet checked"
 09643131,datacentres,industry code,"Industry code 63110 only, not yet checked"
+09508670,,industry code,No sector
+01051852,,industry code,No sector
+NI068805,,industry code,No sector
+05309166,,industry code,No sector
+02527559,,industry code,No sector
+10385106,,industry code,No sector
+03199408,,industry code,No sector
 02817863,services,industry code,"Industry code 61900 only, not yet checked"
+06060169,,industry code,No sector
+07263649,,industry code,No sector
+07135424,,industry code,No sector
+13598503,,industry code,No sector
+04427035,,industry code,No sector
+01032822,,industry code,No sector
+06221457,,industry code,No sector
+02698436,,industry code,No sector
+NI642050,,industry code,No sector
 04780952,wireless,industry code,"Industry code 61200 only, not yet checked"
+12918864,,industry code,No sector
+01652911,,industry code,No sector
+SC354345,,industry code,No sector
 02578478,services,checked,Main activity from the checked company description (25 Nov 2026)
+01642561,,industry code,No sector
 00891686,datacentres,industry code,"Industry code 63110 only, not yet checked"
+03771032,,industry code,No sector
+11033907,,industry code,No sector
+04138741,,industry code,No sector
+05189142,,industry code,No sector
+SC293432,,industry code,No sector
 09585850,build,industry code,"Industry code 42220 only, not yet checked"
 12327590,wireless,industry code,"Industry code 61200 only, not yet checked"
+08854191,,industry code,No sector
 SC713272,build,industry code,"Industry code 42220 only, not yet checked"
 04158111,datacentres,industry code,"Industry code 63110 only, not yet checked"
+07627090,,industry code,No sector
+03991057,,industry code,No sector
 02913191,datacentres,industry code,"Industry code 63110 only, not yet checked"
+04313295,,industry code,No sector
+08404317,,industry code,No sector
+12118661,,industry code,No sector
+06374970,,industry code,No sector
+08053188,,industry code,No sector
+NI007500,,industry code,No sector
 03413872,wireless,industry code,"Industry code 61200 only, not yet checked"
 10389581,services,industry code,"Industry code 61900 only, not yet checked"
 08385732,services,industry code,"Industry code 61900 only, not yet checked"
 12987201,datacentres,industry code,"Industry code 63110 only, not yet checked"
+06983757,,industry code,No sector
 03383285,fibre,industry code,"Industry code 61100 only, not yet checked"
 00902151,build,industry code,"Industry code 42220 only, not yet checked"
+03640289,,industry code,No sector
+09137893,,industry code,No sector
 04622244,datacentres,industry code,"Industry code 63110 only, not yet checked"
+05145504,,industry code,No sector
 05526751,datacentres,industry code,"Industry code 63110 only, not yet checked"
+04330005,,industry code,No sector
 02004015,datacentres,industry code,"Industry code 63110 only, not yet checked"
+03100654,,industry code,No sector
+05029997,,industry code,No sector
+09922859,,industry code,No sector
 03621410,services,industry code,"Industry code 61900 only, not yet checked"
+03818424,,industry code,No sector
 02181869,services,industry code,"Industry code 61900 only, not yet checked"
+04838546,,industry code,No sector
 06147265,satellite,industry code,"Industry code 61300 only, not yet checked"
 12668839,datacentres,industry code,"Industry code 63110 only, not yet checked"
+15053264,,industry code,No sector
 03331929,datacentres,industry code,"Industry code 63110 only, not yet checked"
+03186655,,industry code,No sector
+06259559,,industry code,No sector
+03757454,,industry code,No sector
+09400686,,industry code,No sector
+00874746,,industry code,No sector
+06387391,,industry code,No sector
 09380853,fibre,industry code,"Industry code 61100 only, not yet checked"
+08220852,,industry code,No sector
+03231579,,industry code,No sector
+05411976,,industry code,No sector
+04524830,fibre,industry code,"Industry code 61100 only, not yet checked"
+13057479,,industry code,No sector
+04288118,,industry code,No sector
+02266573,,industry code,No sector
+11202018,,industry code,No sector
+03844574,,industry code,No sector
+09438175,,industry code,No sector
+02988261,,industry code,No sector
+06718635,,industry code,No sector
+01210665,,industry code,No sector
+01021959,,industry code,No sector
 02159836,services,industry code,"Industry code 61900 only, not yet checked"
+07684207,,industry code,No sector
 12665741,services,industry code,"Industry code 61900 only, not yet checked"
 08021337,build,industry code,"Industry code 42220 only, not yet checked"
+01766240,,industry code,No sector
+11119670,,industry code,No sector
+03228491,,industry code,No sector
+05265959,,industry code,No sector
+01980263,,industry code,No sector
+04338092,,industry code,No sector
+10614103,,industry code,No sector
+01071331,,industry code,No sector
+03816973,,industry code,No sector
+09900335,,industry code,No sector
 09835151,build,industry code,"Industry code 42220 only, not yet checked"
+SC212593,,industry code,No sector
+NI603275,,industry code,No sector
 12266916,datacentres,industry code,"Industry code 63110 only, not yet checked"
+SC135278,,industry code,No sector
+05820206,,industry code,No sector
 06340524,wireless,industry code,"Industry code 61200 only, not yet checked"
+10556915,,industry code,No sector
+08821370,,industry code,No sector
+10301732,,industry code,No sector
+09096098,,industry code,No sector
+01354077,,industry code,No sector
+14968361,,industry code,No sector
 SC112019,datacentres,industry code,"Industry code 63110 only, not yet checked"
+06710974,,industry code,No sector
+05688116,,industry code,No sector
 08531564,wireless,industry code,"Industry code 61200 only, not yet checked"
+10263467,services,industry code,"Industry code 61900 only, not yet checked"
+08849026,,industry code,No sector
+04187661,,industry code,No sector
+02862196,,industry code,No sector
 SC278146,build,industry code,"Industry code 42220 only, not yet checked"
+00838986,,industry code,No sector
+04988106,,industry code,No sector
+00804642,,industry code,No sector
+07311129,,industry code,No sector
+08031315,,industry code,No sector
 07462898,services,industry code,"Industry code 61900 only, not yet checked"
+04318632,,industry code,No sector
+08211416,,industry code,No sector
+05188030,,industry code,No sector
+04325260,,industry code,No sector
 05549559,wireless,industry code,"Industry code 61200 only, not yet checked"
+02182938,,industry code,No sector
+07233102,,industry code,No sector
 03182974,datacentres,industry code,"Industry code 63110 only, not yet checked"
+01561231,,industry code,No sector
 08847741,build,industry code,"Industry code 42220 only, not yet checked"
+02903530,,industry code,No sector
+12154626,,industry code,No sector
 04188491,datacentres,industry code,"Industry code 63110 only, not yet checked"
+03554289,,industry code,No sector
+05832269,,industry code,No sector
+05069606,,industry code,No sector
+SC286107,,industry code,No sector
+08018556,,industry code,No sector
 04623599,datacentres,industry code,"Industry code 63110 only, not yet checked"
 04367685,datacentres,industry code,"Industry code 63110 only, not yet checked"
 02657590,services,industry code,"Industry code 61900 only, not yet checked"
+11249843,,industry code,No sector
+03152137,,industry code,No sector
+02954758,,industry code,No sector
+06551051,,industry code,No sector
+04134776,,industry code,No sector
 02601151,services,industry code,"Industry code 61900 only, not yet checked"
+10161344,,industry code,No sector
+01422905,,industry code,No sector
+00653930,,industry code,No sector
 04159907,datacentres,industry code,"Industry code 63110 only, not yet checked"
+05577219,,industry code,No sector
+11722493,,industry code,No sector
 04570376,satellite,industry code,"Industry code 61300 only, not yet checked"
+06790418,,industry code,No sector
+06354494,,industry code,No sector
+11434241,,industry code,No sector
 SC299625,services,industry code,"Industry code 61900 only, not yet checked"
 02709677,services,industry code,"Industry code 61900 only, not yet checked"
+03229578,,industry code,No sector
+06152234,,industry code,No sector
 10878406,build,industry code,"Industry code 42220 only, not yet checked"
+02361227,,industry code,No sector
+02321244,,industry code,No sector
+07892159,,industry code,No sector
+07340764,,industry code,No sector
+SC676488,,industry code,No sector
 03320855,build,industry code,"Industry code 42220 only, not yet checked"
+05941947,,industry code,No sector
+10520215,,industry code,No sector
+NI650995,,industry code,No sector
+01492985,,industry code,No sector
+SC110359,,industry code,No sector
 07705237,datacentres,industry code,"Industry code 63110 only, not yet checked"
+02755304,,industry code,No sector
+03465435,,industry code,No sector
 14377755,build,industry code,"Industry code 42220 only, not yet checked"
+02699505,,industry code,No sector
 03802179,datacentres,industry code,"Industry code 63110 only, not yet checked"
 05783558,datacentres,industry code,"Industry code 63110 only, not yet checked"
+10459658,,industry code,No sector
 06695717,datacentres,industry code,"Industry code 63110 only, not yet checked"
 03295353,services,industry code,"Industry code 61900 only, not yet checked"
+00439056,,industry code,No sector
+04995157,,industry code,No sector
+06983702,,industry code,No sector
+06061216,,industry code,No sector
+07184889,,industry code,No sector
+02770746,,industry code,No sector
+SC115061,,industry code,No sector
+12128560,,industry code,No sector
+05752912,,industry code,No sector
+06242481,,industry code,No sector
+04953680,,industry code,No sector
+02595801,,industry code,No sector
 05238375,build,checked,Main activity from the checked company description (25 Nov 2026)
+SC071884,,industry code,No sector
+06035472,,industry code,No sector
+03932673,,industry code,No sector
+03237166,,industry code,No sector
 03958038,datacentres,industry code,"Industry code 63110 only, not yet checked"
+NI656209,,industry code,No sector
+12487054,,industry code,No sector
+02248449,,industry code,No sector
+11506836,,industry code,No sector
+04732485,,industry code,No sector
+08876317,,industry code,No sector
 04058821,services,industry code,"Industry code 61900 only, not yet checked"
+06251415,,industry code,No sector
 05531272,fibre,industry code,"Industry code 61100 only, not yet checked"
+07858139,,industry code,No sector
+03459159,,industry code,No sector
+SC288879,,industry code,No sector
+SC687746,,industry code,No sector
+03464353,,industry code,No sector
+05599090,,industry code,No sector
+03510949,,industry code,No sector
+10042842,,industry code,No sector
+08733316,,industry code,No sector
+07073437,,industry code,No sector
+04051538,,industry code,No sector
+02691252,,industry code,No sector
+05633906,,industry code,No sector
+04252845,,industry code,No sector
+05106541,,industry code,No sector
+05385561,,industry code,No sector
 04546322,wireless,industry code,"Industry code 61200 only, not yet checked"
+SC553807,,industry code,No sector
+SC058589,,industry code,No sector
+13368913,,industry code,No sector
+12217646,,industry code,No sector
+02025709,,industry code,No sector
 03184432,datacentres,industry code,"Industry code 63110 only, not yet checked"
 03811782,services,industry code,"Industry code 61900 only, not yet checked"
+13729000,,industry code,No sector
+06938324,,industry code,No sector
+00347381,,industry code,No sector
 03958887,satellite,checked,Main activity from the checked company description (25 Nov 2026)
 02924046,datacentres,industry code,"Industry code 63110 only, not yet checked"
+07844820,,industry code,No sector
+08501489,,industry code,No sector
 09112352,build,industry code,"Industry code 42220 only, not yet checked"
+11726772,,industry code,No sector
+04027496,,industry code,No sector
+03749987,,industry code,No sector
+12745141,,industry code,No sector
+09644698,,industry code,No sector
 02669185,datacentres,industry code,"Industry code 63110 only, not yet checked"
+08066249,,industry code,No sector
 05316540,satellite,checked,Main activity from the checked company description (25 Nov 2026)
 01053218,services,industry code,"Industry code 61900 only, not yet checked"
+12709136,,industry code,No sector
 04774262,fibre,industry code,"Industry code 61100 only, not yet checked"
+05704087,,industry code,No sector
 02796531,services,industry code,"Industry code 61900 only, not yet checked"
 02199582,services,industry code,"Industry code 61900 only, not yet checked"
+03220576,,industry code,No sector
+07504263,,industry code,No sector
+11185546,,industry code,No sector
+NI035112,,industry code,No sector
+09637724,,industry code,No sector
+04323212,,industry code,No sector
+10509140,,industry code,No sector
 11760782,datacentres,industry code,"Industry code 63110 only, not yet checked"
+03468512,,industry code,No sector
+05102908,,industry code,No sector
 01103988,services,industry code,"Industry code 61900 only, not yet checked"
 03702599,datacentres,industry code,"Industry code 63110 only, not yet checked"
 04190929,services,industry code,"Industry code 61900 only, not yet checked"
 01919399,datacentres,industry code,"Industry code 63110 only, not yet checked"
+03491492,,industry code,No sector
+09714317,,industry code,No sector
+04132533,,industry code,No sector
+08360814,,industry code,No sector
+13161832,,industry code,No sector
+08217462,,industry code,No sector
 07192131,services,industry code,"Industry code 61900 only, not yet checked"
+08341650,,industry code,No sector
+08945483,,industry code,No sector
+SC162759,,industry code,No sector
+11006147,,industry code,No sector
 SC702923,fibre,industry code,"Industry code 61100 only, not yet checked"
+12795105,,industry code,No sector
+01185881,,industry code,No sector
+02671206,,industry code,No sector
+03134834,,industry code,No sector
+01331981,,industry code,No sector
+05727574,,industry code,No sector
+11220548,,industry code,No sector
 11856671,datacentres,industry code,"Industry code 63110 only, not yet checked"
+06175049,,industry code,No sector
 03228824,services,checked,Main activity from the checked company description (25 Nov 2026)
+NI062901,,industry code,No sector
+06679409,,industry code,No sector
 04785688,datacentres,industry code,"Industry code 63110 only, not yet checked"
 00526599,datacentres,industry code,"Industry code 63110 only, not yet checked"
 10361590,build,industry code,"Industry code 42220 only, not yet checked"
 05628358,build,industry code,"Industry code 42220 only, not yet checked"
+06421317,,industry code,No sector
+10842280,,industry code,No sector
+08582222,,industry code,No sector
+06617101,,industry code,No sector
+SC038002,,industry code,No sector
+10887422,,industry code,No sector
 04124967,services,industry code,"Industry code 61900 only, not yet checked"
+11876458,,industry code,No sector
 08037485,datacentres,industry code,"Industry code 63110 only, not yet checked"
+NI705095,,industry code,No sector
+02935536,,industry code,No sector
+02839225,,industry code,No sector
+03312519,,industry code,No sector
+14162517,,industry code,No sector
 07509508,datacentres,industry code,"Industry code 63110 only, not yet checked"
+03306495,,industry code,No sector
+08015750,,industry code,No sector
 02084279,datacentres,industry code,"Industry code 63110 only, not yet checked"
+13100802,,industry code,No sector
+03220592,,industry code,No sector
+08997297,,industry code,No sector
+02580330,,industry code,No sector
+03754286,,industry code,No sector
 04125178,datacentres,industry code,"Industry code 63110 only, not yet checked"
 02817840,services,industry code,"Industry code 61900 only, not yet checked"
+06628206,,industry code,No sector
+09488478,,industry code,No sector
+09049628,,industry code,No sector
+02294787,,industry code,No sector
+10594932,,industry code,No sector
 02473216,satellite,industry code,"Industry code 61300 only, not yet checked"
+03899806,,industry code,No sector
+02023383,,industry code,No sector
 SC176095,fibre,industry code,"Industry code 61100 only, not yet checked"
+03367161,,industry code,No sector
+02753492,,industry code,No sector
 03639825,services,industry code,"Industry code 61900 only, not yet checked"
 05079603,services,industry code,"Industry code 61900 only, not yet checked"
 08645373,services,industry code,"Industry code 61900 only, not yet checked"
+00438134,,industry code,No sector
+01110833,,industry code,No sector
 12027048,fibre,industry code,"Industry code 61100 only, not yet checked"
 10630670,datacentres,industry code,"Industry code 63110 only, not yet checked"
 06643355,build,industry code,"Industry code 42220 only, not yet checked"
+08143537,,industry code,No sector
 03948264,datacentres,industry code,"Industry code 63110 only, not yet checked"
+00832363,,industry code,No sector
+05814460,,industry code,No sector
+00805205,,industry code,No sector
 03379531,datacentres,industry code,"Industry code 63110 only, not yet checked"
 05206348,build,industry code,"Industry code 42220 only, not yet checked"
+03708416,,industry code,No sector
+11332191,,industry code,No sector
+01041277,,industry code,No sector
+06824790,,industry code,No sector
 SC512016,build,industry code,"Industry code 42220 only, not yet checked"
+01661312,,industry code,No sector
+03082717,,industry code,No sector
 05809155,build,industry code,"Industry code 42220 only, not yet checked"
+05186026,,industry code,No sector
+08565309,,industry code,No sector
 11124395,datacentres,industry code,"Industry code 63110 only, not yet checked"
 01564477,wireless,industry code,"Industry code 61200 only, not yet checked"
+04500487,,industry code,No sector
+10771700,,industry code,No sector
+03639249,,industry code,No sector
+02678057,,industry code,No sector
+02772373,,industry code,No sector
+01488155,,industry code,No sector
 01590198,datacentres,industry code,"Industry code 63110 only, not yet checked"
 07835804,datacentres,industry code,"Industry code 63110 only, not yet checked"
+05899577,,industry code,No sector
 03788582,datacentres,industry code,"Industry code 63110 only, not yet checked"
+13351937,,industry code,No sector
+05695640,,industry code,No sector
+04530060,,industry code,No sector
+14358724,,industry code,No sector
+07371389,,industry code,No sector
 SC558431,build,industry code,"Industry code 42220 only, not yet checked"
+03779459,,industry code,No sector
 01675457,build,industry code,"Industry code 42220 only, not yet checked"
+04363275,,industry code,No sector
 03991840,wireless,industry code,"Industry code 61200 only, not yet checked"
 05998818,datacentres,industry code,"Industry code 63110 only, not yet checked"
+10558582,,industry code,No sector
 09820855,services,industry code,"Industry code 61900 only, not yet checked"
+04936619,,industry code,No sector
+02251162,,industry code,No sector
+01217177,,industry code,No sector
+06895100,,industry code,No sector
 03492030,build,industry code,"Industry code 42220 only, not yet checked"
+04307011,,industry code,No sector
+08594160,,industry code,No sector
+13429789,,industry code,No sector
+05425764,,industry code,No sector
+01646471,,industry code,No sector
 10634013,datacentres,industry code,"Industry code 63110 only, not yet checked"
+01404578,,industry code,No sector
+09140443,,industry code,No sector
 06586002,fibre,industry code,"Industry code 61100 only, not yet checked"
+04407847,,industry code,No sector
+01522080,,industry code,No sector
+06193446,,industry code,No sector
+03595546,,industry code,No sector
+09858827,,industry code,No sector
+00158677,,industry code,No sector
+NI633870,,industry code,No sector
 13576894,services,industry code,"Industry code 61900 only, not yet checked"
+01140574,,industry code,No sector
 07590894,services,industry code,"Industry code 61900 only, not yet checked"
+04387433,,industry code,No sector
+05744408,,industry code,No sector
+04675574,,industry code,No sector
 12275817,datacentres,industry code,"Industry code 63110 only, not yet checked"
+04190478,,industry code,No sector
+04900491,,industry code,No sector
+09147870,,industry code,No sector
 13540747,services,industry code,"Industry code 61900 only, not yet checked"
+00390223,,industry code,No sector
 08187142,services,industry code,"Industry code 61900 only, not yet checked"
+03871928,,industry code,No sector
+05256049,,industry code,No sector
 04005808,datacentres,industry code,"Industry code 63110 only, not yet checked"
+12715023,,industry code,No sector
 01452919,services,industry code,"Industry code 61900 only, not yet checked"
+05688495,,industry code,No sector
 05743944,build,industry code,"Industry code 42220 only, not yet checked"
+07820729,,industry code,No sector
+10081965,,industry code,No sector
 02000217,wireless,industry code,"Industry code 61200 only, not yet checked"
+SC179731,,industry code,No sector
+SC234623,,industry code,No sector
+05117092,,industry code,No sector
 05657023,fibre,industry code,"Industry code 61100 only, not yet checked"
 03896384,datacentres,industry code,"Industry code 63110 only, not yet checked"
+SC247496,,industry code,No sector
+07530089,,industry code,No sector
+02690113,,industry code,No sector
 07499149,datacentres,industry code,"Industry code 63110 only, not yet checked"
+06795644,,industry code,No sector
+05519584,,industry code,No sector
+SC330796,,industry code,No sector
+02149616,,industry code,No sector
+NI027009,,industry code,No sector
+11554357,,industry code,No sector
+02758712,,industry code,No sector
+00358221,,industry code,No sector
 07326283,fibre,industry code,"Industry code 61100 only, not yet checked"
 08762055,build,industry code,"Industry code 42220 only, not yet checked"
 09816652,datacentres,industry code,"Industry code 63110 only, not yet checked"
+14635108,,industry code,No sector
+00857251,,industry code,No sector
+12578671,,industry code,No sector
 10495742,datacentres,industry code,"Industry code 63110 only, not yet checked"
+01087200,,industry code,No sector
+12341499,,industry code,No sector
+02119414,,industry code,No sector
 03645072,services,industry code,"Industry code 61900 only, not yet checked"
+02348404,,industry code,No sector
 03476994,datacentres,industry code,"Industry code 63110 only, not yet checked"
+10192522,,industry code,No sector
+01844418,,industry code,No sector
 03405586,datacentres,industry code,"Industry code 63110 only, not yet checked"
+08506274,,industry code,No sector
 08264515,datacentres,industry code,"Industry code 63110 only, not yet checked"
+NI066620,,industry code,No sector
+02214532,,industry code,No sector
+04600297,,industry code,No sector
+03306343,,industry code,No sector
+SC406072,,industry code,No sector
+01836048,,industry code,No sector
 09067938,wireless,industry code,"Industry code 61200 only, not yet checked"
+01444873,,industry code,No sector
+SC194014,,industry code,No sector
+05132091,,industry code,No sector
 10827757,datacentres,industry code,"Industry code 63110 only, not yet checked"
+00639416,,industry code,No sector
+11762376,,industry code,No sector
 05271302,services,industry code,"Industry code 61900 only, not yet checked"
 04922343,datacentres,industry code,"Industry code 63110 only, not yet checked"
 04404879,datacentres,industry code,"Industry code 63110 only, not yet checked"
+08177686,,industry code,No sector
+03683744,,industry code,No sector
+02640665,,industry code,No sector
+10364408,,industry code,No sector
+11877349,,industry code,No sector
+01401191,,industry code,No sector
+05591026,,industry code,No sector
+09960914,,industry code,No sector
 05653649,services,industry code,"Industry code 61900 only, not yet checked"
+04742763,,industry code,No sector
 04112330,services,industry code,"Industry code 61900 only, not yet checked"
+09820383,,industry code,No sector
+06200139,,industry code,No sector
+03174610,,industry code,No sector
+10816283,,industry code,No sector
 07655073,build,industry code,"Industry code 42220 only, not yet checked"
+05482698,,industry code,No sector
+04239352,,industry code,No sector
 03056738,services,industry code,"Industry code 61900 only, not yet checked"
+NI016424,,industry code,No sector
+03427453,,industry code,No sector
 08273456,datacentres,industry code,"Industry code 63110 only, not yet checked"
 01336850,datacentres,industry code,"Industry code 63110 only, not yet checked"
+10027762,,industry code,No sector
 01391626,services,industry code,"Industry code 61900 only, not yet checked"
 09759465,services,industry code,"Industry code 61900 only, not yet checked"
 09385794,services,industry code,"Industry code 61900 only, not yet checked"
+07238536,,industry code,No sector
+05451011,,industry code,No sector
+09334024,,industry code,No sector
 03276974,datacentres,industry code,"Industry code 63110 only, not yet checked"
+06848626,,industry code,No sector
+08583925,,industry code,No sector
 11347230,services,industry code,"Industry code 61900 only, not yet checked"
 14972810,services,checked,"Main activity from the sector call (rulebook, 26 Nov 2026)"
 08409950,services,industry code,"Industry code 61900 only, not yet checked"
 04306881,services,industry code,"Industry code 61900 only, not yet checked"
 12079751,datacentres,industry code,"Industry code 63110 only, not yet checked"
 06853109,wireless,industry code,"Industry code 61200 only, not yet checked"
+SC627859,,industry code,No sector
 09392705,datacentres,industry code,"Industry code 63110 only, not yet checked"
+04551868,,industry code,No sector
+03134634,,industry code,No sector
+11205253,,industry code,No sector
+12492264,,industry code,No sector
 03644452,services,industry code,"Industry code 61900 only, not yet checked"
 01208137,datacentres,industry code,"Industry code 63110 only, not yet checked"
+08814633,,industry code,No sector
 08873131,datacentres,industry code,"Industry code 63110 only, not yet checked"
 06894120,services,industry code,"Industry code 61900 only, not yet checked"
 10331020,datacentres,industry code,"Industry code 63110 only, not yet checked"
 07866563,wireless,industry code,"Industry code 61200 only, not yet checked"
+13512767,,industry code,No sector
+08431426,,industry code,No sector
 07966594,datacentres,industry code,"Industry code 63110 only, not yet checked"
+14617410,,industry code,No sector
+14554937,,industry code,No sector
 12359292,fibre,industry code,"Industry code 61100 only, not yet checked"
 07725451,services,industry code,"Industry code 61900 only, not yet checked"
 03378837,datacentres,industry code,"Industry code 63110 only, not yet checked"
+06786276,,industry code,No sector
+02711141,,industry code,No sector
+SC154934,,industry code,No sector
+07994296,,industry code,No sector
+06278727,,industry code,No sector
 05618062,datacentres,industry code,"Industry code 63110 only, not yet checked"
 11051348,services,industry code,"Industry code 61900 only, not yet checked"
+12136011,,industry code,No sector
 06220078,datacentres,industry code,"Industry code 63110 only, not yet checked"
 12008248,fibre,industry code,"Industry code 61100 only, not yet checked"
+03645180,,industry code,No sector
+14398715,,industry code,No sector
+13042725,,industry code,No sector
 06520896,build,industry code,"Industry code 42220 only, not yet checked"
 08884769,build,industry code,"Industry code 42220 only, not yet checked"
+07151467,,industry code,No sector
 08149394,services,industry code,"Industry code 61900 only, not yet checked"
 13178930,datacentres,industry code,"Industry code 63110 only, not yet checked"
+07725512,,industry code,No sector
+15300657,,industry code,No sector
 13651808,datacentres,industry code,"Industry code 63110 only, not yet checked"
 09966402,satellite,checked,"Main activity from the sector call (rulebook, 26 Nov 2026)"
 07500445,datacentres,industry code,"Industry code 63110 only, not yet checked"
 02503575,datacentres,industry code,"Industry code 63110 only, not yet checked"
+06124143,,industry code,No sector
 12140559,datacentres,industry code,"Industry code 63110 only, not yet checked"
 10352986,wireless,industry code,"Industry code 61200 only, not yet checked"
+06989069,,industry code,No sector
+13424391,,industry code,No sector
 09966213,datacentres,industry code,"Industry code 63110 only, not yet checked"
+13406761,,industry code,No sector
+08212039,,industry code,No sector
 12261508,build,industry code,"Industry code 42220 only, not yet checked"
+07991280,,industry code,No sector
 06801043,fibre,industry code,"Industry code 61100 only, not yet checked"
 SC328828,wireless,checked,"Main activity from the sector call (rulebook, 26 Nov 2026)"
 01030127,datacentres,industry code,"Industry code 63110 only, not yet checked"
+14448991,,industry code,No sector
+02123605,,industry code,No sector
 04884651,datacentres,industry code,"Industry code 63110 only, not yet checked"
+06724413,,industry code,No sector
 11952362,datacentres,industry code,"Industry code 63110 only, not yet checked"
+06319930,,industry code,No sector
+07001312,,industry code,No sector
 15189949,services,industry code,"Industry code 61900 only, not yet checked"
+04591066,,industry code,No sector
+11865494,,industry code,No sector
 06611280,datacentres,industry code,"Industry code 63110 only, not yet checked"
+SC235713,,industry code,No sector
 14186908,build,industry code,"Industry code 42220 only, not yet checked"
 00599145,wireless,industry code,"Industry code 61200 only, not yet checked"
 04935478,datacentres,industry code,"Industry code 63110 only, not yet checked"
+04809598,,industry code,No sector
+00915420,,industry code,No sector
+10358168,,industry code,No sector
+03475103,,industry code,No sector
 05959188,datacentres,industry code,"Industry code 63110 only, not yet checked"
 04842380,datacentres,industry code,"Industry code 63110 only, not yet checked"
+10823578,,industry code,No sector
 01403177,services,checked,"Main activity from the sector call (rulebook, 26 Nov 2026)"
+03758294,,industry code,No sector
+06946246,,industry code,No sector
+08033029,,industry code,No sector

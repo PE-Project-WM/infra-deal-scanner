@@ -1,5 +1,5 @@
 SATCOM GLOBAL LIMITED: converted from USD at 1.32 per £
-Companies to score: 115 (88 more need a sector check first); network owners still building: 8
+Companies to score: 114 (113 more need a sector check first); network owners still building: 8
  rank                                 CompanyName  score      business_type confidence relevance turnover ebitda_margin
     1 THE WIRELESS INFRASTRUCTURE COMPANY LIMITED   92.9      network_owner       High        IN    38.9m         59.0%
     2                            WIFINITY LIMITED   89.7      network_owner       High        IN    39.8m         42.0%
@@ -15,12 +15,12 @@ Companies to score: 115 (88 more need a sector check first); network owners stil
    12                ALERT COMMUNICATIONS LIMITED   79.1    project_company       High  ADJACENT    10.8m         50.0%
    13                    THE BADGER GROUP LIMITED   78.7 recurring_services       High  ADJACENT    13.6m         33.0%
    14                                KNTC LIMITED   78.6         contractor       High        IN    21.5m         14.0%
-   15               GLOBAL MARINE SYSTEMS LIMITED   78.0 recurring_services       High        IN   167.3m         32.0%
-   16        COLT DATA CENTRE SERVICES UK LIMITED   78.0      network_owner        Low        IN   122.3m         24.0%
+   15        COLT DATA CENTRE SERVICES UK LIMITED   78.0      network_owner        Low        IN   122.3m         24.0%
+   16               GLOBAL MARINE SYSTEMS LIMITED   78.0 recurring_services       High        IN   167.3m         32.0%
    17     LUMEN TECHNOLOGIES SOLUTIONS UK LIMITED   77.9      network_owner       High        IN    12.9m         16.0%
    18                  JSM GROUP SERVICES LIMITED   77.0         contractor       High        IN   143.6m         12.0%
    19                  SIP COMMUNICATIONS LIMITED   76.7 recurring_services        Low  ADJACENT    14.7m         54.0%
    20                            TAYLOR PLANT LTD   76.1         contractor       High  ADJACENT    13.5m         21.0%
-Confidence: {'High': 66, 'Medium': 35, 'Low': 14}
+Confidence: {'High': 66, 'Medium': 34, 'Low': 14}
 
 Saved ranking_latest.csv, building_latest.csv, a dated copy in data/outputs/rankings/ and sector_check.csv
