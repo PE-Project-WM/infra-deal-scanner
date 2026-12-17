@@ -1,0 +1,2275 @@
+=== page 1 ===
+Morris & Co. (Handlers) Limited - Limited company accounts 23.2
+IRIS Accounts Production
+v24.1.4.33
+01240380
+Board of Directors
+2.10.22
+1.10.23
+1.10.23
+true
+true
+false
+true
+true
+false
+false
+true
+false
+iso4217:GBP
+iso4217:USD
+iso4217:EUR
+xbrli:shares
+xbrli:pure
+utr:tonnes
+utr:kWh
+01240380
+2022-10-01
+01240380
+2023-10-01
+01240380
+2022-10-02
+2023-10-01
+01240380
+2021-10-01
+01240380
+2021-10-02
+2022-10-01
+01240380
+2022-10-01
+01240380
+ns15:EnglandWales
+2022-10-02
+2023-10-01
+01240380
+ns14:PoundSterling
+2022-10-02
+2023-10-01
+01240380
+ns10:Director1
+2022-10-02
+2023-10-01
+01240380
+ns10:PrivateLimitedCompanyLtd
+2022-10-02
+2023-10-01
+01240380
+ns10:FRS102
+2022-10-02
+2023-10-01
+01240380
+ns10:Audited
+2022-10-02
+2023-10-01
+01240380
+ns10:LargeMedium-sizedCompaniesRegimeForDirectorsReport
+2022-10-02
+2023-10-01
+01240380
+ns10:LargeMedium-sizedCompaniesRegimeForAccounts
+2022-10-02
+2023-10-01
+=== page 2 ===
+01240380
+ns10:FullAccounts
+2022-10-02
+2023-10-01
+01240380
+ns10:Director2
+2022-10-02
+2023-10-01
+01240380
+ns10:Director3
+2022-10-02
+2023-10-01
+01240380
+ns10:Director4
+2022-10-02
+2023-10-01
+01240380
+ns10:RegisteredOffice
+2022-10-02
+2023-10-01
+01240380
+ns5:CurrentFinancialInstruments
+2023-10-01
+01240380
+ns5:CurrentFinancialInstruments
+2022-10-01
+01240380
+ns5:Non-currentFinancialInstruments
+2023-10-01
+01240380
+ns5:Non-currentFinancialInstruments
+2022-10-01
+01240380
+ns5:ShareCapital
+2023-10-01
+01240380
+ns5:ShareCapital
+2022-10-01
+01240380
+ns5:RevaluationReserve
+2023-10-01
+01240380
+ns5:RevaluationReserve
+2022-10-01
+01240380
+ns5:CapitalRedemptionReserve
+2023-10-01
+01240380
+ns5:CapitalRedemptionReserve
+2022-10-01
+01240380
+ns5:RetainedEarningsAccumulatedLosses
+2023-10-01
+01240380
+ns5:RetainedEarningsAccumulatedLosses
+2022-10-01
+01240380
+ns5:ShareCapital
+2021-10-01
+01240380
+ns5:RetainedEarningsAccumulatedLosses
+2021-10-01
+01240380
+ns5:RevaluationReserve
+2021-10-01
+01240380
+ns5:CapitalRedemptionReserve
+2021-10-01
+01240380
+ns5:ShareCapital
+=== page 3 ===
+2021-10-02
+2022-10-01
+01240380
+ns5:RetainedEarningsAccumulatedLosses
+2021-10-02
+2022-10-01
+01240380
+ns5:RetainedEarningsAccumulatedLosses
+2022-10-02
+2023-10-01
+01240380
+1
+2022-10-02
+2023-10-01
+01240380
+1
+2021-10-02
+2022-10-01
+01240380
+ns5:OwnedOrFreeholdAssets
+ns5:LandBuildings
+2022-10-02
+2023-10-01
+01240380
+ns5:ShortLeaseholdAssets
+ns5:LandBuildings
+2022-10-02
+2023-10-01
+01240380
+ns5:PlantMachinery
+2022-10-02
+2023-10-01
+01240380
+ns5:FurnitureFittings
+2022-10-02
+2023-10-01
+01240380
+ns5:MotorVehicles
+2022-10-02
+2023-10-01
+01240380
+ns5:ComputerEquipment
+2022-10-02
+2023-10-01
+01240380
+ns15:UnitedKingdom
+2022-10-02
+2023-10-01
+01240380
+ns15:UnitedKingdom
+2021-10-02
+2022-10-01
+01240380
+ns15:Europe
+2022-10-02
+2023-10-01
+01240380
+ns15:Europe
+2021-10-02
+2022-10-01
+01240380
+ns5:TotalGeographicSegmentsIncludingAnyUnallocatedAmount
+2022-10-02
+2023-10-01
+01240380
+ns5:TotalGeographicSegmentsIncludingAnyUnallocatedAmount
+2021-10-02
+2022-10-01
+01240380
+ns5:PlantEquipmentOtherAssetsUnderOperatingLeases
+=== page 4 ===
+2022-10-02
+2023-10-01
+01240380
+ns5:PlantEquipmentOtherAssetsUnderOperatingLeases
+2021-10-02
+2022-10-01
+01240380
+ns5:OwnedAssets
+2022-10-02
+2023-10-01
+01240380
+ns5:OwnedAssets
+2021-10-02
+2022-10-01
+01240380
+ns5:LeasedAssets
+2022-10-02
+2023-10-01
+01240380
+ns5:LeasedAssets
+2021-10-02
+2022-10-01
+01240380
+11
+2022-10-02
+2023-10-01
+01240380
+11
+2021-10-02
+2022-10-01
+01240380
+ns5:HirePurchaseContracts
+2022-10-02
+2023-10-01
+01240380
+ns5:HirePurchaseContracts
+2021-10-02
+2022-10-01
+01240380
+ns5:LandBuildings
+2022-10-01
+01240380
+ns5:ShortLeaseholdAssets
+ns5:LandBuildings
+2022-10-01
+01240380
+ns5:PlantMachinery
+2022-10-01
+01240380
+ns5:LandBuildings
+2022-10-02
+2023-10-01
+01240380
+ns5:LandBuildings
+2023-10-01
+01240380
+ns5:ShortLeaseholdAssets
+ns5:LandBuildings
+2023-10-01
+01240380
+ns5:PlantMachinery
+2023-10-01
+01240380
+ns5:LandBuildings
+2022-10-01
+01240380
+ns5:ShortLeaseholdAssets
+ns5:LandBuildings
+2022-10-01
+01240380
+=== page 5 ===
+ns5:PlantMachinery
+2022-10-01
+01240380
+ns5:FurnitureFittings
+2022-10-01
+01240380
+ns5:MotorVehicles
+2022-10-01
+01240380
+ns5:ComputerEquipment
+2022-10-01
+01240380
+ns5:FurnitureFittings
+2023-10-01
+01240380
+ns5:MotorVehicles
+2023-10-01
+01240380
+ns5:ComputerEquipment
+2023-10-01
+01240380
+ns5:FurnitureFittings
+2022-10-01
+01240380
+ns5:MotorVehicles
+2022-10-01
+01240380
+ns5:ComputerEquipment
+2022-10-01
+01240380
+ns5:PlantMachinery
+ns5:LeasedAssetsHeldAsLessee
+2022-10-01
+01240380
+ns5:MotorVehicles
+ns5:LeasedAssetsHeldAsLessee
+2022-10-01
+01240380
+ns5:LeasedAssetsHeldAsLessee
+2022-10-01
+01240380
+ns5:PlantMachinery
+ns5:LeasedAssetsHeldAsLessee
+2022-10-02
+2023-10-01
+01240380
+ns5:MotorVehicles
+ns5:LeasedAssetsHeldAsLessee
+2022-10-02
+2023-10-01
+01240380
+ns5:LeasedAssetsHeldAsLessee
+2022-10-02
+2023-10-01
+01240380
+ns5:PlantMachinery
+ns5:LeasedAssetsHeldAsLessee
+2023-10-01
+01240380
+ns5:MotorVehicles
+ns5:LeasedAssetsHeldAsLessee
+2023-10-01
+01240380
+ns5:LeasedAssetsHeldAsLessee
+2023-10-01
+01240380
+ns5:PlantMachinery
+ns5:LeasedAssetsHeldAsLessee
+2022-10-01
+01240380
+=== page 6 ===
+ns5:MotorVehicles
+ns5:LeasedAssetsHeldAsLessee
+2022-10-01
+01240380
+ns5:LeasedAssetsHeldAsLessee
+2022-10-01
+01240380
+ns5:CostValuation
+2022-10-01
+01240380
+ns5:Subsidiary1
+2022-10-02
+2023-10-01
+01240380
+ns5:Subsidiary1
+1
+2022-10-02
+2023-10-01
+01240380
+ns5:CurrentFinancialInstruments
+ns5:WithinOneYear
+2023-10-01
+01240380
+ns5:CurrentFinancialInstruments
+ns5:WithinOneYear
+2022-10-01
+01240380
+ns5:Non-currentFinancialInstruments
+ns5:BetweenOneTwoYears
+2023-10-01
+01240380
+ns5:Non-currentFinancialInstruments
+ns5:BetweenOneTwoYears
+2022-10-01
+01240380
+ns5:Non-currentFinancialInstruments
+ns5:BetweenTwoFiveYears
+2023-10-01
+01240380
+ns5:Non-currentFinancialInstruments
+ns5:BetweenTwoFiveYears
+2022-10-01
+01240380
+ns5:HirePurchaseContracts
+ns5:CurrentFinancialInstruments
+ns5:WithinOneYear
+2023-10-01
+01240380
+ns5:HirePurchaseContracts
+ns5:CurrentFinancialInstruments
+ns5:WithinOneYear
+2022-10-01
+01240380
+ns5:BetweenOneFiveYears
+ns5:HirePurchaseContracts
+2023-10-01
+01240380
+ns5:BetweenOneFiveYears
+ns5:HirePurchaseContracts
+2022-10-01
+01240380
+ns5:HirePurchaseContracts
+2023-10-01
+01240380
+ns5:HirePurchaseContracts
+2022-10-01
+01240380
+ns5:WithinOneYear
+2023-10-01
+01240380
+=== page 7 ===
+ns5:WithinOneYear
+2022-10-01
+01240380
+ns5:BetweenOneFiveYears
+2023-10-01
+01240380
+ns5:BetweenOneFiveYears
+2022-10-01
+01240380
+ns5:AllPeriods
+2023-10-01
+01240380
+ns5:AllPeriods
+2022-10-01
+01240380
+ns5:Secured
+2023-10-01
+01240380
+ns5:Secured
+2022-10-01
+01240380
+ns5:AcceleratedTaxDepreciationDeferredTax
+2023-10-01
+01240380
+ns5:AcceleratedTaxDepreciationDeferredTax
+2022-10-01
+01240380
+ns5:DeferredTaxation
+2022-10-01
+01240380
+ns5:DeferredTaxation
+2022-10-02
+2023-10-01
+01240380
+ns5:DeferredTaxation
+2023-10-01
+01240380
+ns5:RevaluationReserve
+2022-10-01
+01240380
+ns5:CapitalRedemptionReserve
+2022-10-01
+REGISTERED NUMBER: 
+01240380
+(England and Wales) 
+Morris & Co. (Handlers) Limited
+Strategic Report, Report of the Directors and
+ Financial Statements For The Year Ended 1 October 2023
+Morris & Co. (Handlers) Limited (Registered number: 01240380)
+Contents of the Financial Statements
+For The Year Ended 1 October 2023
+Page
+Company Information  
+1
+Strategic Report  
+2
+Report of the Directors  
+4
+Report of the Independent Auditors  
+5
+Statement of Comprehensive Income 
+8
+Balance Sheet  
+9
+Statement of Changes in Equity  
+10
+Cash Flow Statement  
+11
+Notes to the Cash Flow Statement  
+12
+=== page 8 ===
+Notes to the Financial Statements 
+13
+Morris & Co. (Handlers) Limited
+Company Information
+For The Year Ended 1 October 2023
+DIRECTORS:
+A E Morris
+S A Morris
+T E Morris
+D S Morris
+REGISTERED OFFICE:
+The Water Tower
+J3 Business Park
+Carr Hill, Balby
+Doncaster
+South Yorkshire
+DN4 8DE
+REGISTERED NUMBER:
+01240380
+(England and Wales) 
+AUDITORS:
+Kingswood Allotts Limited, Statutory Auditor
+Chartered Accountants
+Sidings Court
+Lakeside
+Doncaster
+South Yorkshire
+DN4 5NU
+Page 1
+Morris & Co. (Handlers) Limited (Registered number: 01240380)
+Strategic Report
+For The Year Ended 1 October 2023
+The directors present their strategic report for the year ended 1 October 2023. 
+REVIEW OF BUSINESS
+The 2023 profit before tax increased to £2,389,533 from £1,945,915 in the year ending 1 October 2022.
+The capital and reserves at the end of the year amounted to  £5,774,036 (2022 £5,230,893).
+The directors consider the level of activity and year end position to be satisfactory.
+PRINCIPAL RISKS AND UNCERTAINTIES
+Within the commercial activities the main risk facing the company are the fluctuations in commodity prices which impacts on margins and liquidity 
+risk.
+SECTION 172(1) STATEMENT
+Morris & Co (Handlers) Limited is strategically operated by the Board of Directors, we make strategic decisions to enable the business to grow and 
+develop. We aim to develop the company to and ensure that the decision making process provides benefit to employees and stakeholders while 
+fairness is maintained.
+Engaging With Stakeholders
+Our key stakeholders and the ways in which we engage with them are as follows:
+Employees
+The company relies on staff to ensure production levels and production quality is maintained. Staff are remunerated at the relevant level dependent 
+on role, qualifications and experience. Staff in key roles are involved in decision making processes to ensure they represent interests, increase 
+communication and align expectations within the business.
+Customers
+We strive to maintain a high level of service and quality. We promote and pursue feedback from customers to ensure that levels are achieved and 
+maintained.
+Suppliers
+Supply chain is vital to ensure service and quality. We maintain positive relationships with key suppliers to ensure this is retained.
+Our Community
+We take any community feedback very seriously and take action where any issues have been reported.
+Our Planet
+We always try to be environmentally friendly in how we operate. We engage with specialists, to monitor and understand our energy consumption. 
+With more informed knowledge this allows the board to make more energy efficient decisions for both energy usage and emissions.
+KEY PERFORMANCE INDICATORS
+During the year the company employed 62 people (60 in  2022)  producing a turnover of £46,308,161 (2022 £46,969,257). The turnover shows a 
+decrease of 1.4% compared with the previous year.
+Page 2
+Morris & Co. (Handlers) Limited (Registered number: 01240380)
+Strategic Report
+For The Year Ended 1 October 2023
+STREAMLINED ENERGY AND CARBON REPORTING
+UK Greenhouse gas emissions and energy use data for the period 2 October 2022 to 1 October 2023
+Consumption
+=== page 9 ===
+Conversion Factor
+CO2 Emissions 
+Combustion of gas own use
+-
+-
+-
+Consumption of fuel for the purpose of transport (Litres)
+516,421
+2.72417
+1,406,820
+Consumption of electricity (kWh)
+3,716,294
+0.20496
+761,690
+Consumption of fuel for the purpose of own use (Litres)
+156,195
+2.48
+387,190
+2,555,700
+ON BEHALF OF THE BOARD:
+D S Morris
+- Director 
+1 July 2024
+Page 3
+Morris & Co. (Handlers) Limited (Registered number: 01240380)
+Report of the Directors
+For The Year Ended 1 October 2023
+The directors present their report with the financial statements of the company for the year ended 1 October 2023. 
+PRINCIPAL ACTIVITY
+The principal activity of the company in the year under review was that of the sale of salvaged and reclaimed materials. 
+DIVIDENDS
+The total distribution of interim dividends for the year ended 1 October 2023 was £1,246,875  (2022: £1,000,000).
+The directors recommend that no final dividend be paid.
+FUTURE DEVELOPMENTS
+The directors constantly review opportunities to improve profitability and performance  including production efficiencies.
+During the prior year, the company formed an overseas subsidiary incorporated in the Netherlands. The company remained inactive for the year 
+ended 1 October 2023.
+DIRECTORS
+The directors shown below have held office during the whole of the period from 2 October 2022 to the date of this report. 
+A E Morris
+S A Morris
+T E Morris
+D S Morris
+STATEMENT OF DIRECTORS' RESPONSIBILITIES
+The directors are responsible for preparing the Strategic Report, the Report of the Directors and the financial statements in accordance with 
+applicable law and regulations. 
+Company law requires the directors to prepare financial statements for each financial year.  Under that law the directors have elected to prepare the 
+financial statements in accordance with United Kingdom Generally Accepted Accounting Practice (United Kingdom Accounting Standards and 
+applicable law), including Financial Reporting Standard 102 'The Financial Reporting Standard applicable in the UK and Republic of Ireland'. Under 
+company law the directors must not approve the financial statements unless they are satisfied that they give a true and fair view of the state of 
+affairs of the company and of the profit or loss of the company for that period.  In preparing these financial statements, the directors are required to: 
+-
+select suitable accounting policies and then apply them consistently; 
+-
+make judgements and accounting estimates that are reasonable and prudent; 
+-
+state whether applicable accounting standards have been followed, subject to any material departures disclosed and explained in the financial 
+statements; 
+-
+prepare the financial statements on the going concern basis unless it is inappropriate to presume that the company will continue in business. 
+The directors are responsible for keeping adequate accounting records that are sufficient to show and explain the company's transactions and 
+disclose with reasonable accuracy at any time the financial position of the company and enable them to ensure that the financial statements comply 
+with the Companies Act 2006. They are also responsible for safeguarding the assets of the company and hence for taking reasonable steps for the 
+prevention and detection of fraud and other irregularities. 
+STATEMENT AS TO DISCLOSURE OF INFORMATION TO AUDITORS
+So far as the directors are aware, there is no relevant audit information (as defined by Section 418 of the Companies Act 2006) of which the 
+company's auditors are unaware, and each director has taken all the steps that he ought to have taken as a director in order to make himself aware 
+of any relevant audit information and to establish that the company's auditors are aware of that information. 
+AUDITORS
+The auditors,  Kingswood Allotts Limited, Statutory Auditor, will be proposed for re-appointment at the forthcoming Annual General Meeting.
+=== page 10 ===
+ON BEHALF OF THE BOARD:
+D S Morris
+- Director 
+1 July 2024
+Page 4
+Report of the Independent Auditors to the Members of
+Morris & Co. (Handlers) Limited
+Opinion
+We have audited the financial statements of Morris & Co. (Handlers) Limited (the 'company') for the year ended 1 October 2023 which comprise the 
+Statement of Comprehensive Income, Balance Sheet, Statement of Changes in Equity, Cash Flow Statement and Notes to the Cash Flow 
+Statement, Notes to the Financial Statements, including a summary of significant accounting policies. The financial reporting framework that has 
+been applied in their preparation is applicable law and United Kingdom Accounting Standards, including Financial Reporting Standard 102 'The 
+Financial Reporting Standard applicable in the UK and Republic of Ireland' (United Kingdom Generally Accepted Accounting Practice). 
+In our opinion the financial statements: 
+-
+give a true and fair view of the state of the company's affairs as at 1 October 2023 and of its profit for the year then ended; 
+-
+have been properly prepared in accordance with United Kingdom Generally Accepted Accounting Practice; and 
+-
+have been prepared in accordance with the requirements of the Companies Act 2006. 
+Basis for opinion
+We conducted our audit in accordance with International Standards on Auditing (UK) (ISAs (UK)) and applicable law. Our responsibilities under 
+those standards are further described in the Auditors' responsibilities for the audit of the financial statements section of our report.  We are 
+independent of the company in accordance with the ethical requirements that are relevant to our audit of the financial statements in the UK, 
+including the FRC's Ethical Standard, and we have fulfilled our other ethical responsibilities in accordance with these requirements.  We believe 
+that the audit evidence we have obtained is sufficient and appropriate to provide a basis for our opinion. 
+Conclusions relating to going concern
+In auditing the financial statements, we have concluded that the directors' use of the going concern basis of accounting in the preparation of the 
+financial statements is appropriate. 
+Based on the work we have performed, we have not identified any material uncertainties relating to events or conditions that, individually or 
+collectively, may cast significant doubt on the company's ability to continue as a going concern for a period of at least twelve months from when the 
+financial statements are authorised for issue. 
+Our responsibilities and the responsibilities of the directors with respect to going concern are described in the relevant sections of this report. 
+Other information
+The directors are responsible for the other information. The other information comprises the information in the Strategic Report and the Report of 
+the Directors, but does not include the financial statements and our Report of the Auditors thereon. 
+Our opinion on the financial statements does not cover the other information and, except to the extent otherwise explicitly stated in our report, we 
+do not express any form of assurance conclusion thereon. 
+In connection with our audit of the financial statements, our responsibility is to read the other information and, in doing so, consider whether the 
+other information is materially inconsistent with the financial statements or our knowledge obtained in the audit or otherwise appears to be 
+materially misstated. If we identify such material inconsistencies or apparent material misstatements, we are required to determine whether this 
+gives rise to a material misstatement in the financial statements themselves. If, based on the work we have performed, we conclude that there is a 
+material misstatement of this other information, we are required to report that fact.  We have nothing to report in this regard. 
+Opinions on other matters prescribed by the Companies Act 2006
+In our opinion, based on the work undertaken in the course of the audit:
+-
+the information given in the Strategic Report and the Report of the Directors for the financial year for which the financial statements are 
+prepared is consistent with the financial statements; and 
+-
+the Strategic Report and the Report of the Directors have been prepared in accordance with applicable legal requirements. 
+Matters on which we are required to report by exception
+In the light of the knowledge and understanding of the company and its environment obtained in the course of the audit, we have not identified 
+material misstatements in the Strategic Report or the Report of the Directors. 
+We have nothing to report in respect of the following matters where the Companies Act 2006 requires us to report to you if, in our opinion: 
+-
+adequate accounting records have not been kept, or returns adequate for our audit have not been received from branches not visited by us; or 
+-
+the financial statements are not in agreement with the accounting records and returns; or 
+-
+certain disclosures of directors' remuneration specified by law are not made; or 
+-
+we have not received all the information and explanations we require for our audit. 
+Responsibilities of directors
+As explained more fully in the Statement of Directors' Responsibilities set out on page four, the directors are responsible for the preparation of the 
+financial statements and for being satisfied that they give a true and fair view, and for such internal control as the directors determine necessary to 
+enable the preparation of financial statements that are free from material misstatement, whether due to fraud or error. 
+In preparing the financial statements, the directors are responsible for assessing the company's ability to continue as a going concern, disclosing, 
+as applicable, matters related to going concern and using the going concern basis of accounting unless the directors either intend to liquidate the 
+company or to cease operations, or have no realistic alternative but to do so. 
+Page 5
+=== page 11 ===
+Report of the Independent Auditors to the Members of
+Morris & Co. (Handlers) Limited
+Auditors' responsibilities for the audit of the financial statements
+Our objectives are to obtain reasonable assurance about whether the financial statements as a whole are free from material misstatement, whether 
+due to fraud or error, and to issue a Report of the Auditors that includes our opinion.  Reasonable assurance is a high level of assurance, but is not 
+a guarantee that an audit conducted in accordance with ISAs (UK) will always detect a material misstatement when it exists. Misstatements can 
+arise from fraud or error and are considered material if, individually or in the aggregate, they could reasonably be expected to influence the 
+economic decisions of users taken on the basis of these financial statements. 
+Irregularities, including fraud, are instances of non-compliance with laws and regulations. We design procedures in line with our responsibilities, 
+outlined above, to detect material misstatements in respect of irregularities, including fraud. The extent to which our procedures are capable of 
+detecting irregularities, including fraud is detailed below:
+- the engagement partner ensured that the engagement team collectively had the appropriate competence, capabilities and skills to identify or 
+recognise non-compliance with applicable laws and regulations;
+- we identified the laws and regulations applicable to the company through discussions with directors and other management, and from our 
+commercial knowledge and experience of the sector;
+- we focused on specific laws and regulations which we considered may have a direct material effect on the financial statements or the operations 
+of the company, including the Companies Act 2006, taxation legislation, employment, environmental (including Scrap Metal Dealers Act 2013 
+(England & Wales only)) and health and safety legislation;
+- we assessed the extent of compliance with the laws and regulations identified above through making enquiries of management and inspecting 
+legal correspondence; and
+- identified laws and regulations were communicated within the audit team regularly and the team remained alert to instances of non-compliance 
+throughout the audit.
+We assessed the susceptibility of the company’s financial statements to material misstatement, including obtaining an understanding of how fraud 
+might occur, by:
+- making enquiries of management as to where they considered there was susceptibility to fraud, their knowledge of actual, suspected and alleged 
+fraud; and
+- considering the internal controls in place to mitigate risks of fraud and non-compliance with laws and regulations.
+To address the risk of fraud through management bias and override of controls, we:
+- performed analytical procedures to identify any unusual or unexpected relationships;
+- tested journal entries to identify unusual transactions; and
+- investigated the rationale behind significant or unusual transactions.
+In response to the risk of irregularities and non-compliance with laws and regulations, we designed procedures which included, but were not limited 
+to:
+- agreeing financial statement disclosures to underlying supporting documentation;
+- enquiring of management as to actual and potential litigation and claims; and
+- reviewing correspondence with HMRC, relevant regulators including the Health and Safety Executive, and the company’s legal advisors.
+Because of the inherent limitations of an audit, there is a risk that we will not detect all irregularities, including those leading to a material 
+misstatement in the financial statements or non-compliance with regulation.  This risk increases the more that compliance with a law or regulation is 
+removed from the events and transactions reflected in the financial statements, as we will be less likely to become aware of instances of 
+non-compliance. The risk is also greater regarding irregularities occurring due to fraud rather than error, as fraud involves intentional concealment, 
+forgery, collusion, omission or misrepresentation.
+A further description of our responsibilities for the audit of the financial statements is located on the Financial Reporting Council's website at 
+www.frc.org.uk/auditorsresponsibilities. This description forms part of our Report of the Auditors. 
+Page 6
+Report of the Independent Auditors to the Members of
+Morris & Co. (Handlers) Limited
+Use of our report
+This report is made solely to the company's members, as a body, in accordance with Chapter 3 of Part 16 of the Companies Act 2006. Our audit 
+work has been undertaken so that we might state to the company's members those matters we are required to state to them in a Report of the 
+Auditors and for no other purpose. To the fullest extent permitted by law, we do not accept or assume responsibility to anyone other than the 
+company and the company's members as a body, for our audit work, for this report, or for the opinions we have formed. 
+Mark Garrison BCom FCA DChA
+(Senior Statutory Auditor) 
+for and on behalf of 
+Kingswood Allotts Limited, Statutory Auditor
+Chartered Accountants
+Sidings Court
+Lakeside
+Doncaster
+South Yorkshire
+DN4 5NU
+1 July 2024
+Page 7
+Morris & Co. (Handlers) Limited (Registered number: 01240380)
+Statement of Comprehensive
+Income
+For The Year Ended 1 October 2023
+2023
+2022
+Notes
+=== page 12 ===
+£   
+£   
+TURNOVER
+3
+46,308,161
+46,969,257
+Cost of sales
+39,911,911
+41,645,622
+GROSS PROFIT
+6,396,250
+5,323,635
+Administrative expenses
+3,480,238
+3,022,080
+OPERATING PROFIT
+5
+2,916,012
+2,301,555
+Interest receivable and similar income 
+9,890
+10,799
+2,925,902
+2,312,354
+Interest payable and similar expenses 
+6
+536,369
+366,439
+PROFIT BEFORE TAXATION 
+2,389,533
+1,945,915
+Tax on profit
+7
+599,515
+(
+189,680
+)
+PROFIT FOR THE FINANCIAL YEAR 
+1,790,018
+2,135,595
+OTHER COMPREHENSIVE INCOME
+-
+-
+TOTAL COMPREHENSIVE INCOME FOR THE YEAR 
+1,790,018
+2,135,595
+The notes form part of these financial statements
+Page 8
+Morris & Co. (Handlers) Limited (Registered number: 01240380)
+Balance Sheet
+1 October 2023
+2023
+2022
+Notes
+£   
+£   
+£   
+£   
+FIXED ASSETS
+Tangible assets
+9
+13,034,346
+11,592,573
+Investments
+10
+375
+375
+13,034,721
+11,592,948
+CURRENT ASSETS
+=== page 13 ===
+Stocks
+11
+6,841,503
+5,170,238
+Debtors
+12
+8,053,126
+9,370,499
+Cash in hand
+800,753
+1,263,191
+15,695,382
+15,803,928
+CREDITORS
+Amounts falling due within one year 
+13
+18,931,331
+18,329,581
+NET CURRENT LIABILITIES
+(
+3,235,949
+)
+(
+2,525,653
+)
+TOTAL ASSETS LESS CURRENT LIABILITIES 
+9,798,772
+9,067,295
+CREDITORS
+Amounts falling due after more than one year 
+14
+(
+2,311,017
+)
+(
+2,522,403
+)
+PROVISIONS FOR LIABILITIES
+18
+(
+1,713,719
+)
+(
+1,313,999
+)
+NET ASSETS
+5,774,036
+5,230,893
+CAPITAL AND RESERVES
+Called up share capital
+19
+1,000
+1,000
+Revaluation reserve
+20
+283,424
+274,365
+Capital redemption reserve
+20
+250
+250
+Retained earnings
+20
+5,489,362
+4,955,278
+SHAREHOLDERS' FUNDS
+5,774,036
+5,230,893
+The financial statements were approved by the Board of Directors and authorised for issue on 
+1 July 2024
+=== page 14 ===
+and were signed on its behalf by: 
+D S Morris
+- Director 
+The notes form part of these financial statements
+Page 9
+Morris & Co. (Handlers) Limited (Registered number: 01240380)
+Statement of Changes in Equity
+For The Year Ended 1 October 2023
+Called up
+Capital
+share
+Retained
+Revaluation
+redemption
+Total
+capital
+earnings
+reserve
+reserve
+equity
+£   
+£   
+£   
+£   
+£   
+Balance at 2 October 2021
+250
+3,694,186
+400,612
+250
+4,095,298
+Changes in equity
+Issue of share capital
+750
+-
+-
+-
+750
+Dividends
+-
+(
+1,000,000
+)
+-
+-
+(
+1,000,000
+)
+Total comprehensive income
+-
+2,261,092
+(126,247
+)
+-
+2,134,845
+Balance at 1 October 2022
+1,000
+4,955,278
+274,365
+250
+5,230,893
+Changes in equity
+Dividends
+-
+(
+1,246,875
+)
+-
+-
+(
+=== page 15 ===
+1,246,875
+)
+Total comprehensive income
+-
+1,780,959
+9,059
+-
+1,790,018
+Balance at 1 October 2023
+1,000
+5,489,362
+283,424
+250
+5,774,036
+The notes form part of these financial statements
+Page 10
+Morris & Co. (Handlers) Limited (Registered number: 01240380)
+Cash Flow Statement
+For The Year Ended 1 October 2023
+2023
+2022
+Notes
+£   
+£   
+Cash flows from operating activities
+Cash generated from operations
+1
+4,784,584
+(
+445,376
+)
+Interest paid
+-
+(
+182,721
+)
+Interest element of hire purchase payments paid 
+-
+(
+183,718
+)
+Tax paid
+455,239
+(
+181,844
+)
+Net cash from operating activities
+5,239,823
+(
+993,659
+)
+Cash flows from investing activities
+Purchase of tangible fixed assets
+(
+2,087,966
+)
+(
+1,133,472
+)
+Purchase of fixed asset investments
+-
+(375
+)
+Sale of tangible fixed assets
+128,524
+1,058,604
+Interest received
+1,588
+10,799
+Net cash from investing activities
+=== page 16 ===
+(
+1,957,854
+)
+(
+64,444
+)
+Cash flows from financing activities
+New loans in year
+479,973
+5,009,465
+Loan repayments in year
+(
+34,742
+)
+(
+990,225
+)
+Invoice financing charges paid
+(355,363
+)
+742,410
+Capital repayments in year
+(
+1,720,120
+)
+(
+1,601,151
+)
+Amount introduced by directors
+-
+1,000
+Amount withdrawn by directors
+(1,577,786
+)
+(823,462
+)
+Interest paid
+(
+536,369
+)
+-
+Net cash from financing activities
+(
+3,744,407
+)
+2,338,037
+(Decrease)/increase in cash and cash equivalents 
+(
+462,438
+)
+1,279,934
+Cash and cash equivalents at beginning of year 
+2
+1,263,191
+(16,743
+)
+Cash and cash equivalents at end of year 
+2
+800,753
+1,263,191
+The notes form part of these financial statements
+Page 11
+Morris & Co. (Handlers) Limited (Registered number: 01240380)
+Notes to the Cash Flow Statement
+For The Year Ended 1 October 2023
+1.
+RECONCILIATION OF PROFIT BEFORE TAXATION TO CASH GENERATED FROM OPERATIONS 
+2023
+2022
+£   
+=== page 17 ===
+£   
+Profit before taxation
+2,389,533
+1,945,915
+Depreciation charges
+1,743,324
+1,508,281
+Loss on disposal of fixed assets
+98,688
+66,103
+Invoice financing charges paid
+355,363
+-
+Finance costs
+536,369
+366,439
+Finance income
+(9,890
+)
+(10,799
+)
+5,113,387
+3,875,939
+Increase in stocks
+(
+1,671,265
+)
+(
+925,762
+)
+Decrease/(increase) in trade and other debtors
+951,579
+(
+1,729,147
+)
+Increase/(decrease) in trade and other creditors
+390,883
+(
+1,666,406
+)
+Cash generated from operations 
+4,784,584
+(
+445,376
+)
+2.
+CASH AND CASH EQUIVALENTS
+The amounts disclosed on the Cash Flow Statement in respect of cash and cash equivalents are in respect of these Balance Sheet 
+amounts: 
+Year ended 1 October 2023
+1.10.23
+2.10.22
+£   
+£   
+Cash and cash equivalents
+800,753
+1,263,191
+Year ended 1 October 2022
+1.10.22
+2.10.21
+£   
+£   
+Cash and cash equivalents
+1,263,191
+612
+Bank overdrafts
+-
+(
+17,355
+)
+=== page 18 ===
+1,263,191
+(16,743
+)
+3.
+ANALYSIS OF CHANGES IN NET DEBT 
+At 2.10.22
+Cash flow
+At 1.10.23
+£   
+£   
+£   
+Net cash 
+Cash at bank and in hand
+1,263,191
+(462,438
+)
+800,753
+1,263,191
+(
+462,438
+)
+800,753
+Debt
+Finance leases
+(3,395,049
+)
+395,776
+(2,999,273
+)
+Debts falling due within 1 year
+(8,174,138
+)
+(518,569
+)
+(8,692,707
+)
+Debts falling due after 1 year
+(682,790
+)
+73,337
+(609,453
+)
+(12,251,977
+)
+(49,456
+)
+(12,301,433
+)
+Total
+(10,988,786
+)
+(511,894
+)
+(11,500,680
+)
+4.
+MAJOR NON-CASH TRANSACTIONS
+During the year the company entered into hire purchase and finance lease arrangements in respect of assets with a total capital value at 
+the inception of the leases of £1,324,345 (2022: £1,511,667).
+The notes form part of these financial statements
+Page 12
+Morris & Co. (Handlers) Limited (Registered number: 01240380)
+Notes to the Financial Statements
+For The Year Ended 1 October 2023
+1.
+STATUTORY INFORMATION
+Morris & Co. (Handlers) Limited is a 
+private company, limited by shares
+, registered in England and Wales. The company's registered 
+number and registered office address can be found on the Company Information page. 
+=== page 19 ===
+2.
+ACCOUNTING POLICIES
+Basis of preparing the financial statements
+These financial statements have been prepared in accordance with Financial Reporting Standard 102 "The Financial Reporting Standard applicable in the UK and Republic of Ireland" and the Companies Act 2006. The financial statements have been prepared under the historical cost convention as modified by the revaluation of certain assets.
+The directors are aware of the year end net current liabilities of the company and have taken steps to ensure the company  has adequate 
+financial resource to continue trading over the next twelve months . The directors have produced forecasts which show that the company 
+can continue to operate within its financial resources for twelve months from the date of this report and management accounts indicate 
+these projections should be achieved.  Consequently the directors are confident that the financial statements are properly prepared on a 
+going concern basis.
+Changes in accounting policies
+The company has taken advantage of the provisions in section 390 of the Companies Act 2006 which allow the company to make 
+accounts up to a date within seven days of the accounting reference date and consequently these financial statements are made up to 
+30th September 2023 (2022: 30th September 2022).
+Turnover
+Turnover is measured at the fair value of the consideration received or receivable, excluding discounts, rebates, value added tax and other 
+sales taxes. 
+Turnover is recognised when the company has a right to the consideration.
+Tangible fixed assets
+Depreciation is provided at the following annual rates in order to write off each asset over its estimated useful life or, if held under a finance lease, over the lease term, whichever is the shorter.
+Freehold property
+- 
+4% on cost
+Short leasehold
+- 
+at varying rates on cost
+Plant and machinery
+- 
+10% on cost
+Fixtures and fittings
+- 
+25% on cost
+Motor vehicles
+- 
+25% on cost
+Computer equipment
+- 
+33% on cost
+Investments in subsidiaries
+Investments in subsidiary undertakings are recognised at cost. 
+Investments comprise a 100% shareholding in Morris & Co (Netherlands) B.V. a company incorporated in the Netherlands.
+The company has been dormant through out the year and group accounts have not been prepared due to the immaterial amounts 
+involved.
+Stocks
+Stocks are valued at the lower of cost and net realisable value, after making due allowance for obsolete and slow moving items. 
+The disposal cost of stock waste is accounted for when the cost is incurred.
+Page 13
+continued...
+Morris & Co. (Handlers) Limited (Registered number: 01240380)
+Notes to the Financial Statements - continued
+For The Year Ended 1 October 2023
+2.
+ACCOUNTING POLICIES - continued
+Financial instruments
+The company  holds basic financial instruments as defined by FRS102. The financial assets and financial liabilities of the company and 
+their measurement basis are as follows:
+Financial assets - trade and other debtors are basic financial instruments and are debt instruments measured at amortised cost. 
+Prepayments are not financial instruments.
+Cash at bank - is classified as a basic financial instrument and is measured at face value.
+Financial liabilities - trade creditors, accruals and other creditors are financial instruments, and are measured at amortised cost. Taxation 
+and social security are not included in the financial instruments disclosure definition. Deferred income is not deemed to be a financial 
+liability, as the cash settlement has already taken place and there is an obligation to deliver services rather than cash or another financial 
+instrument.
+The company enters into foreign exchange forward contracts to manage its exposure to foreign currency risk. These derivatives are 
+measured at fair value , net of transactions costs, and are measured subsequently at amortised cost using the effective interest method.
+Taxation
+Taxation for the year comprises current and deferred tax. Tax is recognised in the Statement of Comprehensive Income, except to the 
+extent that it relates to items recognised in other comprehensive income or directly in equity.
+Current or deferred taxation assets and liabilities are not discounted.
+Current tax is recognised at the amount of tax payable using the tax rates and laws that have been enacted or substantively enacted by 
+the balance sheet date.
+=== page 20 ===
+Deferred tax
+Deferred tax is recognised in respect of all timing differences that have originated but not reversed at the balance sheet date.
+Timing differences arise from the inclusion of income and expenses in tax assessments in periods different from those in which they are 
+recognised in financial statements. Deferred tax is measured using tax rates and laws that have been enacted or substantively enacted by 
+the year end and that are expected to apply to the reversal of the timing difference.
+Unrelieved tax losses and other deferred tax assets are recognised only to the extent that it is probable that they will be recovered against 
+the reversal of deferred tax liabilities or other future taxable profits.
+Foreign currencies
+Assets and liabilities in foreign currencies are translated into sterling at the rates of exchange ruling at the balance sheet date. 
+Transactions in foreign currencies are translated into sterling at the rate of exchange ruling at the date of transaction. Exchange 
+differences are taken into account in arriving at the operating result.
+Hire purchase and leasing commitments
+Assets obtained under hire purchase contracts or finance leases are capitalised in the balance sheet.  Those held under hire purchase 
+contracts are depreciated over their estimated useful lives.  Those held under finance leases are depreciated over their estimated useful 
+lives or the lease term, whichever is the shorter. 
+The interest element of these obligations is charged to profit or loss over the relevant period. The capital element of the future payments is 
+treated as a liability. 
+Rentals paid under operating leases are charged to profit or loss on a straight line basis over the period of the lease. 
+Pension costs and other post-retirement benefits
+The company operates a defined contribution pension scheme.  Contributions payable to the company's pension scheme are charged to 
+profit or loss in the period to which they relate.
+Page 14
+continued...
+Morris & Co. (Handlers) Limited (Registered number: 01240380)
+Notes to the Financial Statements - continued
+For The Year Ended 1 October 2023
+3.
+TURNOVER
+The turnover and profit before taxation are attributable to the one principal activity of the company. 
+An analysis of turnover by geographical market is given below: 
+2023
+2022
+£   
+£   
+United Kingdom
+28,074,651
+40,509,099
+Europe
+18,233,510
+6,460,158
+46,308,161
+46,969,257
+All turnover relates to the sale of goods.
+4.
+EMPLOYEES AND DIRECTORS
+2023
+2022
+£   
+£   
+Wages and salaries
+2,448,409
+2,101,908
+Social security costs
+271,669
+235,520
+Other pension costs
+60,371
+50,628
+2,780,449
+2,388,056
+The average number of employees during the year was as follows: 
+2023
+2022
+Site operatives
+42
+41
+Administration
+20
+19
+62
+=== page 21 ===
+60
+2023
+2022
+£   
+£   
+Directors' remuneration
+186,736
+204,012
+Directors' pension contributions to money purchase schemes  
+11,825
+12,481
+The number of directors to whom retirement benefits were accruing was as follows: 
+Money purchase schemes
+1
+1
+5.
+OPERATING PROFIT
+The operating profit is stated after charging:
+2023
+2022
+£   
+£   
+Hire of plant and machinery
+731,386
+365,640
+Depreciation - owned assets
+917,575
+745,435
+Depreciation - assets on hire purchase contracts
+825,751
+762,847
+Loss on disposal of fixed assets
+98,688
+66,103
+Auditors' remuneration
+12,850
+12,850
+Other services relating to taxation 
+4,525
+3,350
+All other services
+3,600
+3,700
+Operating leases - rent   
+299,295
+249,110
+Page 15
+continued...
+Morris & Co. (Handlers) Limited (Registered number: 01240380)
+Notes to the Financial Statements - continued
+For The Year Ended 1 October 2023
+6.
+INTEREST PAYABLE AND SIMILAR EXPENSES 
+2023
+2022
+£   
+£   
+Bank loan interest
+354,618
+182,721
+Hire purchase
+181,751
+183,718
+536,369
+366,439
+7.
+TAXATION
+Analysis of the tax charge/(credit)
+The tax charge/(credit) on the profit for the year was as follows: 
+2023
+=== page 22 ===
+2022
+£   
+£   
+Current tax:
+UK corporation tax
+230,252
+35,666
+Adjustment for earlier years
+(30,457
+)
+(570,585
+)
+Total current tax
+199,795
+(
+534,919
+)
+Deferred tax
+399,720
+345,239
+Tax on profit
+599,515
+(
+189,680
+)
+UK corporation tax was charged at 
+19
+%) in 2022. 
+Reconciliation of total tax charge/(credit) included in profit and loss
+The tax assessed for the year is higher than the standard rate of corporation tax in the UK. The difference is explained below: 
+2023
+2022
+£   
+£   
+Profit before tax
+2,389,533
+1,945,915
+Profit multiplied by the standard rate of corporation tax in the UK of 
+25
+% (2022 - 
+19
+%)  
+597,383
+369,724
+Effects of:
+Expenses not deductible for tax purposes
+37,974
+24,778
+Change of tax rate   
+32,420
+85,624
+Depreciation of ineligible assets  
+-
+20,056
+Relief in relation to R&D claim  
+-
+(574,737
+)
+Enhanced capital allowance claim  
+(34,349
+)
+(94,293
+)
+Adjustment in respect of prior periods  
+(30,457
+)
+(20,832
+)
+Structures and building allowance  
+(3,456
+=== page 23 ===
+)
+-
+Total tax charge/(credit)
+599,515
+(189,680
+)
+8.
+DIVIDENDS
+2023
+2022
+£   
+£   
+Interim
+1,246,875
+1,000,000
+Page 16
+continued...
+Morris & Co. (Handlers) Limited (Registered number: 01240380)
+Notes to the Financial Statements - continued
+For The Year Ended 1 October 2023
+9.
+TANGIBLE FIXED ASSETS
+Freehold
+Short
+Plant and
+property
+leasehold
+machinery
+£   
+£   
+£   
+COST OR VALUATION
+At 2 October 2022
+1,738,174
+300,780
+14,868,019
+Additions
+-
+-
+2,720,644
+Disposals
+-
+-
+(
+1,222,869
+)
+At 1 October 2023
+1,738,174
+300,780
+16,365,794
+DEPRECIATION
+At 2 October 2022
+299,511
+101,257
+5,601,303
+Charge for year 
+53,678
+21,106
+1,324,477
+Eliminated on disposal
+-
+-
+(
+1,006,683
+)
+At 1 October 2023
+353,189
+122,363
+5,919,097
+NET BOOK VALUE
+=== page 24 ===
+At 1 October 2023
+1,384,985
+178,417
+10,446,697
+At 1 October 2022
+1,438,663
+199,523
+9,266,716
+Fixtures
+and
+Motor
+Computer
+fittings
+vehicles
+equipment
+Totals
+£   
+£   
+£   
+£   
+COST OR VALUATION
+At 2 October 2022
+473,763
+1,096,867
+143,188
+18,620,791
+Additions
+181,319
+479,927
+30,421
+3,412,311
+Disposals
+(
+17,571
+)
+(
+38,254
+)
+(
+50,784
+)
+(
+1,329,478
+)
+At 1 October 2023
+637,511
+1,538,540
+122,825
+20,703,624
+DEPRECIATION
+At 2 October 2022
+134,001
+773,140
+119,006
+7,028,218
+Charge for year 
+141,325
+184,212
+18,528
+1,743,326
+Eliminated on disposal
+(
+16,503
+)
+(
+30,073
+)
+(
+49,007
+)
+=== page 25 ===
+(
+1,102,266
+)
+At 1 October 2023
+258,823
+927,279
+88,527
+7,669,278
+NET BOOK VALUE
+At 1 October 2023
+378,688
+611,261
+34,298
+13,034,346
+At 1 October 2022
+339,762
+323,727
+24,182
+11,592,573
+Included in cost or valuation of land and buildings is freehold land of £396,230 (2022: £396,230), which is not depreciated.
+Plant and machinery includes £2,361,235 (2022: £1,553,825) for assets in the course of construction. These assets have not yet been 
+brought into use and have therefore not been depreciated.
+Page 17
+continued...
+Morris & Co. (Handlers) Limited (Registered number: 01240380)
+Notes to the Financial Statements - continued
+For The Year Ended 1 October 2023
+9.
+TANGIBLE FIXED ASSETS - continued
+Cost or valuation at 1 October 2023 is represented by:
+Freehold
+Short
+Plant and
+property
+leasehold
+machinery
+£   
+£   
+£   
+Valuation in 
+2015 
+-
+-
+800,000
+Valuation in 
+2013 
+785,000
+-
+-
+Valuation in 
+2011 
+-
+-
+460,000
+Cost
+953,174
+300,780
+15,105,794
+1,738,174
+300,780
+16,365,794
+Fixtures
+and
+Motor
+Computer
+fittings
+vehicles
+equipment
+Totals
+£   
+=== page 26 ===
+£   
+£   
+£   
+Valuation in 
+2015 
+-
+-
+-
+800,000
+Valuation in 
+2013 
+-
+-
+-
+785,000
+Valuation in 
+2011 
+-
+-
+-
+460,000
+Cost
+637,511
+1,538,540
+122,825
+18,658,624
+637,511
+1,538,540
+122,825
+20,703,624
+The land and buildings were revalued on 16th December 2013 as the directors' believed that this provided a true and fair view of their 
+value. Properties to the value of £700,000 were valued by Grice & Hunter (Chartered Surveyors) on an open market existing use basis. A 
+further property to the value of £85,000 was valued by the directors at the same time. Furthermore the directors have taken advantage of 
+the transitional provisions of FRS102 to retain the value of these at deemed cost at the transition date of 1 October 2016.
+Plant and machinery includes static plant that have been revalued by the directors at depreciated replacement cost in prior year at 
+£1,260,000.
+If property and  static plant had not been revalued they would have been included at the following historical cost.
+Freehold Property
+2023
+2022
+£
+£
+Historical cost
+1,354,672
+1,354,672
+Depreciation
+192,738
+99,773
+Net book value
+1,161,934
+1,254,899
+Plant and Machinery
+2023
+2022
+£
+£
+Historical cost
+15,950,457
+14,452,682
+Depreciation
+5,564,133
+5,276,567
+Net book value
+10,386,324
+9,176,115
+Page 18
+continued...
+Morris & Co. (Handlers) Limited (Registered number: 01240380)
+Notes to the Financial Statements - continued
+For The Year Ended 1 October 2023
+=== page 27 ===
+9.
+TANGIBLE FIXED ASSETS - continued
+Fixed assets, included in the above, which are held under hire purchase contracts are as follows: 
+Plant and
+Motor
+machinery
+vehicles
+Totals
+£   
+£   
+£   
+COST OR VALUATION
+At 2 October 2022
+8,256,331
+531,683
+8,788,014
+Additions
+797,760
+337,845
+1,135,605
+Disposals
+(
+174,993
+)
+-
+(
+174,993
+)
+At 1 October 2023
+8,879,098
+869,528
+9,748,626
+DEPRECIATION
+At 2 October 2022
+2,867,508
+267,669
+3,135,177
+Charge for year 
+693,625
+132,126
+825,751
+Eliminated on disposal
+(
+58,331
+)
+-
+(
+58,331
+)
+At 1 October 2023
+3,502,802
+399,795
+3,902,597
+NET BOOK VALUE
+At 1 October 2023
+5,376,296
+469,733
+5,846,029
+At 1 October 2022
+5,388,823
+264,014
+5,652,837
+10.
+FIXED ASSET INVESTMENTS
+Shares in
+group
+undertaking
+£   
+COST
+At 2 October 2022
+=== page 28 ===
+and 1 October 2023
+375
+NET BOOK VALUE
+At 1 October 2023
+375
+At 1 October 2022
+375
+The company's investments at the Balance Sheet date in the share capital of companies include the following: 
+Morris & Co (Netherlands) B.V.
+Registered office: 
+Singel 250 1016 AB Amsterdam 
+Nature of business: 
+Dormant
+%
+Class of shares:
+holding
+Ordinary
+100.00
+During the year ended 1 October 2022 the company formed Morris & Co (Netherlands) B.V.
+The company has not traded since incorporation.
+In view of the immaterial amounts involved group accounts have not been prepared.
+11.
+STOCKS
+2023
+2022
+£   
+£   
+Stocks
+6,841,503
+5,170,238
+Page 19
+continued...
+Morris & Co. (Handlers) Limited (Registered number: 01240380)
+Notes to the Financial Statements - continued
+For The Year Ended 1 October 2023
+12.
+DEBTORS: AMOUNTS FALLING DUE WITHIN ONE YEAR 
+2023
+2022
+£   
+£   
+Trade debtors
+6,007,611
+7,568,664
+Other debtors
+1,549,895
+972,732
+Directors' current accounts
+250,333
+-
+Tax
+-
+557,004
+Prepayments and accrued income
+245,287
+272,099
+8,053,126
+9,370,499
+13.
+CREDITORS: AMOUNTS FALLING DUE WITHIN ONE YEAR 
+2023
+2022
+£   
+£   
+Bank loans and overdrafts (see note 15) 
+4,910,000
+4,331,684
+Other loans (see note 15) 
+3,782,707
+3,842,454
+=== page 29 ===
+Hire purchase contracts  (see note 16) 
+1,297,709
+1,555,436
+Trade creditors
+8,616,613
+8,066,189
+Taxation
+185,883
+35,666
+Social security and other taxes 
+86,196
+286,763
+Other creditors
+24,992
+5,033
+Directors' current accounts
+-
+56,963
+Accruals and deferred income
+27,231
+149,393
+18,931,331
+18,329,581
+14.
+CREDITORS: AMOUNTS FALLING DUE AFTER MORE THAN ONE YEAR 
+2023
+2022
+£   
+£   
+Bank loans (see note 15) 
+584,448
+637,781
+Other loans (see note 15) 
+25,005
+45,009
+Hire purchase contracts  (see note 16) 
+1,701,564
+1,839,613
+2,311,017
+2,522,403
+15.
+LOANS
+An analysis of the maturity of loans is given below:
+2023
+2022
+£   
+£   
+Amounts falling due within one year or on demand:
+Bank loans
+4,910,000
+4,331,684
+Other loans
+3,782,707
+3,842,454
+8,692,707
+8,174,138
+Amounts falling due between one and two years:
+Bank loans
+53,333
+53,333
+Other loans - 1-2 years
+20,004
+20,004
+73,337
+73,337
+Amounts falling due between two and five years:
+Bank loans
+531,115
+160,000
+Other loans - 2-5 years
+=== page 30 ===
+5,001
+25,005
+536,116
+185,005
+Page 20
+continued...
+Morris & Co. (Handlers) Limited (Registered number: 01240380)
+Notes to the Financial Statements - continued
+For The Year Ended 1 October 2023
+15.
+LOANS - continued
+2023
+2022
+£   
+£   
+Amounts falling due in more than five years:
+Repayable by instalments
+Bank loans
+-
+424,448
+Other loans comprise an invoice discounting facility.
+16.
+LEASING AGREEMENTS
+Minimum lease payments fall due as follows: 
+Hire purchase contracts 
+2023
+2022
+£   
+£   
+Net obligations repayable:
+Within one year
+1,297,709
+1,555,436
+Between one and five years
+1,701,564
+1,839,613
+2,999,273
+3,395,049
+Non-cancellable operating 
+leases 
+2023
+2022
+£   
+£   
+Within one year
+311,215
+310,283
+Between one and five years
+536,952
+831,186
+848,167
+1,141,469
+17.
+SECURED DEBTS
+The following secured debts are included within creditors:
+2023
+2022
+£   
+£   
+Bank loans
+5,494,448
+4,969,465
+Hire purchase contracts
+2,999,273
+3,395,049
+Invoice Discounting
+3,762,703
+3,822,450
+12,256,424
+12,186,964
+=== page 31 ===
+The bank loans are secured against the business property and additionally there is a charge over the other assets of the company. Further 
+security over the bank loans  is provided by personal guarantees from the directors amounting to £300,000.
+The bank loan comprises:
+i) a 60 month £637,782 term loan at a variable interest rate of LIBOR plus margin at 2.75%. The bank loan is repayable by monthly 
+instalments and is due to be repaid in full by October 2026.
+ii) £4,856,666 of trade loans at a variable interest rate of LIBOR plus margin at 2.75%. The trade loans are repayable in full 90 days after 
+drawdown.
+Finance leases and hire purchase creditors are secured on the assets concerned.
+The invoice discounting facility is secured by an all asset debenture.
+Page 21
+continued...
+Morris & Co. (Handlers) Limited (Registered number: 01240380)
+Notes to the Financial Statements - continued
+For The Year Ended 1 October 2023
+18.
+PROVISIONS FOR LIABILITIES
+2023
+2022
+£   
+£   
+Deferred tax
+Accelerated capital allowances
+1,713,719
+1,313,999
+Deferred
+tax
+£   
+Balance at 2 October 2022
+1,313,999
+Provided during year
+399,720
+Change in rate
+Balance at 1 October 2023
+1,713,719
+Deferred tax has been provided at 25% (2022: 25%).  Approximately  £145,000  (2022 £95,000) of the above  is expected to reverse within 
+one year.
+19.
+CALLED UP SHARE CAPITAL
+The allotted, issued and fully paid share capital of the company is as follows:
+The shares have a nominal value of £1 each.
+2023
+2022
+£
+£
+740 Ordinary A Shares of £1 each
+740
+740
+75 Ordinary B Shares of £1 each
+ 75
+75
+25 Ordinary C Shares of £1 each
+ 25
+25
+160 ordinary D Shares of £1 each
+160
+160
+1,000       
+1,000       
+20.
+RESERVES
+Capital
+Retained
+Revaluation
+redemption
+earnings
+reserve
+reserve
+Totals
+£   
+£   
+=== page 32 ===
+£   
+£   
+At 2 October 2022
+4,955,278
+274,365
+250
+5,229,893
+Profit for the year 
+1,790,018
+1,790,018
+Dividends
+(
+1,246,875
+)
+(
+1,246,875
+)
+Transfer
+(9,059
+)
+9,059
+-
+-
+At 1 October 2023
+5,489,362
+283,424
+250
+5,773,036
+21.
+CAPITAL COMMITMENTS
+2023
+2022
+£   
+£   
+Contracted but not provided for in the
+financial statements
+327,110
+412,638
+Page 22
+continued...
+Morris & Co. (Handlers) Limited (Registered number: 01240380)
+Notes to the Financial Statements - continued
+For The Year Ended 1 October 2023
+22.
+RELATED PARTY DISCLOSURES
+During the year, the company paid expenses on behalf of Director A of £131,621 (2022: £140,778) and made payments to Director A of 
+£79,750 (2022: £87,000). Dividends totalling £84,375 (2022: £100,000) reduced amounts owed by Director A and amounts owed by 
+Director A totalling £100,000 (2022: £160,000) were transferred to other shareholders. Interest totalling £2,054 (2022: £2,811) was 
+charged to Director A in line with HMRC BIK rates. At the year end, Director A owed the company £29,686 (2022: £636).
+During the year, the company paid expenses on behalf of Director B of £326,641 (2022: £114,721) and made payments to Director B of 
+£137,500 (2022: £150,000). Dividends totalling £416,250 (2022: £370,000) reduced amounts owed by Director B and amounts owed to 
+Director B totalling £100,000 (2022: £120,000) were transferred to other shareholders. Interest totalling £2,864 (2022: £158) was charged 
+to Director B in line with HMRC BIK rates. At the year end, Director B owed the company £109,191 (2022: company owed director 
+£41,564).
+During the year, the company paid expenses on behalf of Director C of £302,858 (2022: £175,564) and made payments to Director C of 
+£137,500 (2022: £151,560). Dividends totalling £416,250 (2022: £370,000) reduced amounts owed by Director C and amounts owed to 
+Director C totalling £100,000 (2022: £40,000) were transferred to other shareholders. Interest totalling £3,385 (2022: £870) was charged to 
+Director C in line with HMRC BIK rates. At the year end, Director C owed the company £112,458 (2022: company owed director £15,035).
+All director balances were repaid within 9 months of the balance sheet date and are unsecured and repayable on demand.
+During the year, the company paid expenses on behalf of other shareholders of £428,697 (2022: £147,394) and made payments to other 
+shareholders of £33,220 (2022: £36,240). Dividends totalling £330,000 (2022: £160,000) reduced amounts owed by other shareholders 
+and amounts owed by other shareholders totalling £100,000 (2022: £Nil) were transferred to other shareholders. At the year end, other 
+shareholders owed the company £26,885 (2022: company owed other shareholders £5,033). These amounts are interest free, unsecured 
+and repayable on demand. Overdrawn shareholder balances were repaid within 9 months of the balance sheet date.
+During the year, the company paid expenses on behalf of subsidiaries of £84,408 (2022: £375). At the year end, subsidiaries owed the 
+company £84,783 (2022: £375). These amounts are interest free, unsecured and repayable on demand.
+During the year, the company made sales of £32,615 (2022: £854,934) to entities under common control and purchases of £1,034,809 
+(2022: £163,443) from entities under common control. The company paid expenses on behalf of entities under common control of 
+£318,319 (2022: £346,792), collected receipts of £132,846 (2022: £125,000) and made payments of £683,952 (2022: £120,000). At the 
+year end, entities under common control owed the company £1,058,892 (2022: £1,191,661). These amounts are interest free, unsecured 
+=== page 33 ===
+and repayable on demand.
+Page 23

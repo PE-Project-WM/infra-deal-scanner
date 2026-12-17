@@ -42,8 +42,8 @@
   "Building railways": 15,
   "Building bridges and tunnels": 14,
   "Cargo handling at airports": 13,
-  "Rail freight": 12,
   "Airport storage": 12,
+  "Rail freight": 12,
   "Cargo handling at ports": 11,
   "Airports and air transport services": 9,
   "Pipelines": 6,
@@ -54,9 +54,9 @@
   "Railway stations": 1
  },
  "confidence": {
-  "Low": 237,
-  "High": 27,
-  "Medium": 15
+  "Low": 214,
+  "Medium": 33,
+  "High": 32
  },
  "built": "2026-12-17"
 }
