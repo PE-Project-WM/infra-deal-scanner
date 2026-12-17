@@ -1,5 +1,4 @@
-grid_heat: 20 holding companies read so far
-Read 1950 scanned filings: turnover for 1508, operating profit for 1227, activity for 1570
-OCR: figures filled for 8 scanned filings; 21 could not be read
+Read 2672 scanned filings: turnover for 1764, operating profit for 1422, activity for 2126
+OCR: figures filled for 29 scanned filings; 72 could not be read
 Hand corrections applied to 0 filings
-grid_heat: 33 UK holding companies, 33 read now, 13 file group accounts
+grid_heat: 25 UK holding companies, 14 read now, 38 file group accounts
