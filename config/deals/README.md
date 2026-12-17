@@ -13,7 +13,8 @@ codes or add the deal targets by name in the deep pass.
 ## Valuation benchmarks found (for the deep pass price ranges)
 - Grid contractors: EV/EBITDA about 3.8x (Mitie / ESM Power, stated by business-sale.com) to about 8.7x (Renew /
   Excalon: up to £26m on an EBITDA floor of £3m, own arithmetic from the Yorkshire Post report).
-- Heat networks: about £0.52m per MW of heat (£225m for Equans' 12 networks, 432MW of heat; rough, the price also
+- Heat networks: about £0.60m per MW of heat (enterprise value about £260m for Equans' 12 networks, 432MW of heat,
+  per Bouygues' market filing of 18 Sep 2023; the £225m in the press is a headline figure; rough, the price also
   covers cooling and electricity). Smart meters: about £333 per installed meter (£900m for 2.7m, Iberdrola).
 - Waste: listed European specialty-waste companies at 5.5–6.6x 2025E EV/EBITDA, median 6.1x (Raymond James,
   Fall 2025). Water deals worldwide averaged about 10.8x EBITDA in 2025 (Roland Berger, May 2026; small sample).
