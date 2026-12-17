@@ -1,2 +1,6 @@
-CompanyNumber,filed,made_up_to,profit_before_tax,profit_before_tax_prior,cash,cash_prior,net_assets,net_assets_prior,employees,employees_prior,staff_costs,staff_costs_prior,amortisation,amortisation_prior,depreciation,depreciation_prior,currency,format
-06366153,2026-09-25,2025-12-31,1384333.0,1284974.0,1124143.0,998218.0,11419332.0,10400958.0,58.0,65.0,7354181.0,7799409.0,1693.0,0.0,2439332.0,2769457.0,GBP,ixbrl
+CompanyNumber,filed,made_up_to,format,profit_before_tax,profit_before_tax_prior,cash,cash_prior,net_assets,net_assets_prior,employees,employees_prior,staff_costs,staff_costs_prior,amortisation,amortisation_prior,depreciation,depreciation_prior,currency
+01708481,2026-09-14,2025-12-31,pdf,,,,,,,,,,,,,,,
+03592271,2026-12-15,2026-03-31,pdf,,,,,,,,,,,,,,,
+04544886,2026-02-24,2025-09-30,ixbrl,4476608.0,2958637.0,1062955.0,1203068.0,5197391.0,5271656.0,66.0,61.0,4425221.0,3810225.0,5127.0,6408.0,511764.0,473609.0,GBP
+05787755,2026-12-09,2025-12-31,ixbrl,3325410.0,3129386.0,2099722.0,1437611.0,9934974.0,7483523.0,91.0,75.0,9450883.0,8522057.0,,,345738.0,192123.0,GBP
+02796345,2026-12-15,2025-12-31,pdf,,,,,,,,,,,,,,,

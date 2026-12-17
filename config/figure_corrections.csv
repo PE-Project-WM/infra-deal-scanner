@@ -80,3 +80,18 @@ NI620995,GCU (UK) LIMITED,2026-11-11,ebitda_basis,Operating profit + D&A (checke
 06797181,BISTECH GROUP PLC,2026-12-14,ebitda_basis,Operating profit + D&A (checked against the filing),
 06797181,BISTECH GROUP PLC,2026-12-14,cash,778048,Consolidated balance sheet (plus £7.6m current asset investments)
 06797181,BISTECH GROUP PLC,2026-12-14,net_assets,6902119,Consolidated balance sheet
+03592271,TELECOMMUNICATIONS MANAGEMENT LIMITED,2026-12-15,turnover,15343286,Year to 31 Mar 2026 (P&L)
+03592271,TELECOMMUNICATIONS MANAGEMENT LIMITED,2026-12-15,turnover_prior,10647182,P&L comparative
+03592271,TELECOMMUNICATIONS MANAGEMENT LIMITED,2026-12-15,operating_profit,5430848,P&L
+03592271,TELECOMMUNICATIONS MANAGEMENT LIMITED,2026-12-15,ebitda,5450789,"Operating profit + depreciation 19,941 (fixed assets note)"
+03592271,TELECOMMUNICATIONS MANAGEMENT LIMITED,2026-12-15,ebitda_basis,Operating profit + D&A (checked against the filing),
+05787755,NOMIOS UK&I LIMITED,2026-12-09,turnover,41456025,Year to 31 Dec 2025 (P&L); down from £52.5m as licence sales fell
+05787755,NOMIOS UK&I LIMITED,2026-12-09,turnover_prior,52470035,P&L comparative
+05787755,NOMIOS UK&I LIMITED,2026-12-09,operating_profit,3193223,P&L
+05787755,NOMIOS UK&I LIMITED,2026-12-09,ebitda,3538961,"Operating profit + depreciation 345,738 (operating profit note)"
+05787755,NOMIOS UK&I LIMITED,2026-12-09,ebitda_basis,Operating profit + D&A (checked against the filing),
+02796345,ARELION UK LTD,2026-12-15,turnover,34401347,Year to 31 Dec 2025 (P&L)
+02796345,ARELION UK LTD,2026-12-15,turnover_prior,33038961,P&L comparative
+02796345,ARELION UK LTD,2026-12-15,operating_profit,315823,P&L
+02796345,ARELION UK LTD,2026-12-15,ebitda,1102336,"Operating profit + depreciation 786,513 (operating profit note)"
+02796345,ARELION UK LTD,2026-12-15,ebitda_basis,Operating profit + D&A (checked against the filing),
