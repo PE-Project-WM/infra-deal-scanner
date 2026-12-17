@@ -19,3 +19,7 @@ NI020460,MCALLISTER BROS LIMITED,2026-08-12,turnover,40166797,"Accounts cover 16
 NI020460,MCALLISTER BROS LIMITED,2026-08-12,operating_profit,4083867,"16-month operating profit £5,445,156, scaled to 12 months"
 NI020460,MCALLISTER BROS LIMITED,2026-08-12,ebitda,5540792,"16-month EBITDA £7,387,722 (operating profit + D&A), scaled to 12 months"
 NI020460,MCALLISTER BROS LIMITED,2026-08-12,ebitda_basis,"Operating profit + D&A, 16-month period scaled to 12 months",
+01886862,P A WRIGHT & SONS LIMITED,2025-12-19,ebitda,12842072,"Group operating profit 9,795,006 + depreciation of owned assets 1,583,636 + assets under finance leases 1,463,430 (year to 31 Mar 2025)"
+01886862,P A WRIGHT & SONS LIMITED,2025-12-19,ebitda_basis,Operating profit + D&A (read by hand from the group accounts),
+SC683607,SHARP GROUP LTD,2025-12-22,ebitda,5430784,"Group operating profit 4,161,533 + depreciation 1,269,251 (year to 30 Apr 2025)"
+SC683607,SHARP GROUP LTD,2025-12-22,ebitda_basis,Operating profit + D&A (read by hand from the group accounts),
