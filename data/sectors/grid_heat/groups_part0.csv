@@ -1,35 +1,107 @@
-CompanyNumber,accounts_type,accounts_filed,accounts_kind,format,error,ebitda,ebitda_basis,in_size_band,ebitda_margin,turnover_growth,status,CompanyName,made_up_to,employees,employees_prior,cash,cash_prior,net_assets,net_assets_prior,currency,activity_text
-00211475,AA,2026-05-29,group,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",JAMES FISHER AND SONS PUBLIC LIMITED COMPANY,2025-12-31,,,,,,,,
-00650447,AA,2026-02-19,group,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",RENEW HOLDINGS PLC.,2025-09-30,,,,,,,,
-02366942,AA,2026-06-03,group,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",NORTHERN ELECTRIC PLC,2025-12-31,,,,,,,,
-02565379,AA,2026-09-11,full,pdf,,402531.0,Operating profit + D&A (OCR),True,0.011,0.305,Shortlist,ERIC WRIGHT CIVIL ENGINEERING LIMITED,2025-12-31,,,2658171.0,,549550.0,,,
-02841234,AA,2026-09-14,group,pdf,,9084000.0,Operating profit + D&A (OCR),False,0.03,0.023,Outside size band,ERIC WRIGHT GROUP LIMITED,2025-12-31,,,11033000.0,,108771000.0,,,
-03186121,AA,2026-10-25,full,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",GB GAS HOLDINGS LIMITED,2025-12-31,,,,,,,,
-03270696,AA,2026-11-05,audit-exemption-subsiduary,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",NORTHERN POWERGRID UK HOLDINGS,2025-12-31,,,,,,,,
-03626335,AA,2026-03-03,group,pdf,,2082851.0,Operating profit + D&A (OCR),True,0.081,0.452,Shortlist,FIELD SYSTEMS DESIGNS HOLDINGS LIMITED,2025-05-31,,,3244355.0,,4127088.0,,,
-04222730,AA,2026-09-21,full,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",INEXUS GROUP (HOLDINGS) LIMITED,2025-12-31,,,,,,,,
-05477660,AA,2025-12-09,full,pdf,,13503000.0,"ESTIMATE: operating profit only (OCR, no D&A found)",True,0.675,0.333,Shortlist,LEEP UTILITIES HOLDINGS LIMITED,2025-03-31,,,685126000.0,,,,,
-05777713,AA,2026-09-15,full,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",ZOOM GAS PIPELINES LIMITED,2025-12-31,,,,,,,,
-06166762,AA,2026-08-26,full,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",SUPERIOR ACQUISITIONS LIMITED,2025-08-31,,,,,,,,
-06729159,AA,2025-12-10,full,pdf,,,Not available,False,,0.101,Outside size band,LEEP HOLDINGS (UTILITIES) LIMITED,2025-03-31,,,185943.0,,,,,
-07306419,AA,2026-08-20,group,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",UK POWER NETWORKS SERVICES HOLDINGS LIMITED,2026-03-31,,,,,,,,
-08246423,AA,2026-09-21,full,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",BUUK INFRASTRUCTURE NO 1 LIMITED,2025-12-31,,,,,,,,
-08359703,AA,2026-05-11,full,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",GREENCOAT UK WIND HOLDCO LIMITED,2025-12-31,,,,,,,,
-08929438,AA,2026-03-02,audit-exemption-subsiduary,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",AMEON UTILITIES (HOLDINGS) LIMITED,2025-03-31,,,,,,,,
-09844502,AA,2026-09-24,full,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",REPONO HOLDCO 1 LIMITED,2025-12-31,,,,,,,,
-10566393,AA,2026-10-07,full,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",IPSUM GROUP LIMITED,2025-12-31,,,,,,,,
-10934840,AA,2026-07-21,group,pdf,,4215000.0,Operating profit + D&A (OCR),True,0.039,0.047,Shortlist,LSRM HOLDINGS LTD,2025-12-31,,,13429000.0,,,,,
-11243426,AA,2026-10-06,full,pdf,,-9500156.0,Operating profit + D&A (OCR),False,-1.195,0.609,Outside size band,IPSUM UTILITIES LIMITED,2025-12-31,,,9646422.0,,24724044.0,,,
-11652524,AA,2026-08-09,group,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",EDINGHO BIDCO LIMITED,2026-03-31,,,,,,,,
-12400846,AA,2026-02-26,dormant,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",FSD GROUP LIMITED,2025-05-31,,,,,,,,
-12418760,AA,2025-09-30,small,ixbrl,,,Not available,False,,,"Digital accounts, turnover not found",OSMOSE EUROPE LIMITED,2024-12-31,2.0,2.0,126170.0,264530.0,-974905.0,-147896.0,GBP,voltage scanning services
-13912967,AA,2026-07-10,group,pdf,,3282726.0,Operating profit + D&A (OCR),True,0.049,0.371,Shortlist,BASINGSTOKE BIDCO LIMITED,2026-03-31,,,20485216.0,,521781713.0,,,
-14484630,AA,2026-04-13,full,pdf,,-4918.0,"ESTIMATE: operating profit only (OCR, no D&A found)",False,-0.03,0.003,Outside size band,ALCONEX HOLDINGS LIMITED,2025-09-30,,,,,-902998.0,,,
-14607427,AA,2026-10-06,full,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",HYDRO BIDCO LIMITED,2025-12-31,,,,,,,,
-15927322,AA,2025-12-19,total-exemption-full,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",OHMS UKCO LIMITED,2025-03-31,,,,,,,,
-17052633,,,,,no accounts document,,Not available,False,,,No accounts found,MARYLAND GROUP HOLDINGS LIMITED,,,,,,,,,
-17543310,,,,,no accounts document,,Not available,False,,,No accounts found,PRESTIGE PIPELAYING (HOLDINGS) LTD,,,,,,,,,
-NI053763,AA,2026-10-07,dormant,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",NORTHERN IRELAND GAS TRANSMISSION HOLDINGS LIMITED,2026-03-31,,,,,,,,
-NI644158,AA,2026-10-07,dormant,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",WTL HOLDINGS LIMITED,2026-03-31,,,,,,,,
-SC117119,AA,2026-08-03,group,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",SSE PLC,2026-03-31,,,,,,,,
-SC546714,AA,2025-12-12,full,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",LAST MILE (OWN AND MANAGE) LIMITED,2025-03-31,,,,,,,,
+CompanyNumber,accounts_type,accounts_filed,accounts_kind,format,error,ebitda,ebitda_basis,in_size_band,ebitda_margin,turnover_growth,status,CompanyName,made_up_to,employees,employees_prior,cash,cash_prior,net_assets,net_assets_prior,currency,activity_text,staff_costs,staff_costs_prior,turnover,turnover_prior,operating_profit,operating_profit_prior,figures_source
+00211475,AA,2026-05-29,group,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",JAMES FISHER AND SONS PUBLIC LIMITED COMPANY,2025-12-31,,,,,,,,,,,,,,,
+00650447,AA,2026-02-19,group,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",RENEW HOLDINGS PLC.,2025-09-30,,,,,,,,,,,,,,,
+02366942,AA,2026-06-03,group,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",NORTHERN ELECTRIC PLC,2025-12-31,,,,,,,,,,,,,,,
+02565379,AA,2026-09-11,full,pdf,,402531.0,Operating profit + D&A (OCR),True,0.011,0.305,Shortlist,ERIC WRIGHT CIVIL ENGINEERING LIMITED,2025-12-31,,,2658171.0,,549550.0,,,,,,35147573.0,26937443.0,383005.0,,"OCR, check"
+02841234,AA,2026-09-14,group,pdf,,9084000.0,Operating profit + D&A (OCR),False,0.03,0.023,Outside size band,ERIC WRIGHT GROUP LIMITED,2025-12-31,,,11033000.0,,108771000.0,,,,,,298491000.0,291774000.0,8347000.0,,"OCR, check"
+03186121,AA,2026-10-25,full,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",GB GAS HOLDINGS LIMITED,2025-12-31,,,,,,,,,,,,,,,
+03270696,AA,2026-11-05,audit-exemption-subsiduary,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",NORTHERN POWERGRID UK HOLDINGS,2025-12-31,,,,,,,,,,,,,,,
+03626335,AA,2026-03-03,group,pdf,,2082851.0,Operating profit + D&A (OCR),True,0.081,0.452,Shortlist,FIELD SYSTEMS DESIGNS HOLDINGS LIMITED,2025-05-31,,,3244355.0,,4127088.0,,,,,,25849328.0,17806547.0,1913422.0,,"OCR, check"
+04222730,AA,2026-09-21,full,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",INEXUS GROUP (HOLDINGS) LIMITED,2025-12-31,,,,,,,,,,,,,,,
+05477660,AA,2025-12-09,full,pdf,,13503000.0,"ESTIMATE: operating profit only (OCR, no D&A found)",True,0.675,0.333,Shortlist,LEEP UTILITIES HOLDINGS LIMITED,2025-03-31,,,685126000.0,,,,,,,,20000000.0,15000000.0,13503000.0,,"OCR, check"
+05777713,AA,2026-09-15,full,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",ZOOM GAS PIPELINES LIMITED,2025-12-31,,,,,,,,,,,,,,,
+06166762,AA,2026-08-26,full,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",SUPERIOR ACQUISITIONS LIMITED,2025-08-31,,,,,,,,,,,,,,,
+06729159,AA,2025-12-10,full,pdf,,,Not available,False,,0.101,Outside size band,LEEP HOLDINGS (UTILITIES) LIMITED,2025-03-31,,,185943.0,,,,,,,,2924732.0,2655481.0,,,"OCR, check"
+07306419,AA,2026-08-20,group,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",UK POWER NETWORKS SERVICES HOLDINGS LIMITED,2026-03-31,,,,,,,,,,,,,,,
+08246423,AA,2026-09-21,full,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",BUUK INFRASTRUCTURE NO 1 LIMITED,2025-12-31,,,,,,,,,,,,,,,
+08359703,AA,2026-05-11,full,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",GREENCOAT UK WIND HOLDCO LIMITED,2025-12-31,,,,,,,,,,,,,,,
+08929438,AA,2026-03-02,audit-exemption-subsiduary,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",AMEON UTILITIES (HOLDINGS) LIMITED,2025-03-31,,,,,,,,,,,,,,,
+09844502,AA,2026-09-24,full,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",REPONO HOLDCO 1 LIMITED,2025-12-31,,,,,,,,,,,,,,,
+10566393,AA,2026-10-07,full,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",IPSUM GROUP LIMITED,2025-12-31,,,,,,,,,,,,,,,
+10934840,AA,2026-07-21,group,pdf,,4215000.0,Operating profit + D&A (OCR),True,0.039,0.047,Shortlist,LSRM HOLDINGS LTD,2025-12-31,,,13429000.0,,,,,,,,106793000.0,102044000.0,4157000.0,,"OCR, check"
+11243426,AA,2026-10-06,full,pdf,,-9500156.0,Operating profit + D&A (OCR),False,-1.195,0.609,Outside size band,IPSUM UTILITIES LIMITED,2025-12-31,,,9646422.0,,24724044.0,,,,,,7946932.0,4937866.0,-10303098.0,,"OCR, check"
+11652524,AA,2026-08-09,group,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",EDINGHO BIDCO LIMITED,2026-03-31,,,,,,,,,,,,,,,
+12400846,AA,2026-02-26,dormant,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",FSD GROUP LIMITED,2025-05-31,,,,,,,,,,,,,,,
+12418760,AA,2025-09-30,small,ixbrl,,,Not available,False,,,"Digital accounts, turnover not found",OSMOSE EUROPE LIMITED,2024-12-31,2.0,2.0,126170.0,264530.0,-974905.0,-147896.0,GBP,voltage scanning services,,,,,,,
+13912967,AA,2026-07-10,group,pdf,,3282726.0,Operating profit + D&A (OCR),True,0.049,0.371,Shortlist,BASINGSTOKE BIDCO LIMITED,2026-03-31,,,20485216.0,,521781713.0,,,,,,66575676.0,48546983.0,-34834413.0,,"OCR, check"
+14484630,AA,2026-04-13,full,pdf,,-4918.0,"ESTIMATE: operating profit only (OCR, no D&A found)",False,-0.03,0.003,Outside size band,ALCONEX HOLDINGS LIMITED,2025-09-30,,,,,-902998.0,,,,,,164500.0,163948.0,-4918.0,,"OCR, check"
+14607427,AA,2026-10-06,full,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",HYDRO BIDCO LIMITED,2025-12-31,,,,,,,,,,,,,,,
+15927322,AA,2025-12-19,total-exemption-full,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",OHMS UKCO LIMITED,2025-03-31,,,,,,,,,,,,,,,
+NI053763,AA,2026-10-07,dormant,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",NORTHERN IRELAND GAS TRANSMISSION HOLDINGS LIMITED,2026-03-31,,,,,,,,,,,,,,,
+NI644158,AA,2026-10-07,dormant,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",WTL HOLDINGS LIMITED,2026-03-31,,,,,,,,,,,,,,,
+SC117119,AA,2026-08-03,group,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",SSE PLC,2026-03-31,,,,,,,,,,,,,,,
+SC546714,AA,2025-12-12,full,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",LAST MILE (OWN AND MANAGE) LIMITED,2025-03-31,,,,,,,,,,,,,,,
+00492042,AA,2026-07-26,group,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",J. MURPHY & SONS LIMITED,2025-12-31,,,,,,,,,,,,,,,
+01350468,AA,2026-09-14,group,pdf,,7195000.0,Operating profit + D&A (OCR),False,0.024,0.023,Outside size band,HENMEAD LIMITED,2025-12-31,,,18597000.0,,112287000.0,,,,,,298491000.0,291774000.0,6458000.0,,"OCR, check"
+02366995,AA,2026-06-21,full,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",YORKSHIRE ELECTRICITY GROUP PLC,2025-12-31,,,,,,,,,,,,,,,
+02612105,AA,2026-09-16,group,pdf,,73822000.0,Operating profit + D&A (OCR),True,0.436,0.063,Shortlist,ESP UTILITIES GROUP LIMITED,2025-12-31,,,53618000.0,,,,,,,,169237000.0,159200000.0,60424000.0,,"OCR, check"
+03003570,AA,2026-08-20,audit-exemption-subsiduary,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",UK POWER NETWORKS SERVICES (ASSET MANAGEMENT) LIMITED,2026-03-31,,,,,,,,,,,,,,,
+03189877,AA,2026-08-19,audit-exemption-subsiduary,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",UK POWER NETWORKS SERVICES (DEVELOPMENT) LIMITED,2026-03-31,,,,,,,,,,,,,,,
+03271033,AA,2026-10-02,full,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",NORTHERN POWERGRID LIMITED,2025-12-31,,,,,,,,,,,,,,,
+03922153,AA,2026-06-20,audit-exemption-subsiduary,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",CENTRICA OVERSEAS HOLDINGS LIMITED,2025-12-31,,,,,,,,,,,,,,,
+04452715,AA,2026-08-26,full,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",ALLIANCE BOOTS HOLDINGS LIMITED,2025-08-31,,,,,,,,,,,,,,,
+05495293,AA,2026-09-21,full,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",INEXUS CONNECTIONS LIMITED,2025-12-31,,,,,,,,,,,,,,,
+05777905,AA,2026-09-16,full,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",ZOOM INFRASTRUCTURE LIMITED,2025-12-31,,,,,,,,,,,,,,,
+06490828,AA,2026-09-08,group,pdf,,2407196.0,Operating profit + D&A (OCR),True,0.027,0.084,Shortlist,CERES ENERGY LIMITED,2025-12-31,,,16891143.0,,7795344.0,,,,,,89905812.0,82902949.0,2004101.0,,"OCR, check"
+06740084,AA,2026-10-16,group,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",CLARKSON EVANS HOLDINGS LIMITED,2025-09-30,,,,,,,,,,,,,,,
+08155146,AA,2026-08-24,full,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",WBA ACQUISITIONS UK HOLDCO 7 LIMITED,2025-08-31,,,,,,,,,,,,,,,
+08246443,AA,2026-09-21,group,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",BUUK INFRASTRUCTURE NO 2 LIMITED,2025-12-31,,,,,,,,,,,,,,,
+08876169,AA,2026-09-11,group,pdf,,29718984.0,Operating profit + D&A (OCR),True,0.736,0.011,Shortlist,DEKA ENERGY ASSOCIATES LIMITED,2025-12-31,,,22195423.0,,-27847273.0,,,,,,40361144.0,39927690.0,25183290.0,,"OCR, check"
+09415041,AA,2026-02-26,group,ixbrl,,4600547.0,ESTIMATE: operating profit only (no D&A tagged),True,0.038,0.097,Shortlist,FERNS GROUP LIMITED,2025-05-31,0.0,0.0,11954.0,20740.0,1310322.0,1333777.0,GBP,that of a civil engineering contractor,0.0,0.0,121629434.0,110852550.0,4600547.0,4798975.0,"FROM TEXT, check"
+09869339,AA,2026-07-10,full,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",JAMES FISHER HOLDINGS UK LIMITED,2025-12-31,,,,,,,,,,,,,,,
+10742452,AA,2026-11-19,audit-exemption-subsiduary,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",LEEP UTILITIES LIMITED,2026-03-31,,,,,,,,,,,,,,,
+11051639,AA,2026-08-10,group,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",VIA NOVUS LIMITED,2025-12-31,,,,,,,,,,,,,,,
+11516577,AA,2026-11-25,micro-entity,ixbrl,,,Not available,False,,,"Digital accounts, turnover not found",C. & P. GROUP HOLDINGS LIMITED,2025-12-31,6.0,6.0,,,57065.0,22703.0,GBP,,,,,,,,
+11773668,AA,2026-09-22,full,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",EQUITIX RORY LIMITED,2025-12-31,,,,,,,,,,,,,,,
+12412264,AA,2026-11-13,full,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",TARANIS MIDCO LIMITED,2026-03-31,,,,,,,,,,,,,,,
+12428321,AA,2026-11-13,full,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",TARANIS BIDCO LIMITED,2026-03-31,,,,,,,,,,,,,,,
+13925034,AA,2026-10-06,group,pdf,,3772418.0,Operating profit + D&A (OCR),True,0.043,0.234,Shortlist,CLARKSON EVANS GROUP LIMITED,2025-09-30,,,1523590.0,,2613473.0,,,,,,88017961.0,71312213.0,3049500.0,,"OCR, check"
+14544462,AA,2026-07-15,audit-exemption-subsiduary,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",PORTCHESTER EQUITY LIMITED,2025-09-30,,,,,,,,,,,,,,,
+15365408,AA,2026-10-06,full,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",JAMES FISHER HOLDINGS LIMITED,2025-12-31,,,,,,,,,,,,,,,
+15975351,AA,2026-03-11,dormant,ixbrl,,,Not available,False,,,"Digital accounts, turnover not found",AMEON UTILITIES GROUP (2024) LIMITED,2024-09-30,,,,,,,GBP,,,,,,,,
+17054373,,,,,no accounts document,,Not available,False,,,No accounts found,MARYLAND 1951 LIMITED,,,,,,,,,,,,,,,,
+NI053757,AA,2026-10-07,dormant,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",PREMIER TRANSMISSION HOLDINGS LIMITED,2026-03-31,,,,,,,,,,,,,,,
+NI067348,AA,2026-08-20,group,pdf,,7617000.0,Operating profit + D&A (OCR),True,0.491,0.163,Shortlist,BELFAST GAS TRANSMISSION FINANCING PLC,2026-03-31,,,19442000.0,,-82527000.0,,,,,,15522000.0,13347000.0,6542000.0,,"OCR, check"
+NI644237,AA,2026-08-19,group,pdf,,4371000.0,Operating profit + D&A (OCR),True,0.408,-0.014,Shortlist,WEST TRANSMISSION FINANCING PLC,2026-03-31,,,2358000.0,,-51416000.0,,,,,,10704000.0,10854000.0,571000.0,,"OCR, check"
+SC293480,AA,2025-12-12,group,pdf,,102372000.0,Operating profit + D&A (OCR),True,0.533,0.183,Shortlist,LAST MILE INFRASTRUCTURE LIMITED,2025-03-31,,,8184000.0,,701170000.0,,,,,,191948000.0,162243000.0,77226000.0,,"OCR, check"
+00637820,,,,,no accounts document,,Not available,False,,,No accounts found,,,,,,,,,,,,,,,,,
+02366867,AA,2026-08-20,audit-exemption-subsiduary,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",UK POWER NETWORKS SERVICES (SOUTH EAST) LIMITED,2026-03-31,,,,,,,,,,,,,,,
+02367004,AA,2026-09-28,full,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",NATIONAL GRID HOLDINGS ONE PLC,2026-03-31,,,,,,,,,,,,,,,
+02732620,AA,2026-07-26,group,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",DRILTON LIMITED,2025-12-31,,,,,,,,,,,,,,,
+03033654,AA,2026-06-10,group,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",CENTRICA PLC,2025-12-31,,,,,,,,,,,,,,,
+03227432,AA,2026-05-14,full,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",YORKSHIRE POWER GROUP LIMITED,2025-12-31,,,,,,,,,,,,,,,
+03476201,AA,2026-06-08,group,pdf,,432238000.0,"ESTIMATE: operating profit only (OCR, no D&A found)",False,0.386,-0.155,Outside size band,NORTHERN POWERGRID HOLDINGS COMPANY,2025-12-31,,,27427000.0,,-3179830000.0,,,,,,1118707000.0,1324476000.0,432238000.0,,"OCR, check"
+04031152,AA,2026-07-27,group,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",NATIONAL GRID PLC,2026-03-31,,,,,,,,,,,,,,,
+05168477,AA,2026-02-06,group,pdf,,7966918.0,Operating profit + D&A (OCR),True,0.111,0.104,Shortlist,WINGATE LIMITED,2025-09-30,,,9765328.0,,30312234.0,,,,,,71870117.0,65072623.0,7551182.0,,"OCR, check"
+05625463,AA,2026-10-25,audit-exemption-subsiduary,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",CENTRICA HOLDINGS LIMITED,2025-12-31,,,,,,,,,,,,,,,
+06166738,AA,2026-08-24,full,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",WBA INTERNATIONAL LIMITED,2025-08-31,,,,,,,,,,,,,,,
+06684480,AA,2026-11-19,audit-exemption-subsiduary,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",LEEP UTILITIES ELECTRICITY LIMITED,2026-03-31,,,,,,,,,,,,,,,
+07115370,AA,2026-07-10,group,pdf,,6585000.0,"ESTIMATE: operating profit only (OCR, no D&A found)",True,0.066,0.024,Shortlist,BUCKLAND GROUP LIMITED,2025-09-30,,,22401000.0,,,,,,,,99660000.0,97296000.0,6585000.0,,"OCR, check"
+08169384,AA,2026-08-21,full,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",NATIONAL GRID INTERCONNECTOR HOLDINGS LIMITED,2026-03-31,,,,,,,,,,,,,,,
+08318092,AA,2026-03-09,group,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",GREENCOAT UK WIND PLC,2025-12-31,,,,,,,,,,,,,,,
+08876173,AA,2026-09-11,full,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",DEKA ENERGY ENTERPRISES LIMITED,2025-12-31,,,,,,,,,,,,,,,
+09780437,AA,2026-07-04,full,pdf,,,Not available,False,,2.368,Outside size band,ENVISION ENERGY UK COE LTD,2024-12-31,,,475505.0,,,,,,,,7292941.0,2165672.0,,,"OCR, check"
+10004236,AA,2026-06-24,group,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",YÜ GROUP PLC,2025-12-31,,,,,,,,,,,,,,,
+10933801,AA,2026-09-15,full,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",ESPUG FINANCE LIMITED,2025-12-31,,,,,,,,,,,,,,,
+11227977,AA,2026-11-13,group,pdf,,3163290.0,"ESTIMATE: operating profit only (OCR, no D&A found)",True,0.079,-0.068,Shortlist,MATRIX NETWORKS GROUP LIMITED,2026-03-31,,,6433116.0,,28466924.0,,,,,,40127529.0,43059931.0,3163290.0,,"OCR, check"
+11534385,AA,2025-12-15,group,pdf,,98950000.0,Operating profit + D&A (OCR),True,0.516,0.183,Shortlist,LAST MILE INFRASTRUCTURE GROUP LIMITED,2025-03-31,,,13259000.0,,358047000.0,,,,,,191948000.0,162243000.0,70514000.0,,"OCR, check"
+11788743,AA,2026-09-22,full,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",EQUITIX RORY MIDCO LIMITED,2025-12-31,,,,,,,,,,,,,,,
+12415435,AA,2026-11-13,full,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",TARANIS PARENTCO LIMITED,2026-03-31,,,,,,,,,,,,,,,
+13179183,AA,2025-12-18,group,ixbrl,,799506.0,ESTIMATE: operating profit only (no D&A tagged),True,0.048,-0.168,Shortlist,AMEON UTILITIES (GROUP) LIMITED,2025-03-31,3.0,4.0,652.0,1004.0,5634346.0,7195012.0,GBP,that of a holding company,0.0,0.0,16799252.0,20190036.0,799506.0,970540.0,"FROM TEXT, check"
+13935953,AA,2026-07-10,group,pdf,,3145586.0,Operating profit + D&A (OCR),True,0.047,0.371,Shortlist,BASINGSTOKE TOPCO LIMITED,2026-03-31,,,20485216.0,,-354219375.0,,,,,,66575676.0,48546983.0,-34971553.0,,"OCR, check"
+14607415,AA,2026-10-06,full,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",HYDRO MIDCO LIMITED,2025-12-31,,,,,,,,,,,,,,,
+15509906,AA,2026-03-28,audit-exemption-subsiduary,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",EXCALON HOLDINGS LIMITED,2025-09-30,,,,,,,,,,,,,,,
+16550485,AA,2026-09-29,dormant,ixbrl,,,Not available,False,,,"Digital accounts, turnover not found",CERES ENERGY TRUSTEE LIMITED,2025-12-31,,,,,0.0,,GBP,activities of other holding companies n,,,,,,,
+17340521,,,,,no accounts document,,Not available,False,,,No accounts found,THE ERIC WRIGHT TRUSTEE COMPANY LIMITED,,,,,,,,,,,,,,,,
+NI053759,AA,2026-08-20,group,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",MUTUAL ENERGY LIMITED,2026-03-31,,,,,,,,,,,,,,,
+NI067681,AA,2026-10-07,dormant,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",BELFAST GAS TRANSMISSION HOLDINGS LIMITED,2026-03-31,,,,,,,,,,,,,,,
+NI696994,AA,2026-08-24,full,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",MOYLE HOLDINGS NO.2 LIMITED,2026-03-31,,,,,,,,,,,,,,,
+SC455073,AA,2025-12-12,full,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",LAST MILE INFRASTRUCTURE HOLDCO LIMITED,2025-03-31,,,,,,,,,,,,,,,
+00553535,AA,2025-10-16,full,pdf,,-10232000.0,"ESTIMATE: operating profit only (OCR, no D&A found)",False,-0.022,0.09,Outside size band,TOTALENERGIES MARKETING UK LIMITED,2024-12-31,,,3795000.0,,,,,,,,470420000.0,431598000.0,-10232000.0,,"OCR, check"
+02796628,AA,2026-08-04,full,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",UNIPER UK LIMITED,2025-12-31,,,,,,,,,,,,,,,
+07351242,AA,2026-09-21,full,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",MITIE TREASURY MANAGEMENT LIMITED,2026-03-31,,,,,,,,,,,,,,,
+08804424,AA,2026-10-12,full,pdf,,3693000.0,Operating profit + D&A (OCR),False,0.396,-0.231,Outside size band,VINCI ENERGIES UK HOLDING LIMITED,2025-12-31,,,,,79321000.0,,,,,,9332000.0,12143000.0,3640000.0,,"OCR, check"
+10260164,AA,2025-12-12,audit-exemption-subsiduary,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",M GROUP (SERVICES) LIMITED,2025-03-31,,,,,,,,,,,,,,,
+13812665,AA,2026-04-12,full,pdf,,,Not available,False,,,"PDF scan, OCR could not read the figures",ERSA THREE LIMITED,2025-12-31,,,,,,,,,,,,,,,
+17052633,,,,,no accounts document,,Not available,False,,,No accounts found,MARYLAND GROUP HOLDINGS LIMITED,,,,,,,,,,,,,,,,
+17543310,,,,,no accounts document,,Not available,False,,,No accounts found,PRESTIGE PIPELAYING (HOLDINGS) LTD,,,,,,,,,,,,,,,,
