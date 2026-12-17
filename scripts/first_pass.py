@@ -242,6 +242,12 @@ def score_sector(sector):
              for _, r in D.iterrows()]
     D['relevance'] = [c[0] for c in calls]
     D['relevance_reason'] = [c[1] for c in calls]
+    FC = f'{ROOT}/config/sectors/{sector}_checked.csv'   # figures checked by hand against the filing; only that filing counts
+    if os.path.exists(FC):
+        K = pd.read_csv(FC, dtype={'CompanyNumber': str, 'filed': str})
+        for _, k in K.iterrows():
+            m = (D['CompanyNumber'] == k['CompanyNumber']) & (D['accounts_filed'].astype(str) == k['filed'])
+            D.loc[m, 'figures_source'] = D.loc[m, 'figures_source'].astype(str) + f" (corrected by hand: checked against the filing, {k['checked_on']})"
     MC = f'{ROOT}/config/sectors/{sector}_calls.csv'   # sector calls made by hand (deep pass) override the automatic call
     if os.path.exists(MC):
         M = pd.read_csv(MC, dtype={'CompanyNumber': str}).drop_duplicates('CompanyNumber', keep='last').set_index('CompanyNumber')
