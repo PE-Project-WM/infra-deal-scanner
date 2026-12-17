@@ -1,7 +1,7 @@
 CompanyNumber,CompanyName,segment,call,type,why
 13992749,TC MORAY EAST OFTO LIMITED,Electricity transmission (incl. offshore transmission owners),IN,project_company,Deal target (INPP stake sales 2024-25); not caught by the code filters
 14668032,AURORA UTILITIES (ELECTRICITY) LIMITED,Electricity distribution networks,IN,network_owner,Deal target (controlling stake sold Jul 2024)
-14963156,PINNACLE POWER SOLUTIONS LIMITED,Heat networks and cooling,IN,network_owner,Deal target (DIF majority stake Apr 2023)
+14963156,PINNACLE POWER SOLUTIONS LIMITED,Heat networks and cooling,IN,network_owner,Name match turned out to be a small unrelated company (checked 17 Dec 2026); kept here so the check is recorded
 04611637,ESM POWER LIMITED,Building electricity networks,IN,contractor,Deal target (Mitie Jul 2024)
 08191027,RENDESCO LIMITED,Heat networks and cooling,IN,network_owner,Deal target (Pioneer Point majority stake May 2026); registered as engineering consultancy
 13296183,OCU HORNBILL GROUP LIMITED,Building electricity networks,IN,contractor,Deal target (Hornbill to OCU Jul 2023); registered under another code
