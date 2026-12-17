@@ -6,15 +6,15 @@ History: 263 companies with years read
 grid_heat: 16 owners checked by hand
 {
  "sector": "grid_heat",
- "universe": 2200,
+ "universe": 2208,
  "accounts_read": 889,
  "read_by_ocr": 379,
  "status": {
-  "PDF scan (check by hand or OCR later)": 965,
+  "PDF scan (check by hand or OCR later)": 972,
   "Shortlist": 459,
   "Outside size band": 346,
   "PDF scan, OCR could not read the figures": 188,
-  "Digital accounts, turnover not found": 157,
+  "Digital accounts, turnover not found": 158,
   "In band, EBITDA unknown": 53,
   "Watchlist (loss-making)": 31,
   "No accounts found": 1
@@ -78,4 +78,4 @@ Built 2026-12-17. Same scoring as digital (method v4) with each sector's setting
 
 | Sector | Companies under the codes | Accounts read (of which by OCR) | In the £10-250m band | Ranked (profitable, in sector) | Realistic targets | of which IN the thesis | Loss-making | Needs a sector check |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| grid_heat | 2200 | 889 (379) | 543 | 39 | 18 | 10 | 7 | 3 |
+| grid_heat | 2208 | 889 (379) | 543 | 39 | 18 | 10 | 7 | 3 |
