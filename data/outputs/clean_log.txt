@@ -1,6 +1,6 @@
 Universe widened by 2858 companies under the extra industry codes
-OCR: figures filled for 604 scanned filings; 234 could not be read
-Hand corrections applied to 30 filings
+OCR: figures filled for 602 scanned filings; 234 could not be read
+Hand corrections applied to 32 filings
 Candidates to clean: 1308
 status
 Shortlist                  1014
@@ -85,23 +85,23 @@ Companies with a number to check: 41
 850/1308 | 14.9 min
 875/1308 | 15.3 min
 900/1308 | 15.8 min
-925/1308 | 16.2 min
-950/1308 | 16.6 min
-975/1308 | 17.0 min
-1000/1308 | 17.3 min
-1025/1308 | 17.7 min
-1050/1308 | 18.1 min
-1075/1308 | 18.4 min
-1100/1308 | 18.7 min
-1125/1308 | 19.0 min
-1150/1308 | 19.4 min
-1175/1308 | 19.7 min
-1200/1308 | 20.0 min
-1225/1308 | 20.2 min
-1250/1308 | 20.6 min
-1275/1308 | 21.0 min
-1300/1308 | 21.3 min
-1308/1308 | 21.4 min
+925/1308 | 18.2 min
+950/1308 | 18.6 min
+975/1308 | 19.0 min
+1000/1308 | 19.4 min
+1025/1308 | 19.7 min
+1050/1308 | 20.1 min
+1075/1308 | 20.4 min
+1100/1308 | 20.7 min
+1125/1308 | 24.1 min
+1150/1308 | 24.4 min
+1175/1308 | 24.7 min
+1200/1308 | 25.0 min
+1225/1308 | 25.3 min
+1250/1308 | 25.6 min
+1275/1308 | 26.0 min
+1300/1308 | 28.4 min
+1308/1308 | 28.5 min
 Ownership overrides applied: 52
 
 ownership
@@ -215,25 +215,25 @@ Duplicates found: 96
 1291               SYNERGY CIVIL ENGINEERING LIMITED                     SYNERGY HOLDINGS (SCOTLAND) LIMITED   19441189.0
 1301                      EQUATOR (SCOTLAND) LIMITED                          EQUATOR GROUP HOLDINGS LIMITED   15602885.0
 relevance
-OUT         936
-UNSURE      196
-ADJACENT    102
-IN           74
-Candidates: 1308 | going forward: 311 | excluded: 997
+OUT         1017
+ADJACENT     122
+UNSURE        85
+IN            84
+Candidates: 1308 | going forward: 230 | excluded: 1078
 
 Going forward, by status:
 status
-Shortlist                  223
+Shortlist                  142
 Watchlist (loss-making)     45
 In band, EBITDA unknown     43
 
 Shortlist going forward, by relevance and ownership:
 ownership  Employee-owned (EOT)  Foreign parent, founder group  Foreign-owned subsidiary  Founder or family-owned  Founder-led, minority investor  Likely sponsor-owned (check)  Part of a larger group  Sponsor-owned, recent entry  UK group, owner-managed  Unknown  All
 relevance                                                                                                                                                                                                                                                                  
-ADJACENT                      1                              0                        13                       20                               1                            15                       5                            1                       11        5   72
-IN                            2                              1                        13                        7                               1                             5                       4                            2                        3        1   39
-UNSURE                        0                              0                        92                        6                               0                             4                       0                            0                        7        3  112
-All                           3                              1                       118                       33                               2                            24                       9                            3                       21        9  223
+ADJACENT                      1                              0                        27                       21                               1                            16                       5                            1                       15        5   92
+IN                            2                              1                        20                        7                               1                             7                       4                            2                        3        1   48
+UNSURE                        0                              0                         1                        0                               0                             0                       0                            0                        1        0    2
+All                           3                              1                        48                       28                               2                            23                       9                            3                       19        6  142
 
 PLCs to check are not listed: ['BISTECH GROUP PLC', 'NEW TECHNOLOGY GROUP HOLDINGS PLC']
 Saved candidates_clean.csv and excluded_log.csv to data/outputs
