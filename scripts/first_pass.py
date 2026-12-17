@@ -128,6 +128,17 @@ def list_all():
                         r = ok.loc[idx].to_dict()
                         r.update(code=code, segment=cfg['segment'], default_call=cfg['relevance'], type_default=cfg['type'])
                         rows[s].append(r)
+            for s in NEW:   # companies added by name (deal targets and known operators registered outside the codes or filters)
+                ap = f'{ROOT}/config/sectors/{s}_add.csv'
+                if not os.path.exists(ap):
+                    continue
+                A_ = pd.read_csv(ap, dtype=str).fillna('')
+                hit = live[live['CompanyNumber'].isin(A_['CompanyNumber'])]
+                for _, r in hit.iterrows():
+                    a_ = A_[A_['CompanyNumber'] == r['CompanyNumber']].iloc[0]
+                    r = r.to_dict()
+                    r.update(code='ADDED', segment=a_['segment'], default_call=a_.get('call') or 'IN', type_default=a_.get('type') or T[s]['default_type'])
+                    rows[s].append(r)
             for s in pfi:   # PFI project companies: any account category (the list is the evidence), active only
                 byn = live[live['CompanyNumber'].isin(pfi_nums[s])]
                 byname = live[live['CompanyName'].map(norm_name).isin(pfi_names[s])]
