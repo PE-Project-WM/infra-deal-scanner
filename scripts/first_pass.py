@@ -287,7 +287,9 @@ def score_sector(sector):
         parents = [p for p in str(r['parent_numbers'] or '').split('|') if p in in_list and p != r['CompanyNumber']]
         if parents:
             D.at[i, 'duplicate_of'] = name_of[parents[-1]]
-    first = D['CompanyName'].str.upper().str.split().str[0]
+    _STOP = {'THE', 'A', 'AN'}  # 'THE X' and 'THE Y' are not the same business
+    first = D['CompanyName'].str.upper().str.split().map(
+        lambda w: next((x for x in w if x not in _STOP), '') if isinstance(w, list) else '')
     for a in D.index:
         for b in D.index:
             if a >= b or D.at[a, 'duplicate_of'] or D.at[b, 'duplicate_of']:
