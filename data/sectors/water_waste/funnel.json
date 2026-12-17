@@ -13,41 +13,44 @@
   "PDF scan (check by hand or OCR later)": 3
  },
  "in_size_band": 591,
- "groups_added": 0,
- "after_sector_call_and_cleaning": 437,
- "profitable_ranked": 352,
+ "groups_added": 117,
+ "after_sector_call_and_cleaning": 444,
+ "profitable_ranked": 343,
  "needs_sector_check": 0,
- "loss_making": 36,
- "realistic_targets": 310,
- "realistic_in_thesis": 216,
+ "loss_making": 44,
+ "realistic_targets": 224,
+ "realistic_in_thesis": 124,
  "by_ownership": {
-  "UK group, owner-managed": 154,
-  "Founder or family-owned": 92,
-  "Likely sponsor-owned (check)": 64,
-  "Unknown": 40,
-  "Employee-owned (EOT)": 2
+  "UK group, owner-managed": 110,
+  "Founder or family-owned": 71,
+  "Foreign-owned subsidiary": 63,
+  "Likely sponsor-owned (check)": 42,
+  "Part of a larger group": 32,
+  "Unknown": 21,
+  "Employee-owned (EOT)": 3,
+  "Fund-owned project company": 1
  },
  "by_type": {
-  "recurring_services": 181,
-  "network_owner": 103,
-  "contractor": 68
+  "recurring_services": 160,
+  "network_owner": 113,
+  "contractor": 70
  },
  "by_segment": {
-  "Waste collection": 106,
-  "Recycling (recovery of sorted materials)": 71,
-  "Waste treatment and disposal": 59,
+  "Waste collection": 98,
+  "Waste treatment and disposal": 63,
+  "Recycling (recovery of sorted materials)": 59,
   "Remediation": 42,
-  "Water projects": 22,
-  "Water supply networks": 21,
-  "Sewerage": 12,
+  "Water supply networks": 25,
+  "Water projects": 24,
+  "Sewerage": 14,
   "Hazardous waste treatment": 11,
   "Building water and pipeline networks": 4,
-  "Hazardous waste collection": 4
+  "Hazardous waste collection": 3
  },
  "confidence": {
-  "Low": 261,
-  "High": 60,
-  "Medium": 31
+  "Low": 274,
+  "High": 40,
+  "Medium": 29
  },
- "built": "2026-12-16"
+ "built": "2026-12-17"
 }

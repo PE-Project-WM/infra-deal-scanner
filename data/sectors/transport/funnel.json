@@ -14,37 +14,39 @@
   "No accounts found": 1
  },
  "in_size_band": 624,
- "groups_added": 0,
- "after_sector_call_and_cleaning": 274,
- "profitable_ranked": 229,
+ "groups_added": 87,
+ "after_sector_call_and_cleaning": 346,
+ "profitable_ranked": 279,
  "needs_sector_check": 0,
- "loss_making": 21,
- "realistic_targets": 195,
- "realistic_in_thesis": 35,
+ "loss_making": 29,
+ "realistic_targets": 190,
+ "realistic_in_thesis": 34,
  "by_ownership": {
-  "UK group, owner-managed": 91,
+  "UK group, owner-managed": 88,
   "Founder or family-owned": 69,
-  "Likely sponsor-owned (check)": 35,
-  "Unknown": 30,
+  "Foreign-owned subsidiary": 52,
+  "Likely sponsor-owned (check)": 33,
+  "Unknown": 27,
+  "Part of a larger group": 6,
   "Employee-owned (EOT)": 4
  },
  "by_type": {
-  "contractor": 123,
-  "recurring_services": 64,
-  "network_owner": 42
+  "contractor": 149,
+  "recurring_services": 78,
+  "network_owner": 52
  },
  "by_segment": {
-  "Building roads": 100,
-  "Warehousing and cold storage": 28,
-  "Building bridges and tunnels": 13,
-  "Cargo handling at ports": 12,
-  "Port storage": 11,
-  "Rail freight": 11,
-  "Building railways": 10,
-  "Airport storage": 9,
-  "Airports and air transport services": 7,
+  "Building roads": 120,
+  "Warehousing and cold storage": 35,
+  "Port storage": 16,
+  "Building railways": 15,
+  "Building bridges and tunnels": 14,
+  "Cargo handling at airports": 13,
+  "Rail freight": 12,
+  "Airport storage": 12,
+  "Cargo handling at ports": 11,
+  "Airports and air transport services": 9,
   "Pipelines": 6,
-  "Cargo handling at airports": 6,
   "Ports and harbours": 5,
   "Car parks, toll roads and other land transport services": 4,
   "Bus and coach stations": 3,
@@ -52,9 +54,9 @@
   "Railway stations": 1
  },
  "confidence": {
-  "Low": 161,
-  "Medium": 34,
-  "High": 34
+  "Low": 237,
+  "High": 27,
+  "Medium": 15
  },
- "built": "2026-12-16"
+ "built": "2026-12-17"
 }

@@ -1,10 +1,10 @@
 # First pass: new sectors (provisional)
 
-Built 2026-12-16. Same scoring as digital (method v4) with each sector's settings in config/thesis/. Nothing checked by hand: one year of accounts, automatic sector calls, ownership from the register. Realistic targets = ranked companies whose ownership reads privately owned by individuals, sponsor-owned or owned through a UK holding company.
+Built 2026-12-17. Same scoring as digital (method v4) with each sector's settings in config/thesis/. Nothing checked by hand: one year of accounts, automatic sector calls, ownership from the register. Realistic targets = ranked companies whose ownership reads privately owned by individuals, sponsor-owned or owned through a UK holding company.
 
 | Sector | Companies under the codes | Accounts read (of which by OCR) | In the £10-250m band | Ranked (profitable, in sector) | Realistic targets | of which IN the thesis | Loss-making | Needs a sector check |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| grid_heat | 2190 | 868 (359) | 539 | 44 | 35 | 29 | 5 | 0 |
-| water_waste | 858 | 743 (353) | 591 | 352 | 310 | 216 | 36 | 0 |
-| transport | 989 | 848 (465) | 624 | 229 | 195 | 35 | 21 | 0 |
-| social | 618 | 534 (400) | 152 | 90 | 89 | 89 | 9 | 0 |
+| grid_heat | 2190 | 868 (359) | 539 | 55 | 34 | 28 | 6 | 0 |
+| water_waste | 858 | 743 (353) | 591 | 343 | 224 | 124 | 44 | 0 |
+| transport | 989 | 848 (465) | 624 | 279 | 190 | 34 | 29 | 0 |
+| social | 618 | 534 (400) | 152 | 112 | 82 | 82 | 11 | 0 |

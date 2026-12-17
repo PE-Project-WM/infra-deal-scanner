@@ -4,45 +4,47 @@
  "accounts_read": 868,
  "read_by_ocr": 359,
  "status": {
-  "PDF scan (check by hand or OCR later)": 1009,
+  "PDF scan (check by hand or OCR later)": 1008,
   "Shortlist": 456,
   "Outside size band": 329,
-  "PDF scan, OCR could not read the figures": 161,
+  "PDF scan, OCR could not read the figures": 162,
   "Digital accounts, turnover not found": 151,
   "In band, EBITDA unknown": 53,
   "Watchlist (loss-making)": 30,
   "No accounts found": 1
  },
  "in_size_band": 539,
- "groups_added": 0,
- "after_sector_call_and_cleaning": 56,
- "profitable_ranked": 44,
+ "groups_added": 13,
+ "after_sector_call_and_cleaning": 66,
+ "profitable_ranked": 55,
  "needs_sector_check": 0,
- "loss_making": 5,
- "realistic_targets": 35,
- "realistic_in_thesis": 29,
+ "loss_making": 6,
+ "realistic_targets": 34,
+ "realistic_in_thesis": 28,
  "by_ownership": {
   "Likely sponsor-owned (check)": 15,
-  "UK group, owner-managed": 15,
+  "UK group, owner-managed": 14,
+  "Foreign-owned subsidiary": 10,
   "Unknown": 9,
-  "Founder or family-owned": 5
+  "Founder or family-owned": 5,
+  "Part of a larger group": 2
  },
  "by_type": {
-  "contractor": 21,
-  "network_owner": 15,
-  "project_company": 8
+  "contractor": 28,
+  "network_owner": 18,
+  "project_company": 9
  },
  "by_segment": {
-  "Electrical installation for networks": 11,
-  "Building electricity networks": 10,
-  "Electricity distribution networks": 8,
-  "Electricity transmission (incl. offshore transmission owners)": 8,
-  "Gas distribution networks": 7
+  "Electrical installation for networks": 15,
+  "Building electricity networks": 13,
+  "Gas distribution networks": 9,
+  "Electricity distribution networks": 9,
+  "Electricity transmission (incl. offshore transmission owners)": 9
  },
  "confidence": {
-  "Low": 40,
-  "High": 3,
-  "Medium": 1
+  "Low": 49,
+  "Medium": 4,
+  "High": 2
  },
- "built": "2026-12-16"
+ "built": "2026-12-17"
 }

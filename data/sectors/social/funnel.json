@@ -14,43 +14,45 @@
   "PDF scan (check by hand or OCR later)": 3
  },
  "in_size_band": 152,
- "groups_added": 0,
- "after_sector_call_and_cleaning": 123,
- "profitable_ranked": 90,
+ "groups_added": 63,
+ "after_sector_call_and_cleaning": 143,
+ "profitable_ranked": 112,
  "needs_sector_check": 0,
- "loss_making": 9,
- "realistic_targets": 89,
- "realistic_in_thesis": 89,
+ "loss_making": 11,
+ "realistic_targets": 82,
+ "realistic_in_thesis": 82,
  "by_ownership": {
-  "Likely sponsor-owned (check)": 67,
-  "UK group, owner-managed": 21,
+  "Likely sponsor-owned (check)": 65,
+  "Foreign-owned subsidiary": 23,
+  "UK group, owner-managed": 16,
+  "Part of a larger group": 6,
   "Founder or family-owned": 1,
   "Unknown": 1
  },
  "by_type": {
-  "project_company": 90
+  "project_company": 112
  },
  "by_segment": {
-  "PFI/PF2: Department of Health and Social Care (DHSC)": 24,
-  "PFI/PF2: Scottish Government": 18,
-  "PFI/PF2: Department for Environment, Food and Rural Affairs (DEFRA)": 10,
-  "PFI/PF2: Ministry of Defence (MOD)": 7,
-  "PFI/PF2: Department for Education (DfE)": 7,
-  "PFI/PF2: Department for Transport (DfT)": 6,
-  "PFI/PF2: Ministry of Justice (MOJ)": 4,
+  "PFI/PF2: Department of Health and Social Care (DHSC)": 28,
+  "PFI/PF2: Scottish Government": 21,
+  "PFI/PF2: Department for Environment, Food and Rural Affairs (DEFRA)": 13,
+  "PFI/PF2: Department for Education (DfE)": 10,
+  "PFI/PF2: Department for Transport (DfT)": 9,
+  "PFI/PF2: Ministry of Defence (MOD)": 8,
+  "PFI/PF2: Ministry of Justice (MOJ)": 5,
   "PFI/PF2: Northern Ireland Executive (NI Executive)": 4,
-  "PFI/PF2: Ministry of Housing, Communities and Local Government (MHCLG)": 3,
-  "PFI/PF2: Cabinet Office (CO)": 2,
+  "PFI/PF2: Ministry of Housing, Communities and Local Government (MHCLG)": 4,
+  "PFI/PF2: Cabinet Office (CO)": 3,
+  "PFI/PF2: Welsh Government": 3,
   "PFI/PF2: Department for Work and Pensions (DWP)": 1,
   "PFI/PF2: Security and Intelligence Agencies (SIA)": 1,
   "PFI/PF2 project company": 1,
-  "PFI/PF2: Welsh Government": 1,
   "PFI/PF2: Home Office (HO)": 1
  },
  "confidence": {
-  "Low": 88,
-  "High": 1,
-  "Medium": 1
+  "Low": 108,
+  "Medium": 3,
+  "High": 1
  },
- "built": "2026-12-16"
+ "built": "2026-12-17"
 }
