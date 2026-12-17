@@ -93,6 +93,15 @@ def list_all():
             code_map.setdefault(code, []).append((s, cfg))
     hs = T[NEW[0]]['hard_stops']
     cutoff = (datetime.date.fromisoformat(snapshot) - datetime.timedelta(days=365 * hs['min_years_since_incorporation'])).isoformat()
+
+    _cut = {}
+
+    def code_cutoff(cfg):   # network owners and project companies (e.g. OFTOs) are new companies by design: a code may allow a younger age
+        y = cfg.get('min_years', hs['min_years_since_incorporation'])
+        if y not in _cut:
+            _cut[y] = (datetime.date.fromisoformat(snapshot) - datetime.timedelta(days=365 * y)).isoformat()
+        return _cut[y]
+    min_cutoff = max([cutoff] + [code_cutoff(cfg) for v in code_map.values() for _, cfg in v])
     want = ['CompanyName', 'CompanyNumber', 'CompanyCategory', 'CompanyStatus', 'IncorporationDate', 'Accounts.AccountCategory',
             'RegAddress.PostTown', 'RegAddress.PostCode'] + [f'SICCode.SicText_{i}' for i in range(1, 5)]
     pfi = {s: pfi_projects(T[s]['first_pass']['pfi_list']) for s in NEW if T[s]['first_pass'].get('pfi_list')}
@@ -106,14 +115,14 @@ def list_all():
             live = chunk[chunk['CompanyStatus'] == 'Active']
             ok = live[live['CompanyCategory'].isin(hs['allowed_company_types'])
                       & live['Accounts.AccountCategory'].isin(hs['accounts_categories_allowed'])]
-            inc = pd.to_datetime(ok['IncorporationDate'], dayfirst=True, errors='coerce').dt.strftime('%Y-%m-%d')
-            ok = ok[inc <= cutoff]
+            inc = pd.to_datetime(ok['IncorporationDate'], dayfirst=True, errors='coerce').dt.strftime('%Y-%m-%d').fillna('9999')
+            ok = ok[inc <= min_cutoff]   # the youngest any code allows; per-code ages are checked below
             sic = ok[[f'SICCode.SicText_{i}' for i in range(1, 5)]].fillna('').apply(lambda s: s.str[:5])
             for idx, codes in zip(ok.index, sic.values.tolist()):
                 done = set()
                 for code in codes:
                     for s, cfg in code_map.get(code, []):
-                        if s in done:
+                        if s in done or inc[idx] > code_cutoff(cfg):
                             continue
                         done.add(s)
                         r = ok.loc[idx].to_dict()

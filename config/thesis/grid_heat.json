@@ -201,17 +201,20 @@
         "segment": "Heat networks and cooling",
         "relevance": "GATE",
         "type": "network_owner",
-        "in_words": "heat network|district heat|communal heat|heat and power|heat & power|energy centre|heat supply|supply of heat|supply heat|steam supply|supply of steam|heating network|\\bchp\\b|combined heat"
+        "in_words": "heat network|district heat|communal heat|heat and power|heat & power|energy centre|heat supply|supply of heat|supply heat|steam supply|supply of steam|heating network|\\bchp\\b|combined heat",
+        "min_years": 1
       },
       "35130": {
         "segment": "Electricity distribution networks",
         "relevance": "IN",
-        "type": "network_owner"
+        "type": "network_owner",
+        "min_years": 1
       },
       "35120": {
         "segment": "Electricity transmission (incl. offshore transmission owners)",
         "relevance": "IN",
-        "type": "project_company"
+        "type": "project_company",
+        "min_years": 1
       },
       "35220": {
         "segment": "Gas distribution networks",
@@ -287,7 +290,8 @@
     ],
     "_ocr": "Scanned accounts are read by OCR for every code except these: the ~1,000 scanned filings under 35110 are almost all solar and wind farms, which the battery gate would drop anyway.",
     "ocr_include_names": "storage|batter|\\bbess\\b|flexib|grid|heat|steam|\\bchp\\b",
-    "_heat_note": "Heat networks also register under generation (35110), trading (35140) and contractor codes; those are found by heat words in the accounts (17 Dec 2026)."
+    "_heat_note": "Heat networks also register under generation (35110), trading (35140) and contractor codes; those are found by heat words in the accounts (17 Dec 2026).",
+    "_min_years_note": "Transmission (incl. OFTOs), distribution (IDNOs) and heat-network companies need only 1 year since incorporation: OFTOs and new network companies are set up as new legal entities with long licences, so the 3-year rule missed them (e.g. TC Moray East OFTO, Aurora Utilities). Other codes keep 3 years (17 Dec 2026)."
   },
   "visibility_rules": [
     [
