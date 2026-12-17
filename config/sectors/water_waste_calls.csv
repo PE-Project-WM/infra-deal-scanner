@@ -1,7 +1,6 @@
 CompanyNumber,CompanyName,call,reason,checked_on
 03979110,PH HULL & SONS LIMITED,IN,Total waste management for food producers (accounts),2026-12-16
 09409301,WRIGHTS OF TWYCROSS LIMITED,IN,Wastewater management and drainage services for utility companies (accounts),2026-12-16
-03557927,K.G. NORMAN LIMITED,ADJACENT,"Designs and makes pumping systems and water equipment: a supplier to water networks, not an operator or contractor (accounts)",2026-12-16
 02988261,CLARET CIVIL ENGINEERING LIMITED,IN,Water/wastewater civil contractor and sewer lining; part of Network Plus (web: https://www.preqin.com/data/profile/asset/claret-civil-engineering-ltd/778224),2026-12-16
 SC247496,D A MACDONALD (CONTRACTORS) LIMITED,ADJACENT,"Civil engineering contractor with a water projects code (accounts, 2025); founders stepped down July 2025 (checked against the filing)",2026-12-17
 02674169,WASTENOTTS (RECLAMATION) LIMITED,IN,"Operator of the Eastcroft energy-from-waste plant, Nottingham (EA permit) (web: https://www.gov.uk/government/publications/ng2-3jh-wastenotts-reclamation-limited-environmental-permit-issued-eprep3034snv005)",2026-12-16
@@ -16,7 +15,6 @@ NI021016,BSG CIVIL ENGINEERING LIMITED,IN,NI civil contractor; principal client 
 13718035,ROCK REMEDIATION LIMITED,ADJACENT,Remediation and other waste services (accounts),2026-12-16
 NI044110,REGEN WASTE LIMITED,IN,Sorting and treatment of mixed recyclables and solid waste (accounts),2026-12-16
 06279909,JOHN DOHERTY HOLDINGS LIMITED,IN,"Holding company of Active Tunnelling: civil engineering and underground tunnelling (group accounts, 2025) (checked against the filing)",2026-12-17
-02753264,G & A M LAWSON LIMITED,ADJACENT,"Plant hire, haulage, civils, property development and lending: waste is only part (accounts)",2026-12-16
 04272075,ENVAR COMPOSTING LIMITED,IN,Green and food waste processing for councils (accounts),2026-12-16
 10754591,PRO ENVIRONMENTAL LTD,IN,Waste management (accounts),2026-12-16
 SC254990,EIS WASTE SERVICES LIMITED,IN,Waste management services (accounts),2026-12-16
@@ -352,3 +350,8 @@ SC506679,DAMM ENVIRONMENTAL HOLDINGS LIMITED,IN,Emergency and planned drainage m
 14078740,GALLIFORD TRY ASSET INTELLIGENCE LIMITED,OUT,Security and fire systems for critical national infrastructure (accounts),2026-12-16
 03368495,NEAL SOIL SUPPLIERS LTD.,ADJACENT,"Soil recycling, crushing and screening, waste disposal and plant hire (web: https://neal-soils.co.uk)",2026-12-16
 07258551,VICTORIAN HOUSE (SALES) LTD,OUT,Manufacturer of sash windows (principal activity in the filed accounts),2026-12-17
+12521437,A E STUART LIMITED,OUT,Group of mixed farming and Volvo commercial vehicle franchises; skip hire and waste are a minority (group accounts) (checked against the filing),2026-12-17
+03896797,WATER TREATMENT PRODUCTS LIMITED,OUT,"Chemical production and technical consultancy: products, not water infrastructure (accounts) (checked against the filing)",2026-12-17
+03557927,K.G. NORMAN LIMITED,OUT,"Designs, makes and supplies pumping systems and water equipment: equipment, not infrastructure (accounts) (checked against the filing)",2026-12-17
+02753264,G & A M LAWSON LIMITED,OUT,"Plant hire, haulage, civils, property development and loan finance; no water or waste activity named (accounts) (checked against the filing)",2026-12-17
+03088958,AUGER SITE INVESTIGATIONS LIMITED,ADJACENT,Drain and pipe investigation and repair for insurance claims (accounts) (checked against the filing),2026-12-17

@@ -11,3 +11,7 @@ CompanyNumber,CompanyName,filed,field,value,note
 03734986,FUTURE INDUSTRIAL SERVICES LIMITED,2026-07-11,ebitda,4359000,"Operating profit 2,329 + depreciation of owned assets 1,904 + amortisation 126 (£000); right-of-use depreciation 1,699 left out, as for other companies"
 03734986,FUTURE INDUSTRIAL SERVICES LIMITED,2026-07-11,ebitda_basis,Operating profit + D&A (read by hand from the filing),
 03734986,FUTURE INDUSTRIAL SERVICES LIMITED,2026-07-11,net_assets,14557000,£000 balance sheet
+14772284,HICKLING HOLDINGS LIMITED,2026-06-29,turnover,14765830,"Accounts cover 17 months to 31 Aug 2025 (£20,918,259); scaled to 12 months so growth compares like with like"
+14772284,HICKLING HOLDINGS LIMITED,2026-06-29,ebitda,1472687,"Operating profit for 17 months (£2,086,306), scaled to 12 months; no D&A found"
+14772284,HICKLING HOLDINGS LIMITED,2026-06-29,operating_profit,1472687,Scaled to 12 months
+14772284,HICKLING HOLDINGS LIMITED,2026-06-29,ebitda_basis,"ESTIMATE: operating profit only, 17-month period scaled to 12 months",

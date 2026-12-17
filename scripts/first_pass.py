@@ -235,23 +235,7 @@ def score_sector(sector):
             F['activity_text'] = None
         miss = F['activity_text'].isna()
         F.loc[miss, 'activity_text'] = F.loc[miss, 'CompanyNumber'].map(act)
-    FX = f'{ROOT}/config/sectors/{sector}_figures.csv'   # figures read by hand from the filing (OCR missed or misread them)
-    if os.path.exists(FX):
-        import accounts as A
-        X = pd.read_csv(FX, dtype={'CompanyNumber': str, 'filed': str})
-        for num, g in X.groupby('CompanyNumber'):
-            m = F.index[F['CompanyNumber'] == num]
-            if not len(m):
-                continue
-            i = m[0]
-            for _, x in g.iterrows():
-                v = x['value']
-                F.at[i, x['field']] = v if x['field'] in ('ebitda_basis',) else float(v)
-            F.at[i, 'figures_source'] = f"Read by hand from the filing ({g['filed'].iloc[0]}): corrected by hand"
-            row = A.classify({k: (None if (not isinstance(v, str) and pd.isna(v)) else v) for k, v in F.loc[i].to_dict().items()})
-            for k in ('in_size_band', 'ebitda_margin', 'turnover_growth', 'status'):
-                F.at[i, k] = row[k]
-        print(f'{sector}: {X["CompanyNumber"].nunique()} companies with figures read by hand', flush=True)
+    F = hand_figures(F, sector)
     funnel = {'sector': sector, 'universe': len(U), 'accounts_read': int(F['turnover'].notna().sum()),
               'read_by_ocr': int(F['figures_source'].fillna('').str.startswith('OCR').sum()),
               'status': F['status'].value_counts().to_dict()}
@@ -380,6 +364,10 @@ def score_sector(sector):
     funnel['after_sector_call_and_cleaning'] = int(D['goes_forward'].sum())
     # business type: the code's default
     D['business_type'] = D['type_default'].fillna(t['default_type'])
+    MT = f'{ROOT}/config/sectors/{sector}_types.csv'   # business type set by hand (deep pass) from the accounts
+    if os.path.exists(MT):
+        T = pd.read_csv(MT, dtype={'CompanyNumber': str}).drop_duplicates('CompanyNumber', keep='last')
+        D['business_type'] = D['CompanyNumber'].map(dict(zip(T['CompanyNumber'], T['business_type']))).fillna(D['business_type'])
     D['figures_source'] = D['figures_source'].fillna('')
     D['ebitda_basis'] = D['ebitda_basis'].fillna('')
     # scoring: digital v4 functions with this sector's settings
@@ -811,13 +799,45 @@ def weekly_note():
 
 
 # ---------------------------------------------------------------- groups: read the UK holding companies' accounts
+def hand_figures(F, sector, classify=True):
+    """Figures read by hand from the filing (config/sectors/<sector>_figures.csv), where OCR missed or misread them or
+    the period is not 12 months; applied to company and group rows alike."""
+    FX = f'{ROOT}/config/sectors/{sector}_figures.csv'
+    if not os.path.exists(FX) or not len(F):
+        return F
+    import accounts as A
+    F = F.copy()
+    X = pd.read_csv(FX, dtype={'CompanyNumber': str, 'filed': str})
+    done = 0
+    for num, g in X.groupby('CompanyNumber'):
+        m = F.index[F['CompanyNumber'] == num]
+        if not len(m):
+            continue
+        i, done = m[0], done + 1
+        for _, x in g.iterrows():
+            F.at[i, x['field']] = x['value'] if x['field'] in ('ebitda_basis',) else float(x['value'])
+        F.at[i, 'figures_source'] = f"Read by hand from the filing ({g['filed'].iloc[0]}): corrected by hand"
+        if classify:
+            row = A.classify({k: (None if (not isinstance(v, str) and pd.isna(v)) else v) for k, v in F.loc[i].to_dict().items()})
+            for k in ('in_size_band', 'ebitda_margin', 'turnover_growth', 'status'):
+                F.at[i, k] = row[k]
+        else:
+            t, tp, e = F.at[i, 'turnover'], F.at[i, 'turnover_prior'], F.at[i, 'ebitda']
+            F.at[i, 'turnover_growth'] = round(t / tp - 1, 3) if pd.notna(t) and pd.notna(tp) and tp else None
+            F.at[i, 'ebitda_margin'] = round(e / t, 3) if pd.notna(e) and pd.notna(t) and t else None
+    if done:
+        print(f'{sector}: figures read by hand for {done} rows', flush=True)
+    return F
+
+
 def read_groups(sector):
     """Holding companies read so far for a sector: groups.csv plus the files of parallel jobs (groups_part<N>.csv)."""
     import glob
     fs = [f for f in [f'{BASE}/{sector}/groups.csv'] + sorted(glob.glob(f'{BASE}/{sector}/groups_part*.csv')) if os.path.exists(f)]
     if not fs:
         return pd.DataFrame(columns=['CompanyNumber'])
-    return pd.concat([pd.read_csv(f, dtype={'CompanyNumber': str}) for f in fs], ignore_index=True).drop_duplicates('CompanyNumber', keep='last')
+    G = pd.concat([pd.read_csv(f, dtype={'CompanyNumber': str}) for f in fs], ignore_index=True).drop_duplicates('CompanyNumber', keep='last')
+    return hand_figures(G, sector, classify=False) if STAGE != 'groups' else G
 
 
 def groups():
