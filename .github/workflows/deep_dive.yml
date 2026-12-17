@@ -524,6 +524,10 @@ jobs:
     if: ${{ inputs.mode == 'first_pass_groups' }}
     runs-on: ubuntu-latest
     timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        sector: [grid_heat, water_waste, transport, social]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -533,13 +537,41 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq tesseract-ocr poppler-utils
           pip install pandas requests beautifulsoup4 lxml odfpy
-      - name: Read the holding companies, then rescore every sector
+      - name: Read the holding companies of one sector
         env:
           CH_API_KEY: ${{ secrets.CH_API_KEY }}
-          SECTORS: ${{ inputs.sectors }}
+          SECTORS: ${{ matrix.sector }}
         run: |
           set -o pipefail
-          STAGE=groups python scripts/first_pass.py 2>&1 | tee data/sectors/groups_log.txt
+          STAGE=groups python scripts/first_pass.py 2>&1 | tee data/sectors/groups_log_${{ matrix.sector }}.txt
+      - name: Save to this branch (also after a timeout)
+        if: always()
+        run: |
+          git config user.name "screener-bot"
+          git config user.email "screener-bot@users.noreply.github.com"
+          git add data/sectors
+          git commit -m "First pass: holding companies read for ${{ matrix.sector }} $(date -u +%Y-%m-%dT%H:%MZ)" || echo "Nothing to commit"
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }} && break; sleep $((i*7)); done
+
+  fp-groups-score:
+    needs: fp-groups
+    if: ${{ always() && inputs.mode == 'first_pass_groups' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas requests beautifulsoup4 lxml odfpy
+      - name: Rescore every sector with the groups
+        env:
+          CH_API_KEY: ${{ secrets.CH_API_KEY }}
+        run: |
+          set -o pipefail
+          git pull -q origin ${{ github.ref_name }}
           STAGE=score python scripts/first_pass.py 2>&1 | tee data/sectors/score_log.txt
       - name: Save to this branch
         run: |

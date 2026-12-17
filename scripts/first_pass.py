@@ -822,9 +822,13 @@ def groups():
                             f.flush()
                             n = O.pages_in(f.name)
                             layer = O.text_layer(f.name, n)
-                            pages = layer if sum(len(x.strip()) for x in layer) > 300 * max(1, min(n, 5)) else O.ocr_pages(f.name, n)
+                            pages = layer if sum(len(x.strip()) for x in layer) > 300 * max(1, min(n, 5)) else O.ocr_pages(f.name, min(n, 40))   # the group P&L sits in the first 40 pages
                         open(f"{OCR_DIR}/{num}_{item.get('date')}.txt", 'w').write(''.join(f'=== page {i + 1} ===\n{x}\n' for i, x in enumerate(pages) if x.strip()))
             rows.append(row)
+            if len(rows) % 20 == 0:   # save as we go, so a timeout keeps what was read
+                pd.concat([old[~old['CompanyNumber'].isin([r['CompanyNumber'] for r in rows])], pd.DataFrame(rows)],
+                          ignore_index=True).to_csv(GP, index=False)
+                print(f'{s}: {len(rows)} holding companies read so far', flush=True)
         G = pd.concat([old[~old['CompanyNumber'].isin([r['CompanyNumber'] for r in rows])], pd.DataFrame(rows)], ignore_index=True)
         if (G.get('format') == 'pdf').any():   # fill the figures of scanned group accounts
             ocr_parse_all()
