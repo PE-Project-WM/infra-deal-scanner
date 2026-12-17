@@ -21,57 +21,57 @@ grid_heat: 16 owners checked by hand
  },
  "in_size_band": 543,
  "groups_added": 13,
- "after_sector_call_and_cleaning": 57,
- "profitable_ranked": 42,
+ "after_sector_call_and_cleaning": 54,
+ "profitable_ranked": 39,
  "needs_sector_check": 3,
  "loss_making": 7,
- "realistic_targets": 21,
- "realistic_in_thesis": 13,
+ "realistic_targets": 18,
+ "realistic_in_thesis": 10,
  "by_ownership": {
   "Likely sponsor-owned (check)": 9,
-  "UK group, owner-managed": 9,
   "Foreign-owned subsidiary": 8,
   "Part of a larger group": 8,
+  "UK group, owner-managed": 6,
   "Unknown": 3,
   "Founder or family-owned": 3,
   "Sponsor-owned, recent entry": 2
  },
  "by_type": {
   "contractor": 22,
-  "network_owner": 12,
+  "network_owner": 9,
   "project_company": 8
  },
  "by_segment": {
   "Electrical installation for networks": 11,
   "Building electricity networks": 11,
   "Electricity transmission (incl. offshore transmission owners)": 7,
-  "Gas distribution networks": 6,
   "Electricity distribution networks": 5,
+  "Gas distribution networks": 3,
   "Heat networks and cooling": 2
  },
  "confidence": {
-  "Low": 33,
+  "Low": 30,
   "Medium": 5,
   "High": 4
  },
  "built": "2026-12-17"
 }
- rank                                      CompanyName  score business_type relevance confidence                                                  accessibility
-    1              GLOBAL SUBSTATION SOLUTIONS LIMITED   95.0    contractor        IN     Medium                                     Check: ownership not found
-    2                                      AVIDETY LTD   92.0    contractor        IN       High High: privately owned by individuals, direct approach possible
-    3                SINEWAVE ENERGY SOLUTIONS LIMITED   80.4    contractor        IN       High        Medium: sponsor-owned, sale timing depends on hold year
-    4                            HV ENERGY SYSTEMS LTD   76.0    contractor        IN       High    Low: UK arm of a foreign group, buyable only as a carve-out
-    5                       PRESTIGE PIPELAYING JV LTD   74.9 network_owner  ADJACENT     Medium                         Medium: owned via a UK holding company
-    6                   INFRASTRUCTURE GATEWAY LIMITED   66.9    contractor        IN       High    Low: UK arm of a foreign group, buyable only as a carve-out
-    7                              FERNS GROUP LIMITED   63.6    contractor        IN        Low                         Medium: owned via a UK holding company
-    8 UK POWER NETWORKS SERVICES (CONTRACTING) LIMITED   56.5 network_owner        IN        Low    Low: UK arm of a foreign group, buyable only as a carve-out
-    9                  AMEON UTILITIES (GROUP) LIMITED   55.5    contractor        IN     Medium                         Medium: owned via a UK holding company
-   10             C. & P. ENGINEERING SERVICES LIMITED   55.3    contractor  ADJACENT     Medium                         Medium: owned via a UK holding company
-   11           LAST MILE INFRASTRUCTURE GROUP LIMITED   54.8 network_owner        IN        Low Low: sponsor bought in the last 2 years, unlikely to sell soon
-   12                           AES SMART METERING LTD   52.8    contractor  ADJACENT     Medium High: privately owned by individuals, direct approach possible
-   13                        BASINGSTOKE TOPCO LIMITED   52.5 network_owner        IN        Low        Medium: sponsor-owned, sale timing depends on hold year
-   14                      ESP UTILITIES GROUP LIMITED   52.5 network_owner        IN        Low        Medium: sponsor-owned, sale timing depends on hold year
-   15                INDIGO PIPELINES HOLDCO 1 LIMITED   52.1 network_owner        IN        Low        Medium: sponsor-owned, sale timing depends on hold year
+ rank                                      CompanyName  score   business_type relevance confidence                                                  accessibility
+    1              GLOBAL SUBSTATION SOLUTIONS LIMITED   95.0      contractor        IN     Medium                                     Check: ownership not found
+    2                                      AVIDETY LTD   92.0      contractor        IN       High High: privately owned by individuals, direct approach possible
+    3                SINEWAVE ENERGY SOLUTIONS LIMITED   80.4      contractor        IN       High        Medium: sponsor-owned, sale timing depends on hold year
+    4                            HV ENERGY SYSTEMS LTD   76.0      contractor        IN       High    Low: UK arm of a foreign group, buyable only as a carve-out
+    5                       PRESTIGE PIPELAYING JV LTD   74.9   network_owner  ADJACENT     Medium                         Medium: owned via a UK holding company
+    6                   INFRASTRUCTURE GATEWAY LIMITED   66.9      contractor        IN       High    Low: UK arm of a foreign group, buyable only as a carve-out
+    7                              FERNS GROUP LIMITED   57.6      contractor  ADJACENT        Low                         Medium: owned via a UK holding company
+    8 UK POWER NETWORKS SERVICES (CONTRACTING) LIMITED   56.5   network_owner        IN        Low    Low: UK arm of a foreign group, buyable only as a carve-out
+    9                  AMEON UTILITIES (GROUP) LIMITED   55.5      contractor        IN     Medium                         Medium: owned via a UK holding company
+   10             C. & P. ENGINEERING SERVICES LIMITED   55.3      contractor  ADJACENT     Medium                         Medium: owned via a UK holding company
+   11           LAST MILE INFRASTRUCTURE GROUP LIMITED   54.8   network_owner        IN        Low Low: sponsor bought in the last 2 years, unlikely to sell soon
+   12                           AES SMART METERING LTD   52.8      contractor  ADJACENT     Medium High: privately owned by individuals, direct approach possible
+   13                      ESP UTILITIES GROUP LIMITED   52.5   network_owner        IN        Low        Medium: sponsor-owned, sale timing depends on hold year
+   14                INDIGO PIPELINES HOLDCO 1 LIMITED   52.1   network_owner        IN        Low        Medium: sponsor-owned, sale timing depends on hold year
+   15                                 ELECLINK LIMITED   49.0 project_company        IN        Low    Low: UK arm of a foreign group, buyable only as a carve-out
 OCR: figures filled for 353 scanned filings; 91 could not be read
 Hand corrections applied to 0 filings
 water_waste: figures read by hand for 3 rows
@@ -96,14 +96,14 @@ water_waste: 24 owners checked by hand
  },
  "in_size_band": 592,
  "groups_added": 117,
- "after_sector_call_and_cleaning": 447,
- "profitable_ranked": 346,
+ "after_sector_call_and_cleaning": 446,
+ "profitable_ranked": 345,
  "needs_sector_check": 0,
  "loss_making": 45,
- "realistic_targets": 226,
- "realistic_in_thesis": 127,
+ "realistic_targets": 225,
+ "realistic_in_thesis": 126,
  "by_ownership": {
-  "UK group, owner-managed": 113,
+  "UK group, owner-managed": 112,
   "Founder or family-owned": 72,
   "Foreign-owned subsidiary": 63,
   "Likely sponsor-owned (check)": 40,
@@ -114,12 +114,12 @@ water_waste: 24 owners checked by hand
   "Sponsor-owned, recent entry": 1
  },
  "by_type": {
-  "recurring_services": 159,
+  "recurring_services": 158,
   "network_owner": 112,
   "contractor": 75
  },
  "by_segment": {
-  "Waste collection": 98,
+  "Waste collection": 97,
   "Waste treatment and disposal": 63,
   "Recycling (recovery of sorted materials)": 58,
   "Remediation": 42,
@@ -133,7 +133,7 @@ water_waste: 24 owners checked by hand
  "confidence": {
   "Low": 238,
   "High": 55,
-  "Medium": 53
+  "Medium": 52
  },
  "built": "2026-12-17"
 }
@@ -151,8 +151,8 @@ water_waste: 24 owners checked by hand
    11         KENT ENVIROPOWER LIMITED   79.7      network_owner        IN       High    Low: UK arm of a foreign group, buyable only as a carve-out
    12    JOHN DOHERTY HOLDINGS LIMITED   79.4         contractor        IN     Medium High: privately owned by individuals, direct approach possible
    13       MCFADDEN UTILITIES LIMITED   79.1         contractor        IN       High High: privately owned by individuals, direct approach possible
-   14               A E STUART LIMITED   77.2 recurring_services        IN     Medium                         Medium: owned via a UK holding company
-   15         AMBIPAR RESPONSE LIMITED   76.8 recurring_services  ADJACENT     Medium    Low: UK arm of a foreign group, buyable only as a carve-out
+   14         AMBIPAR RESPONSE LIMITED   76.8 recurring_services  ADJACENT     Medium    Low: UK arm of a foreign group, buyable only as a carve-out
+   15                  ANYJUNK LIMITED   75.9 recurring_services  ADJACENT       High High: privately owned by individuals, direct approach possible
 OCR: figures filled for 465 scanned filings; 121 could not be read
 Hand corrections applied to 1 filings
 transport: 87 groups ranked in place of their trading companies
@@ -221,8 +221,8 @@ History: 507 companies with years read
 }
  rank                              CompanyName  score      business_type relevance confidence                                                  accessibility
     1      SWIETELSKY CONSTRUCTION COMPANY LTD   86.7         contractor        IN     Medium High: privately owned by individuals, direct approach possible
-    2             STOP START TRANSPORT LIMITED   81.6 recurring_services  ADJACENT     Medium    Low: UK arm of a foreign group, buyable only as a carve-out
-    3 CONNOR CONSTRUCTION (SOUTH WEST) LIMITED   81.6         contractor  ADJACENT       High High: privately owned by individuals, direct approach possible
+    2 CONNOR CONSTRUCTION (SOUTH WEST) LIMITED   81.6         contractor  ADJACENT       High High: privately owned by individuals, direct approach possible
+    3             STOP START TRANSPORT LIMITED   81.6 recurring_services  ADJACENT     Medium    Low: UK arm of a foreign group, buyable only as a carve-out
     4                               RORCON LTD   81.3         contractor        IN       High                         Medium: owned via a UK holding company
     5            JOHN DOHERTY HOLDINGS LIMITED   79.4         contractor        IN     Medium                         Medium: owned via a UK holding company
     6                      NY HIGHWAYS LIMITED   78.9         contractor  ADJACENT     Medium    Low: UK arm of a foreign group, buyable only as a carve-out
@@ -322,7 +322,7 @@ Built 2026-12-17. Same scoring as digital (method v4) with each sector's setting
 
 | Sector | Companies under the codes | Accounts read (of which by OCR) | In the £10-250m band | Ranked (profitable, in sector) | Realistic targets | of which IN the thesis | Loss-making | Needs a sector check |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| grid_heat | 2190 | 889 (380) | 543 | 42 | 21 | 13 | 7 | 3 |
-| water_waste | 858 | 744 (352) | 592 | 346 | 226 | 127 | 45 | 0 |
+| grid_heat | 2190 | 889 (380) | 543 | 39 | 18 | 10 | 7 | 3 |
+| water_waste | 858 | 744 (352) | 592 | 345 | 225 | 126 | 45 | 0 |
 | transport | 989 | 848 (465) | 624 | 279 | 190 | 34 | 29 | 0 |
 | social | 618 | 534 (400) | 152 | 112 | 82 | 82 | 11 | 0 |

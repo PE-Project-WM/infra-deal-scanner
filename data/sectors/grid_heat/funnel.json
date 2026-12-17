@@ -15,36 +15,36 @@
  },
  "in_size_band": 543,
  "groups_added": 13,
- "after_sector_call_and_cleaning": 57,
- "profitable_ranked": 42,
+ "after_sector_call_and_cleaning": 54,
+ "profitable_ranked": 39,
  "needs_sector_check": 3,
  "loss_making": 7,
- "realistic_targets": 21,
- "realistic_in_thesis": 13,
+ "realistic_targets": 18,
+ "realistic_in_thesis": 10,
  "by_ownership": {
   "Likely sponsor-owned (check)": 9,
-  "UK group, owner-managed": 9,
   "Foreign-owned subsidiary": 8,
   "Part of a larger group": 8,
+  "UK group, owner-managed": 6,
   "Unknown": 3,
   "Founder or family-owned": 3,
   "Sponsor-owned, recent entry": 2
  },
  "by_type": {
   "contractor": 22,
-  "network_owner": 12,
+  "network_owner": 9,
   "project_company": 8
  },
  "by_segment": {
   "Electrical installation for networks": 11,
   "Building electricity networks": 11,
   "Electricity transmission (incl. offshore transmission owners)": 7,
-  "Gas distribution networks": 6,
   "Electricity distribution networks": 5,
+  "Gas distribution networks": 3,
   "Heat networks and cooling": 2
  },
  "confidence": {
-  "Low": 33,
+  "Low": 30,
   "Medium": 5,
   "High": 4
  },
