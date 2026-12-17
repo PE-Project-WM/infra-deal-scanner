@@ -1,0 +1,16 @@
+CompanyNumber,accounts_type,accounts_filed,accounts_kind,format,cash,cash_prior,net_assets,net_assets_prior,employees,employees_prior,currency,activity_text,error,ebitda,ebitda_basis,in_size_band,ebitda_margin,turnover_growth,status,operating_profit,operating_profit_prior,profit_before_tax,profit_before_tax_prior,turnover,turnover_prior,period_end,staff_costs,staff_costs_prior,figures_source
+11913117,AA,2025-12-18,total-exemption-full,ixbrl,1727629.0,1100508.0,4008450.0,2080962.0,5.0,5.0,GBP,,,,Not available,False,,,"Digital accounts, turnover not found",,,,,,,,,,
+15519267,AA,2025-10-02,full,ixbrl,125589.0,,-553152.0,,0.0,0.0,GBP,"the development and operation of a renewable energy project, which is currently at an early stage of development",,-501950.0,ESTIMATE: operating profit only (no D&A tagged),False,,,"Digital accounts, turnover not found",-501950.0,,-553153.0,,,,,,,
+15554297,AA,2026-08-17,group,pdf,,,,,,,,,,,Not available,False,,,PDF scan (check by hand or OCR later),,,,,,,,,,
+15562279,AA,2025-09-18,full,pdf,,,,,,,,,,,Not available,False,,,PDF scan (check by hand or OCR later),,,,,,,,,,
+15705695,AA,2025-10-02,full,ixbrl,,,10.0,,0.0,0.0,GBP,"the development and operation of a renewable energy project, which is currently at an early stage of development",,,Not available,False,,,"Digital accounts, turnover not found",,,,,,,,,,
+15884654,AA,2026-07-11,full,pdf,,,,,,,,,,,Not available,False,,,PDF scan (check by hand or OCR later),,,,,,,,,,
+15896569,AA,2026-07-12,full,pdf,,,,,,,,,,,Not available,False,,,PDF scan (check by hand or OCR later),,,,,,,,,,
+15968947,AA,2026-08-17,full,pdf,,,,,,,,,,,Not available,False,,,PDF scan (check by hand or OCR later),,,,,,,,,,
+16198791,AA,2026-09-07,full,pdf,,,,,,,,,,,Not available,False,,,PDF scan (check by hand or OCR later),,,,,,,,,,
+16600334,AA,2026-11-19,full,ixbrl,23568.0,,22870.0,,0.0,,GBP,disclosed 2025-08-01 Sage Accounts Production 25,,23230.0,ESTIMATE: operating profit only (no D&A tagged),False,0.112,,Outside size band,23230.0,,22870.0,,208006.0,,2026-07-31,89529.0,,Tagged
+SC792765,AA,2025-09-25,full,ixbrl,,,-4326.0,,0.0,0.0,GBP,a Special Purpose Vehicle established to develop and operate a renewable energy project,,,Not available,False,,,"Digital accounts, turnover not found",,,,,,,,,,
+SC795922,AA,2025-09-26,full,ixbrl,,,-7289.0,,0.0,0.0,GBP,a Special Purpose Vehicle established to develop and operate a renewable energy project,,,Not available,False,,,"Digital accounts, turnover not found",,,,,,,,,,
+SC797711,AA,2025-09-26,full,ixbrl,,,-503.0,,0.0,0.0,GBP,a Special Purpose Vehicle established to develop and operate a renewable energy project,,,Not available,False,,,"Digital accounts, turnover not found",,,,,,,,,,
+SC814857,AA,2026-07-27,full,ixbrl,,,-1068554.0,1.0,1.0,1.0,GBP,disclosed in the directors' report,,-1067978.0,ESTIMATE: operating profit only (no D&A tagged),False,,,"Digital accounts, turnover not found",-1067978.0,,-1068748.0,0.0,,,,,,
+SC829005,AA,2026-11-13,full,ixbrl,,,10.0,,0.0,0.0,GBP,a Special Purpose Vehicle established to develop and operate a renewable energy project,,,Not available,False,,,"Digital accounts, turnover not found",,,,,,,,,,
