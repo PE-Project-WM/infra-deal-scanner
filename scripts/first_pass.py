@@ -369,6 +369,13 @@ def score_sector(sector):
             D = pd.concat([D[~D['CompanyNumber'].isin(N['CompanyNumber'])], N], ignore_index=True)
         funnel['groups_added'] = len(new)
         print(f'{sector}: {len(new)} groups ranked in place of their trading companies', flush=True)
+    if os.path.exists(MC):   # a call made by hand on a holding company applies to its group row too
+        for i in D.index[D['CompanyNumber'].isin(M.index)]:
+            m = M.loc[D.at[i, 'CompanyNumber']]
+            call = 'UNSURE' if m['call'] == 'CHECK' else m['call']
+            if D.at[i, 'relevance'] != call:
+                D.at[i, 'relevance'] = call
+                D.at[i, 'relevance_reason'] = f"{m['reason']} (call checked by hand, {m['checked_on']})"
 
     def exclusion(r):
         if r['relevance'] == 'OUT':
