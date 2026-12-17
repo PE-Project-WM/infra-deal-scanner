@@ -308,10 +308,10 @@ def score_sector(sector):
                 D.at[drop, 'duplicate_of'] = D.at[keep, 'CompanyName']
     # groups (STAGE=groups): where a company's UK holding company files group accounts, the group is the buyable
     # perimeter, so it is ranked in the company's place; a group with sales above the band is part of a larger group.
-    GP = f'{BASE}/{sector}/groups.csv'
     funnel['groups_added'] = 0
-    if os.path.exists(GP):
-        G = pd.read_csv(GP, dtype={'CompanyNumber': str}).drop_duplicates('CompanyNumber', keep='last').set_index('CompanyNumber')
+    G = read_groups(sector)
+    if len(G):
+        G = G.drop_duplicates('CompanyNumber', keep='last').set_index('CompanyNumber')
         band, new = t['size_band_gbp'], {}
         for i, r in D.iterrows():
             if r['duplicate_of'] or r['relevance'] not in ('IN', 'ADJACENT'):
@@ -785,6 +785,15 @@ def weekly_note():
 
 
 # ---------------------------------------------------------------- groups: read the UK holding companies' accounts
+def read_groups(sector):
+    """Holding companies read so far for a sector: groups.csv plus the files of parallel jobs (groups_part<N>.csv)."""
+    import glob
+    fs = [f for f in [f'{BASE}/{sector}/groups.csv'] + sorted(glob.glob(f'{BASE}/{sector}/groups_part*.csv')) if os.path.exists(f)]
+    if not fs:
+        return pd.DataFrame(columns=['CompanyNumber'])
+    return pd.concat([pd.read_csv(f, dtype={'CompanyNumber': str}) for f in fs], ignore_index=True).drop_duplicates('CompanyNumber', keep='last')
+
+
 def groups():
     """Every UK holding company above a company going forward (parent numbers from the register walk in the last
     score run): name and latest accounts, scans by OCR. Saved to data/sectors/<sector>/groups.csv; companies read
@@ -798,8 +807,12 @@ def groups():
         C = pd.read_csv(p, dtype={'CompanyNumber': str, 'parent_numbers': str})
         C = C[C['relevance'].isin(['IN', 'ADJACENT'])]
         parents = sorted({x for v in C['parent_numbers'].fillna('') for x in v.split('|') if x})
-        GP = f'{BASE}/{s}/groups.csv'
-        old = pd.read_csv(GP, dtype={'CompanyNumber': str}) if os.path.exists(GP) else pd.DataFrame(columns=['CompanyNumber'])
+        if SHARDS > 1:   # split the holding companies across parallel jobs; each job keeps its own file
+            parents = parents[SHARD::SHARDS]
+            GP = f'{BASE}/{s}/groups_part{SHARD}.csv'
+        else:
+            GP = f'{BASE}/{s}/groups.csv'
+        old = read_groups(s)
         rows = []
         for num in parents:
             prof = A.get(f'{A.API}/company/{num}')
