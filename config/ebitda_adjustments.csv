@@ -1,3 +1,4 @@
 CompanyNumber,CompanyName,item,amount_gbp,reason,source
 SC492820,CLARUS NETWORKS LIMITED,rdec,-1223000,R&D expenditure credit booked in other operating income (2024: £0.04m),Clarus Networks Ltd accounts FY Dec 2025
 03921568,WIFINITY LIMITED,exceptional,850000,exceptional costs charged in operating profit added back,Wifinity accounts FY Dec 2025 (checked against the filing)
+04840874,EUNETWORKS FIBER UK LIMITED,other_operating_income,-20814167,Other operating income of EUR 25.0m (2024: EUR 27.6m) is not explained in the accounts and is larger than operating profit; left out of EBITDA until its nature is known,"euNetworks Fiber UK accounts FY Dec 2025 (filed Aug 2026), note 5"
