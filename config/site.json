@@ -1,4 +1,7 @@
 {
-    "_about": "Website settings. contact_email: the address the Request a demonstration button writes to; null hides the button rather than showing one that goes nowhere.",
-    "contact_email": null
+    "_about": "Website settings. contact_email: the address the Request a demonstration button writes to; null hides the button rather than showing one that goes nowhere. provisional_sectors: sectors shown on the home page as ranked but provisional (names, business type, owner type and a value band only).",
+    "contact_email": null,
+    "provisional_sectors": [
+        "water_waste"
+    ]
 }

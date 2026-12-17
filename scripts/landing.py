@@ -12,8 +12,8 @@ from datetime import date
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 e = lambda s: html.escape(str(s), quote=True)
 
-LATER_SECTORS = [   # mapped but not yet ranked; order follows the build plan (method/proposal_sector2_grid_heat.md)
-    ('Energy transition', 'Next', ['Grid and connections', 'Heat networks', 'Battery storage', 'Solar and onshore wind', 'EV charging', 'Metering and smart-grid software']),
+LATER_SECTORS = [   # mapped but not yet ranked; order follows the build plan (William, 17 Dec 2026: water and waste, then grid and heat)
+    ('Grid and heat', 'Next', ['Electricity network contractors and connections', 'Independent distribution networks', 'Heat networks', 'Offshore transmission and interconnectors', 'Contracted battery storage', 'Smart metering services']),
     ('Water and waste', 'Planned', ['Water and wastewater services', 'Waste collection and recycling', 'Energy from waste', 'Environmental services']),
     ('Transport and logistics', 'Planned', ['Ports', 'Airport and aviation services', 'Rail: rolling stock, maintenance, freight', 'Roads, motorway services and parking', 'Cold storage and freight terminals']),
     ('Social infrastructure', 'Planned', ['Healthcare buildings', 'Education: PFI schools, student housing', 'Justice and defence buildings', 'Public-sector facilities services']),
@@ -137,15 +137,76 @@ def build(data):
                        f'<ul class="sg-l">{rows}</ul></div>')
         out.append('<p class="sg-note">Tap a group to see its sub-sectors. Type set by sub-sector unless reviewed. <a href="platform.html#method">How we classify</a></p>')
         return ''.join(out)
+    # sectors ranked after a deep pass but shown as provisional (config/site.json provisional_sectors): the storefront
+    # shows names, business type, owner type and a value band, never exact figures
+    SITE = json.load(open(f'{ROOT}/config/site.json'))
+    PROV = {'water': 'water_waste', 'energy': 'grid_heat'}
+    def provisional(k):
+        sec = PROV.get(k)
+        p_ = f'{ROOT}/data/sectors/{sec}/ranking_provisional.csv' if sec else ''
+        if not sec or sec not in SITE.get('provisional_sectors', []) or not os.path.exists(p_):
+            return None
+        import pandas as pd
+        R_ = pd.read_csv(p_, dtype={'CompanyNumber': str})
+        TH_ = json.load(open(f'{ROOT}/config/thesis/{sec}.json'))
+        mid = {v['label']: v['price_range']['mid'] for v in TH_['business_types'].values()
+               if isinstance(v, dict) and v.get('price_range')}
+        BANDS = [(0, 25, 'Under £25m'), (25, 50, '£25–50m'), (50, 100, '£50–100m'), (100, 250, '£100–250m'), (250, 1e12, 'Over £250m')]
+        def band(r):
+            m_ = mid.get(r['business_type_label'])
+            if not m_ or pd.isna(r['ebitda']):
+                return 'Value on request'
+            ev = r['ebitda'] * m_ / 1e6
+            return next(t for lo, hi, t in BANDS if lo <= ev < hi)
+        def owner(a_):
+            a_ = str(a_)
+            return ('Direct approach possible' if a_.startswith('High') else 'Carve-out only' if 'carve-out' in a_
+                    else 'Recently bought' if 'recent' in a_ or 'changed hands' in a_ else 'Owned via a holding company' if a_.startswith('Medium') else 'Hard to approach')
+        real = int(R_['accessibility'].astype(str).str.startswith(('High', 'Medium')).sum())
+        GROUPS = [('Network owner', 'Infrastructure owners', '#FF4F7B'), ('Project company', 'Infrastructure owners', '#FF4F7B'),
+                  ('Recurring services', 'Recurring services', '#B8566F'), ('Contractor', 'Contractors', '#6B5A60')]
+        counts = {}
+        for lab, grp, c in GROUPS:
+            counts.setdefault(grp, [0, c])[0] += int((R_['business_type_label'] == lab).sum())
+        bar = ''.join(f'<i style="flex:{n};background:{c}"></i>' for grp, (n, c) in counts.items() if n)
+        key = ' · '.join(f'{grp} {n}' for grp, (n, c) in counts.items() if n)
+        top = R_.head(10)
+        import re as _re
+        def tidy(n):   # 'PH HULL & SONS LIMITED' -> 'PH Hull & Sons'; acronyms (no vowel, or UK) stay upper case
+            n = _re.sub(r'\s+(LIMITED|LTD\.?|PLC|PUBLIC LIMITED COMPANY)$', '', str(n).strip(), flags=_re.I)
+            out = []
+            for w in n.split():
+                core = w.strip('().,&')
+                if core.upper() in ('UK', 'NI', 'EFW', 'MRF') or (len(core) <= 4 and core.isalpha() and not _re.search('[AEIOUY]', core.upper())):
+                    out.append(w.upper())
+                elif core.upper().startswith('MC') and len(core) > 3:
+                    out.append(w[:1].upper() + w[1:2].lower() + w[2:3].upper() + w[3:].lower())
+                else:
+                    out.append(w.capitalize() if w[:1].isalpha() else w[:1] + w[1:].capitalize())
+            return ' '.join(out)
+        rows = ''.join(f'<li><span class="sp-n"><b>{int(r["rank"])}.</b> {e(tidy(r["CompanyName"]))}<small>{e(r["business_type_label"])} · {e(owner(r["accessibility"]))}</small></span>'
+                       f'<span>{e(band(r))}</span></li>' for _, r in top.iterrows())
+        asof = date.fromisoformat(str(R_['scored_on'].iloc[0])[:10]).strftime('%-d %b %Y') if 'scored_on' in R_ else ''
+        return (f'<p class="sx-sum">{len(R_)} companies ranked, {real} of them realistic targets (owned by individuals, a sponsor or a UK holding company). '
+                f'Provisional: deep-pass checks on the leaders, the same method as digital.</p>'
+                f'<div class="sg-bar" aria-hidden="true">{bar}</div><p class="sg-note">{e(key)}</p>'
+                f'<p class="sx-lbl">Top 10 · value band is a guide to enterprise value, not a price</p><ol class="sx-list sx-top">{rows}</ol>'
+                f'<p class="sg-note">Ranked {e(asof)}. Figures, owners and the full list are in the portal.</p>')
+
     tiles, panels = [], []
     for i, (k, nm, short, st, subs) in enumerate(SECTORS5):
         live = subs is None
+        if not live and provisional(k) is not None:
+            st = 'Ranked, provisional'
         tiles.append(f'<button type="button" role="tab" class="sx-t{" sx-live" if live else ""}" id="sx-t-{k}" aria-controls="sx-p-{k}" '
                      f'aria-selected="{"true" if i == 0 else "false"}" tabindex="{0 if i == 0 else -1}">'
                      f'<span class="sx-i">{svg(k, 30)}</span><span class="sx-n"><span class="sx-long">{e(nm)}</span><span class="sx-short">{e(short)}</span></span>'
                      f'<span class="sx-pill">{e("Ranked" if live else st)}</span></button>')
+        prov = None if live else provisional(k)
         if live:
             body = sector_groups()
+        elif prov is not None:
+            body = prov
         else:
             when = 'The next sector to be ranked.' if st == 'Next' else 'Planned, after the sectors ahead of it in the build order.'
             body = (f'<p class="sx-sum">Mapped, not yet ranked. {when} It will be ranked with the same method once its companies are read.</p>'
@@ -155,6 +216,11 @@ def build(data):
                       f'<button type="button" class="sx-x" aria-label="Close {e(nm)}"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l5-5 5 5"/></svg></button></div>'
                       f'{body}</div>')
     sub_links = ''.join(tiles)
+    prov_names = [nm for k, nm, short, st, subs in SECTORS5[1:] if provisional(k) is not None]
+    nxt = next((nm for k, nm, short, st, subs in SECTORS5[1:] if provisional(k) is None and st == 'Next'), None)
+    sectors_lead = ('Our analysis across five UK infrastructure sectors. Digital is ranked now'
+                    + (f', and {" and ".join(n.lower() for n in prov_names)} provisionally' if prov_names else '')
+                    + (f'; {nxt.lower()} is next.' if nxt else '.'))
     later = ''.join(panels)
 
     # ---- method
@@ -265,7 +331,7 @@ def build(data):
     page = open(f'{ROOT}/scripts/landing_template.html').read()
     fill = {
         '__UPDATED__': e(updated), '__TICKER__': tick, '__RANKED__': f'{ranked:,}', '__FUNNEL__': funnel_html, '__FUNNEL_SUMMARY__': e(f'{funnel[1][1]:,} investable companies → {ranked:,} ranked targets.'),
-        '__SUBSECTORS__': sub_links, '__LATER__': later, '__CRITERIA__': crit, '__WEIGHTS__': weights,
+        '__SUBSECTORS__': sub_links, '__LATER__': later, '__SECTORS_LEAD__': e(sectors_lead), '__CRITERIA__': crit, '__WEIGHTS__': weights,
         '__BACKTEST__': bt_line, '__DEMO__': demo_btn, '__DIGITAL_RANKED__': str(sum(s['ranked'] for s in digital)),
         '__SUBSECTOR_COUNT__': str(len(digital)), '__EXPLORE_CLASS__': 'btn-ghost' if contact else 'btn-primary',
     }

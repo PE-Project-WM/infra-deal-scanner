@@ -1,0 +1,57 @@
+{
+ "sector": "water_waste",
+ "universe": 858,
+ "accounts_read": 744,
+ "read_by_ocr": 352,
+ "status": {
+  "Shortlist": 467,
+  "Outside size band": 152,
+  "PDF scan, OCR could not read the figures": 90,
+  "In band, EBITDA unknown": 66,
+  "Watchlist (loss-making)": 59,
+  "Digital accounts, turnover not found": 21,
+  "PDF scan (check by hand or OCR later)": 3
+ },
+ "in_size_band": 592,
+ "groups_added": 117,
+ "after_sector_call_and_cleaning": 446,
+ "profitable_ranked": 345,
+ "needs_sector_check": 0,
+ "loss_making": 45,
+ "realistic_targets": 225,
+ "realistic_in_thesis": 126,
+ "by_ownership": {
+  "UK group, owner-managed": 112,
+  "Founder or family-owned": 72,
+  "Foreign-owned subsidiary": 63,
+  "Likely sponsor-owned (check)": 40,
+  "Part of a larger group": 33,
+  "Unknown": 20,
+  "Employee-owned (EOT)": 3,
+  "Fund-owned project company": 1,
+  "Sponsor-owned, recent entry": 1
+ },
+ "by_type": {
+  "recurring_services": 158,
+  "network_owner": 112,
+  "contractor": 75
+ },
+ "by_segment": {
+  "Waste collection": 97,
+  "Waste treatment and disposal": 63,
+  "Recycling (recovery of sorted materials)": 58,
+  "Remediation": 42,
+  "Water supply networks": 24,
+  "Water projects": 23,
+  "Sewerage": 14,
+  "Hazardous waste treatment": 11,
+  "Building water and pipeline networks": 10,
+  "Hazardous waste collection": 3
+ },
+ "confidence": {
+  "Low": 238,
+  "High": 55,
+  "Medium": 52
+ },
+ "built": "2026-12-17"
+}
