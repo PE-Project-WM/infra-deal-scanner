@@ -154,9 +154,15 @@ def read_shard(sector):
     import accounts as A
     from universe_extend import activity
     U = pd.read_csv(f'{BASE}/{sector}/universe.csv', dtype={'CompanyNumber': str})
+    only_new = os.environ.get('READ_ONLY_NEW', '') == '1'   # after the list grows: read only companies not read before
+    if only_new:
+        seen = set()
+        for f in glob.glob(f'{BASE}/{sector}/financials_*.csv'):
+            seen |= set(pd.read_csv(f, dtype={'CompanyNumber': str}, usecols=['CompanyNumber'])['CompanyNumber'])
+        U = U[~U['CompanyNumber'].isin(seen)]
     U = U.sort_values('CompanyNumber').reset_index(drop=True)
     U = U[U.index % SHARDS == SHARD]
-    print(f'{sector} shard {SHARD + 1} of {SHARDS}: {len(U)} companies', flush=True)
+    print(f'{sector} shard {SHARD + 1} of {SHARDS}: {len(U)} companies' + (' (new to the list only)' if only_new else ''), flush=True)
     rows = []
     for i, (_, u) in enumerate(U.iterrows()):
         row = {'CompanyNumber': u['CompanyNumber']}
@@ -183,7 +189,10 @@ def read_shard(sector):
         rows.append(A.classify(A.add_ebitda(row)))
         if i % 100 == 0:
             print(f'{i} read', flush=True)
-    pd.DataFrame(rows).to_csv(f'{BASE}/{sector}/financials_{SHARD}.csv', index=False)
+    out = f'{BASE}/{sector}/financials_new{SHARD}.csv' if only_new else f'{BASE}/{sector}/financials_{SHARD}.csv'
+    if only_new and os.path.exists(out):   # keep companies added by an earlier top-up
+        rows = pd.concat([pd.read_csv(out, dtype={'CompanyNumber': str}), pd.DataFrame(rows)]).drop_duplicates('CompanyNumber', keep='last').to_dict('records')
+    pd.DataFrame(rows).to_csv(out, index=False)
     print(f'Saved {len(rows)} companies', flush=True)
 
 

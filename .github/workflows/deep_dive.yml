@@ -20,7 +20,7 @@ on:
         required: false
         default: '3'
       numbers:
-        description: 'History mode only: comma-separated company numbers for a top-up run (blank = every company going forward)'
+        description: 'History mode only: comma-separated company numbers for a top-up run (blank = every company going forward). first_pass mode: new = read only companies not read before'
         required: false
         default: ''
   schedule:
@@ -300,6 +300,7 @@ jobs:
           SECTOR: ${{ matrix.sector }}
           SHARD: ${{ matrix.shard }}
           SHARDS: ${{ matrix.shards }}
+          READ_ONLY_NEW: ${{ inputs.numbers == 'new' && '1' || '' }}
         run: python scripts/first_pass.py
       - uses: actions/upload-artifact@v4
         if: always()
