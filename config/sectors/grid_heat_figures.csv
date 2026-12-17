@@ -1,0 +1,5 @@
+CompanyNumber,CompanyName,filed,field,value,note
+10754572,HV ENERGY SYSTEMS LTD,2026-11-17,turnover,22347029,"Accounts cover 10 months (1 Jun 2025 to 31 Mar 2026, £18,622,524); scaled to 12 months"
+10754572,HV ENERGY SYSTEMS LTD,2026-11-17,operating_profit,6311615,10-month operating profit scaled to 12 months
+10754572,HV ENERGY SYSTEMS LTD,2026-11-17,ebitda,6581968,"10-month EBITDA £5,484,973 scaled to 12 months"
+10754572,HV ENERGY SYSTEMS LTD,2026-11-17,ebitda_basis,"Operating profit + D&A, 10-month period scaled to 12 months",
