@@ -382,6 +382,15 @@ def score_sector(sector):
     else:
         S = S.assign(score=[], confidence=[], confidence_reasons=[], **{f'pts_{k}': [] for k in t['scoring_weights']})
     S['business_type_label'] = S['business_type'].map(lambda x: t['business_types'][x]['label'])
+    MO = f'{ROOT}/config/sectors/{sector}_owners.csv'   # ownership checked by hand (deep pass) overrides the register guess
+    if os.path.exists(MO) and len(S):
+        O = pd.read_csv(MO, dtype={'CompanyNumber': str}).fillna('').drop_duplicates('CompanyNumber', keep='last').set_index('CompanyNumber')
+        for i in S.index[S['CompanyNumber'].isin(O.index)]:
+            o = O.loc[S.at[i, 'CompanyNumber']]
+            S.at[i, 'ownership'], S.at[i, 'owner_chain'] = o['ownership'], o['owner_chain']
+            if o['note']:
+                S.at[i, 'relevance_reason'] = f"{S.at[i, 'relevance_reason']}. Ownership checked {o['checked_on']}: {o['note']}"
+        print(f'{sector}: {S["CompanyNumber"].isin(O.index).sum()} owners checked by hand', flush=True)
     S['accessibility'] = S['ownership'].map(t['accessibility']).fillna('Check')
     S = S.sort_values('score', ascending=False).reset_index(drop=True)
     S.insert(0, 'rank', S.index + 1)
