@@ -1,0 +1,266 @@
+{
+  "hard_stops": {
+    "company_status": [
+      "Active"
+    ],
+    "allowed_company_types": [
+      "Private Limited Company",
+      "Public Limited Company"
+    ],
+    "exclude_if_listed": true,
+    "accounts_categories_allowed": [
+      "FULL",
+      "GROUP",
+      "MEDIUM"
+    ],
+    "min_years_since_incorporation": 3,
+    "country": "United Kingdom"
+  },
+  "size_band_gbp": {
+    "turnover_min": 10000000,
+    "turnover_max": 250000000,
+    "note": "Turnover comes from filed accounts in a later step; the bulk company file has no financials."
+  },
+  "sector_gate": {
+    "ranked_if_relevance_in": [
+      "IN",
+      "ADJACENT"
+    ],
+    "otherwise": "Listed separately as needing a sector check, not ranked"
+  },
+  "fit_scores": {
+    "IN": 1.0,
+    "ADJACENT": 0.6
+  },
+  "scoring_weights": {
+    "revenue_visibility": 20,
+    "growth": 15,
+    "strategy_fit": 15,
+    "size_fit": 15,
+    "margin_quality": 20,
+    "balance_sheet": 15
+  },
+  "default_type": "recurring_services",
+  "small_ebitda_threshold_gbp": 3000000,
+  "small_ebitda_discount": 0.5,
+  "growth_scale": {
+    "floor": -0.1,
+    "full_marks": 0.15,
+    "_rule": "Score 0 at -10% a year or worse, rising in a straight line to 1 at +15% a year or better. Zero growth scores 0.4."
+  },
+  "contract_life_full_marks_years": 15,
+  "building_list": {
+    "_rule": "Network owners with EBITDA at or below zero are not dropped: they go on a separate list (still building), shown with sales, growth, losses and funding, because buyers price them on the network (premises, sites, MW), not on EBITDA.",
+    "types": [
+      "network_owner"
+    ]
+  },
+  "accessibility": {
+    "Founder or family-owned": "High: privately owned by individuals, direct approach possible",
+    "Founder-led, minority investor": "Medium-High: founder-led with a long-held minority investor, so an exit may be due",
+    "Likely sponsor-owned (check)": "Medium: sponsor-owned, sale timing depends on hold year",
+    "UK group, owner-managed": "Medium: owned via a UK holding company",
+    "Employee-owned (EOT)": "Low: employee-owned, rarely for sale",
+    "Foreign parent, founder group": "Low-Medium: UK arm of an overseas founder group, carve-out needed",
+    "Part of a larger group": "Low: part of a larger UK group, buyable only as a carve-out",
+    "Foreign-owned subsidiary": "Low: UK arm of a foreign group, buyable only as a carve-out",
+    "Sponsor-owned, recent entry": "Low: sponsor bought in the last 2 years, unlikely to sell soon",
+    "Unknown": "Check: ownership not found",
+    "Fund-owned project company": "Medium: project company held by infrastructure investors; stakes trade between funds",
+    "Recently sold": "Low: changed hands in the last 2 years, unlikely to sell soon"
+  },
+  "confidence": {
+    "_rule": "How far the inputs can be trusted. Shown beside the score, never added to it. Points start from where the figures came from, then move for history, gaps and fit. High at 0.85 or more, Medium at 0.6 or more, otherwise Low.",
+    "source": {
+      "tagged": 1.0,
+      "checked_against_filing": 0.9,
+      "confirmed_by_two_filings": 0.85,
+      "text_unchecked": 0.6,
+      "ocr_unchecked": 0.5
+    },
+    "three_years_read": 0.05,
+    "one_year_only": -0.15,
+    "ebitda_estimated": -0.2,
+    "missing_item": -0.05,
+    "revenue_mix_estimated": -0.05,
+    "adjacent": -0.1,
+    "high": 0.85,
+    "medium": 0.6
+  },
+  "_about": "Thesis settings for one sector (first pass, Dec 2026). Same scoring method and weights as digital (v4); only the universe, the sector calls and the business types differ. Scores are provisional: no figures checked by hand, one year of accounts read, no deal history yet. Run with SECTOR=water_waste scripts/first_pass.py.",
+  "sector": "water_waste",
+  "sub_sector": "UK water and waste (first pass)",
+  "version": "2026-12-15",
+  "method_version": "v4-first-pass (15 Dec 2026): digital v4 scoring applied to a new sector, provisional",
+  "scope": "Water and sewerage networks outside the big regulated companies (new appointments and variations, private networks), waste collection under council contracts, treatment and disposal assets (energy from waste, landfill, treatment), and the contractors that build and maintain water networks.",
+  "business_types": {
+    "_rule": "Each company gets one type (config/business_type.csv, else the default for its sector below). The type sets the size sweet spot, what counts as a good margin, how much debt is comfortable, the price range and the debt a buyer would raise.",
+    "network_owner": {
+      "label": "Network owner",
+      "about": "Owns the network or site and earns from access to it: fibre networks, towers, data centres, owned wifi networks.",
+      "ebitda_sweet_spot_gbp": [
+        3000000,
+        20000000
+      ],
+      "ebitda_min_useful_gbp": 1000000,
+      "ebitda_upper_fade_to_gbp": 40000000,
+      "margin_full_marks": 0.5,
+      "net_debt_comfort_x": 5.0,
+      "visibility_default": 0.8,
+      "price_range": {
+        "low": 9.0,
+        "mid": 11.0,
+        "high": 13.0,
+        "why": "Owners of water networks and waste treatment assets (energy from waste, landfill, treatment plants): water deals worldwide averaged about 10.8x EBITDA in 2025 (Roland Berger, May 2026, small sample); infrastructure funds bought UK waste treatment platforms (Enva by I Squared, Apr 2023, over £600m; Augean by Ancala and Fiera). Below digital network owners (12-18x) because of volume and commodity exposure. Water deep pass, 16 Dec 2026."
+      },
+      "debt_turns": 5.0,
+      "hurdle_irr": 0.12
+    },
+    "recurring_services": {
+      "label": "Recurring services",
+      "about": "Sells services that repeat under contract or by subscription: managed networks, business connectivity, cloud communications.",
+      "ebitda_sweet_spot_gbp": [
+        2000000,
+        15000000
+      ],
+      "ebitda_min_useful_gbp": 1000000,
+      "ebitda_upper_fade_to_gbp": 30000000,
+      "margin_full_marks": 0.3,
+      "net_debt_comfort_x": 1.0,
+      "visibility_default": 0.6,
+      "price_range": {
+        "low": 6.0,
+        "mid": 7.0,
+        "high": 8.0,
+        "why": "Waste collection and recycling services: listed European specialty-waste companies traded at 5.5-6.6x 2025E EV/EBITDA, median 6.1x, 5-year average 7.4x (Raymond James, Fall 2025); a control premium puts private deals around 6-8x. Water deep pass, 16 Dec 2026."
+      },
+      "debt_turns": 3.0,
+      "hurdle_irr": 0.2
+    },
+    "contractor": {
+      "label": "Contractor",
+      "about": "Builds, installs and maintains networks for their owners, mostly project by project.",
+      "ebitda_sweet_spot_gbp": [
+        2000000,
+        15000000
+      ],
+      "ebitda_min_useful_gbp": 1000000,
+      "ebitda_upper_fade_to_gbp": 30000000,
+      "margin_full_marks": 0.15,
+      "net_debt_comfort_x": 1.0,
+      "visibility_default": 0.35,
+      "price_range": {
+        "low": 5.0,
+        "mid": 6.0,
+        "high": 7.0,
+        "why": "Water and drainage contractors: UK network contractor deals at about 3.8x (Mitie / ESM Power, 2024) to about 8.7x (Renew / Excalon, 2024); water civils platforms bought by sponsors (M Group / BGEN, Adler & Allan / Glanville) at undisclosed prices. Water deep pass, 16 Dec 2026."
+      },
+      "debt_turns": 2.5,
+      "hurdle_irr": 0.2
+    },
+    "project_company": {
+      "label": "Project company",
+      "about": "Exists to deliver one long contract (for example a PFI contract) and ends with it: valued on the cash left in the contract, not on a multiple.",
+      "ebitda_sweet_spot_gbp": [
+        2000000,
+        15000000
+      ],
+      "ebitda_min_useful_gbp": 1000000,
+      "ebitda_upper_fade_to_gbp": 30000000,
+      "margin_full_marks": 0.5,
+      "net_debt_comfort_x": 5.0,
+      "visibility_default": 0.95,
+      "price_range": null,
+      "debt_turns": null,
+      "hurdle_irr": null
+    },
+    "_hurdle": "Network owners are bought by infrastructure funds, which target lower returns (about 10-15% a year for core-plus and value-add funds) than private equity's 20%; the price check uses 12% for them."
+  },
+  "sector_default_type": {},
+  "first_pass": {
+    "_rule": "Each industry code has a default sector call. IN and ADJACENT apply to every company under the code. GATE codes are broad: the company is IN (or the gate_to call) only if its principal activity or name matches in_words, OUT if it matches out_words or nothing, so a general electrician or a solar farm is not ranked as grid infrastructure.",
+    "codes": {
+      "36000": {
+        "segment": "Water supply networks",
+        "relevance": "IN",
+        "type": "network_owner"
+      },
+      "37000": {
+        "segment": "Sewerage",
+        "relevance": "IN",
+        "type": "network_owner"
+      },
+      "38110": {
+        "segment": "Waste collection",
+        "relevance": "IN",
+        "type": "recurring_services"
+      },
+      "38120": {
+        "segment": "Hazardous waste collection",
+        "relevance": "IN",
+        "type": "recurring_services"
+      },
+      "38210": {
+        "segment": "Waste treatment and disposal",
+        "relevance": "IN",
+        "type": "network_owner"
+      },
+      "38220": {
+        "segment": "Hazardous waste treatment",
+        "relevance": "IN",
+        "type": "network_owner"
+      },
+      "38320": {
+        "segment": "Recycling (recovery of sorted materials)",
+        "relevance": "ADJACENT",
+        "type": "recurring_services"
+      },
+      "39000": {
+        "segment": "Remediation",
+        "relevance": "ADJACENT",
+        "type": "contractor"
+      },
+      "42210": {
+        "segment": "Building water and pipeline networks",
+        "relevance": "GATE",
+        "type": "contractor",
+        "gate_to": "IN",
+        "in_words": "water|sewer|waste ?water|drain|pipeline|mains|leak|utilit"
+      },
+      "42910": {
+        "segment": "Water projects",
+        "relevance": "IN",
+        "type": "contractor"
+      }
+    },
+    "_deep_pass": "Deep pass started 16 Dec 2026 (William): hand sector calls in config/sectors/water_waste_calls.csv; price ranges set from water and waste benchmarks (config/deals/README.md)."
+  },
+  "visibility_rules": [
+    [
+      0.9,
+      "regulated|water supply|sewerage|inset|new appointment|energy from waste|landfill"
+    ],
+    [
+      0.7,
+      "council|local authorit|collection contract|treatment"
+    ],
+    [
+      0.5,
+      "recycl|skip|commercial waste"
+    ],
+    [
+      0.35,
+      "contractor|construction|build|remediation"
+    ]
+  ],
+  "segment_default_visibility": {},
+  "sector_measures": {
+    "_rule": "Sector measures (homes passed, take-up, sites, MW, order book) are shown but not scored. A measure starts to count in the score only when it has been collected from filings or company disclosures for at least 80% of the ranked companies of that business type in the sector, so that no company is marked down for a figure nobody collected. Until then it informs the price check and the company page only.",
+    "scored": [],
+    "to_collect": [
+      "properties served",
+      "tonnes handled",
+      "contract years left with councils"
+    ]
+  }
+}
