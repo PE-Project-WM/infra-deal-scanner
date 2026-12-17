@@ -15,3 +15,7 @@ CompanyNumber,CompanyName,filed,field,value,note
 14772284,HICKLING HOLDINGS LIMITED,2026-06-29,ebitda,1472687,"Operating profit for 17 months (£2,086,306), scaled to 12 months; no D&A found"
 14772284,HICKLING HOLDINGS LIMITED,2026-06-29,operating_profit,1472687,Scaled to 12 months
 14772284,HICKLING HOLDINGS LIMITED,2026-06-29,ebitda_basis,"ESTIMATE: operating profit only, 17-month period scaled to 12 months",
+NI020460,MCALLISTER BROS LIMITED,2026-08-12,turnover,40166797,"Accounts cover 16 months (1 Sep 2024 to 31 Dec 2025, £53,555,729); scaled to 12 months so growth compares with the prior 12-month year"
+NI020460,MCALLISTER BROS LIMITED,2026-08-12,operating_profit,4083867,"16-month operating profit £5,445,156, scaled to 12 months"
+NI020460,MCALLISTER BROS LIMITED,2026-08-12,ebitda,5540792,"16-month EBITDA £7,387,722 (operating profit + D&A), scaled to 12 months"
+NI020460,MCALLISTER BROS LIMITED,2026-08-12,ebitda_basis,"Operating profit + D&A, 16-month period scaled to 12 months",
