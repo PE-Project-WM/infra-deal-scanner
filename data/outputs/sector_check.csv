@@ -1,21 +1,89 @@
 CompanyName,CompanyNumber,relevance,relevance_reason,segment,turnover,ebitda_margin,ownership
-SAS SOFTWARE LIMITED,01316437,UNSURE,"Not yet reviewed: accounts mention hosting: to license software to business customers, typically on an annual basis, and to provide professional services, most nota",IT services and managed networks,186426919.0,0.042792114158149014,Founder or family-owned
-KNIGHTS BROWN CONSTRUCTION LTD,02081940,UNSURE,"Not yet reviewed: accounts mention network: as a civil engineering and construction company delivering projects in coasts & ports, energy, water, infrastructure and",Electrical and civil network installation,136329000.0,0.04726067087706944,"UK group, owner-managed"
-CDL GROUP HOLDINGS LIMITED,04051544,UNSURE,"Not yet reviewed: accounts mention hosting: the development, licensing and support of software and data services to the insurance market, together with associated h",IT services and managed networks,66761365.0,0.14195088731334357,Founder or family-owned
-SYSTAL TECHNOLOGY SOLUTIONS LIMITED,SC345442,UNSURE,Not yet reviewed: accounts mention network: the provision of managed network and security services,IT services and managed networks,61929082.0,0.062498149092537814,Likely sponsor-owned (check)
+AURORA NETWORKS INTERNATIONAL (UK) LIMITED,08277408,UNSURE,Not yet reviewed,Other telecoms networks,218450929.60000002,0.2258814063659631,Foreign-owned subsidiary
+WORKDAY (UK) LIMITED,04162863,UNSURE,Not yet reviewed,"Data centres, data processing and hosting",199299559.20000002,0.0995107710203104,Foreign-owned subsidiary
+VERIZON UK LIMITED,02776038,UNSURE,Not yet reviewed,Fibre and wired telecoms networks,193147000.0,0.1584078448021455,Foreign-owned subsidiary
+POWERTEAM ELECTRICAL SERVICES (UK) LIMITED,NI034635,UNSURE,Not yet reviewed,Building and maintaining telecoms and utility networks,189508000.0,0.07629229372902463,Foreign-owned subsidiary
+BECHTLE LIMITED,03283032,UNSURE,Not yet reviewed,Other telecoms networks,177652248.0,0.04878672292399024,Foreign-owned subsidiary
+TENNIS DATA INNOVATIONS OPERATIONS (UK) LIMITED,12977086,UNSURE,Not yet reviewed,"Data centres, data processing and hosting",174113361.6008,0.04579245259694858,Foreign-owned subsidiary
+WBDUK SPORT SERVICES LTD,14017604,UNSURE,Not yet reviewed,Other telecoms networks,168382188.0,0.04734868987448958,Foreign-owned subsidiary
+SNOWFLAKE COMPUTING U.K. LIMITED,10611715,UNSURE,Not yet reviewed,"Data centres, data processing and hosting",165875663.0,0.04717932009109739,Foreign-owned subsidiary
+FIS BANKING SOLUTIONS UK LIMITED,03517639,UNSURE,Not yet reviewed,"Data centres, data processing and hosting",164312000.0,0.09194094162325332,Foreign-owned subsidiary
+IMIMOBILE LIMITED,08802718,UNSURE,Not yet reviewed,Other telecoms networks,147647000.0,0.04061714765623413,Foreign-owned subsidiary
+LIBERTY GLOBAL EUROPE LIMITED,03422231,UNSURE,Not yet reviewed,Other telecoms networks,131541000.0,0.033556077572771986,Foreign-owned subsidiary
+VEOLIA ENERGY & UTILITY SERVICES UK LIMITED,02585759,UNSURE,Not yet reviewed,Building and maintaining telecoms and utility networks,129754000.0,0.043212540653852674,Foreign-owned subsidiary
+IDT RETAIL EUROPE LIMITED,07888960,UNSURE,Not yet reviewed,Other telecoms networks,117010237.0,0.019557869966539767,Foreign-owned subsidiary
+VIAVI SOLUTIONS UK LIMITED,00887400,UNSURE,Not yet reviewed,Fibre and wired telecoms networks,115471000.0,0.25934650258506464,Foreign-owned subsidiary
+QXTEL LIMITED,03984645,UNSURE,Not yet reviewed,Other telecoms networks,107295093.1816,0.008724823149326802,Foreign-owned subsidiary
+ADTRAN EUROPE LIMITED,05320461,UNSURE,Not yet reviewed,Other telecoms networks,97500703.0,0.03012875712291018,Foreign-owned subsidiary
+CHINA UNICOM (EUROPE) OPERATIONS LIMITED,05992614,UNSURE,Not yet reviewed,Other telecoms networks,97161231.0,0.08578472003920988,Foreign-owned subsidiary
+EPAY LIMITED,03695345,UNSURE,Not yet reviewed,Other telecoms networks,95894000.0,0.008113124908753416,Foreign-owned subsidiary
+NSSLGLOBAL LIMITED,03879526,UNSURE,Not yet reviewed,Satellite networks,94338000.0,0.18036210222815832,Foreign-owned subsidiary
+GLOBAL SWITCH ESTATES 2 LIMITED,04729738,UNSURE,Not yet reviewed,"Data centres, data processing and hosting",77217000.0,0.4610901744434516,Foreign-owned subsidiary
+EUNETWORKS FIBER UK LIMITED,04840874,UNSURE,Not yet reviewed,Other telecoms networks,76586936.4,0.5298668233450842,Foreign-owned subsidiary
+KEMSLEY CHP LIMITED,10082985,UNSURE,Not yet reviewed,Building and maintaining telecoms and utility networks,73430000.0,0.059294566253574835,Foreign-owned subsidiary
+SONY INTERACTIVE ENTERTAINMENT DIRECT EUROPE LIMITED,03754597,UNSURE,Not yet reviewed,"Data centres, data processing and hosting",69783041.9,0.014138495157804234,Foreign-owned subsidiary
+COMMSCOPE CONNECTIVITY UK LIMITED,03107702,UNSURE,Not yet reviewed,Fibre and wired telecoms networks,66491376.0,0.0009768033677029033,Foreign-owned subsidiary
+DEUTSCHE TELEKOM (UK) LIMITED,03951860,UNSURE,Not yet reviewed,Other telecoms networks,66469000.0,0.03848410537242925,Foreign-owned subsidiary
+TWILIO UK LIMITED,07945978,UNSURE,Not yet reviewed,Other telecoms networks,56937816.0,0.02864105289883265,Foreign-owned subsidiary
+RETN NETWORKS LTD,14786486,UNSURE,Not yet reviewed,Fibre and wired telecoms networks,55723604.300000004,0.3051547008419195,Foreign-owned subsidiary
+ENERCON WIND ENERGY UK LIMITED,SC621874,UNSURE,Not yet reviewed,Building and maintaining telecoms and utility networks,53883796.0,0.03193394169928191,Foreign-owned subsidiary
+KALTURA EUROPE LIMITED,08012257,UNSURE,Not yet reviewed,"Data centres, data processing and hosting",52116282.0,0.020591875682919977,Foreign-owned subsidiary
+HALL CONSTRUCTION SERVICES LIMITED,02076179,UNSURE,Not yet reviewed,Building and maintaining telecoms and utility networks,50533438.0,0.176357286436755,Foreign-owned subsidiary
+ICE DATA SERVICES LIMITED,05300420,UNSURE,Not yet reviewed,"Data centres, data processing and hosting",50209000.0,0.4809496305443247,Foreign-owned subsidiary
+COUCHBASE LIMITED,08051754,UNSURE,Not yet reviewed,"Data centres, data processing and hosting",49731262.0,0.03654419628442166,Foreign-owned subsidiary
+MASERGY COMMUNICATIONS UK LIMITED,04170863,UNSURE,Not yet reviewed,Other telecoms networks,45818633.0,0.08276827027990992,Foreign-owned subsidiary
+DIGITAL SPACE GROUP LIMITED,04841830,UNSURE,Not yet reviewed,Other telecoms networks,45221000.0,0.0017248623427168794,Foreign-owned subsidiary
+SINGTEL (EUROPE) LIMITED,03426947,UNSURE,Not yet reviewed,Other telecoms networks,43936403.0,0.0759992118608344,Foreign-owned subsidiary
+BENIFEX LIMITED,04768546,UNSURE,Not yet reviewed,"Data centres, data processing and hosting",42960000.0,0.0797951582867784,Foreign-owned subsidiary
+IDT GLOBAL LIMITED,03322447,UNSURE,Not yet reviewed,Fibre and wired telecoms networks,41795514.0,0.05895228373073723,Foreign-owned subsidiary
+VIASAT TECHNOLOGIES LIMITED,08678572,UNSURE,Not yet reviewed,Satellite networks,41269502.400000006,0.6635459118111392,Foreign-owned subsidiary
 SEAPEAK TELECOM LTD,11864247,UNSURE,Not yet reviewed,Other telecoms networks,41050000.0,0.008891595615103533,Founder or family-owned
-LINNK GROUP LIMITED,11983031,UNSURE,"Not yet reviewed: accounts mention network: specialist provision of staffing, outsourcing, and professional services offering access to a global network of expert S",IT services and managed networks,37477092.0,0.008527209101495922,Unknown
-MEDICAL INFORMATION TECHNOLOGY UK LTD,02220263,UNSURE,"Not yet reviewed: accounts mention hosting: licensing and integrating software and providing related professional services, maintenance and hosting of software solu",IT services and managed networks,33080126.0,0.25229099792425214,Unknown
-VANTAGE DATA CENTERS UNITED KINGDOM (OPCO) LIMITED,14236061,UNSURE,"Not yet reviewed: accounts mention data cent: the provision of management services to the Vantage Data Centres EMEA Group (""The Group"")",IT services and managed networks,32282000.0,0.00545195464964996,Unknown
-WESTBASE TECHNOLOGY LIMITED,02328219,UNSURE,"Not yet reviewed: accounts mention connectivity, network: the distribution, installation, maintenance and operation of networking and connectivity infrastructure in the United Ki",IT services and managed networks,26399901.0,0.022977321013438648,"UK group, owner-managed"
-DURKIN AND SONS LIMITED,01729334,UNSURE,Not yet reviewed: accounts mention network: a leading provider of distribution and transmission cable installation networks and associated engineering services,Electrical and civil network installation,22739524.0,0.0670511396808482,"UK group, owner-managed"
-MDS GLOBAL LTD,02263085,UNSURE,Not yet reviewed: accounts mention telecom: the provision of software and managed services for Communication Service Providers in the Telecommunications Industry,IT services and managed networks,22349472.0,0.4754619259014262,Likely sponsor-owned (check)
+IMAGINE COMMUNICATIONS EMEA (UK) LTD.,08338473,UNSURE,Not yet reviewed,Other telecoms networks,41007000.0,0.03889579827834272,Foreign-owned subsidiary
+NORPOWER LTD.,SC258471,UNSURE,Not yet reviewed,Building and maintaining telecoms and utility networks,40647000.0,0.0345166924988314,Foreign-owned subsidiary
+SPIRE GLOBAL UK LIMITED,SC493745,UNSURE,Not yet reviewed,Satellite networks,39022530.0,0.11629614994209755,Foreign-owned subsidiary
+MOTION APPLIED LIMITED,02322992,UNSURE,Not yet reviewed,"Wireless networks, towers and fixed wireless",36025000.0,0.2638445523941707,Foreign-owned subsidiary
+STS DEFENCE LIMITED,03193298,UNSURE,Not yet reviewed,Other telecoms networks,35726467.0,0.1627058169507777,Foreign-owned subsidiary
+MLL TELECOM LTD.,02657917,UNSURE,Not yet reviewed,Other telecoms networks,34031000.0,0.13875584026328935,Foreign-owned subsidiary
+L3HARRIS COMMUNICATIONS SYSTEMS UK LIMITED,00173103,UNSURE,Not yet reviewed,Other telecoms networks,33180000.0,0.264376130198915,Foreign-owned subsidiary
+INDEPENDENT FIBRE RETAIL LIMITED,07443511,UNSURE,Not yet reviewed,Other telecoms networks,31775000.0,0.33019669551534225,Foreign-owned subsidiary
+CCN COMMUNICATIONS LTD,06567705,UNSURE,Not yet reviewed,Building and maintaining telecoms and utility networks,31194986.0,0.020900057464363023,Foreign-owned subsidiary
+MEDIAOCEAN SYSTEMS LIMITED,01622089,UNSURE,Not yet reviewed,"Data centres, data processing and hosting",30670194.0,0.28604638105647456,Foreign-owned subsidiary
+SOCHITEL UK LTD,05869065,UNSURE,Not yet reviewed,Other telecoms networks,29263267.0,0.007947062096655168,Foreign-owned subsidiary
+AXIANS NETWORKS LIMITED,04407184,UNSURE,Not yet reviewed,Other telecoms networks,28784000.0,0.06222206781545303,Foreign-owned subsidiary
+GLOBAL RADIODATA COMMUNICATIONS HOLDINGS LIMITED,03692609,UNSURE,Not yet reviewed,Satellite networks,27520500.0,0.31837426645591466,Foreign-owned subsidiary
+THE CLOUD NETWORKS LIMITED,05141256,UNSURE,Not yet reviewed,Other telecoms networks,27461000.0,0.07355886529987983,Foreign-owned subsidiary
+GLOBAL SWITCH ESTATES 1 LIMITED,04729732,UNSURE,Not yet reviewed,"Data centres, data processing and hosting",26560000.0,0.6454066265060241,Foreign-owned subsidiary
+INFRASTRUCTURE GATEWAY LIMITED,04546642,UNSURE,Not yet reviewed,Building and maintaining telecoms and utility networks,25977007.0,0.12003068713805251,Foreign-owned subsidiary
+AIRPLUS INTERNATIONAL LIMITED,04449144,UNSURE,Not yet reviewed,"Data centres, data processing and hosting",25258149.0,0.4267917653031503,Foreign-owned subsidiary
+ELECTRALINK LIMITED,03271981,UNSURE,Not yet reviewed,"Data centres, data processing and hosting",24274000.0,0.1529620169728928,Foreign-owned subsidiary
+COREWEAVE UK LIMITED,15272646,UNSURE,Not yet reviewed,"Data centres, data processing and hosting",23974220.180800002,0.23794785886585787,Foreign-owned subsidiary
+NOTUL LIMITED,10263467,UNSURE,Not yet reviewed,Other telecoms networks,23864920.0,0.091728444930886,Foreign-owned subsidiary
+BRANDBANK LIMITED,03650275,UNSURE,Not yet reviewed,"Data centres, data processing and hosting",23861888.0,0.23531105334162997,Foreign-owned subsidiary
+BOKU NETWORK SERVICES UK LTD,05044979,UNSURE,Not yet reviewed,Other telecoms networks,23755046.0,0.05170653005681403,Foreign-owned subsidiary
+MAVENIR SYSTEMS UK LIMITED,04388973,UNSURE,Not yet reviewed,"Wireless networks, towers and fixed wireless",23432000.0,0.06841072038238306,Foreign-owned subsidiary
+COGENT COMMUNICATIONS UK LTD,04014628,UNSURE,Not yet reviewed,Other telecoms networks,22928815.3107,0.10229011611888626,Foreign-owned subsidiary
 EGNARO LIMITED,07395042,UNSURE,"Accounts now filed (FY Oct 2025): £22.0m of UK turnover from one activity described only as ""wireless telecommunications activities""; Jersey parent (Kolachi Holdings); registered at a business-centre address. What it sells is not stated, so it stays unconfirmed (checked against the filed accounts and the web, 27 Nov 2026)","Wireless networks, towers and fixed wireless",22041587.0,0.12738034697773803,"UK group, owner-managed"
-VEHICLE MOVEMENT EXCHANGE UK LTD,09631875,UNSURE,"Not yet reviewed: accounts mention network: the provision of technology-enabled vehicle movement, logistics and associated services through its proprietary online p",IT services and managed networks,19889392.0,0.04002917736248549,Founder or family-owned
-I.T. PROFESSIONAL SERVICES LIMITED,03930001,UNSURE,"Not yet reviewed: accounts mention data cent: the provision of Information Technology, Data Centre, Security and Communications services",IT services and managed networks,19600857.0,0.07631467338392398,Likely sponsor-owned (check)
-CAMEO COMPUTER SERVICES (UK) LIMITED,02641951,UNSURE,"Not yet reviewed: accounts mention network: support (IT, Network and UPS), inventory management, secure asset disposal and network and IT project services",IT services and managed networks,14250655.0,0.18457305997513798,"UK group, owner-managed"
-CENTRAL TECHNOLOGY LIMITED,04579191,UNSURE,"Not yet reviewed: accounts mention connectivity, hosting, unified comm: the provision of managed IT services and cloud and data services, comprising IT support, cyber security, cloud hosting, ",IT services and managed networks,14054926.0,0.05855128657383184,"UK group, owner-managed"
-PLAYFORDS LIMITED,00203301,UNSURE,"Not yet reviewed: accounts mention cabling: the provision of electrical and mechanical engineering services, including power, lighting, specialist electrical infras",Electrical and civil network installation,13708562.0,0.02234822295730216,"UK group, owner-managed"
-HFD DATAVITA LIMITED,SC467509,UNSURE,"Not yet reviewed: accounts mention co-location: that of the provision of co-location, connect and cloud infrastructure services to organisations across the United Kingd",IT services and managed networks,11889424.0,0.10100623882199844,Likely sponsor-owned (check)
-SPLICEGROUP EUROPE LIMITED,02622534,UNSURE,"Not yet reviewed: accounts mention cabling, fibre, telecom: the design, manufacture, installation and service maintenance of advanced fibre cabling systems for the data and telecom",IT services and managed networks,11764579.0,0.10982305444164216,Founder or family-owned
-EXTRUDAKERB (MALTBY ENGINEERING) LIMITED,01302655,UNSURE,"Not yet reviewed: accounts mention network: that of construction contractors specialising in the installation of slipform concrete (namely concrete barrier, and ins",Electrical and civil network installation,10262377.0,0.11771493095605433,Founder or family-owned
+VAISALA LIMITED,01487125,UNSURE,Not yet reviewed,"Data centres, data processing and hosting",22027000.0,0.11939891950787669,Foreign-owned subsidiary
+CONTENTFUL (UK) LIMITED,13723044,UNSURE,Not yet reviewed,"Data centres, data processing and hosting",21937217.0,0.06627308286187805,Foreign-owned subsidiary
+ATLANTIC PROJECTS COMPANY (UK) LIMITED,05035404,UNSURE,Not yet reviewed,Building and maintaining telecoms and utility networks,21009579.0,0.2247376303923082,Foreign-owned subsidiary
+IMPERIUM CENTRE LIMITED,06518721,UNSURE,Not yet reviewed,"Data centres, data processing and hosting",20006000.0,0.2609217234829551,Foreign-owned subsidiary
+RSK RENEWABLES LIMITED,SC328796,UNSURE,Not yet reviewed,Building and maintaining telecoms and utility networks,18638838.0,0.015608108187860209,Foreign-owned subsidiary
+TEW PLUS LIMITED,05858025,UNSURE,Not yet reviewed,Fibre and wired telecoms networks,18063678.0,0.012622235626653664,Foreign-owned subsidiary
+EUROPACIFIC COMMUNICATIONS LTD,06967555,UNSURE,Not yet reviewed,Fibre and wired telecoms networks,18033445.3,0.2754955870800795,Foreign-owned subsidiary
+FLIXMEDIA LIMITED,05134871,UNSURE,Not yet reviewed,"Data centres, data processing and hosting",17234000.0,0.44435418359057677,Foreign-owned subsidiary
+CTDI MILTON KEYNES LTD,04068222,UNSURE,Not yet reviewed,Other telecoms networks,17188197.0,0.022146883701647125,Foreign-owned subsidiary
+SENCEIVE LIMITED,05608752,UNSURE,Not yet reviewed,"Wireless networks, towers and fixed wireless",17093615.0,0.17208683704474315,Foreign-owned subsidiary
+BENIFEX FINANCIAL SOLUTIONS LTD,06242658,UNSURE,Not yet reviewed,"Data centres, data processing and hosting",15927000.0,0.46223394236202675,Foreign-owned subsidiary
+FRANKLIN TOPCO LIMITED,13549340,UNSURE,Not yet reviewed,"Data centres, data processing and hosting",15713000.0,0.08324317444154522,Foreign-owned subsidiary
+LIVEDRIVE INTERNET LIMITED,05435857,UNSURE,Not yet reviewed,"Data centres, data processing and hosting",15511411.0,0.23189379741146696,Foreign-owned subsidiary
+VIANET LIMITED,SC138846,UNSURE,Not yet reviewed,"Data centres, data processing and hosting",15107980.0,0.27902366828656117,Foreign-owned subsidiary
+LIVERAMP UK LIMITED,11393386,UNSURE,Not yet reviewed,"Data centres, data processing and hosting",13575000.0,0.05863720073664825,Foreign-owned subsidiary
+ALCATEL IP NETWORKS LIMITED,03934955,UNSURE,Not yet reviewed,Other telecoms networks,13057201.0,0.10711468713700585,Foreign-owned subsidiary
+ENCONVO UK LIMITED,04021816,UNSURE,Not yet reviewed,Other telecoms networks,12474213.0,0.11571511565499162,Foreign-owned subsidiary
+TRAK (GLOBAL SOLUTIONS) LIMITED,06944694,UNSURE,Not yet reviewed,Other telecoms networks,12261000.0,0.04428676290677759,Foreign-owned subsidiary
+RESOURCE DATA MANAGEMENT LIMITED,SC208148,UNSURE,Not yet reviewed,"Data centres, data processing and hosting",11978642.0,0.28766783413345187,Foreign-owned subsidiary
+JARMANY LIMITED,06710006,UNSURE,Not yet reviewed,"Data centres, data processing and hosting",11699611.0,0.39007843936007786,Foreign-owned subsidiary
+TELENSA LTD,04498125,UNSURE,Not yet reviewed,"Wireless networks, towers and fixed wireless",11529668.0,0.0125762511114804,Foreign-owned subsidiary
+ZINWAVE HOLDINGS LIMITED,06496829,UNSURE,Not yet reviewed,"Wireless networks, towers and fixed wireless",11274603.200000001,0.08265018142722752,Foreign-owned subsidiary
+AEROMOBILE COMMUNICATIONS LIMITED,07129922,UNSURE,Not yet reviewed,"Wireless networks, towers and fixed wireless",10679129.600000001,0.4667990919409761,Foreign-owned subsidiary
+WIX.COM (UK) LIMITED,12576807,UNSURE,Not yet reviewed,"Data centres, data processing and hosting",10176589.0,0.012553715198678064,Foreign-owned subsidiary
