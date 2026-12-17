@@ -235,6 +235,23 @@ def score_sector(sector):
             F['activity_text'] = None
         miss = F['activity_text'].isna()
         F.loc[miss, 'activity_text'] = F.loc[miss, 'CompanyNumber'].map(act)
+    FX = f'{ROOT}/config/sectors/{sector}_figures.csv'   # figures read by hand from the filing (OCR missed or misread them)
+    if os.path.exists(FX):
+        import accounts as A
+        X = pd.read_csv(FX, dtype={'CompanyNumber': str, 'filed': str})
+        for num, g in X.groupby('CompanyNumber'):
+            m = F.index[F['CompanyNumber'] == num]
+            if not len(m):
+                continue
+            i = m[0]
+            for _, x in g.iterrows():
+                v = x['value']
+                F.at[i, x['field']] = v if x['field'] in ('ebitda_basis',) else float(v)
+            F.at[i, 'figures_source'] = f"Read by hand from the filing ({g['filed'].iloc[0]}): corrected by hand"
+            row = A.classify({k: (None if (not isinstance(v, str) and pd.isna(v)) else v) for k, v in F.loc[i].to_dict().items()})
+            for k in ('in_size_band', 'ebitda_margin', 'turnover_growth', 'status'):
+                F.at[i, k] = row[k]
+        print(f'{sector}: {X["CompanyNumber"].nunique()} companies with figures read by hand', flush=True)
     funnel = {'sector': sector, 'universe': len(U), 'accounts_read': int(F['turnover'].notna().sum()),
               'read_by_ocr': int(F['figures_source'].fillna('').str.startswith('OCR').sum()),
               'status': F['status'].value_counts().to_dict()}

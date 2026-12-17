@@ -225,7 +225,7 @@
         "relevance": "GATE",
         "type": "contractor",
         "gate_to": "IN",
-        "in_words": "water|sewer|waste ?water|drain|pipeline|mains|leak"
+        "in_words": "water|sewer|waste ?water|drain|pipeline|mains|leak|utilit"
       },
       "42910": {
         "segment": "Water projects",
