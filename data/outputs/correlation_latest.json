@@ -455,9 +455,9 @@
  ],
  "deal_type_counts": {
   "ranked": {
-   "Between buckets": 42,
+   "Between buckets": 43,
    "Under pressure": 36,
-   "Steady compounder": 31,
+   "Steady compounder": 30,
    "High-growth": 29,
    "Numbers to check": 6
   },

@@ -2,4 +2,4 @@
   tagged['bank_debt'] = tagged['bank_debt'].fillna(tagged['bank_debt_overdraft'])
 Saved history.csv (3302 company-years) and history_summary.csv (1506 companies)
 Years of sales read: {1: 47, 2: 1262, 3: 63, 4: 129, 5: 4, 6: 1}
-Companies with a year confirmed by two filings: 185
+Companies with a year confirmed by two filings: 186

@@ -12,11 +12,11 @@
     "margin_quality": 25,
     "balance_sheet": 15
    },
-   "auc_all": 0.4582180409518539,
-   "auc_pe": 0.5123152709359606,
+   "auc_all": 0.448256779192031,
+   "auc_pe": 0.4896551724137931,
    "auc_pe_90": [
-    0.3133004926108374,
-    0.7182266009852217
+    0.2836945812807882,
+    0.6946305418719212
    ]
   },
   "v4 (adopted)": {
@@ -28,11 +28,11 @@
     "margin_quality": 20,
     "balance_sheet": 15
    },
-   "auc_all": 0.5655783065855008,
-   "auc_pe": 0.625615763546798,
+   "auc_all": 0.5495296070835639,
+   "auc_pe": 0.5921182266009852,
    "auc_pe_90": [
-    0.41379310344827586,
-    0.8275862068965517
+    0.3793103448275862,
+    0.7970443349753694
    ]
   },
   "growth-heavy (test)": {
@@ -44,11 +44,11 @@
     "margin_quality": 15,
     "balance_sheet": 15
    },
-   "auc_all": 0.6175982291090205,
-   "auc_pe": 0.6669950738916256,
+   "auc_all": 0.6092971776425014,
+   "auc_pe": 0.6512315270935961,
    "auc_pe_90": [
-    0.4463054187192118,
-    0.8669950738916257
+    0.4295566502463054,
+    0.8472906403940886
    ]
   },
   "equal (test)": {
@@ -60,11 +60,11 @@
     "margin_quality": 16.666666666666668,
     "balance_sheet": 16.666666666666668
    },
-   "auc_all": 0.5716657443276149,
-   "auc_pe": 0.625615763546798,
+   "auc_all": 0.5583840619811843,
+   "auc_pe": 0.6,
    "auc_pe_90": [
-    0.4029064039408867,
-    0.8344827586206897
+    0.38315270935960594,
+    0.8049753694581281
    ]
   }
  },
@@ -74,24 +74,24 @@
    "auc_pe": 0.3556650246305419
   },
   "growth": {
-   "auc_all": 0.740453790813503,
-   "auc_pe": 0.7669950738916256
+   "auc_all": 0.7421140011068068,
+   "auc_pe": 0.7679802955665025
   },
   "strategy_fit": {
    "auc_all": 0.48118428334255675,
    "auc_pe": 0.47044334975369456
   },
   "size_fit": {
-   "auc_all": 0.49446596568898726,
-   "auc_pe": 0.5349753694581281
+   "auc_all": 0.4955727725511898,
+   "auc_pe": 0.5354679802955665
   },
   "margin_quality": {
-   "auc_all": 0.5832872163807415,
-   "auc_pe": 0.6147783251231527
+   "auc_all": 0.5694521306032098,
+   "auc_pe": 0.587192118226601
   },
   "balance_sheet": {
-   "auc_all": 0.5680686220254566,
-   "auc_pe": 0.5694581280788177
+   "auc_all": 0.5724958494742668,
+   "auc_pe": 0.5773399014778325
   }
  },
  "infra_test": {
@@ -100,39 +100,39 @@
    "auc_pe": 0.48472906403940885,
    "auc_pe_90": [
     0.39655172413793105,
-    0.6197044334975369
+    0.620295566502463
    ]
   },
   "contract_length on its own": {
    "auc_all": 0.4546209186496956,
    "auc_pe": 0.4315270935960591,
    "auc_pe_90": [
-    0.2689408866995074,
+    0.2773152709359606,
     0.5724137931034483
    ]
   },
   "v4 + revenue type (10 pts)": {
-   "auc_all": 0.551743220807969,
-   "auc_pe": 0.6147783251231527,
+   "auc_all": 0.5368013281682347,
+   "auc_pe": 0.5832512315270936,
    "auc_pe_90": [
-    0.4058620689655173,
-    0.8147783251231527
+    0.37142857142857144,
+    0.7852216748768472
    ]
   },
   "v4 + contract length (10 pts)": {
-   "auc_all": 0.5611510791366906,
-   "auc_pe": 0.6167487684729064,
+   "auc_all": 0.5445489762036525,
+   "auc_pe": 0.5822660098522168,
    "auc_pe_90": [
-    0.40788177339901477,
-    0.8167487684729065
+    0.3704433497536946,
+    0.7823645320197044
    ]
   },
   "v4 + both (10 pts each)": {
-   "auc_all": 0.5417819590481461,
-   "auc_pe": 0.6039408866995074,
+   "auc_all": 0.5262866629773104,
+   "auc_pe": 0.5714285714285714,
    "auc_pe_90": [
-    0.39896551724137935,
-    0.8029556650246306
+    0.361576354679803,
+    0.7655665024630541
    ]
   }
  },
@@ -158,6 +158,14 @@
    "contract_length": "1\u20133 years",
    "inflation_linkage": "unknown",
    "infra_tier": "hybrid",
+   "CompanyName": "GLENELLY INFRASTRUCTURE SOLUTIONS LIMITED",
+   "buyer_type": "sponsor platform"
+  },
+  {
+   "revenue_type": "merchant",
+   "contract_length": "1\u20133 years",
+   "inflation_linkage": "unknown",
+   "infra_tier": "hybrid",
    "CompanyName": "NORTH PB LIMITED",
    "buyer_type": "sponsor"
   },
@@ -167,14 +175,6 @@
    "inflation_linkage": "unknown",
    "infra_tier": "hybrid",
    "CompanyName": "OCU NETTWORX LIMITED",
-   "buyer_type": "sponsor platform"
-  },
-  {
-   "revenue_type": "merchant",
-   "contract_length": "1\u20133 years",
-   "inflation_linkage": "unknown",
-   "infra_tier": "hybrid",
-   "CompanyName": "GLENELLY INFRASTRUCTURE SOLUTIONS LIMITED",
    "buyer_type": "sponsor platform"
   },
   {
@@ -259,24 +259,24 @@
    "pct": 0.83
   },
   {
-   "CompanyName": "GLENELLY INFRASTRUCTURE SOLUTIONS LIMITED",
-   "buyer_type": "sponsor platform",
-   "pct": 0.77
-  },
-  {
    "CompanyName": "A-2-SEA SOLUTIONS LIMITED",
    "buyer_type": "trade",
-   "pct": 0.65
+   "pct": 0.66
   },
   {
    "CompanyName": "DATALEC POWER INSTALLATIONS LIMITED",
    "buyer_type": "merger",
-   "pct": 0.63
+   "pct": 0.64
   },
   {
    "CompanyName": "DAISY COMMUNICATIONS LTD.",
    "buyer_type": "merger",
-   "pct": 0.61
+   "pct": 0.62
+  },
+  {
+   "CompanyName": "GLENELLY INFRASTRUCTURE SOLUTIONS LIMITED",
+   "buyer_type": "sponsor platform",
+   "pct": 0.53
   },
   {
    "CompanyName": "ARROW BUSINESS COMMUNICATIONS LIMITED",
@@ -296,7 +296,7 @@
   {
    "CompanyName": "SAINT TOPCO LIMITED",
    "buyer_type": "sponsor",
-   "pct": 0.31
+   "pct": 0.32
   },
   {
    "CompanyName": "PURE IP LIMITED",
@@ -306,7 +306,7 @@
   {
    "CompanyName": "YORK TELECOM LIMITED",
    "buyer_type": "sponsor platform",
-   "pct": 0.07
+   "pct": 0.08
   }
  ]
 }

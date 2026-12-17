@@ -21,6 +21,6 @@ Companies to score: 144 (2 more need a sector check first); network owners still
    18                           RETN NETWORKS LTD   77.9      network_owner     Medium        IN    55.7m         31.0%
    19     LUMEN TECHNOLOGIES SOLUTIONS UK LIMITED   77.9      network_owner       High        IN    12.9m         16.0%
    20                COGENT COMMUNICATIONS UK LTD   77.5 recurring_services     Medium        IN    22.9m         10.0%
-Confidence: {'High': 69, 'Medium': 45, 'Low': 30}
+Confidence: {'High': 69, 'Medium': 44, 'Low': 31}
 
 Saved ranking_latest.csv, building_latest.csv, a dated copy in data/outputs/rankings/ and sector_check.csv
