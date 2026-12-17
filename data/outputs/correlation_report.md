@@ -1,4 +1,4 @@
-## Deal types and correlation (2026-12-16)
+## Deal types and correlation (2026-12-17)
 
 **The top 10 is about 5 independent bets, not 10: 34% of it depends on SME IT and telecoms spending.**
 
@@ -29,7 +29,7 @@ Correlation flag for the top 10: **AMBER** (amber when 30% of the top 10, weight
 
 Top 20: about 6 independent bets (flag green).
 
-Deal types across all ranked companies: Between buckets 34, Under pressure 31, Steady compounder 23, High-growth 23, Numbers to check 4.
-Watchlist (40 loss-making companies): Under pressure 23, Growth infrastructure 16, Numbers to check 1.
+Deal types across all ranked companies: Between buckets 34, Under pressure 31, High-growth 23, Steady compounder 22, Numbers to check 4.
+Watchlist (42 loss-making companies): Under pressure 24, Growth infrastructure 17, Numbers to check 1.
 
 _Splits for the top 10 are estimated from the accounts and web checks (config/demand_driver_split.csv); companies with two named drivers are assumed 70/30; the rest come from judgement or rules and should be confirmed._

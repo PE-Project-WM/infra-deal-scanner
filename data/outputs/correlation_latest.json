@@ -1,5 +1,5 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "top_n": {
   "n": 10,
   "effective_bets": 5.0,
@@ -457,13 +457,13 @@
   "ranked": {
    "Between buckets": 34,
    "Under pressure": 31,
-   "Steady compounder": 23,
    "High-growth": 23,
+   "Steady compounder": 22,
    "Numbers to check": 4
   },
   "watchlist": {
-   "Under pressure": 23,
-   "Growth infrastructure": 16,
+   "Under pressure": 24,
+   "Growth infrastructure": 17,
    "Numbers to check": 1
   }
  },

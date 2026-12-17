@@ -1,5 +1,5 @@
 {
- "sample": 207,
+ "sample": 231,
  "deals": 15,
  "pe_deals": 7,
  "weights": {
@@ -12,11 +12,11 @@
     "margin_quality": 25,
     "balance_sheet": 15
    },
-   "auc_all": 0.5010416666666667,
-   "auc_pe": 0.5492857142857143,
+   "auc_all": 0.5169753086419753,
+   "auc_pe": 0.5618622448979592,
    "auc_pe_90": [
-    0.3485357142857143,
-    0.7435714285714285
+    0.35966198979591835,
+    0.7570471938775509
    ]
   },
   "v4 (adopted)": {
@@ -28,11 +28,11 @@
     "margin_quality": 20,
     "balance_sheet": 15
    },
-   "auc_all": 0.5708333333333333,
-   "auc_pe": 0.65,
+   "auc_all": 0.5839506172839506,
+   "auc_pe": 0.6581632653061225,
    "auc_pe_90": [
-    0.43214285714285716,
-    0.8550357142857142
+    0.4457270408163265,
+    0.8552295918367347
    ]
   },
   "growth-heavy (test)": {
@@ -44,11 +44,11 @@
     "margin_quality": 15,
     "balance_sheet": 15
    },
-   "auc_all": 0.6097222222222223,
-   "auc_pe": 0.6878571428571428,
+   "auc_all": 0.6216049382716049,
+   "auc_pe": 0.6951530612244898,
    "auc_pe_90": [
-    0.47282142857142856,
-    0.885
+    0.4757015306122449,
+    0.8941645408163265
    ]
   },
   "equal (test)": {
@@ -60,79 +60,79 @@
     "margin_quality": 16.666666666666668,
     "balance_sheet": 16.666666666666668
    },
-   "auc_all": 0.5760416666666667,
-   "auc_pe": 0.6542857142857142,
+   "auc_all": 0.5882716049382716,
+   "auc_pe": 0.6619897959183674,
    "auc_pe_90": [
-    0.42639285714285713,
-    0.8578928571428571
+    0.4362244897959184,
+    0.8673788265306122
    ]
   }
  },
  "criteria": {
   "revenue_visibility": {
-   "auc_all": 0.3623263888888889,
-   "auc_pe": 0.3682142857142857
+   "auc_all": 0.37114197530864196,
+   "auc_pe": 0.3753188775510204
   },
   "growth": {
-   "auc_all": 0.6862847222222223,
-   "auc_pe": 0.7628571428571429
+   "auc_all": 0.6833333333333333,
+   "auc_pe": 0.7586096938775511
   },
   "strategy_fit": {
-   "auc_all": 0.5317708333333333,
-   "auc_pe": 0.5403571428571429
+   "auc_all": 0.5430555555555555,
+   "auc_pe": 0.5513392857142857
   },
   "size_fit": {
-   "auc_all": 0.47378472222222223,
-   "auc_pe": 0.5232142857142857
+   "auc_all": 0.4828703703703704,
+   "auc_pe": 0.5322066326530612
   },
   "margin_quality": {
-   "auc_all": 0.5902777777777778,
-   "auc_pe": 0.6221428571428571
+   "auc_all": 0.5981481481481481,
+   "auc_pe": 0.6275510204081632
   },
   "balance_sheet": {
-   "auc_all": 0.5836805555555555,
-   "auc_pe": 0.5807142857142857
+   "auc_all": 0.5743827160493827,
+   "auc_pe": 0.5739795918367347
   }
  },
  "infra_test": {
   "revenue_type on its own": {
-   "auc_all": 0.3951388888888889,
-   "auc_pe": 0.43857142857142856,
+   "auc_all": 0.41280864197530864,
+   "auc_pe": 0.45503826530612246,
    "auc_pe_90": [
-    0.35,
-    0.5768035714285714
+    0.3705357142857143,
+    0.593765943877551
    ]
   },
   "contract_length on its own": {
-   "auc_all": 0.5310763888888889,
-   "auc_pe": 0.4882142857142857,
+   "auc_all": 0.5145061728395062,
+   "auc_pe": 0.47225765306122447,
    "auc_pe_90": [
-    0.31673214285714285,
-    0.64
+    0.30738201530612247,
+    0.6205357142857143
    ]
   },
   "v4 + revenue type (10 pts)": {
-   "auc_all": 0.546875,
-   "auc_pe": 0.6328571428571429,
+   "auc_all": 0.5635802469135802,
+   "auc_pe": 0.6428571428571429,
    "auc_pe_90": [
-    0.4170714285714286,
-    0.834392857142857
+    0.4348533163265306,
+    0.8405612244897959
    ]
   },
   "v4 + contract length (10 pts)": {
-   "auc_all": 0.5736111111111111,
-   "auc_pe": 0.6457142857142857,
+   "auc_all": 0.5845679012345679,
+   "auc_pe": 0.6543367346938775,
    "auc_pe_90": [
-    0.43142857142857144,
-    0.8471785714285714
+    0.4463329081632653,
+    0.8507971938775509
    ]
   },
   "v4 + both (10 pts each)": {
-   "auc_all": 0.5427083333333333,
-   "auc_pe": 0.6235714285714286,
+   "auc_all": 0.558641975308642,
+   "auc_pe": 0.6345663265306123,
    "auc_pe_90": [
-    0.41425,
-    0.8228928571428571
+    0.43045280612244896,
+    0.8303890306122449
    ]
   }
  },
@@ -282,42 +282,42 @@
   {
    "CompanyName": "A-2-SEA SOLUTIONS LIMITED",
    "buyer_type": "trade",
-   "pct": 0.71
+   "pct": 0.73
   },
   {
    "CompanyName": "DATALEC POWER INSTALLATIONS LIMITED",
    "buyer_type": "merger",
-   "pct": 0.69
+   "pct": 0.7
   },
   {
    "CompanyName": "DAISY COMMUNICATIONS LTD.",
    "buyer_type": "merger",
-   "pct": 0.68
+   "pct": 0.69
   },
   {
    "CompanyName": "ARROW BUSINESS COMMUNICATIONS LIMITED",
    "buyer_type": "merger",
-   "pct": 0.59
+   "pct": 0.61
   },
   {
    "CompanyName": "GLOBAL RADIODATA COMMUNICATIONS HOLDINGS LIMITED",
    "buyer_type": "trade",
-   "pct": 0.57
+   "pct": 0.59
   },
   {
    "CompanyName": "NORTH PB LIMITED",
    "buyer_type": "sponsor",
-   "pct": 0.46
+   "pct": 0.5
   },
   {
    "CompanyName": "NOVO TECHNOLOGIES LTD",
    "buyer_type": "trade",
-   "pct": 0.39
+   "pct": 0.42
   },
   {
    "CompanyName": "SAINT TOPCO LIMITED",
    "buyer_type": "sponsor",
-   "pct": 0.34
+   "pct": 0.35
   },
   {
    "CompanyName": "PURE IP LIMITED",
@@ -327,7 +327,7 @@
   {
    "CompanyName": "QXTEL LIMITED",
    "buyer_type": "trade",
-   "pct": 0.15
+   "pct": 0.16
   },
   {
    "CompanyName": "YORK TELECOM LIMITED",
