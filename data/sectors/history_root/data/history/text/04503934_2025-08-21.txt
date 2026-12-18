@@ -1,0 +1,1749 @@
+=== page 1 ===
+Thomas Bow Limited - Limited company accounts 25.1
+IRIS Accounts Production
+v25.2.0.378
+04503934
+Board of Directors
+1.4.24
+31.3.25
+31.3.25
+Medium entities
+true
+true
+false
+true
+true
+false
+false
+true
+false
+These accounts have been prepared in accordance with the provisions applicable to companies subject to the medium-sized companies regime.
+A Ordinary
+1.00000
+B Ordinary
+1.00000
+Preference
+1.00000
+iso4217:GBP
+iso4217:USD
+iso4217:EUR
+xbrli:shares
+xbrli:pure
+utr:tonnes
+utr:kWh
+04503934
+2024-03-31
+04503934
+2025-03-31
+04503934
+2024-04-01
+2025-03-31
+04503934
+2023-03-31
+04503934
+2023-04-01
+2024-03-31
+04503934
+2024-03-31
+04503934
+ns15:EnglandWales
+2024-04-01
+2025-03-31
+04503934
+ns14:PoundSterling
+2024-04-01
+2025-03-31
+04503934
+ns10:Director1
+2024-04-01
+2025-03-31
+04503934
+ns10:PrivateLimitedCompanyLtd
+2024-04-01
+2025-03-31
+04503934
+ns10:MediumEntities
+2024-04-01
+2025-03-31
+04503934
+ns10:Audited
+2024-04-01
+2025-03-31
+=== page 2 ===
+04503934
+ns10:Medium-sizedCompaniesRegimeForDirectorsReport
+2024-04-01
+2025-03-31
+04503934
+ns10:Medium-sizedCompaniesRegimeForAccounts
+2024-04-01
+2025-03-31
+04503934
+ns10:FullAccounts
+2024-04-01
+2025-03-31
+04503934
+ns10:OrdinaryShareClass2
+2024-04-01
+2025-03-31
+04503934
+ns10:OrdinaryShareClass3
+2024-04-01
+2025-03-31
+04503934
+ns10:OrdinaryShareClass4
+2024-04-01
+2025-03-31
+04503934
+ns10:Director2
+2024-04-01
+2025-03-31
+04503934
+ns10:Director3
+2024-04-01
+2025-03-31
+04503934
+ns10:Director4
+2024-04-01
+2025-03-31
+04503934
+ns10:Director5
+2024-04-01
+2025-03-31
+04503934
+ns10:Director6
+2024-04-01
+2025-03-31
+04503934
+ns10:RegisteredOffice
+2024-04-01
+2025-03-31
+04503934
+ns5:CurrentFinancialInstruments
+2025-03-31
+04503934
+ns5:CurrentFinancialInstruments
+2024-03-31
+04503934
+ns5:Non-currentFinancialInstruments
+2025-03-31
+04503934
+ns5:Non-currentFinancialInstruments
+2024-03-31
+04503934
+ns5:ShareCapital
+2025-03-31
+04503934
+ns5:ShareCapital
+2024-03-31
+04503934
+ns5:RetainedEarningsAccumulatedLosses
+2025-03-31
+04503934
+=== page 3 ===
+ns5:RetainedEarningsAccumulatedLosses
+2024-03-31
+04503934
+ns5:ShareCapital
+2023-03-31
+04503934
+ns5:RetainedEarningsAccumulatedLosses
+2023-03-31
+04503934
+ns5:RetainedEarningsAccumulatedLosses
+2023-04-01
+2024-03-31
+04503934
+ns5:RetainedEarningsAccumulatedLosses
+2024-04-01
+2025-03-31
+04503934
+1
+2024-04-01
+2025-03-31
+04503934
+ns5:LeaseholdImprovements
+2024-04-01
+2025-03-31
+04503934
+ns5:PlantMachinery
+2024-04-01
+2025-03-31
+04503934
+ns5:MotorVehicles
+2024-04-01
+2025-03-31
+04503934
+ns5:ComputerEquipment
+2024-04-01
+2025-03-31
+04503934
+ns10:HighestPaidDirector
+2024-04-01
+2025-03-31
+04503934
+ns10:HighestPaidDirector
+2023-04-01
+2024-03-31
+04503934
+ns5:OwnedAssets
+2024-04-01
+2025-03-31
+04503934
+ns5:OwnedAssets
+2023-04-01
+2024-03-31
+04503934
+ns5:LeasedAssets
+2024-04-01
+2025-03-31
+04503934
+ns5:LeasedAssets
+2023-04-01
+2024-03-31
+04503934
+ns10:OrdinaryShareClass2
+2023-04-01
+2024-03-31
+04503934
+ns10:OrdinaryShareClass3
+2023-04-01
+2024-03-31
+04503934
+ns5:LeaseholdImprovements
+=== page 4 ===
+2024-03-31
+04503934
+ns5:PlantMachinery
+2024-03-31
+04503934
+ns5:MotorVehicles
+2024-03-31
+04503934
+ns5:ComputerEquipment
+2024-03-31
+04503934
+ns5:LeaseholdImprovements
+2025-03-31
+04503934
+ns5:PlantMachinery
+2025-03-31
+04503934
+ns5:MotorVehicles
+2025-03-31
+04503934
+ns5:ComputerEquipment
+2025-03-31
+04503934
+ns5:LeaseholdImprovements
+2024-03-31
+04503934
+ns5:PlantMachinery
+2024-03-31
+04503934
+ns5:MotorVehicles
+2024-03-31
+04503934
+ns5:ComputerEquipment
+2024-03-31
+04503934
+ns5:CostValuation
+2024-03-31
+04503934
+ns5:Subsidiary1
+2024-04-01
+2025-03-31
+04503934
+1
+ns5:Subsidiary1
+2024-04-01
+2025-03-31
+04503934
+ns5:Subsidiary1
+2025-03-31
+04503934
+ns5:Subsidiary1
+2024-03-31
+04503934
+ns5:WithinOneYear
+ns5:CurrentFinancialInstruments
+2025-03-31
+04503934
+ns5:WithinOneYear
+ns5:CurrentFinancialInstruments
+2024-03-31
+04503934
+ns5:WithinOneYear
+ns5:CurrentFinancialInstruments
+ns5:HirePurchaseContracts
+2025-03-31
+04503934
+ns5:WithinOneYear
+ns5:CurrentFinancialInstruments
+ns5:HirePurchaseContracts
+2024-03-31
+=== page 5 ===
+04503934
+ns5:BetweenOneFiveYears
+ns5:HirePurchaseContracts
+2025-03-31
+04503934
+ns5:BetweenOneFiveYears
+ns5:HirePurchaseContracts
+2024-03-31
+04503934
+ns5:HirePurchaseContracts
+2025-03-31
+04503934
+ns5:HirePurchaseContracts
+2024-03-31
+04503934
+ns5:WithinOneYear
+2025-03-31
+04503934
+ns5:WithinOneYear
+2024-03-31
+04503934
+ns5:BetweenOneFiveYears
+2025-03-31
+04503934
+ns5:BetweenOneFiveYears
+2024-03-31
+04503934
+ns5:AllPeriods
+2025-03-31
+04503934
+ns5:AllPeriods
+2024-03-31
+04503934
+ns5:DeferredTaxation
+2024-03-31
+04503934
+ns5:DeferredTaxation
+2025-03-31
+04503934
+ns10:OrdinaryShareClass2
+2025-03-31
+04503934
+ns10:OrdinaryShareClass3
+2025-03-31
+04503934
+ns10:OrdinaryShareClass4
+2025-03-31
+04503934
+ns5:RetainedEarningsAccumulatedLosses
+2024-03-31
+04503934
+ns5:EntitiesWithJointControlOrSignificantInfluenceOverReportingEntity
+2024-04-01
+2025-03-31
+04503934
+ns5:EntitiesWithJointControlOrSignificantInfluenceOverReportingEntity
+2023-04-01
+2024-03-31
+04503934
+ns5:EntitiesWithJointControlOrSignificantInfluenceOverReportingEntity
+2025-03-31
+04503934
+ns5:EntitiesWithJointControlOrSignificantInfluenceOverReportingEntity
+2024-03-31
+04503934
+ns5:KeyManagementPersonnelCloseFamilyMembersEntitiesUnderKeyManagementPersonnelsControl
+2024-04-01
+2025-03-31
+04503934
+ns5:KeyManagementPersonnelCloseFamilyMembersEntitiesUnderKeyManagementPersonnelsControl
+=== page 6 ===
+2023-04-01
+2024-03-31
+04503934
+ns5:KeyManagementPersonnelCloseFamilyMembersEntitiesUnderKeyManagementPersonnelsControl
+2025-03-31
+04503934
+ns5:KeyManagementPersonnelCloseFamilyMembersEntitiesUnderKeyManagementPersonnelsControl
+2024-03-31
+04503934
+ns5:OtherRelatedParties
+2024-04-01
+2025-03-31
+04503934
+ns5:OtherRelatedParties
+2023-04-01
+2024-03-31
+04503934
+ns5:OtherRelatedParties
+2025-03-31
+04503934
+ns5:OtherRelatedParties
+2024-03-31
+REGISTERED NUMBER: 
+04503934
+(England and Wales) 
+Strategic Report,
+Report of the Directors and
+ Audited Financial Statements
+ for the Year Ended 31 March 2025
+for
+Thomas Bow Limited
+Thomas Bow Limited (Registered number: 04503934)
+Contents of the Financial Statements
+for the Year Ended 31 March 2025
+Page
+Company Information  
+1
+Strategic Report  
+2
+Report of the Directors  
+5
+Report of the Independent Auditors  
+7
+Statement of Comprehensive Income 
+11
+Balance Sheet  
+12
+Statement of Changes in Equity  
+13
+Notes to the Financial Statements 
+14
+Thomas Bow Limited
+Company Information 
+for the Year Ended 31 March 2025
+DIRECTORS:
+A T Bow
+J E Allen
+J W Atherton-Ham
+K G Carmichael
+J S Haluch
+A E Thorpe
+REGISTERED OFFICE:
+Ashbow Court
+4-12 Middleton Street
+Lenton
+Nottingham
+NG7 2AL
+REGISTERED NUMBER:
+04503934
+(England and Wales) 
+=== page 7 ===
+AUDITORS:
+Mabe Allen LLP
+Chartered Accountants & Statutory Auditors
+50 Osmaston Road
+Derby
+DE1 2HU
+BANKERS:
+Virgin Money
+11 Smithy Row
+Nottingham
+NG1 3EJ
+Page 1
+Thomas Bow Limited (Registered number: 04503934)
+Strategic Report 
+for the Year Ended 31 March 2025
+The directors present their strategic report for the year ended 31 March 2025. 
+Turnover for the year was £37,561,000 (2024 - £37,645,000) and pre-tax profits for the year amounted to 
+£1,332,000 (2024 - £1,300,000).
+The company remains well-capitalised with net assets of £3,072,000 (2024 - £3,053,000) and maintains a 
+strong liquidity position, the cash balance at 31 March 2025 being £5,577,000 (2024 - £5,448,000).
+As a civil engineering and highway surfacing contractor, the company continues to operate within its core 
+geographical area of the Midlands and Yorkshire and on long-term customer projects throughout the UK.
+Our strategy is to deliver infrastructure services to support, develop and maintain the UK's vital road 
+networks, built environment and public realm whilst striving for best customer service.
+Our vision is to be a leading infrastructure business delivering a "One-Stop-Shop" through collaboration, 
+protection of resources, building a "right first time" philosophy, ensuring a high level of customer service, 
+giving each client director access. We aim to maintain these exceptionally high standards, no matter what 
+size of job.  The quality and commitment of our team is paramount to ensuring that we consistently exceed 
+our customers' expectations.
+We consider that our key financial performance indicators are those that communicate the financial 
+performance of the business, these being turnover and gross margin.  These are shown below.
+Turnover - £37,561,000 (2024 - £37,645,000)
+Gross Profit - £3,039,000 (2024 - £3,148,000)
+Gross Profit Margin - 8.1% (2024 - 8.4%)
+Additional key performance analysis for material spend, direct labour costs, sub-contractor costs, external 
+plant hire spend, depot costs, individual contract performance and overhead costs are all monitored and 
+communicated on a monthly basis.
+Page 2
+Thomas Bow Limited (Registered number: 04503934)
+Strategic Report 
+for the Year Ended 31 March 2025
+REVIEW OF BUSINESS
+After a slow start to the year and poor weather in September, November and January, we completed the 
+year ahead of budget on turnover and profit.
+During the year, the company continued to benefit from additional work awarded at Witham St Hughs, 
+additional unbudgeted construction works for one local authority by way of the Transforming Cities Fund 
+(TCF) and surfacing works for two local authorities, allowing for a strong finish to the year.
+The financial year also saw the commencement of our new Term Service Contract with Rutland County 
+Council and we have recently successfully completed our first year of this twenty year contract.
+Continuing into 2025/2026, the outlook is more uncertain with changes to public sector procurement (DPS) 
+and less direct award frameworks being offered, this will put pressure on margins as we continually see 
+competitive pricing in all sectors.  Levels of local authority spend is uncertain with a new government 
+prioritising expenditure towards other departments like health and education.  The increase in housing spend 
+has its own challenges, however, we are seeing some minor shoots of growth.
+We are continually seeing supply of asphalt and other materials outstripping demand and we are seeing the 
+effects of aggressive pricing within the market-place.  Within surfacing, we will need a big step-change in 
+National Highways spending to allow larger contractors' traditional markets to recover.  Any growth will be 
+challenging over the next 18 months and, therefore, cost control along with diversification is key in ensuring 
+we retain market share and build on our strong brand.
+This is in contrast with construction, where opportunities have been above expectations with recent award 
+for the A52 Saxondale, Nottinghamshire s278 scheme, drainage schemes for Rutland County Council, the 
+continuation of Town Centre Public Realm works with Chesterfield Borough Council, West End Point Highway 
+Junction Improvements with Nottingham City Council and the commencement of Phase 3 of Witham St 
+Hughs.
+In common with most other businesses, we have continued to be impacted by increases in the cost of labour 
+with material and plant costs now settling.  Notwithstanding these challenges, the company has succeeded in 
+maintaining gross profit margins.  With the continuing conflict in Eastern Europe and the Middle East, effects 
+of a new central government and the new administration in America, prospects for the next two to three 
+years are uncertain.  Despite these challenges, the outlook moving forward for 2025/2026 is cautiously 
+optimistic in that we will see surfacing volumes hold steady and we will continue to monitor costs, as well as 
+=== page 8 ===
+seeking growth opportunities that fall within our geographical area of operation, along with the development 
+of our "One-Stop-Shop" philosophy.
+Page 3
+Thomas Bow Limited (Registered number: 04503934)
+Strategic Report 
+for the Year Ended 31 March 2025
+PRINCIPAL RISKS AND UNCERTAINTIES
+Our ability to identify and manage the risks to our business is an important element of ensuring our 
+continued success.  The company's approach to risk management is to identify key risks and then to develop 
+actions or processes within the business to eliminate or mitigate those risks to an acceptable level.
+The directors have identified the following key strategic and operational risks:
+Market conditions - As contractors within the construction sector, our order book and operations are 
+influenced by macro-economic factors, including public sector capital and maintenance budgets, over which 
+we have little control.  Where possible, we endeavour to mitigate this risk by having a diversified client base 
+across the public and private sectors.
+Competition and margins - To remain competitive, we continue to focus on delivering and completing our 
+projects to the highest possible standards, on time and on budget.  The company recognises the fact that 
+efficiently managing each contract is of vital importance to its continued success and profitability.  Strong 
+management and financial controls are in place in respect of contract management, including a proactive 
+job-costing system and strong procurement policies and procedures.
+Input costs - Global conflicts and administration changes have contributed toward challenges with regard to 
+certain building products, plant items and especially labour in terms of increased availability and cost issues. 
+Where possible, this is mitigated in conjunction with our clients by pre-planning and working with extended 
+supply chains.
+Health, safety, wellbeing and environmental impact - Managing our impact on the environment and the 
+health and safety of all employees, customers and contractors is of vital importance to the business.  The 
+company has in place, processes and procedures designed to mitigate health and safety risks and any 
+potential environmental issues. These policies are regularly reviewed to ensure all are up to date and meet 
+the requirements of all relevant parties.
+People - The company recognises a key factor in its continued success is its ability to attract, retain and 
+develop the best workforce that it can.  The company has an excellent record in retaining its key staff and 
+will strive to continue this by ensuring staff development and training is encouraged at all levels.
+In support of our people strategy, Thomas Bow are developing a high performing culture, where employees 
+feel part of the Thomas Bow family and love to be here.
+We will create positivity and energy to maximise opportunities and find solutions for our clients through 
+working collaboratively and demonstrating our willingness to learn and mentor others. We will foster mutual 
+trust and respect by ensuring honest open communication and consultation across the organisation.
+We will hold each other accountable to deliver the company objective of sustainable growth and to act in the 
+Thomas Bow way.
+ON BEHALF OF THE BOARD:
+A T Bow
+- Director 
+5 August 2025
+Page 4
+Thomas Bow Limited (Registered number: 04503934)
+Report of the Directors 
+for the Year Ended 31 March 2025
+The directors present their report with the financial statements of the company for the year ended 31 March 2025.  
+PRINCIPAL ACTIVITY
+The principal activity of the company in the year under review was that of general construction, civil 
+engineering and surfacing contractors. 
+DIVIDENDS
+The total distribution of dividends for the year ended 31 March 2025 was £967,717.
+An interim dividend of £967.72 per share, in respect of the year ended 31 March 2025, was declared and 
+paid on the A Ordinary £1 shares on 27 August 2024.
+An interim dividend of £967.72 per share, in respect of the year ended 31 March 2025, was declared and 
+paid on the B Ordinary £1 shares on 27 August 2024.
+DIRECTORS
+The directors shown below have held office during the whole of the period from 1 April 2024 to the date of 
+this report. 
+A T Bow
+J E Allen
+J W Atherton-Ham
+K G Carmichael
+J S Haluch
+A E Thorpe
+STATEMENT OF DIRECTORS' RESPONSIBILITIES
+The directors are responsible for preparing the Strategic Report, the Report of the Directors and the financial 
+statements in accordance with applicable law and regulations. 
+Company law requires the directors to prepare financial statements for each financial year.  Under that law 
+=== page 9 ===
+the directors have elected to prepare the financial statements in accordance with United Kingdom Generally 
+Accepted Accounting Practice (United Kingdom Accounting Standards and applicable law), including Financial 
+Reporting Standard 102 'The Financial Reporting Standard applicable in the UK and Republic of Ireland'. 
+Under company law the directors must not approve the financial statements unless they are satisfied that 
+they give a true and fair view of the state of affairs of the company and of the profit or loss of the company 
+for that period.  In preparing these financial statements, the directors are required to: 
+-
+select suitable accounting policies and then apply them consistently; 
+-
+make judgements and accounting estimates that are reasonable and prudent; 
+-
+prepare the financial statements on the going concern basis unless it is inappropriate to presume that the 
+company will continue in business. 
+The directors are responsible for keeping adequate accounting records that are sufficient to show and explain 
+the company's transactions and disclose with reasonable accuracy at any time the financial position of the 
+company and enable them to ensure that the financial statements comply with the Companies Act 2006. 
+They are also responsible for safeguarding the assets of the company and hence for taking reasonable steps 
+for the prevention and detection of fraud and other irregularities. 
+Page 5
+Thomas Bow Limited (Registered number: 04503934)
+Report of the Directors 
+for the Year Ended 31 March 2025
+STATEMENT AS TO DISCLOSURE OF INFORMATION TO AUDITORS
+So far as the directors are aware, there is no relevant audit information (as defined by Section 418 of the 
+Companies Act 2006) of which the company's auditors are unaware, and each director has taken all the steps 
+that he ought to have taken as a director in order to make himself aware of any relevant audit information 
+and to establish that the company's auditors are aware of that information. 
+ON BEHALF OF THE BOARD:
+A T Bow
+- Director 
+5 August 2025
+Page 6
+Report of the Independent Auditors to the Members of 
+Thomas Bow Limited
+Opinion
+We have audited the financial statements of Thomas Bow Limited (the 'company') for the year ended 
+31 March 2025 which comprise the Statement of Comprehensive Income, Balance Sheet, Statement of 
+Changes in Equity and Notes to the Financial Statements, including a summary of significant accounting 
+policies. The financial reporting framework that has been applied in their preparation is applicable law and 
+United Kingdom Accounting Standards, including Financial Reporting Standard 102 'The Financial Reporting 
+Standard applicable in the UK and Republic of Ireland' (United Kingdom Generally Accepted Accounting 
+Practice). 
+In our opinion the financial statements: 
+-
+give a true and fair view of the state of the company's affairs as at 31 March 2025 and of its profit for the 
+year then ended; 
+-
+have been properly prepared in accordance with United Kingdom Generally Accepted Accounting Practice; 
+and 
+-
+have been prepared in accordance with the requirements of the Companies Act 2006. 
+Basis for opinion
+We conducted our audit in accordance with International Standards on Auditing (UK) (ISAs (UK)) and 
+applicable law. Our responsibilities under those standards are further described in the Auditors' 
+responsibilities for the audit of the financial statements section of our report.  We are independent of the 
+company in accordance with the ethical requirements that are relevant to our audit of the financial 
+statements in the UK, including the FRC's Ethical Standard, and we have fulfilled our other ethical 
+responsibilities in accordance with these requirements.  We believe that the audit evidence we have obtained 
+is sufficient and appropriate to provide a basis for our opinion. 
+Conclusions relating to going concern
+In auditing the financial statements, we have concluded that the directors' use of the going concern basis of 
+accounting in the preparation of the financial statements is appropriate. 
+Based on the work we have performed, we have not identified any material uncertainties relating to events 
+or conditions that, individually or collectively, may cast significant doubt on the company's ability to continue 
+as a going concern for a period of at least twelve months from when the financial statements are authorised 
+for issue. 
+Our responsibilities and the responsibilities of the directors with respect to going concern are described in the 
+relevant sections of this report. 
+Other information
+The directors are responsible for the other information. The other information comprises the information in 
+=== page 10 ===
+the Strategic Report and the Report of the Directors, but does not include the financial statements and our 
+Report of the Auditors thereon. 
+Our opinion on the financial statements does not cover the other information and, except to the extent 
+otherwise explicitly stated in our report, we do not express any form of assurance conclusion thereon. 
+In connection with our audit of the financial statements, our responsibility is to read the other information 
+and, in doing so, consider whether the other information is materially inconsistent with the financial 
+statements or our knowledge obtained in the audit or otherwise appears to be materially misstated. If we 
+identify such material inconsistencies or apparent material misstatements, we are required to determine 
+whether this gives rise to a material misstatement in the financial statements themselves. If, based on the 
+work we have performed, we conclude that there is a material misstatement of this other information, we are 
+required to report that fact.  We have nothing to report in this regard. 
+Page 7
+Report of the Independent Auditors to the Members of 
+Thomas Bow Limited
+Opinions on other matters prescribed by the Companies Act 2006
+In our opinion, based on the work undertaken in the course of the audit:
+-
+the information given in the Strategic Report and the Report of the Directors for the financial year for 
+which the financial statements are prepared is consistent with the financial statements; and 
+-
+the Strategic Report and the Report of the Directors have been prepared in accordance with applicable 
+legal requirements. 
+Matters on which we are required to report by exception
+In the light of the knowledge and understanding of the company and its environment obtained in the course 
+of the audit, we have not identified material misstatements in the Strategic Report or the Report of the 
+Directors. 
+We have nothing to report in respect of the following matters where the Companies Act 2006 requires us to 
+report to you if, in our opinion: 
+-
+adequate accounting records have not been kept, or returns adequate for our audit have not been 
+received from branches not visited by us; or 
+-
+the financial statements are not in agreement with the accounting records and returns; or 
+-
+certain disclosures of directors' remuneration specified by law are not made; or 
+-
+we have not received all the information and explanations we require for our audit. 
+Responsibilities of directors
+As explained more fully in the Statement of Directors' Responsibilities set out on page five, the directors are 
+responsible for the preparation of the financial statements and for being satisfied that they give a true and 
+fair view, and for such internal control as the directors determine necessary to enable the preparation of 
+financial statements that are free from material misstatement, whether due to fraud or error. 
+In preparing the financial statements, the directors are responsible for assessing the company's ability to 
+continue as a going concern, disclosing, as applicable, matters related to going concern and using the going 
+concern basis of accounting unless the directors either intend to liquidate the company or to cease 
+operations, or have no realistic alternative but to do so. 
+Page 8
+Report of the Independent Auditors to the Members of 
+Thomas Bow Limited
+Auditors' responsibilities for the audit of the financial statements
+Our objectives are to obtain reasonable assurance about whether the financial statements as a whole are 
+free from material misstatement, whether due to fraud or error, and to issue a Report of the Auditors that 
+includes our opinion.  Reasonable assurance is a high level of assurance, but is not a guarantee that an audit 
+conducted in accordance with ISAs (UK) will always detect a material misstatement when it exists. 
+Misstatements can arise from fraud or error and are considered material if, individually or in the aggregate, 
+they could reasonably be expected to influence the economic decisions of users taken on the basis of these 
+financial statements. 
+The extent to which our procedures are capable of detecting irregularities, including fraud is detailed below: 
+In identifying and assessing risks of material misstatement in respect of irregularities, including fraud and 
+non-compliance with laws and regulations, we considered the following:
+- The nature of the industry and sector, control environment and business performance including targets for 
+income and net profit;
+- Results of our enquiries of management and the directors about their own identification and assessment of 
+the risks of irregularities;
+- Any matters we identified having obtained and reviewed the company's documentation of their policies and 
+procedures relating to:
+- Identifying, evaluating and complying with laws and regulations and whether they were aware of any 
+instances of non-compliance, including any related to the General Data Protection Regulation or Bribery Act 
+2010;
+- Detecting and responding to the risks of fraud and whether they have knowledge of any actual, suspected 
+=== page 11 ===
+or alleged fraud;
+- The internal controls to mitigate risks of fraud or non-compliance with laws and regulations;
+- The matters discussed among the audit engagement team and including relevant internal tax specialists 
+regarding how and where fraud might occur in the financial statements and any potential indicators of fraud.
+As a result of these procedures, we considered the opportunities and incentives that may exist within the 
+company for fraud and identified the greatest potential for fraud in the ability of management to manipulate 
+revenue recognition. In common with all audits under ISAs (UK), we are also required to perform specific 
+procedures to respond to the risk of management override.
+We also obtained an understanding of the legal and regulatory frameworks that the company operates in, 
+focusing on provisions of those laws and regulations that had a direct effect on the determination of material 
+amounts and disclosures in the financial statements. The key laws and regulations we considered in this 
+context included the Companies Act 2006 and the Financial Reporting Standard 102.
+In addition, we considered provisions of other laws and regulations that do not have a direct effect on the 
+financial statements but compliance with which may be fundamental to the company's ability to operate or to 
+avoid a material penalty. These include The General Data Protection Regulation, the Bribery Act 2010 and 
+Health and Safety policies.
+Audit response to risks identified
+Our procedures to respond to risks identified above include the following:
+Page 9
+Report of the Independent Auditors to the Members of 
+Thomas Bow Limited
+- Reviewing the financial statements disclosures and testing to supporting documentation to assess 
+compliance with provisions of relevant laws and regulations described as having a direct effect on the 
+financial statements;
+- Enquiring of management and directors concerning actual and potential litigation and claims;
+- Performing analytical procedures to identify any unusual or unexpected relationships that may indicate risks 
+of material misstatement due to fraud;
+- in addressing the fraud risk in revenue recognition we have tested a sample of revenue recorded in the year 
+through agreement to the relevant sales terms and conditions and bank statements. Additionally, at an 
+analytical review level, we developed an expectation of the revenue with reference to our experience of the 
+client and discussions on the recognition and volatility of revenue in the year ; and
+- in addressing the risk of fraud through management override of controls, testing the appropriateness of 
+journal entries and other adjustments; assessing whether the judgements made in making accounting 
+estimates are indicative of a potential bias; and evaluating the business rationale of any significant 
+transactions that are unusual or outside the normal course of business.
+We also communicated relevant identified laws and regulations and potential fraud risks to all engagement 
+team members and remain alert to any indications of fraud or non-compliance with laws and regulations 
+throughout the audit.
+Because of the inherent limitations of an audit, there is a risk that we will not detect all irregularities, 
+including those leading to a material misstatement in the financial statements or non-compliance with 
+regulation. This risk increases the more that compliance with a law or regulation is removed from the events 
+and transactions reflected in the financial statements, as we will be less likely to become aware of instances 
+of non-compliance. The risk is also greater regarding irregularities occurring due to fraud rather than error, 
+as fraud involves intentional concealment, forgery, collusion, omission or misrepresentation.
+A further description of our responsibilities for the audit of the financial statements is located on the Financial 
+Reporting Council's website at www.frc.org.uk/auditorsresponsibilities. This description forms part of our 
+Report of the Auditors. 
+Use of our report
+This report is made solely to the company's members, as a body, in accordance with Chapter 3 of Part 16 of 
+the Companies Act 2006. Our audit work has been undertaken so that we might state to the company's 
+members those matters we are required to state to them in a Report of the Auditors and for no other 
+purpose. To the fullest extent permitted by law, we do not accept or assume responsibility to anyone other 
+than the company and the company's members as a body, for our audit work, for this report, or for the 
+opinions we have formed. 
+Kevin Slack FCA
+(Senior Statutory Auditor) 
+for and on behalf of 
+Mabe Allen LLP
+Chartered Accountants & Statutory Auditors
+50 Osmaston Road
+Derby
+DE1 2HU
+5 August 2025
+Page 10
+Thomas Bow Limited (Registered number: 04503934)
+Statement of Comprehensive Income 
+for the Year Ended 31 March 2025
+2025
+2024
+Notes
+=== page 12 ===
+£   
+£   
+TURNOVER
+3
+37,560,664
+37,645,221
+Cost of sales
+34,521,345
+34,496,949
+GROSS PROFIT
+3,039,319
+3,148,272
+Administrative expenses
+1,997,812
+1,998,059
+1,041,507
+1,150,213
+Other operating income
+132,851
+4,106
+OPERATING PROFIT
+5
+1,174,358
+1,154,319
+Interest receivable and similar income 
+157,505
+145,294
+PROFIT BEFORE TAXATION 
+1,331,863
+1,299,613
+Tax on profit
+6
+344,194
+331,896
+PROFIT FOR THE FINANCIAL YEAR 
+987,669
+967,717
+OTHER COMPREHENSIVE INCOME
+-
+-
+TOTAL COMPREHENSIVE INCOME 
+FOR THE YEAR 
+987,669
+967,717
+The notes form part of these financial statements
+Page 11
+Thomas Bow Limited (Registered number: 04503934)
+Balance Sheet 
+31 March 2025
+2025
+2024
+Notes
+£   
+£   
+£   
+£   
+FIXED ASSETS
+Tangible assets
+8
+1,169,000
+970,671
+Investments
+9
+100
+100
+1,169,100
+970,771
+CURRENT ASSETS
+Stocks
+10
+=== page 13 ===
+37,199
+51,994
+Debtors
+11
+9,573,684
+11,627,956
+Cash at bank and in hand
+5,577,400
+5,447,555
+15,188,283
+17,127,505
+CREDITORS
+Amounts falling due within one year 
+12
+13,064,191
+14,867,075
+NET CURRENT ASSETS
+2,124,092
+2,260,430
+TOTAL ASSETS LESS CURRENT 
+LIABILITIES 
+3,293,192
+3,231,201
+CREDITORS
+Amounts falling due after more than one 
+year 
+13
+-
+(
+18,001
+)
+PROVISIONS FOR LIABILITIES
+16
+(
+220,733
+)
+(
+160,693
+)
+NET ASSETS
+3,072,459
+3,052,507
+CAPITAL AND RESERVES
+Called up share capital
+17
+2,001,000
+2,001,000
+Retained earnings
+18
+1,071,459
+1,051,507
+SHAREHOLDERS' FUNDS
+3,072,459
+3,052,507
+The financial statements were approved by the Board of Directors and authorised for issue on 
+5 August 2025
+and were signed on its behalf by: 
+A T Bow
+- Director 
+The notes form part of these financial statements
+Page 12
+Thomas Bow Limited (Registered number: 04503934)
+Statement of Changes in Equity 
+for the Year Ended 31 March 2025
+Called up
+share
+Retained
+Total
+capital
+earnings
+=== page 14 ===
+equity
+£   
+£   
+£   
+Balance at 1 April 2023
+2,001,000
+872,344
+2,873,344
+Changes in equity
+Total comprehensive income
+-
+967,717
+967,717
+Dividends
+-
+(
+788,554
+)
+(
+788,554
+)
+Balance at 31 March 2024
+2,001,000
+1,051,507
+3,052,507
+Changes in equity
+Total comprehensive income
+-
+987,669
+987,669
+Dividends
+-
+(
+967,717
+)
+(
+967,717
+)
+Balance at 31 March 2025
+2,001,000
+1,071,459
+3,072,459
+The notes form part of these financial statements
+Page 13
+Thomas Bow Limited (Registered number: 04503934)
+Notes to the Financial Statements 
+for the Year Ended 31 March 2025
+1.
+STATUTORY INFORMATION
+Thomas Bow Limited is a 
+private company, limited by shares
+, registered in England and Wales. The 
+company's registered number and registered office address can be found on the Company Information 
+page. 
+2.
+ACCOUNTING POLICIES
+Basis of preparing the financial statements
+These financial statements have been prepared in accordance with Financial Reporting Standard 102 "The Financial Reporting Standard applicable in the UK and Republic of Ireland" and the Companies Act 2006. The financial statements have been prepared under the historical cost convention.
+The financial statements are prepared in sterling, which is the functional currency of the company. 
+Monetary amounts in these financial statements are rounded to the nearest £.
+Financial Reporting Standard 102 - reduced disclosure exemptions
+The company has taken advantage of the following disclosure exemption in preparing these financial 
+statements, as permitted by FRS 102 "The Financial Reporting Standard applicable in the UK and 
+Republic of Ireland": 
+•
+the requirements of Section 7 Statement of Cash Flows. 
+As permitted by FRS 102 Section 1.12, the company has taken advantage of the disclosure exemptions 
+available in relation to the presentation of a statement of cash flows.  Where required, equivalent 
+disclosures are given in the consolidated financial statements of the ultimate parent, Breedon Group 
+plc, a company registered in England & Wales.
+=== page 15 ===
+Preparation of consolidated financial statements
+The financial statements contain information about Thomas Bow Limited as an individual company and 
+do not contain consolidated financial information as the parent of a group.  The company is exempt 
+under Section 400 of the Companies Act 2006 from the requirements to prepare consolidated financial 
+statements as it and its subsidiary undertaking are included by full consolidation in the consolidated 
+financial statements of its parent, Breedon Group plc, a company registered in England & Wales. 
+The results of the Company are included within the consolidated results of Breedon Group plc, a 
+company incorporated in England & Wales with registration number 14739556. Copies of these 
+consolidated financial statements can be obtained from the Company Secretary, Breedon Group plc, 
+Pinnacle House, Breedon Quarry, Breedon On The Hill, Derby, DE73 8AP.
+Page 14
+continued...
+Thomas Bow Limited (Registered number: 04503934)
+Notes to the Financial Statements - continued 
+for the Year Ended 31 March 2025
+2.
+ACCOUNTING POLICIES - continued
+Critical accounting judgements and key sources of estimation uncertainty
+The preparation of these financial statements requires management to make judgements, estimates 
+and assumptions that affect the application of policies and reported amounts of assets and liabilities, 
+income and expenses.  The estimates and associated assumptions are based on historical experience 
+and various other factors that are believed to be reasonable under the circumstances, the results of 
+which form the basis of making the judgements about carrying values of assets and liabilities that are 
+not readily apparent from other sources.  Actual results may differ from these estimates.  The 
+judgements, estimates and assumptions which have a significant risk of causing a material adjustment 
+to the carrying amount of assets and liabilities are discussed below.
+Recognition of profit on long term contracts
+Profit recognition is the area requiring the greatest use of judgement and is based on an assessment 
+of the overall profitability forecast on individual contracts. Losses are recognised as soon as they are 
+foreseen. Profits are recognised  when the outcome of the contract can be assessed with reasonable 
+certainty. The profit recognised reflects that part of the total profit currently estimated to arise over 
+the duration of the contract that fairly represents the profit attributable to work performed at the 
+accounting date. Contract reviews are undertaken on a monthly basis by the management team.
+Recoverability of debtors
+Trade and other debtors are recognised to the extent that they are judged recoverable. Management 
+team reviews are performed to estimate the level of provision required for irrecoverable debt. 
+Provision is made specifically against invoices, applications and retentions, as considered appropriate, 
+where recoverability is uncertain.
+The management team specifically analyse historical bad debts, customer creditworthiness, current 
+economic trends and changes in customer payment terms when making a judgement to evaluate the 
+adequacy of the provision for doubtful debts. Where the expectation is different from the original 
+estimate, such difference will impact the carrying value of debtors and change the profit and loss 
+account.
+Turnover
+Turnover represents net invoiced sales of goods and services, excluding value added tax, as adjusted 
+for movements in sales retentions and work not invoiced.
+Page 15
+continued...
+Thomas Bow Limited (Registered number: 04503934)
+Notes to the Financial Statements - continued 
+for the Year Ended 31 March 2025
+2.
+ACCOUNTING POLICIES - continued
+Tangible fixed assets
+Depreciation is provided at the following annual rates in order to write off each asset over its estimated useful life or, if held under a finance lease, over the lease term, whichever is the shorter.
+Improvements to property
+-   
+33% on cost and 10% on cost
+Plant and machinery
+-       
+33% on cost, 25% on cost, 20% on cost and 15% on cost
+Motor vehicles
+-   
+25% on cost and 20% on cost
+Office equipment
+- 
+33% on cost
+Tangible fixed assets are initially measured at cost and subsequently measured at cost or valuation, 
+net of depreciation and any impairment losses.
+The gain or loss arising on the disposal of an asset is determined as the difference between the sale 
+=== page 16 ===
+proceeds and the carrying value of the asset, and is credited or charged to profit or loss.
+At each reporting period end date, the company reviews the carrying amounts of its tangible and 
+intangible assets to determine whether there is any indication that those assets have suffered an 
+impairment loss.  If any such indication exists, the recoverable amount of the asset is estimated in 
+order to determine the extent of the impairment loss (if any).  Where it is not possible to estimate the 
+recoverable amount of an individual asset, the company estimates the recoverable amount of the 
+cash-generating unit to which the asset belongs.
+Recoverable amount is the higher of fair value less costs to sell and value in use.  In assessing value in 
+use, the estimated future cash flows are discounted to their present value using a pre-tax discount 
+rate that reflects current market assessments of the time value of money and the risks specific to the 
+asset for which the estimates of future cash flows have not been adjusted.
+If the recoverable amount of an asset (or cash-generating unit) is estimated to be less than its 
+carrying amount, the carrying amount of the asset (or cash-generating unit) is reduced to its 
+recoverable amount.  An impairment loss is recognised immediately in profit or loss, unless the 
+relevant asset is carried at a revalued amount, in which case the impairment loss is treated as a 
+revaluation decrease.
+Investments in subsidiaries
+Investment in subsidiary undertakings are recognised at cost, after making due allowance for 
+indications of impairment.
+Stocks
+Stocks are valued at the lower of cost and net realisable value, after making due allowance for 
+obsolete and slow moving items. 
+Taxation
+Taxation for the year comprises current and deferred tax. Tax is recognised in the Statement of 
+Comprehensive Income, except to the extent that it relates to items recognised in other 
+comprehensive income or directly in equity.
+Current or deferred taxation assets and liabilities are not discounted.
+Current tax is recognised at the amount of tax payable using the tax rates and laws that have been 
+enacted or substantively enacted by the balance sheet date.
+Page 16
+continued...
+Thomas Bow Limited (Registered number: 04503934)
+Notes to the Financial Statements - continued 
+for the Year Ended 31 March 2025
+2.
+ACCOUNTING POLICIES - continued
+Deferred tax
+Deferred tax is recognised in respect of all timing differences that have originated but not reversed at 
+the balance sheet date.
+Timing differences arise from the inclusion of income and expenses in tax assessments in periods 
+different from those in which they are recognised in financial statements. Deferred tax is measured 
+using tax rates and laws that have been enacted or substantively enacted by the year end and that 
+are expected to apply to the reversal of the timing difference.
+Unrelieved tax losses and other deferred tax assets are recognised only to the extent that it is 
+probable that they will be recovered against the reversal of deferred tax liabilities or other future 
+taxable profits.
+Hire purchase and leasing commitments
+Assets obtained under hire purchase contracts or finance leases are capitalised in the balance sheet. 
+Those held under hire purchase contracts are depreciated over their estimated useful lives.  Those 
+held under finance leases are depreciated over their estimated useful lives or the lease term, 
+whichever is the shorter. 
+The interest element of these obligations is charged to profit or loss over the relevant period. The 
+capital element of the future payments is treated as a liability. 
+Pension costs and other post-retirement benefits
+The company operates a defined contribution pension scheme.  Contributions payable to the 
+company's pension scheme are charged to profit or loss in the period to which they relate.
+Basic financial instruments
+Trade and other debtors are recognised initially at transaction price less attributable transaction costs. 
+Subsequent to initial recognition they are measured at amortised cost using the effective interest 
+method, less any impairment losses.
+Trade and other creditors are recognised initially at transaction price plus attributable transaction 
+costs.  Subsequent to initial recognition they are measured at amortised cost using the effective 
+interest method.
+3.
+TURNOVER
+The turnover and profit before taxation are attributable to the one principal activity of the company. 
+4.
+EMPLOYEES AND DIRECTORS
+2025
+2024
+=== page 17 ===
+£   
+£   
+Wages and salaries
+4,143,701
+3,719,048
+Social security costs
+479,018
+416,968
+Other pension costs
+205,528
+205,884
+4,828,247
+4,341,900
+Page 17
+continued...
+Thomas Bow Limited (Registered number: 04503934)
+Notes to the Financial Statements - continued 
+for the Year Ended 31 March 2025
+4.
+EMPLOYEES AND DIRECTORS - continued
+The average number of employees during the year was as follows: 
+2025
+2024
+Direct labour and supervision
+56
+56
+Administration
+15
+13
+Directors
+2
+2
+73
+71
+2025
+2024
+£   
+£   
+Directors' remuneration
+331,464
+313,858
+Directors' pension contributions to money purchase schemes  
+18,500
+46,000
+The number of directors to whom retirement benefits were accruing was as follows: 
+Money purchase schemes
+2
+2
+Information regarding the highest paid director is as follows:
+2025
+2024
+£   
+£   
+Emoluments etc
+210,872
+177,858
+Pension contributions to money purchase schemes
+12,500
+40,000
+5.
+OPERATING PROFIT
+The operating profit is stated after charging/(crediting):
+2025
+2024
+£   
+£   
+Depreciation - owned assets
+322,304
+287,031
+Depreciation - assets on hire purchase contracts
+=== page 18 ===
+39,990
+72,157
+Profit on disposal of fixed assets
+(
+81,600
+)
+(
+15,500
+)
+Auditors' remuneration
+16,000
+15,000
+Page 18
+continued...
+Thomas Bow Limited (Registered number: 04503934)
+Notes to the Financial Statements - continued 
+for the Year Ended 31 March 2025
+6.
+TAXATION
+Analysis of the tax charge
+The tax charge on the profit for the year was as follows: 
+2025
+2024
+£   
+£   
+Current tax:
+UK corporation tax
+283,598
+340,983
+Underprovision in prior year
+556
+-
+Total current tax
+284,154
+340,983
+Deferred tax
+60,040
+(
+9,087
+)
+Tax on profit
+344,194
+331,896
+Reconciliation of total tax charge included in profit and loss
+The tax assessed for the year is higher than the standard rate of corporation tax in the UK. The 
+difference is explained below: 
+2025
+2024
+£   
+£   
+Profit before tax
+1,331,863
+1,299,613
+Profit multiplied by the standard rate of corporation tax in the UK of 
+25
+% (2024 - 
+25
+%)  
+332,966
+324,903
+Effects of:
+Expenses not deductible for tax purposes
+10,672
+6,993
+Adjustments to tax charge in respect of previous periods 
+556
+-
+Total tax charge
+344,194
+331,896
+=== page 19 ===
+7.
+DIVIDENDS
+2025
+2024
+£   
+£   
+A Ordinary shares of £1 each 
+Interim
+774,174
+630,843
+B Ordinary shares of £1 each 
+Interim
+193,543
+157,711
+967,717
+788,554
+Page 19
+continued...
+Thomas Bow Limited (Registered number: 04503934)
+Notes to the Financial Statements - continued 
+for the Year Ended 31 March 2025
+8.
+TANGIBLE FIXED ASSETS
+Improvements
+to
+Plant and
+Motor
+Office
+property
+machinery
+vehicles
+equipment
+Totals
+£   
+£   
+£   
+£   
+£   
+COST
+At 1 April 2024 
+371,870
+1,853,743
+653,280
+111,492
+2,990,385
+Additions
+6,332
+377,974
+166,760
+9,557
+560,623
+Disposals
+-
+(
+432,168
+)
+(
+47,240
+)
+(
+5,160
+)
+(
+484,568
+)
+At 31 March 2025 
+378,202
+1,799,549
+772,800
+115,889
+=== page 20 ===
+3,066,440
+DEPRECIATION
+At 1 April 2024 
+192,733
+1,310,302
+431,537
+85,142
+2,019,714
+Charge for year 
+28,097
+210,630
+110,388
+13,179
+362,294
+Eliminated on disposal
+-
+(
+432,168
+)
+(
+47,240
+)
+(
+5,160
+)
+(
+484,568
+)
+At 31 March 2025 
+220,830
+1,088,764
+494,685
+93,161
+1,897,440
+NET BOOK VALUE
+At 31 March 2025 
+157,372
+710,785
+278,115
+22,728
+1,169,000
+At 31 March 2024 
+179,137
+543,441
+221,743
+26,350
+970,671
+The net book value of tangible fixed assets includes £ 
+16,662
+ (2024 - £ 
+56,652
+ ) in respect of assets 
+held under hire purchase contracts. 
+9.
+FIXED ASSET INVESTMENTS
+Shares in
+group
+undertakings
+£   
+COST
+At 1 April 2024
+and 31 March 2025
+100
+NET BOOK VALUE
+At 31 March 2025
+100
+At 31 March 2024
+100
+Page 20
+continued...
+=== page 21 ===
+Thomas Bow Limited (Registered number: 04503934)
+Notes to the Financial Statements - continued 
+for the Year Ended 31 March 2025
+9.
+FIXED ASSET INVESTMENTS - continued
+The company's investments at the Balance Sheet date in the share capital of companies include the 
+following: 
+City Asphalt Limited
+Registered office: 
+Ashbow Court, 4-12 Middleton Street, Lenton, Nottingham, NG7 2AL 
+Nature of business: 
+Dormant company
+%
+Class of shares:
+holding
+Ordinary
+100.00
+2025
+2024
+£   
+£   
+Aggregate capital and reserves
+100
+100
+10.
+STOCKS
+2025
+2024
+£   
+£   
+Stocks
+37,199
+51,994
+11.
+DEBTORS
+2025
+2024
+£   
+£   
+Amounts falling due within one year:
+Trade debtors
+5,544,817
+7,261,003
+Amounts owed by group undertakings
+2,097,074
+2,299,354
+Amounts recoverable on contract 
+983,998
+901,225
+Prepayments
+230,332
+96,223
+8,856,221
+10,557,805
+Amounts falling due after more than one year:
+Trade debtors due after more
+than one year
+717,463
+1,070,151
+717,463
+1,070,151
+Aggregate amounts
+9,573,684
+11,627,956
+Page 21
+continued...
+Thomas Bow Limited (Registered number: 04503934)
+Notes to the Financial Statements - continued 
+for the Year Ended 31 March 2025
+12.
+=== page 22 ===
+CREDITORS: AMOUNTS FALLING DUE WITHIN ONE YEAR 
+2025
+2024
+£   
+£   
+Hire purchase contracts  (see note 14) 
+18,001
+35,990
+Payments on account
+6,820
+-
+Trade creditors
+8,810,612
+9,361,471
+Amounts owed to group undertakings
+2,755,088
+3,845,899
+Corporation Tax
+132,334
+179,984
+Social security and other taxes 
+450,334
+730,285
+Accruals
+891,002
+713,446
+13,064,191
+14,867,075
+13.
+CREDITORS: AMOUNTS FALLING DUE AFTER MORE THAN ONE 
+YEAR 
+2025
+2024
+£   
+£   
+Hire purchase contracts  (see note 14) 
+-
+18,001
+14.
+LEASING AGREEMENTS
+Minimum lease payments fall due as follows: 
+Hire purchase 
+contracts 
+2025
+2024
+£   
+£   
+Net obligations repayable:
+Within one year
+18,001
+35,990
+Between one and five years
+-
+18,001
+18,001
+53,991
+Non-cancellable 
+operating leases 
+2025
+2024
+£   
+£   
+Within one year
+135,692
+91,677
+Between one and five years
+273,069
+181,937
+408,761
+273,614
+=== page 23 ===
+During the year, total operating lease payments recognised as an expense amounted to £128,382 
+(2024 - £106,683).
+Page 22
+continued...
+Thomas Bow Limited (Registered number: 04503934)
+Notes to the Financial Statements - continued 
+for the Year Ended 31 March 2025
+15.
+SECURED DEBTS
+The following secured debts are included within creditors:
+2025
+2024
+£   
+£   
+Hire purchase contracts
+18,001
+53,991
+Various hire purchase contracts are secured on the specific plant items to which they relate.
+16.
+PROVISIONS FOR LIABILITIES
+2025
+2024
+£   
+£   
+Deferred tax
+220,733
+160,693
+Deferred
+tax
+£   
+Balance at 1 April 2024
+160,693
+Accelerated capital allowances
+62,196
+Other timing differences
+(2,156
+)
+Balance at 31 March 2025
+220,733
+17.
+CALLED UP SHARE CAPITAL
+Allotted, issued and fully paid:
+Number:
+Class:
+Nominal
+2025
+2024
+value:
+£   
+£   
+800
+A Ordinary
+£1
+800
+800
+200
+B Ordinary
+£1
+200
+200
+2,000,000
+Preference
+£1
+2,000,000
+2,000,000
+2,001,000
+2,001,000
+There are two classes of ordinary shares.  There are no restrictions on the distribution of dividends or 
+the repayment of capital.
+The preference shares are classified as equity in the balance sheet.
+=== page 24 ===
+The redeemable preference shares do not carry a fixed cumulative preferential dividend.  On a 
+winding-up, the holders have priority before all other classes of shares to receive repayment of capital 
+plus any arrears of dividend.  The holders have no voting rights.  The company can redeem the shares 
+at par, notice of redemption of not less than twenty business days must be given to the holders.
+Page 23
+continued...
+Thomas Bow Limited (Registered number: 04503934)
+Notes to the Financial Statements - continued 
+for the Year Ended 31 March 2025
+18.
+RESERVES
+Retained
+earnings
+£   
+At 1 April 2024
+1,051,507
+Profit for the year 
+987,669
+Dividends
+(
+967,717
+)
+At 31 March 2025
+1,071,459
+19.
+PENSION COMMITMENTS
+The company operates contributory pension schemes.  They are defined contribution schemes and 
+contributions are charged to the profit and loss account as they accrue.  The charge for the year was 
+£205,528 (2024 - £205,884).
+20.
+RELATED PARTY DISCLOSURES
+Entities with control, joint control or significant influence over the entity
+2025
+2024
+£   
+£   
+Sales  
+716,495
+710,982
+Purchases  
+8,722,580
+8,821,815
+Interest receivable  
+42,586
+-
+Management charges payable  
+95,000
+95,000
+Purchase of fixed assets  
+-
+100,000
+Amount due from related party  
+12,851
+76,106
+Amount due to related party  
+447,407
+1,303,993
+Sales and purchases between group members are all carried out under normal market conditions under terms that prevail in arm's length transactions.
+Key management personnel of the entity or its parent (in the aggregate)
+2025
+2024
+£   
+£   
+Sales  
+21,000
+-
+Amount due from related party  
+25,200
+-
+Transactions with key management personnel are all carried out under normal market conditions under terms that prevail in arm's length transactions.
+=== page 25 ===
+Page 24
+continued...
+Thomas Bow Limited (Registered number: 04503934)
+Notes to the Financial Statements - continued 
+for the Year Ended 31 March 2025
+20.
+RELATED PARTY DISCLOSURES - continued 
+Other related parties
+2025
+2024
+£   
+£   
+Expenses recharged to related party  
+1,197
+1,085
+Sales  
+33,276
+59,486
+Purchases  
+1,252
+7,730
+Rent paid to related party  
+41,000
+41,000
+Amount due from related parties  
+10,170
+66,000
+Transactions with other related parties are all carried out under normal market conditions under terms that prevail in arm's length transactions.
+During the year, a total of key management personnel compensation of £ 
+522,206
+ (2024 - £ 
+502,223
+ ) 
+was paid. 
+21.
+CONTROL RELATIONSHIP
+The Company's immediate parent is Breedon Trading Limited, a company incorporated in England & 
+Wales with a registered office address of Pinnacle House, Breedon Quarry, Breedon On The Hill, 
+Derby, DE73 8AP.
+The ultimate parent company is Breedon Group plc, a company incorporated and domiciled in England 
+& Wales with registration number 14739556.  Consolidated accounts are available from the Company 
+Secretary, Breedon Group plc, Pinnacle House, Breedon Quarry, Breedon On The Hill, Derby, DE73 
+8AP.
+Page 25

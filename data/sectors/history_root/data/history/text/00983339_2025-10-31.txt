@@ -1,0 +1,2455 @@
+=== page 1 ===
+Jones Bros Ruthin Co Limited - Limited company accounts 25.1
+IRIS Accounts Production
+v25.3.0.601
+00983339
+director
+31.3.25
+1.4.24
+31.3.25
+31.3.25
+true
+true
+true
+false
+true
+true
+false
+false
+false
+false
+false
+false
+true
+false
+Ordinary
+1.00000
+iso4217:GBP
+iso4217:USD
+iso4217:EUR
+xbrli:shares
+xbrli:pure
+utr:tonnes
+utr:kWh
+00983339
+2024-03-31
+00983339
+2025-03-31
+00983339
+2024-04-01
+2025-03-31
+00983339
+2023-03-31
+00983339
+2023-04-01
+2024-03-31
+00983339
+2024-03-31
+00983339
+ns15:EnglandWales
+2024-04-01
+2025-03-31
+00983339
+ns14:PoundSterling
+2024-04-01
+2025-03-31
+00983339
+ns10:Director1
+2024-04-01
+2025-03-31
+00983339
+ns10:Consolidated
+2025-03-31
+00983339
+ns10:ConsolidatedGroupCompanyAccounts
+2024-04-01
+2025-03-31
+00983339
+ns10:PrivateLimitedCompanyLtd
+2024-04-01
+2025-03-31
+00983339
+=== page 2 ===
+ns10:Consolidated
+ns10:FRS102
+2024-04-01
+2025-03-31
+00983339
+ns10:Consolidated
+ns10:Audited
+2024-04-01
+2025-03-31
+00983339
+ns10:LargeCompaniesRegimeForDirectorsReport
+2024-04-01
+2025-03-31
+00983339
+ns10:LargeCompaniesRegimeForAccounts
+2024-04-01
+2025-03-31
+00983339
+ns10:Consolidated
+ns10:LargeCompaniesRegimeForDirectorsReport
+2024-04-01
+2025-03-31
+00983339
+ns10:Consolidated
+ns10:LargeCompaniesRegimeForAccounts
+2024-04-01
+2025-03-31
+00983339
+ns10:FullAccounts
+2024-04-01
+2025-03-31
+00983339
+ns5:Subsidiary1
+2024-04-01
+2025-03-31
+00983339
+ns5:Subsidiary2
+2024-04-01
+2025-03-31
+00983339
+ns5:Subsidiary3
+2024-04-01
+2025-03-31
+00983339
+1
+2024-04-01
+2025-03-31
+00983339
+ns10:OrdinaryShareClass1
+2024-04-01
+2025-03-31
+00983339
+ns10:Consolidated
+2024-04-01
+2025-03-31
+00983339
+ns10:CompanySecretary1
+2024-04-01
+2025-03-31
+00983339
+ns10:RegisteredOffice
+2024-04-01
+2025-03-31
+00983339
+ns10:Consolidated
+2023-04-01
+2024-03-31
+00983339
+ns5:CurrentFinancialInstruments
+2025-03-31
+=== page 3 ===
+00983339
+ns5:CurrentFinancialInstruments
+2024-03-31
+00983339
+ns5:ShareCapital
+2025-03-31
+00983339
+ns5:ShareCapital
+2024-03-31
+00983339
+ns5:SharePremium
+2025-03-31
+00983339
+ns5:SharePremium
+2024-03-31
+00983339
+ns5:RevaluationReserve
+2025-03-31
+00983339
+ns5:RevaluationReserve
+2024-03-31
+00983339
+ns5:CapitalRedemptionReserve
+2025-03-31
+00983339
+ns5:CapitalRedemptionReserve
+2024-03-31
+00983339
+ns5:RetainedEarningsAccumulatedLosses
+2025-03-31
+00983339
+ns5:RetainedEarningsAccumulatedLosses
+2024-03-31
+00983339
+ns5:ShareCapital
+2023-03-31
+00983339
+ns5:RetainedEarningsAccumulatedLosses
+2023-03-31
+00983339
+ns5:SharePremium
+2023-03-31
+00983339
+ns5:RetainedEarningsAccumulatedLosses
+2023-04-01
+2024-03-31
+00983339
+ns5:RetainedEarningsAccumulatedLosses
+2024-04-01
+2025-03-31
+00983339
+ns5:RevaluationReserve
+2023-03-31
+00983339
+ns5:CapitalRedemptionReserve
+2023-03-31
+00983339
+ns5:RevaluationReserve
+2023-04-01
+2024-03-31
+00983339
+ns5:CapitalRedemptionReserve
+2023-04-01
+2024-03-31
+00983339
+ns5:RevaluationReserve
+2024-04-01
+2025-03-31
+00983339
+ns5:CapitalRedemptionReserve
+=== page 4 ===
+2024-04-01
+2025-03-31
+00983339
+1
+2024-04-01
+2025-03-31
+00983339
+ns5:ComputerSoftware
+2024-04-01
+2025-03-31
+00983339
+ns5:PlantMachinery
+2024-04-01
+2025-03-31
+00983339
+ns5:FurnitureFittings
+2024-04-01
+2025-03-31
+00983339
+ns5:MotorVehicles
+2024-04-01
+2025-03-31
+00983339
+ns5:LandBuildings
+2024-03-31
+00983339
+ns5:PlantMachinery
+2024-03-31
+00983339
+ns5:FurnitureFittings
+2024-03-31
+00983339
+ns5:MotorVehicles
+2024-03-31
+00983339
+ns5:LandBuildings
+2024-04-01
+2025-03-31
+00983339
+ns5:LandBuildings
+2025-03-31
+00983339
+ns5:PlantMachinery
+2025-03-31
+00983339
+ns5:FurnitureFittings
+2025-03-31
+00983339
+ns5:MotorVehicles
+2025-03-31
+00983339
+ns5:LandBuildings
+2024-03-31
+00983339
+ns5:PlantMachinery
+2024-03-31
+00983339
+ns5:FurnitureFittings
+2024-03-31
+00983339
+ns5:MotorVehicles
+2024-03-31
+00983339
+ns5:CostValuation
+2024-03-31
+00983339
+ns5:CostValuation
+2025-03-31
+00983339
+1
+=== page 5 ===
+ns5:Subsidiary1
+2024-04-01
+2025-03-31
+00983339
+ns5:Subsidiary2
+3
+2024-04-01
+2025-03-31
+00983339
+5
+ns5:Subsidiary3
+2024-04-01
+2025-03-31
+00983339
+ns5:WithinOneYear
+ns5:CurrentFinancialInstruments
+2025-03-31
+00983339
+ns5:WithinOneYear
+ns5:CurrentFinancialInstruments
+2024-03-31
+00983339
+ns5:Non-currentFinancialInstruments
+2025-03-31
+00983339
+ns5:Non-currentFinancialInstruments
+2024-03-31
+00983339
+ns5:DeferredTaxation
+2024-03-31
+00983339
+ns5:DeferredTaxation
+2024-04-01
+2025-03-31
+00983339
+ns5:DeferredTaxation
+2025-03-31
+00983339
+ns10:OrdinaryShareClass1
+2025-03-31
+00983339
+ns5:RetainedEarningsAccumulatedLosses
+2024-03-31
+00983339
+ns5:SharePremium
+2024-03-31
+00983339
+ns5:RevaluationReserve
+2024-03-31
+00983339
+ns5:CapitalRedemptionReserve
+2024-03-31
+REGISTERED NUMBER: 00983339 (England and Wales) 
+Jones Bros Ruthin Co Limited
+Group Strategic Report,
+Report of the Director and
+ Consolidated Financial Statements
+ for the Year Ended 31 March 2025
+Jones Bros Ruthin Co Limited (Registered number: 00983339)
+Contents of the Consolidated Financial Statements
+for the year ended 31 March 2025
+Page
+Company Information  
+1
+Group Strategic Report  
+2
+Report of the Director  
+9
+Report of the Independent Auditors  
+10
+=== page 6 ===
+Consolidated Statement of Comprehensive Income 
+13
+Consolidated Balance Sheet  
+14
+Company Balance Sheet  
+15
+Consolidated Statement of Changes in Equity  
+16
+Company Statement of Changes in Equity  
+17
+Consolidated Cash Flow Statement  
+18
+Notes to the Consolidated Cash Flow Statement 
+19
+Notes to the Consolidated Financial Statements 
+20
+Jones Bros Ruthin Co Limited
+Company Information
+for the year ended 31 March 2025
+DIRECTOR:
+Mr H G Jones
+SECRETARY:
+Mrs H M L Morgan
+REGISTERED OFFICE:
+Ty Glyn
+Canol y Dre
+Ruthin
+Denbighshire
+LL15 1QW
+REGISTERED NUMBER:
+00983339
+(England and Wales) 
+AUDITORS:
+Salisbury & Company Business Solutions Limited
+Statutory Auditors
+Chartered Accountants
+Irish Square
+Upper Denbigh Road
+St Asaph
+Denbighshire
+LL17 0RN
+Page 1
+Jones Bros Ruthin Co Limited (Registered number: 00983339)
+Group Strategic Report
+for the year ended 31 March 2025
+REVIEW OF BUSINESS
+Jones Bros Ruthin Co Limited and subsidiaries are a family business, founded in the 1950s. The Group's head office is 
+located in Ruthin, North Wales with offices in Scotland and Cardiff. The Group directly employs around 500 staff and 
+operatives. A key part of our success is our collaborative approach and established rapport with clients and businesses. 
+With the provision of vast in-house resources, a modern heavy plant fleet, dedicated staff, and an award-winning 
+apprenticeship scheme, the Group provides clients with the confidence and certainty that projects will be delivered to the 
+highest professional standards.
+MARKETS
+The Group operates in the following key sectors:
+    - Energy and Renewables
+    - Reservoir construction
+    - Highways, Rail and Infrastructure
+    - Coastal Defence and Marine Infrastructure
+    - Waste Management Facilities & Landfill Engineering
+    - In House Surfacing & Stabilising Works
+    - Concrete Production, Soil Stabilisation, Quarrying & Aggregate Production
+Support Services:
+    - Plant Hire
+    - Training Department
+BUSINESS REVIEW
+The Group has undertaken many projects across the UK. This year has seen the continuing development of the Havant 
+Thicket Reservoir in a joint venture as Future Water MJJV Limited. This flagship project is a design and construction 
+contract to deliver a new reservoir inclusive of earthworks, rip rap, temporary site drainage and access roads. Once 
+completed, the reservoir will hold approximately 8.7 billion litres of water and the capacity to supply up to 21 million litres 
+of water each day. It will be one mile from east to west, half a mile from north to south, with a new wetland on its 
+=== page 7 ===
+northern shore, and is being built on a 160-hectare grassland site.
+The Group is a market leader in delivering onshore wind farms and has constructed over 1800MW of infrastructure and 
+built over 700 turbine foundations. The Group has successfully transferred these skills to onshore connections for 
+offshore wind farms and tidal energy projects
+This year has seen substantial construction of the North Kyle Wind Farm, a 49-turbine project in East Ayrshire which will 
+have the capacity to power more than 160,000 households. The project required the construction of site access and 
+approximately 39km of site tracks to allow the transport of 49 wind turbine assemblies.
+The Group has begun construction on the Windy Standard III Wind Farm in Dumfries and Galloway, which will have the 
+capacity to power more than 130,000 UK homes annually. The Project will be capable of generating 87.6 megawatts of 
+renewable energy.
+The Group has entered a joint venture with ACCIONA on the Scapa Deep Water Quay in Holm on the Orkney Islands 
+after being awarded a Pre-Construction Services Agreement (PCSA). The scheme is set to be a key renewable energy 
+hub.
+There have been significant advancements in battery energy storage schemes with the design and construction of a 
+240MW Battery Energy Storage Solution at Uskmouth. The Group have also been involved in the construction of a 
+Greener Grid Park in Swansea which will facilitate the connection of synchronous compensators to the National 
+Electricity Transmission System (NETS).
+The Group played a key role in the expansion of one of the world's largest ferry operators' freight businesses on the 
+Wirral. Work carried out at 12 Quays Terminal included the creation of 200 additional spaces for freight, international 
+ship and port facility security (ISPS) fencing, and four 30-metre-high lighting columns.
+The Group has a long history of delivering Coastal Defence and Marine Infrastructure across the UK and this year saw 
+the commencement of the Kinmel Bay Coastal Defence Scheme. The project will improve flood defences for coastal 
+properties. Plans include raising and widening the rock armour and raising the seawall as well as upgrades to public 
+spaces.
+The Group has boosted the ecological security of the Joint Stocks Waste Management Project in Durham, with 
+70,000m² of earthworks carried out and 50,000m² of permanent capping undertaken as part of the works. In addition, 30 
+new gas wells were constructed to safely extract gas to be used to generate electricity.
+Page 2
+Jones Bros Ruthin Co Limited (Registered number: 00983339)
+Group Strategic Report
+for the year ended 31 March 2025
+Frameworks are in place with the leading waste management companies and there were many projects including landfill 
+cells and capping which were delivered in the year under these contracts. In addition, the business has considerable 
+experience in planning and carrying out surfacing works with the in-house specialist surfacing division.
+Cambrian Services Limited provides specialist concrete production, soil stabilisation, quarrying & aggregate production 
+services to the wider business. This company was sold out of the Group after the year end.
+FINANCIAL PERFORMANCE
+The statement of Comprehensive Income is set out on page 13.
+The Group reported turnover of £157.5 million for the year ended 2025 (2024: £166.0 million), with profit before taxation 
+of £7.5 million (2024: £7.4 million). Civil Engineering operations contributed £150.5 million to Group turnover (2024: 
+£155.7 million), delivering an operating profit margin of 4.0% (2024: 4.6%).
+The Group's financial position continued to strengthen, with net assets increasing by £5.5 million (11.2%) to £54.7 
+million as at year-end (2024: £49.2 million) including cash balances of £30.4 million (2024: £32.4 million).
+During the year, the Group continued to invest substantially in its fleet of plant and vehicles, with capital expenditure 
+totalling £10.8 million in 2024/25 (£17.6 million in 2023/24). These investments support the Group's strategy of 
+self-delivery by ensuring access to a modern, efficient fleet equipped with the latest technology.
+The Directors have assessed the Group's financial position and performance and are satisfied that it has adequate 
+resources to continue operating for the foreseeable future. The Group has no debt servicing obligations and maintains 
+sufficient cash reserves to meet short-term working capital and investment requirements. Supported by a strong order 
+book and continued profitability, the Group is expected to remain cash generative over the next twelve months. 
+Accordingly, the financial statements have been prepared on a going concern basis.
+The Group's director and subsidiary Board directors consider various key performance indicators on a frequent basis. 
+These include turnover, operating profit, average number of employees and net assets.
+2025
+2024
+Movement
+£'000
+£'000
+%
+Turnover
+157,508
+166,053
+-5.1
+Operating profit
+6,734
+6,979
+-3.5
+Average headcount
+498
+474
+=== page 8 ===
+5.0
+Net Assets
+54,733
+49,201
+11.2
+Page 3
+Jones Bros Ruthin Co Limited (Registered number: 00983339)
+Group Strategic Report
+for the year ended 31 March 2025
+RISKS AND UNCERTAINTIES
+The directors have identified the following risks and uncertainties affecting the Group.
+Market Risk
+The Group operates in a highly competitive trading environment and faces risk and challenges as it delivers its projects. 
+Uncertainties in regulatory, political, design, finance and planning environment can lead to delays in the construction 
+programme and additional costs. Strong customer relationships are key to the business. In order to mitigate the various 
+challenges, prequalification information and collaborative discussions of client requirements are important for 
+establishing project requirements and contractual terms and the project delivery teams engage with project stakeholders 
+throughout the delivery of each project. The management team meet regularly to review pipeline, contract risks, future 
+tenders and pricing, and reports to the Board. The Board regularly reviews these as well as the strategic risk register.
+The Group works with various industry and regulatory bodies to participate in the strategy and approach to managing 
+compliance risk, best practice and collaborate on the issues and challenges facing the industry. The Group is an active 
+member on several industry bodies including CECA, CBI and Renewables UK and attends and contributes to meetings 
+and consultations.
+Skilled Labour Shortage and Resource Planning
+A shortage of skilled labour, particularly plant operators, presents a major risk to delivering projects on time and to a 
+high standard. To address this, the Group has invested heavily in its apprenticeship and training programmes and has 
+recruited over seventy apprentices and trainees in the last three years, and the in-house training centre delivers 
+accredited Construction Plant Competence Scheme (CPCS) training. The management team, workforce and HR teams 
+meet regularly and use in house developed software tools to plan and forecast plant and labour resources and the 
+Group has established good relationships with its supply chain.
+Health, Safety and Quality Risk
+Maintaining high standards in health, safety and quality assurance is vital to the Group's operations. This is managed 
+through an Integrated Business Quality Management System that includes Quality, Environmental and Health and 
+Safety. A dedicated team also focus on training on the processes, and the Quality Management System is continually 
+audited and improvements made where required. The system is accredited to the following international and UK 
+standards:
+    -Construction Health and Safety Management System certified to ISO 45001
+    -Environmental Management System certified to BS EN ISO 14001
+    -Quality Management System certified to BS EN ISO 9001
+    -Energy Management System certified to BS EN ISO 50001
+The Group was awarded the Royal Society for the Prevention of Accidents (RoSPA) Order of Distinction (17 
+Consecutive Gold) Award for health and safety performance. The Group prioritises the wellbeing and health of its staff, 
+providing support to our dedicated staff and is a proud sponsor of Mates in Mind. A team of Mental First Aiders is 
+established in the Group
+Environmental Risk and Sustainability
+As a civil engineering company with a large modern heavy plant fleet, environmental sustainability is a priority with risks 
+including environmental performance, regulatory changes and carbon emissions. The Group has an established Energy 
+Steering Group which guides its carbon reduction strategy and monitors performance. The Group continually strives to 
+improve its environmental performance through on-going sustainability initiatives.
+The Group is committed to playing an active role in local communities in which it operates. It actively engages with 
+communities including involving local residents in our projects, supporting local schools, fostering future talent, 
+sponsorship and financial support and contributing to the growth of local economies, leaving a positive legacy that 
+benefits current and future generations.
+Procurement and financing risk
+The Group is exposed to inflation risks, credit exposure, procurement and supply chain risks which can affect cash flow 
+and project viability. The Group monitors and manages inflation risk and, although it could be a significant risk on input 
+costs, generally, fuel price escalation and specific material indexation clauses are built into the terms or negotiated on 
+many of our contracts to ensure this is managed effectively going forward.
+The Group finances its operations through cash balances generated from retained earnings and has no external 
+borrowings. Financial performance and cash balances are regularly reviewed at the Board Meetings. Meetings are also 
+held with financial institutions and information is regularly shared.
+The Group does not trade in financial instruments or financial derivatives. The Group's exposure to foreign currency risk 
+is not significant. When materials imported are of significant value steps are taken to mitigate foreign exchange risk. The 
+credit worthiness of new customers is assessed at contract tender stage and the Group has a credit insurance policy in 
+place to help mitigate significant losses from debtors defaulting.
+Page 4
+Jones Bros Ruthin Co Limited (Registered number: 00983339)
+Group Strategic Report
+for the year ended 31 March 2025
+The Group has many supply chain partners and seeks to have robust and clear procurement process with sharing of 
+=== page 9 ===
+key information on terms and conditions, standards required and contractual terms. A decentralised procurement 
+process allows increased direct engagement with the project teams and supply chain.
+Changing technology
+ - The integrated quality management and document system including business and commercial 
+management tools ar
+e well established in the company and are continually being enhanced to adapt to business needs, 
+AI technology and r
+egulatory changes.
+Significant investment has been made in a modern plant fleet with latest technology and ongoing development 
+continues in the area of mobile and digital working implementing IT hardware and software at the sites which offers the 
+project teams and clients the systems and secure connections to work in remote environments using mobile technology.
+SECTION 172(1) STATEMENT
+The Directors confirm that they are compliant with Section 172 of the Companies Act 2006, that is, duty to promote the 
+success of the Company for the benefit of all members as a whole.  In doing so the Directors have regard, amongst 
+other matters, for the following:
+i)
+The likely consequences of decision making in the long term
+ii)
+The need to foster relationships with suppliers, customers and others
+iii)
+The impact of company operations on the community and the environment
+iv)
+Engagement with and regard to the interests of employees (impact of decision making)
+v)
+Reputation for high standards of business conduct
+vi)
+Acting fairly between members of the Company
+The Board has actively undertaken measures to advance and uphold the Group's strategic objectives. Regular Board 
+meetings are convened with Group Directors and the Business Owner, structured around a defined agenda that 
+prioritises the long-term success of the Group. These meetings are supported by comprehensive Board papers, 
+ensuring informed decision-making and alignment with objectives.
+KEY STAKEHOLDER ENGAGEMENT
+In addition to the stakeholders identified explicitly in S172(1) the Group also consider the following as key to the 
+business:
+i.
+Subcontractors and agency supply chain providers
+ii.
+Local communities, both in North Wales where the company is head quartered and communities across 
+the UK where its projects are based
+iii.
+Government & regulatory bodies particularly relevant to the Group's operations including environmental 
+regulatory bodies (NRW, SEPA, EA), health & safety (Health & Safety Executive) and taxation (HM 
+Revenue & Customs)
+iv.
+The industry as a whole
+v.
+Financial institutions including banks, performance security providers and insurers
+The Group is a family-owned inter-generational business and adopts a long term strategic view that balances 
+commercial success with the interests of a wide range of stakeholders and the delivery of sustainable value over 
+successive generations.
+KEY DECISIONS AND STRATEGIES IN THE YEAR
+There have been no significant changes to Group strategy and approach during the period, with continued progression 
+with the established plan.  The Group has maintained early and open communications with members, employees, 
+clients, suppliers, industry and financial institutions.
+Page 5
+Jones Bros Ruthin Co Limited (Registered number: 00983339)
+Group Strategic Report
+for the year ended 31 March 2025
+EMPLOYMENT POLICY
+Employees are key to the success of Jones Bros. The Group has continued to reinvest in staff, plant and technology to 
+drive efficient processes. During the year the average size of the Group's direct work force increased by 5% to 498 (474 
+in 2024), with an increase in the use of a short-term skilled workforce during the busier summer season for shorter 
+periods. This approach allows the Group to build a highly skilled, flexible team across all disciplines, with a focus on 
+upskilling the operative workforce to operate a variety of plant machinery to a high level of competency and using the 
+in-house accredited training centre.
+The Group ran an award-winning Level 2 apprenticeship scheme for over a decade, which successfully contributed to 
+the development of many of the current workforce. It also runs a trainee scheme. These have been instrumental in 
+fostering internal talent and supporting the Group's growth.
+The Group boasts strong staff retention rates, with numerous employees having committed to the company for many 
+years and this longevity reflects the Group's commitment to career development, training and the ongoing professional 
+=== page 10 ===
+progression of its employees.
+Communication and consultation with employees is a fundamental aspect of the Group's operations. Any changes made 
+to policies or procedures are communicated to all staff through multiple channels including face to face consultation 
+meetings, email, SMS texts, bulletins, newsletters, a Joint Consultation Committee, site visits and daily briefings.
+The Group is committed to providing equal opportunities to all existing and potential employees. It is supportive of the 
+employment and advancement of disabled and disadvantaged persons. Employees who may become disabled are, 
+wherever possible, supported with appropriate training and equipment so that they can continue their employment within 
+the Group.
+The Directors of the Group Companies extend their gratitude and thanks to all Jones Bros employees for their loyalty, 
+dedication, and hard work. These efforts have been crucial to the ongoing success and growth of the business.
+Page 6
+Jones Bros Ruthin Co Limited (Registered number: 00983339)
+Group Strategic Report
+for the year ended 31 March 2025
+STREAMLINED ENERGY AND CARBON REPORTING (SECR)
+Jones Bros Ruthin Co Limited discloses energy, carbon and related data for the Group aligned to the UK Government 
+Streamlined Energy and Carbon Reporting Requirements ("SECR") and produces an Annual Energy Review in line with 
+the requirements of the ISO 50001:2018 standard to which we are accredited. The review identifies all required energy 
+sources, evaluates figures for energy consumption and identifies opportunities for efficiencies that can be made through 
+changes to plant, equipment and procedures.
+Group Energy Use by Area
+Gas oil used by Mobile & Static Plant 
+89.05%
+Fuel Used by Road Vehicles 
+9.7%
+Mains Electricity at Company Offices 
+0.4%
+The Group is committed to sustainability and strives to find sustainable practices to protect the environment. An annual 
+carbon reduction plan is produced which outlines the Group's commitment to reducing emissions. The Group also 
+adopted a carbon reduction target of 25% for a 5 year period from the baseline of 2019/2020.
+Key Energy Efficiency Actions
+- Energy Steering Group established who set the strategy and meet regularly to review the Group's performance.
+- Use of energy management technology to better manage fuel across the business.
+- Weekly plant telemetry data circulated around the business to help highlight inefficient operations.
+- Increased the number of Hybrid Plant across the fleet.
+- Internally developed Hybrid Generators rolled out at sites.
+- Exploring alternative fuels and power train technology.
+Group Energy Consumption
+The GHG Protocol Corporate Standard classifies a company's GHG emissions into three 'scopes'. Scope 1 emissions 
+are direct emissions from owned or controlled sources. Scope 2 emissions are indirect emissions from the generation of 
+purchased energy. Scope 3 is not applicable to the Group.
+Using Conversion Factors as detailed below in the government 'Greenhouse Gas Reporting: Conversion Factors 2024' 
+document to calculate our CO2e emissions, we calculate 18,653 tonnes of carbon as our annual output:
+Greenhouse gas reporting: conversion factors 2024 - GOV.UK (www.gov.uk)
+The 2024-25 summary calculations are listed in the table below.
+Emissions Source
+Unit
+Total units
+Conversion
+Factor
+KG of CO2e
+% of Total
+Mobile and Static Plant - Gas Oil
+litres
+6,241,820
+2.66155
+16,612,916.02
+89.059
+Fuel Company Road Vehicles-DERV
+litres
+722,936
+2.51279
+1,816,586.35
+9.738
+Fuel - Personal Business Mileage
+miles
+524,049
+0.27000
+141,493.23
+0.759
+=== page 11 ===
+18,570,995.60
+99.556
+Mains Electricity Consumption (All 
+sites)
+kw/h
+324,125
+0.25560
+82,846.35
+0.444
+18,653,841.95
+100.00
+Jones Bros Carbon Output
+The total Carbon Output of Jones Bros Ruthin Co Limited equates to 18,653 tonnes of CO2e for the financial year 
+2024/25.  Against Jones Bros annual turnover of £157 million this equates to 118.43 tonnes of carbon per £million of 
+turnover for 2024/25. This is one of our EnPI (Energy Performance Indicators) for Jones Bros and shows approx. 7.0% 
+increase from 2023/24's figure of 110.68 tonnes of carbon per £million of turnover. This equates to a cumulative 23.4% 
+improvement/reduction in our EnPI over last 5 years.
+Page 7
+Jones Bros Ruthin Co Limited (Registered number: 00983339)
+Group Strategic Report
+for the year ended 31 March 2025
+FUTURE DEVELOPMENTS
+In the 2025/26 financial year and beyond, the Group plans to continue focusing on winning civil engineering contracts 
+and long-term partnerships. These projects will make the most of the team's specialist skills and the Group's extensive 
+modern fleet of large plant.
+The Group aims to keep a well-balanced portfolio of work across different clients, carefully managing risks while 
+delivering sustainable solutions. It will also continue to explore ways to use new technologies and AI to improve 
+efficiency and remains committed to being a trusted partner, delivering high-quality projects.
+ON BEHALF OF THE BOARD:
+Mr H G Jones
+- Director 
+30 October 2025
+Page 8
+Jones Bros Ruthin Co Limited (Registered number: 00983339)
+Report of the Director
+for the year ended 31 March 2025
+The director presents his report with the financial statements of the company and the group for the year ended 
+31 March 2025. 
+PRINCIPAL ACTIVITIES
+The principal activities of the group in the year under review were those of civil engineering and plant hire operations. 
+DIVIDENDS
+No dividends will be distributed for the year ended 31 March 2025. 
+An interim dividend of £nil (2024: £nil) was paid. The director recommends that no final dividend be paid.
+The total distribution of dividends for the year ended 31 March 2025 will be £Nil (2024: £nil).
+EVENTS SINCE THE END OF THE YEAR
+Information relating to events since the end of the year is given in the notes to the financial statements.
+DIRECTOR
+Mr H G Jones
+held office during the whole of the period from 1 April 2024 to the date of this report. 
+POLITICAL AND CHARITABLE DONATIONS
+During the year, charitable donations totalling £22,495 (2024: £20,540) were made.
+STATEMENT OF DIRECTOR'S RESPONSIBILITIES
+The director is responsible for preparing the Group Strategic Report, the Report of the Director and the financial 
+statements in accordance with applicable law and regulations. 
+Company law requires the director to prepare financial statements for each financial year.  Under that law the director 
+has elected to prepare the financial statements in accordance with United Kingdom Generally Accepted Accounting 
+Practice (United Kingdom Accounting Standards and applicable law). Under company law the director must not approve 
+the financial statements unless he is satisfied that they give a true and fair view of the state of affairs of the company 
+and the group and of the profit or loss of the group for that period.  In preparing these financial statements, the director 
+is required to: 
+-
+select suitable accounting policies and then apply them consistently; 
+-
+make judgements and accounting estimates that are reasonable and prudent; 
+-
+state whether applicable accounting standards have been followed, subject to any material departures disclosed and 
+explained in the financial statements; 
+-
+prepare the financial statements on the going concern basis unless it is inappropriate to presume that the company 
+will continue in business. 
+=== page 12 ===
+The director is responsible for keeping adequate accounting records that are sufficient to show and explain the 
+company's and the group's transactions and disclose with reasonable accuracy at any time the financial position of the 
+company and the group and enable him to ensure that the financial statements comply with the Companies Act 2006. 
+He is also responsible for safeguarding the assets of the company and the group and hence for taking reasonable steps 
+for the prevention and detection of fraud and other irregularities. 
+STATEMENT AS TO DISCLOSURE OF INFORMATION TO AUDITORS
+So far as the director is aware, there is no relevant audit information (as defined by Section 418 of the Companies Act 
+2006) of which the group's auditors are unaware, and he has taken all the steps that he ought to have taken as a 
+director in order to make himself aware of any relevant audit information and to establish that the group's auditors are 
+aware of that information. 
+AUDITORS
+The auditors,  Salisbury & Company Business Solutions Limited, will be proposed for re-appointment at the forthcoming 
+Annual General Meeting.
+ON BEHALF OF THE BOARD:
+Mr H G Jones
+- Director 
+30 October 2025
+Page 9
+Report of the Independent Auditors to the Members of
+Jones Bros Ruthin Co Limited
+Opinion
+We have audited the financial statements of Jones Bros Ruthin Co Limited (the 'parent company') and its subsidiaries 
+(the 'group') for the year ended 31 March 2025 which comprise the Consolidated Statement of Comprehensive Income, 
+Consolidated Balance Sheet, Company Balance Sheet, Consolidated Statement of Changes in Equity, Company 
+Statement of Changes in Equity, Consolidated Cash Flow Statement and Notes to the Consolidated Cash Flow 
+Statement, Notes to the Financial Statements, including a summary of significant accounting policies. The financial 
+reporting framework that has been applied in their preparation is applicable law and United Kingdom Accounting 
+Standards, including Financial Reporting Standard 102 'The Financial Reporting Standard applicable in the UK and 
+Republic of Ireland' (United Kingdom Generally Accepted Accounting Practice). 
+In our opinion the financial statements: 
+-
+give a true and fair view of the state of the group's and of the parent company affairs as at 31 March 2025 and of the 
+group's profit for the year then ended; 
+-
+have been properly prepared in accordance with United Kingdom Generally Accepted Accounting Practice; and 
+-
+have been prepared in accordance with the requirements of the Companies Act 2006. 
+Basis for opinion
+We conducted our audit in accordance with International Standards on Auditing (UK) (ISAs (UK)) and applicable law. 
+Our responsibilities under those standards are further described in the Auditors' responsibilities for the audit of the 
+financial statements section of our report.  We are independent of the group in accordance with the ethical requirements 
+that are relevant to our audit of the financial statements in the UK, including the FRC's Ethical Standard, and we have 
+fulfilled our other ethical responsibilities in accordance with these requirements.  We believe that the audit evidence we 
+have obtained is sufficient and appropriate to provide a basis for our opinion. 
+Conclusions relating to going concern
+In auditing the financial statements, we have concluded that the director's use of the going concern basis of accounting 
+in the preparation of the financial statements is appropriate. 
+Based on the work we have performed, we have not identified any material uncertainties relating to events or conditions 
+that, individually or collectively, may cast significant doubt on the group's and the parent company's ability to continue as 
+a going concern for a period of at least twelve months from when the financial statements are authorised for issue. 
+Our responsibilities and the responsibilities of the director with respect to going concern are described in the relevant 
+sections of this report. 
+Other information
+The director is responsible for the other information. The other information comprises the information in the Group 
+Strategic Report and the Report of the Director, but does not include the financial statements and our Report of the 
+Auditors thereon. 
+Our opinion on the financial statements does not cover the other information and, except to the extent otherwise 
+explicitly stated in our report, we do not express any form of assurance conclusion thereon. 
+In connection with our audit of the financial statements, our responsibility is to read the other information and, in doing 
+so, consider whether the other information is materially inconsistent with the financial statements or our knowledge 
+obtained in the audit or otherwise appears to be materially misstated. If we identify such material inconsistencies or 
+apparent material misstatements, we are required to determine whether this gives rise to a material misstatement in the 
+financial statements themselves. If, based on the work we have performed, we conclude that there is a material 
+misstatement of this other information, we are required to report that fact.  We have nothing to report in this regard. 
+Opinions on other matters prescribed by the Companies Act 2006
+In our opinion, based on the work undertaken in the course of the audit:
+-
+the information given in the Group Strategic Report and the Report of the Director for the financial year for which the 
+financial statements are prepared is consistent with the financial statements; and 
+-
+=== page 13 ===
+the Group Strategic Report and the Report of the Director have been prepared in accordance with applicable legal 
+requirements. 
+Matters on which we are required to report by exception
+In the light of the knowledge and understanding of the group and the parent company and its environment obtained in 
+the course of the audit, we have not identified material misstatements in the Group Strategic Report or the Report of the 
+Director. 
+We have nothing to report in respect of the following matters where the Companies Act 2006 requires us to report to you 
+if, in our opinion: 
+-
+adequate accounting records have not been kept by the parent company, or returns adequate for our audit have not 
+been received from branches not visited by us; or 
+-
+the parent company financial statements are not in agreement with the accounting records and returns; or 
+-
+certain disclosures of director's remuneration specified by law are not made; or 
+-
+we have not received all the information and explanations we require for our audit. 
+Page 10
+Report of the Independent Auditors to the Members of
+Jones Bros Ruthin Co Limited
+Responsibilities of director
+As explained more fully in the Statement of Director's Responsibilities set out on page nine, the director is responsible 
+for the preparation of the financial statements and for being satisfied that they give a true and fair view, and for such 
+internal control as the director determines necessary to enable the preparation of financial statements that are free from 
+material misstatement, whether due to fraud or error. 
+In preparing the financial statements, the director is responsible for assessing the group's and the parent company's 
+ability to continue as a going concern, disclosing, as applicable, matters related to going concern and using the going 
+concern basis of accounting unless the director either intends to liquidate the group or the parent company or to cease 
+operations, or has no realistic alternative but to do so. 
+Auditors' responsibilities for the audit of the financial statements
+Our objectives are to obtain reasonable assurance about whether the financial statements as a whole are free from 
+material misstatement, whether due to fraud or error, and to issue a Report of the Auditors that includes our opinion. 
+Reasonable assurance is a high level of assurance, but is not a guarantee that an audit conducted in accordance with 
+ISAs (UK) will always detect a material misstatement when it exists. Misstatements can arise from fraud or error and are 
+considered material if, individually or in the aggregate, they could reasonably be expected to influence the economic 
+decisions of users taken on the basis of these financial statements. 
+The extent to which our procedures are capable of detecting irregularities, including fraud is detailed below: 
+Irregularities, including fraud, are instances of non-compliance with laws and regulations. We design procedures in line 
+with our responsibilities, outlined above, to detect material misstatements in respect of irregularities, including fraud. 
+Owing to the inherent limitations of an audit, there is an unavoidable risk that material misstatement in the financial 
+statements may not be detected, even though the audit is properly planned in accordance with ISA (UK).
+We obtained an understanding of the legal and regulatory frameworks applicable to the group and the industry in which 
+it operates through our general commercial and sector experience and discussions with management. We determined 
+that the following laws and regulations were most significant: The Companies Act 2006, FRS 102 the 'Financial 
+Reporting Standards applicable in the UK and Republic of Ireland' and relevant UK tax legislation. In addition, we 
+concluded that there are certain laws and regulations that may have an effect on the determination of the amounts and 
+disclosures within the financial statements such as Health and Safety laws and regulations.
+We accessed the susceptibility of the group's financial statements to material misstatement, including how fraud might 
+occur. Audit procedures performed by the engagement team included:
+- Discussions with management, including consideration of known or suspected instances of non-compliance with laws 
+and regulations or fraud;
+- Obtaining an understanding of the internal controls that management have in place to prevent and detect fraud;
+- Challenging assumptions and judgements made by management in its significant accounting estimates;
+- Reviewing the financial statement disclosures and assessing the appropriateness of the accounting policies used;
+- Identifying and testing journal entries, in particular manual or unusual entries;
+- Obtaining third party confirmations of all the companies banking arrangements;
+- Performing analytical procedures to identify any unusual or unexpected relationships;
+- Conclude on the appropriateness of the directors' use of the going concern basis of accounting.
+The assessment of the appropriateness of the collective competence and capabilities of the engagement team included 
+consideration of the engagements team's knowledge of the industry in which the client operates in and understanding 
+of, and practical experience with, audit engagements of a similar nature and complexity through appropriate training and 
+participation.
+There are inherent limitations in the audit procedures described above. We are less likely to become aware of instances 
+of non-compliance with laws and regulations that are not closely related to events and transactions reflected in the 
+financial statements.  Also, the risk of not detecting a material misstatement due to fraud is higher than the risk of not 
+detecting one resulting from error, as fraud may involve deliberate concealment.
+Our audit procedures are designed to detect material misstatement. We are not responsible for preventing 
+non-compliance or fraud and cannot be expected to detect non-compliance with all laws and regulations.
+A further description of our responsibilities for the audit of the financial statements is located on the Financial Reporting 
+Council's website at www.frc.org.uk/auditorsresponsibilities. This description forms part of our Report of the Auditors. 
+=== page 14 ===
+Page 11
+Report of the Independent Auditors to the Members of
+Jones Bros Ruthin Co Limited
+Use of our report
+This report is made solely to the company's members, as a body, in accordance with Chapter 3 of Part 16 of the 
+Companies Act 2006. Our audit work has been undertaken so that we might state to the company's members those 
+matters we are required to state to them in a Report of the Auditors and for no other purpose. To the fullest extent 
+permitted by law, we do not accept or assume responsibility to anyone other than the company and the company's 
+members as a body, for our audit work, for this report, or for the opinions we have formed. 
+Jason Matischok
+(Senior Statutory Auditor) 
+for and on behalf of 
+Salisbury & Company Business Solutions Limited
+Statutory Auditors
+Chartered Accountants
+Irish Square
+Upper Denbigh Road
+St Asaph
+Denbighshire
+LL17 0RN
+30 October 2025
+Page 12
+Jones Bros Ruthin Co Limited (Registered number: 00983339)
+Consolidated
+Statement of Comprehensive
+Income
+for the year ended 31 March 2025
+2025
+2024
+Notes
+£   
+£   
+TURNOVER
+3
+157,508,119
+166,053,498
+Cost of sales
+(144,817,615
+)
+(153,087,454
+)
+GROSS PROFIT
+12,690,504
+12,966,044
+Administrative expenses
+(5,955,712
+)
+(5,995,308
+)
+6,734,792
+6,970,736
+Other operating income
+-
+8,307
+OPERATING PROFIT
+5
+6,734,792
+6,979,043
+Interest receivable and similar income 
+769,812
+504,095
+PROFIT BEFORE TAXATION 
+7,504,604
+7,483,138
+Tax on profit
+6
+(1,972,650
+)
+(1,890,357
+)
+=== page 15 ===
+PROFIT FOR THE FINANCIAL YEAR 
+5,531,954
+5,592,781
+OTHER COMPREHENSIVE INCOME
+-
+-
+TOTAL COMPREHENSIVE INCOME FOR 
+THE YEAR 
+5,531,954
+5,592,781
+Profit attributable to:
+Owners of the parent
+5,531,954
+5,592,781
+Total comprehensive income attributable to:
+Owners of the parent
+5,531,954
+5,592,781
+The notes form part of these financial statements
+Page 13
+Jones Bros Ruthin Co Limited (Registered number: 00983339)
+Consolidated Balance Sheet
+31 March 2025
+2025
+2024
+Notes
+£   
+£   
+£   
+£   
+FIXED ASSETS
+Intangible assets
+8
+-
+-
+Tangible assets
+9
+33,155,891
+31,791,274
+Investments
+10
+Interest in joint venture
+Share of gross assets
+1,000
+1,000
+33,156,891
+31,792,274
+CURRENT ASSETS
+Stocks
+11
+69,812
+43,819
+Debtors
+12
+36,417,687
+27,576,883
+Cash at bank
+30,388,448
+32,393,333
+66,875,947
+60,014,035
+CREDITORS
+Amounts falling due within one year 
+13
+40,466,925
+39,745,000
+NET CURRENT ASSETS
+26,409,022
+20,269,035
+TOTAL ASSETS LESS CURRENT 
+=== page 16 ===
+LIABILITIES 
+59,565,913
+52,061,309
+PROVISIONS FOR LIABILITIES
+15
+4,832,371
+2,859,721
+NET ASSETS
+54,733,542
+49,201,588
+CAPITAL AND RESERVES
+Called up share capital
+16
+92,500
+92,500
+Share premium
+17
+127,500
+127,500
+Capital redemption reserve
+17
+50,000
+50,000
+Retained earnings
+17
+54,463,542
+48,931,588
+SHAREHOLDERS' FUNDS
+54,733,542
+49,201,588
+The financial statements were approved by the director and authorised for issue on 30 October 2025 and were signed 
+by: 
+Mr H G Jones - Director 
+The notes form part of these financial statements
+Page 14
+Jones Bros Ruthin Co Limited (Registered number: 00983339)
+Company Balance Sheet
+31 March 2025
+2025
+2024
+Notes
+£   
+£   
+£   
+£   
+FIXED ASSETS
+Intangible assets
+8
+-
+-
+Tangible assets
+9
+33,135,827
+31,764,522
+Investments
+10
+19,997,988
+18,979,816
+53,133,815
+50,744,338
+CURRENT ASSETS
+Stocks
+11
+69,812
+43,819
+Debtors
+12
+9,326,091
+4,424,127
+Cash at bank
+=== page 17 ===
+7,642,348
+10,054,329
+17,038,251
+14,522,275
+CREDITORS
+Amounts falling due within one year 
+13
+10,582,295
+13,203,514
+NET CURRENT ASSETS
+6,455,956
+1,318,761
+TOTAL ASSETS LESS CURRENT 
+LIABILITIES 
+59,589,771
+52,063,099
+PROVISIONS FOR LIABILITIES
+15
+4,834,306
+2,861,510
+NET ASSETS
+54,755,465
+49,201,589
+CAPITAL AND RESERVES
+Called up share capital
+16
+92,500
+92,500
+Share premium
+17
+127,500
+127,500
+Fair value reserve
+17
+19,997,817
+18,979,684
+Capital redemption reserve
+17
+50,000
+50,000
+Retained earnings
+17
+34,487,648
+29,951,905
+SHAREHOLDERS' FUNDS
+54,755,465
+49,201,589
+Company's profit for the financial year 
+5,553,876
+5,602,244
+The financial statements were approved by the director and authorised for issue on 
+30 October 2025
+and were signed 
+by: 
+Mr H G Jones
+- Director 
+The notes form part of these financial statements
+Page 15
+Jones Bros Ruthin Co Limited (Registered number: 00983339)
+Consolidated Statement of Changes in Equity
+for the year ended 31 March 2025
+Called up
+Capital
+share
+Retained
+Share
+redemption
+Total
+capital
+earnings
+=== page 18 ===
+premium
+reserve
+equity
+£   
+£   
+£   
+£   
+£   
+Balance at 1 April 2023
+92,500
+43,338,807
+127,500
+50,000
+43,608,807
+Changes in equity
+Total comprehensive income
+-
+5,592,781
+-
+-
+5,592,781
+Balance at 31 March 2024
+92,500
+48,931,588
+127,500
+50,000
+49,201,588
+Changes in equity
+Total comprehensive income
+-
+5,531,954
+-
+-
+5,531,954
+Balance at 31 March 2025
+92,500
+54,463,542
+127,500
+50,000
+54,733,542
+The notes form part of these financial statements
+Page 16
+Jones Bros Ruthin Co Limited (Registered number: 00983339)
+Company Statement of Changes in Equity
+for the year ended 31 March 2025
+Called up
+share
+Retained
+Share
+capital
+earnings
+premium
+£   
+£   
+£   
+Balance at 1 April 2023
+92,500
+26,650,178
+127,500
+Changes in equity
+Total comprehensive income
+-
+3,301,727
+-
+Balance at 31 March 2024
+92,500
+29,951,905
+127,500
+Changes in equity
+Total comprehensive income
+=== page 19 ===
+-
+4,535,743
+-
+Balance at 31 March 2025
+92,500
+34,487,648
+127,500
+Fair
+Capital
+value
+redemption
+Total
+reserve
+reserve
+equity
+£   
+£   
+£   
+Balance at 1 April 2023
+16,679,167
+50,000
+43,599,345
+Changes in equity
+Total comprehensive income
+2,300,517
+-
+5,602,244
+Balance at 31 March 2024
+18,979,684
+50,000
+49,201,589
+Changes in equity
+Total comprehensive income
+1,018,133
+-
+5,553,876
+Balance at 31 March 2025
+19,997,817
+50,000
+54,755,465
+The notes form part of these financial statements
+Page 17
+Jones Bros Ruthin Co Limited (Registered number: 00983339)
+Consolidated Cash Flow Statement
+for the year ended 31 March 2025
+2025
+2024
+Notes
+£   
+£   
+Cash flows from operating activities
+Cash generated from operations
+1
+7,375,731
+22,588,145
+Tax paid
+(1,938
+)
+6,561
+Net cash from operating activities
+7,373,793
+22,594,706
+Cash flows from investing activities
+Purchase of tangible fixed assets
+(10,803,947
+)
+(17,550,508
+)
+Sale of tangible fixed assets
+655,457
+=== page 20 ===
+796,583
+Interest received
+769,812
+504,095
+Net cash from investing activities
+(9,378,678
+)
+(16,249,830
+)
+(Decrease)/increase in cash and cash equivalents 
+(2,004,885
+)
+6,344,876
+Cash and cash equivalents at beginning 
+of year 
+2
+32,393,333
+26,048,457
+Cash and cash equivalents at end of year 
+2
+30,388,448
+32,393,333
+The notes form part of these financial statements
+Page 18
+Jones Bros Ruthin Co Limited (Registered number: 00983339)
+Notes to the Consolidated Cash Flow Statement
+for the year ended 31 March 2025
+1.
+RECONCILIATION OF PROFIT BEFORE TAXATION TO CASH GENERATED FROM OPERATIONS 
+2025
+2024
+£   
+£   
+Profit before taxation
+7,504,604
+7,483,138
+Depreciation charges
+9,162,178
+7,237,443
+Profit on disposal of fixed assets
+(378,306
+)
+(600,045
+)
+Finance income
+(769,812
+)
+(504,095
+)
+15,518,664
+13,616,441
+(Increase)/decrease in stocks
+(25,993
+)
+95,182
+Increase in trade and other debtors
+(8,829,488
+)
+(5,533,351
+)
+Increase in trade and other creditors
+712,548
+14,409,873
+Cash generated from operations 
+7,375,731
+22,588,145
+2.
+CASH AND CASH EQUIVALENTS
+The amounts disclosed on the Cash Flow Statement in respect of cash and cash equivalents are in respect of 
+these Balance Sheet amounts: 
+=== page 21 ===
+Year ended 31 March 2025
+31/3/25
+1/4/24
+£   
+£   
+Cash and cash equivalents
+30,388,448
+32,393,333
+Year ended 31 March 2024
+31/3/24
+1/4/23
+£   
+£   
+Cash and cash equivalents
+32,393,333
+26,048,457
+3.
+ANALYSIS OF CHANGES IN NET FUNDS 
+At 1/4/24
+Cash flow
+At 31/3/25
+£   
+£   
+£   
+Net cash 
+Cash at bank
+32,393,333
+(2,004,885
+)
+30,388,448
+32,393,333
+(2,004,885
+)
+30,388,448
+Total
+32,393,333
+(2,004,885
+)
+30,388,448
+The notes form part of these financial statements
+Page 19
+Jones Bros Ruthin Co Limited (Registered number: 00983339)
+Notes to the Consolidated Financial Statements
+for the year ended 31 March 2025
+1.
+STATUTORY INFORMATION
+Jones Bros Ruthin Co Limited is a 
+private company, limited by shares
+, registered in England and Wales. The 
+company's registered number and registered office address can be found on the General Information page. 
+2.
+ACCOUNTING POLICIES
+Basis of preparing the financial statements
+These financial statements have been prepared in accordance with Financial Reporting Standard 102 "The 
+Financial Reporting Standard applicable in the UK and Republic of Ireland" and the companies Act 2006. The 
+financial statements have been prepared under historical cost convention, with the parent company measuring 
+its investment at fair value.
+The financial statements are prepared in sterling, which is the functional currency of the company. Monetary 
+amount in these financial statements are rounded to the nearest £.
+Basis of consolidation
+The financial statements consolidate the accounts of Jones Bros Ruthin Co Limited and all of its subsidiary 
+undertakings. All intra-group transactions, balances, income and expenses are eliminated in full on 
+consolidation.
+Investments in subsidiaries are accounted for at fair value in the individual financial statements. Changes in fair 
+value are recognised in the profit or loss account.
+Critical accounting judgements and key sources of estimation uncertainty
+In the application of the company's accounting policies, the directors are required to make judgements, 
+estimates and assumptions about the carrying amount of assets and liabilities that are not readily apparent from 
+other sources. The estimates and associated assumptions are based on historical experience and other factors 
+that are considered to be relevant. Actual results may differ from these estimates.
+=== page 22 ===
+The estimate and underlying assumptions are reviewed on an ongoing basis. Revisions to accounting estimate 
+are recognised in the period which the estimate is revised where revision affects only that period, or in the period 
+of the revisions and future periods where the revision affects both current and future periods.
+Turnover
+Turnover is measured at the fair value of the consideration received or receivable, excluding discounts, rebates, 
+value added tax and other sales taxes. 
+Turnover, derived from the principal activities of the group, is calculated on the basis of the value of work 
+executed during the period, including retentions.
+Intangible assets
+Intangible assets relating to computer software are measured at cost less accumulated amortisation and any 
+accumulated impairment losses.
+Amortisation is charged over two years from when the asset is brought into use.
+Tangible fixed assets
+Depreciation is provided at the following annual rates in order to write off the cost less estimated residual value of each asset over its estimated useful life.
+Plant and machinery
+- 
+25% on reducing balance
+Fixtures and fittings
+- 
+25% on reducing balance
+Motor vehicles
+- 
+25% on reducing balance
+Freehold property is held at cost and reviewed annually for impairment.
+Stocks
+Stocks are valued at the lower of cost and net realisable value, after making due allowance for obsolete and 
+slow moving items.
+Page 20
+continued...
+Jones Bros Ruthin Co Limited (Registered number: 00983339)
+Notes to the Consolidated Financial Statements - continued
+for the year ended 31 March 2025
+2.
+ACCOUNTING POLICIES - continued
+Taxation
+Taxation for the year comprises current and deferred tax. Tax is recognised in the Consolidated Statement of 
+Comprehensive Income, except to the extent that it relates to items recognised in other comprehensive income 
+or directly in equity.
+Current or deferred taxation assets and liabilities are not discounted.
+Current tax is recognised at the amount of tax payable using the tax rates and laws that have been enacted or 
+substantively enacted by the balance sheet date.
+Deferred tax
+Deferred tax is recognised in respect of all timing differences that have originated but not reversed at the 
+balance sheet date.
+Timing differences arise from the inclusion of income and expenses in tax assessments in periods different from 
+those in which they are recognised in financial statements. Deferred tax is measured using tax rates and laws 
+that have been enacted or substantively enacted by the year end and that are expected to apply to the reversal 
+of the timing difference.
+Unrelieved tax losses and other deferred tax assets are recognised only to the extent that it is probable that they 
+will be recovered against the reversal of deferred tax liabilities or other future taxable profits.
+Pension costs and other post-retirement benefits
+The group operates a defined contribution pension scheme.  Contributions payable to the group's pension 
+scheme are charged to profit or loss in the period to which they relate.
+Long-term contracts
+Profit on long-term contracts is recognised as the work is carried out if the financial outcome can be assessed 
+with reasonable certainty. The profit included is calculated on a prudent basis to reflect the proportion of the work 
+carried out at the year end, by recording turnover and related contract costs as contract activity progress.
+Contract costs are recognised as the higher of actual cost to date or costs as a proportion of final costs, using 
+the  reference of turnover to date as a proportion of final turnover.
+Revenue derived from variations on contracts are recognised only when they have been accepted by the 
+customer.
+Full provision is made for losses on all contracts in the year in which they are first foreseen.
+Page 21
+continued...
+Jones Bros Ruthin Co Limited (Registered number: 00983339)
+Notes to the Consolidated Financial Statements - continued
+for the year ended 31 March 2025
+2.
+ACCOUNTING POLICIES - continued
+Debtors
+=== page 23 ===
+Short term debtors are measured at transaction price, less any impairment.
+Creditors
+Short term trade creditors are measured at the transaction price. Other financial liabilities, including loans, are 
+measured initially at fair value, net of transaction costs, and are measured subsequently at amortised cost.
+Provisions for liabilities
+Provisions are recognised when the company has a present obligation (legal or constructive) as a result of a 
+past event, it is probable that the company will be required to settle the obligation, and a reliable estimate can be 
+made of the amount of the obligation.
+The amount recognised as a provision is the best estimate of the consideration required to settle the present 
+obligation at the end of the reporting period, taking into account the risks and uncertainties surrounding the 
+obligation.
+Employee benefits
+Short term employee benefits and contributions to defined contribution plans are recognised as an expense in 
+the period in which they are incurred.
+Joint arrangements
+The company undertakes a number of business activities through joint arrangements.  Joint arrangements exist 
+when two or more parties have joint control.  Joint control is the contractually agreed sharing of control of an 
+arrangement, which exists only when decisions about the relevant activities require the unanimous consent of 
+the parties sharing control.
+The company's joint arrangements are joint operations.
+Joint operations are joint arrangements on which parties with joint control have rights to the assets and 
+obligations for the liabilities relating to the arrangement.  The activities of a joint operation are primarily designed 
+for the provision of output to the parties to the arrangement indicating that:
+-
+The parties have the rights to substantially all the economic benefits of the assets of the arrangement;
+-
+All liabilities are satisfied by the joint participants through their purchases of that output.  This indicates, 
+in substance, the joint participants have an obligation for the liabilities of the arrangement.
+The financial statements of the Company include its share of the assets in joint operations, together with its 
+share of the liabilities, revenues and expenses arising jointly or otherwise from those operations and its revenue 
+derived from the sale of its share of the output from the joint operation.  All such amounts are measured in 
+accordance with the terms of each arrangement, which are usually in proportion the Company's interest in the 
+joint operation.
+Jones Bros. Ruthin (Civil Engineering) Co. Ltd own 1000 shares in Future Water MJJV Limited which is 50% of 
+the total share capital. The investment is recognised at cost.
+Restoration provision
+The company aims to reinstate land following mineral extraction or industrial occupation to a beneficial use as 
+soon as is reasonably practicable.  This is performed by consulting with interested parties to ensure that the after 
+use is appropriate to both the needs of local people and the natural environment.
+The Company's accounting policy is to make a provision on the basis to return a quarry site to a 
+decontaminated, cleared and improved site and to make a provision to restore the present extracted areas to 
+currently anticipated after use.
+3.
+TURNOVER
+The turnover and profit before taxation are attributable to the principal activity of the group, which is civil 
+engineering.
+All turnover arose within the United Kingdom.
+Page 22
+continued...
+Jones Bros Ruthin Co Limited (Registered number: 00983339)
+Notes to the Consolidated Financial Statements - continued
+for the year ended 31 March 2025
+4.
+EMPLOYEES AND DIRECTORS
+2025
+2024
+£   
+£   
+Wages and salaries
+26,342,344
+25,458,138
+Social security costs
+2,849,898
+2,819,192
+Other pension costs
+449,489
+399,893
+29,641,731
+28,677,223
+The average number of employees during the year was as follows: 
+=== page 24 ===
+2025
+2024
+Management and technical
+187
+176
+Administration
+44
+38
+Plant operators and site workers
+267
+260
+498
+474
+Parent Company staff costs
+Total remuneration paid to the parent company staff amounted to:
+2025
+2024
+£   
+£   
+Emoluments
+672,452
+1,637,408
+Pension contributions
+10,783
+9,635
+Total
+683,235
+1,647,043
+Directors Emoluments
+2025
+2024
+£   
+£   
+Emoluments
+50,000
+1,150,000
+Pension contributions
+-
+-
+Total
+50,000
+1,150,000
+Information regarding the highest paid director is as follows:
+2025
+2024
+£   
+£   
+Emoluments
+50,000
+1,150,000
+Pension contributions
+-
+-
+Total
+50,000
+1,150,000
+The director did not accrue pension benefits.
+5.
+OPERATING PROFIT
+The operating profit is stated after charging/(crediting):
+2025
+2024
+£   
+£   
+Depreciation - owned assets
+9,162,179
+7,237,443
+Profit on disposal of fixed assets
+(378,306
+)
+=== page 25 ===
+(600,045
+)
+Auditors' remuneration
+36,500
+26,500
+Accounting fees
+12,250
+9,500
+Foreign exchange differences
+(332
+)
+46
+Page 23
+continued...
+Jones Bros Ruthin Co Limited (Registered number: 00983339)
+Notes to the Consolidated Financial Statements - continued
+for the year ended 31 March 2025
+6.
+TAXATION
+Analysis of the tax charge
+The tax charge on the profit for the year was as follows: 
+2025
+2024
+£   
+£   
+Deferred tax
+1,972,650
+1,890,357
+Tax on profit
+1,972,650
+1,890,357
+Reconciliation of total tax charge included in profit and loss
+The tax assessed for the year is higher than the standard rate of corporation tax in the UK. The difference is 
+explained below: 
+2025
+2024
+£   
+£   
+Profit before tax
+7,504,604
+7,483,138
+Profit multiplied by the standard rate of corporation tax in the UK of 25 % 
+(2024 - 25 %)  
+1,876,151
+1,870,785
+Effects of:
+Expenses not deductible for tax purposes
+39,933
+22,121
+Income not taxable for tax purposes
+(94,577
+)
+(150,011
+)
+Capital allowances in excess of depreciation
+(389,980
+)
+(2,729,598
+)
+Utilisation of tax losses
+(1,539,104
+)
+(1,845,162
+)
+Deferred tax movement   
+1,972,650
+1,890,357
+Tax on losses carried forward   
+107,577
+2,831,865
+=== page 26 ===
+Total tax charge
+1,972,650
+1,890,357
+7.
+INDIVIDUAL STATEMENT OF COMPREHENSIVE INCOME
+As permitted by Section 408 of the Companies Act 2006, the Statement of Comprehensive Income of the parent 
+company is not presented as part of these financial statements. 
+8.
+INTANGIBLE FIXED ASSETS
+Group
+Computer
+software
+£   
+COST
+At 1 April 2024
+and 31 March 2025
+150,985
+AMORTISATION
+At 1 April 2024
+and 31 March 2025
+150,985
+NET BOOK VALUE
+At 31 March 2025
+-
+At 31 March 2024
+-
+Page 24
+continued...
+Jones Bros Ruthin Co Limited (Registered number: 00983339)
+Notes to the Consolidated Financial Statements - continued
+for the year ended 31 March 2025
+9.
+TANGIBLE FIXED ASSETS
+Group
+Fixtures
+Freehold
+Plant and
+and
+Motor
+property
+machinery
+fittings
+vehicles
+Totals
+£   
+£   
+£   
+£   
+£   
+COST
+At 1 April 2024 
+10,049
+59,537,855
+170,601
+4,813,532
+64,532,037
+Additions
+-
+9,626,128
+-
+1,177,819
+10,803,947
+Disposals
+-
+(2,249,956
+)
+-
+(83,177
+)
+(2,333,133
+=== page 27 ===
+)
+At 31 March 2025 
+10,049
+66,914,027
+170,601
+5,908,174
+73,002,851
+DEPRECIATION
+At 1 April 2024 
+-
+31,372,276
+138,957
+1,229,530
+32,740,763
+Charge for year 
+-
+8,149,479
+7,911
+1,004,789
+9,162,179
+Eliminated on disposal
+-
+(2,034,086
+)
+-
+(21,896
+)
+(2,055,982
+)
+At 31 March 2025 
+-
+37,487,669
+146,868
+2,212,423
+39,846,960
+NET BOOK VALUE
+At 31 March 2025 
+10,049
+29,426,358
+23,733
+3,695,751
+33,155,891
+At 31 March 2024 
+10,049
+28,165,579
+31,644
+3,584,002
+31,791,274
+Company
+Fixtures
+Freehold
+Plant and
+and
+Motor
+property
+machinery
+fittings
+vehicles
+Totals
+£   
+£   
+£   
+£   
+£   
+COST
+At 1 April 2024 
+10,049
+59,537,855
+95,600
+4,813,532
+=== page 28 ===
+64,457,036
+Additions
+-
+9,626,128
+-
+1,177,819
+10,803,947
+Disposals
+-
+(
+2,249,956
+)
+-
+(
+83,177
+)
+(
+2,333,133
+)
+At 31 March 2025 
+10,049
+66,914,027
+95,600
+5,908,174
+72,927,850
+DEPRECIATION
+At 1 April 2024 
+-
+31,372,276
+90,708
+1,229,530
+32,692,514
+Charge for year 
+-
+8,149,479
+1,223
+1,004,789
+9,155,491
+Eliminated on disposal
+-
+(
+2,034,086
+)
+-
+(
+21,896
+)
+(
+2,055,982
+)
+At 31 March 2025 
+-
+37,487,669
+91,931
+2,212,423
+39,792,023
+NET BOOK VALUE
+At 31 March 2025 
+10,049
+29,426,358
+3,669
+3,695,751
+33,135,827
+At 31 March 2024 
+10,049
+28,165,579
+4,892
+3,584,002
+31,764,522
+Page 25
+=== page 29 ===
+continued...
+Jones Bros Ruthin Co Limited (Registered number: 00983339)
+Notes to the Consolidated Financial Statements - continued
+for the year ended 31 March 2025
+10.
+FIXED ASSET INVESTMENTS
+Group
+Interest
+in joint
+venture
+£   
+COST
+At 1 April 2024
+and 31 March 2025
+1,000
+NET BOOK VALUE
+At 31 March 2025
+1,000
+At 31 March 2024
+1,000
+Interest in joint venture
+Future Water MJJV Limited
+Registered Office: Bankside House Henfield Road, Small Dole, Henfield, BN5 9XQ.
+Nature of business: Construction of water projects.
+Class of shares:
+% holdings
+Ordinary
+50.00
+Company
+Shares in
+group
+undertakings
+£   
+COST
+At 1 April 2024
+18,979,816
+Share of profit/(loss)
+1,018,172
+At 31 March 2025
+19,997,988
+NET BOOK VALUE
+At 31 March 2025
+19,997,988
+At 31 March 2024
+18,979,816
+The group or the company's investments at the Balance Sheet date in the share capital of companies include the 
+following: 
+Subsidiaries
+Jones Bros. Ruthin (Civil Engineering) Co. Limited
+Registered office: 
+Ty Glyn, Canol y Dre, Ruthin, LL15 1QW 
+Nature of business: 
+Civil engineering
+%
+Class of shares:
+holding
+Ordinary
+100.00
+Cambrian Services Limited
+Registered office: 
+Ty Glyn, Canol y Dre, Ruthin, LL15 1QW 
+Nature of business: 
+Aggregates
+%
+Class of shares:
+holding
+Ordinary
+100.00
+Page 26
+continued...
+=== page 30 ===
+Jones Bros Ruthin Co Limited (Registered number: 00983339)
+Notes to the Consolidated Financial Statements - continued
+for the year ended 31 March 2025
+10.
+FIXED ASSET INVESTMENTS - continued
+Jones Bros Ruthin (Infrastructure) Co Limited
+Registered office: 
+Ty Glyn, Canol y Dre, Ruthin, LL15 1QW 
+Nature of business: 
+Dormant
+%
+Class of shares:
+holding
+Ordinary
+100.00
+Jones Bros (Australia) PTY Ltd 
+Registered office: QLD 4000, Australia 
+Nature of business: Engineering Design and Engineering Consultancy 
+%
+Class of shares:
+holding
+Ordinary
+100.00
+11.
+STOCKS
+Group
+Company
+2025
+2024
+2025
+2024
+£   
+£   
+£   
+£   
+Materials
+59,411
+33,421
+59,411
+33,421
+Work-in-progress
+10,401
+10,398
+10,401
+10,398
+69,812
+43,819
+69,812
+43,819
+12.
+DEBTORS
+Group
+Company
+2025
+2024
+2025
+2024
+£   
+£   
+£   
+£   
+Amounts falling due within one year: 
+Trade debtors
+16,791,901
+15,534,858
+234,508
+376,877
+Amounts owed by group undertakings
+-
+-
+=== page 31 ===
+370,050
+-
+Amounts recoverable on contract 
+2,933,421
+3,080,919
+-
+-
+Other debtors
+44,315
+3,840
+26,010
+-
+Other loans
+8,661,773
+4,047,250
+8,661,773
+4,047,250
+Tax
+11,315
+-
+-
+-
+Prepayments and accrued income
+161,023
+126,175
+33,750
+-
+Prepayments
+327
+-
+-
+-
+28,604,075
+22,793,042
+9,326,091
+4,424,127
+Amounts falling due after more than one 
+year: 
+Trade Debtors
+7,813,612
+4,783,841
+-
+-
+Aggregate amounts
+36,417,687
+27,576,883
+9,326,091
+4,424,127
+Page 27
+continued...
+Jones Bros Ruthin Co Limited (Registered number: 00983339)
+Notes to the Consolidated Financial Statements - continued
+for the year ended 31 March 2025
+13.
+CREDITORS: AMOUNTS FALLING DUE WITHIN ONE YEAR 
+Group
+Company
+2025
+2024
+2025
+2024
+£   
+£   
+£   
+£   
+Trade creditors
+13,180,619
+10,306,015
+3,603,013
+2,189,900
+=== page 32 ===
+Provision on long-term contracts 
+16,734,411
+16,608,602
+-
+-
+Amounts owed to group undertakings
+-
+-
+4,344,263
+9,427,199
+Tax
+1,766
+(7,611
+)
+1,766
+1,766
+Social security and other taxes 
+1,626,991
+2,139,835
+40,975
+34,596
+VAT
+141,411
+667,005
+20,850
+23,095
+Other creditors
+3,468
+-
+-
+-
+Restoration cost provision
+165,750
+165,750
+165,750
+165,750
+Accrued expenses
+8,612,509
+9,865,404
+2,405,678
+1,361,208
+40,466,925
+39,745,000
+10,582,295
+13,203,514
+14.
+SECURED DEBTS
+The company has given a Guarantee to its bankers in favour of Jones Bros Ruthin (Civil Engineering) Co Limited 
+(a subsidiary company). Jones Bros Ruthin (Civil Engineering) Co Limited has also given a Guarantee in favour 
+of the Company. An Inter Company Guarantee has also been given by Jones Bros Ruthin Co Limited and Jones 
+Bros. Ruthin (Civil Engineering) Co Limited. The Group has given a debenture to its bankers secured over all 
+assets of the company.
+15.
+PROVISIONS FOR LIABILITIES
+Group
+Company
+2025
+2024
+2025
+2024
+£   
+£   
+£   
+£   
+Deferred tax
+4,832,371
+2,859,721
+4,834,306
+2,861,510
+Group
+=== page 33 ===
+Deferred
+tax
+£   
+Balance at 1 April 2024
+2,859,721
+Provided during year
+1,972,650
+Provision on tax losses cfwd
+Balance at 31 March 2025
+4,832,371
+Company
+Deferred
+tax
+£   
+Balance at 1 April 2024
+2,861,510
+Provided during year
+1,972,796
+Provision on tax losses cfwd
+Balance at 31 March 2025
+4,834,306
+Tax losses generated by capital allowances carried forward against future profits.
+16.
+CALLED UP SHARE CAPITAL
+Allotted, issued and fully paid:
+Number:
+Class:
+Nominal
+2025
+2024
+value:
+£   
+£   
+92,500
+Ordinary
+£1
+92,500
+92,500
+Page 28
+continued...
+Jones Bros Ruthin Co Limited (Registered number: 00983339)
+Notes to the Consolidated Financial Statements - continued
+for the year ended 31 March 2025
+17.
+RESERVES
+Group
+Capital
+Retained
+Share
+redemption
+earnings
+premium
+reserve
+Totals
+£   
+£   
+£   
+£   
+At 1 April 2024
+48,931,588
+127,500
+50,000
+49,109,088
+Profit for the year 
+5,531,954
+5,531,954
+At 31 March 2025
+54,463,542
+127,500
+50,000
+=== page 34 ===
+54,641,042
+Company
+Fair
+Capital
+Retained
+Share
+value
+redemption
+earnings
+premium
+reserve
+reserve
+Totals
+£   
+£   
+£   
+£   
+£   
+At 1 April 2024 
+29,951,905
+127,500
+18,979,684
+50,000
+49,109,089
+Profit for the year 
+5,553,876
+5,553,876
+Fair value adjustments
+(1,018,133
+)
+-
+1,018,133
+-
+-
+At 31 March 2025 
+34,487,648
+127,500
+19,997,817
+50,000
+54,662,965
+Share premium
+The share premium reserve includes any premiums received on issue of share capital.
+Capital redemption
+The capital redemption reserve includes any capital repaid by the company.
+Fair value
+The fair value reserve includes any fair value adjustments recognised for current and prior years, which are 
+unavailable for distribution.
+Retained earnings
+The retained earnings reserve includes all current and prior period retained profits and losses, which remain 
+available but are undistributed at the reporting date.
+18.
+PENSION COMMITMENTS
+The company operates a defined contributions pension scheme. The assets of the scheme are held separately 
+from those of the group in independently administered funds. The pension cost charge represents contributions 
+payable by the group to the funds.
+Page 29
+continued...
+Jones Bros Ruthin Co Limited (Registered number: 00983339)
+Notes to the Consolidated Financial Statements - continued
+for the year ended 31 March 2025
+19.
+RELATED PARTY DISCLOSURES
+NXTGP Limited
+A company controlled by Mrs E R James and Mrs H M L Morgan. During the year sales totalling £2,072,652 
+(2024: £2,233,8201) were made to NXTGP Limited. The company made purchases of £6,103,617 (2024: 
+£7,396,690) from NXTGP Limited.  All these transactions were at arms length and conducted under the normal 
+course of business. As at 31st March 2025 £590,678 (2024: £162,572) was due to NXTGP Limited and 
+£234,310 (2024: £184,769) was due from NXTGP Limited.
+Jones Family Pension Scheme
+A pension scheme for the benefit of the directors and family members. The main property occupied by the 
+=== page 35 ===
+company is owned by the Pension Scheme. Rent is paid at market value, the total rent paid for the year was 
+£85,000 (2024: £85,000). The company is responsible for the upkeep and maintenance of the property.
+A & M Evans Farms Co Limited
+A company in which Mr H G Jones is a director and shareholder. During the year March 2025 the company 
+made purchases of £170,700 (2024:£162,572) from A&M Evans Farms Co Ltd.
+Jones Bros Ruthin Retirement & Death Benefit Scheme
+A pension scheme for the benefit of the director. The plant and training property occupied by the company is 
+owned by the Pension Scheme. Rent is paid at market value, the total rent paid during the year was £50,000 
+(2024: £50,000). The company is responsible for the upkeep and maintenance of the property.
+Pengwern Enterprises Limited
+A company in which Mrs C Johnson is a director and shareholder. During the year, the Group made purchases 
+from Pengwern Enterprises Limited of £522,027 (2024:£70,610). As at 31st March 2025, £2,350,000 was due 
+from Pengwern Enterprises Limited.
+Chwarel Bryncir Quarry Prosesu Dwyfach Processing CYF
+A company owned by family members. The company made purchases of £181,890 from Chwarel Bryncir Quarry 
+Prosesu Dwyfach Processing Cyf.  All these transactions were at arms length and conducted under the normal 
+course of business. As at 31st March 2025 £26,040 was due to Chwarel Bryncir Quarry Prosesu Dwyfach 
+Processing Cyf.
+During the year a loan was made to the company to purchase land, at the end of the year £1,182,743 was due 
+from the company.
+Lleweni Parc Ltd
+A company owned by family members. The company made purchases of £84,166 from Lleweni Parc Ltd in the 
+year. All these transactions were at arms length and conducted under the normal course of business. As at 31st 
+March 2025 £101,000 was owed to Lleweni Parc Ltd and £1,192,267 was due from Lleweni Parc Ltd.
+Tyddyn Lantern Ltd
+A company owned by family members. As at 31st March 2025, £1,694,763 was due from Tyddyn Lantern Ltd.
+Other Related Parties
+The total amount due from family members and directors as of 31st March 2025 is £2,097,250 (2024: 
+£2,047,250).
+20.
+POST BALANCE SHEET EVENTS
+On 7 April 2025, the company disposed of its entire shareholding in its subsidiary, Cambrian Services Limited. 
+The disposal occurred after the reporting date of 31 March 2025 and has therefore not been reflected in the 
+financial statements for the year ended 31 March 2025.
+The financial effect of the disposal will be recognised in the financial statements for the year ending 31 March 
+2026.
+21.
+ULTIMATE CONTROLLING PARTY
+The ultimate controlling party is Mr H G Jones, who owns all the equity capital of Jones Bros Ruthin Co Limited.
+Page 30

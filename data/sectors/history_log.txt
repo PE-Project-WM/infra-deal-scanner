@@ -1,0 +1,4 @@
+Read 4600 filings: turnover for 3437, operating profit for 2961, prior-year operating profit for 2027
+Saved history.csv (5285 company-years) and history_summary.csv (2108 companies)
+Years of sales read: {1: 147, 2: 1250, 3: 209, 4: 499, 5: 3}
+Companies with a year confirmed by two filings: 677

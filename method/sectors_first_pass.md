@@ -55,6 +55,24 @@ warehousing, cold storage and road builders kept as adjacent in transport, housi
 - A longer read (more filings) for the top 20 per sector is kept apart and shown, not scored, so every company is
   scored on the same number of years.
 
+## Water and waste: ranked (December 2026)
+
+Water and waste has had the deep pass and is no longer provisional:
+
+- Sector calls made by hand for every ranked company, with the reason recorded.
+- Figures and owners of the top 50 checked by hand against the filed accounts (controlling-party notes for owners).
+- The whole list checked against the live Companies House register: status, insolvency history, overdue filings, newer
+  accounts than the ones ranked, accounts not covering 12 months, who controls the company against our owner label,
+  and new charges. Accounts covering more or less than 12 months are scaled to a 12-month year, and noted.
+- Price ranges by business type from sector deals and listed peers; valuations (DCF and a buyout model) for the best
+  three realistic targets.
+- Refreshed every week.
+
+**One limit stays.** Digital's weights were back-tested against 15 real deals. For water and waste only 3 of 17 logged
+deals could be matched to companies in the list (most buyers bought companies registered under codes outside the list,
+or too small to file full accounts). Three is too few to show that the scoring picks what buyers actually buy, so the
+water and waste weights are digital's, unchanged and untested for this sector. The test will be rerun as deals are logged.
+
 ## Deal history and price benchmarks
 
 `config/deals/<sector>.csv` lists 65 sourced UK deals from 2023 to 2026. Most bought companies are registered under
@@ -75,14 +93,16 @@ Until each sector's deep pass, the price check uses digital's ranges by business
 
 ## Kept up to date
 
-A weekly job (Mondays, after the digital update) reads any new accounts filed by companies in the lists, checks the
+A weekly job (Sunday evenings, before the Monday digital update) reads any new accounts filed by companies in the lists, checks the
 ranked companies for exit signals (a new owner on the register, a new charge for bank or fund debt), rescores and writes
 a short note. Signals are reasons to look, not proof. Names of individuals are never published; a lender is named only
 when it is a firm.
 
 ## Limits
 
-- Provisional scores: automatic figures and sector calls; one wrong figure can move a company far.
+- Provisional scores (grid and heat, transport, social): automatic figures and sector calls; one wrong figure can move
+  a company far. Below the top 50, water and waste figures are also read automatically.
+- Water and waste weights are untested against its own deals (3 matched); see above.
 - The code net misses companies registered under other codes, and companies younger than three years or filing small
   accounts.
 - Scanned accounts that OCR cannot read stay unscored.

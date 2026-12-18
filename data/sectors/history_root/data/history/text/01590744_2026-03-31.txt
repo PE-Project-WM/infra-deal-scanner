@@ -1,0 +1,2756 @@
+=== page 1 ===
+Chantacre Limited - Limited company accounts 25.1
+IRIS Accounts Production
+v25.4.12.37
+01590744
+director
+31.3.25
+1.4.24
+31.3.25
+31.3.25
+Medium entities
+These accounts have been prepared in accordance with the provisions applicable to companies subject to the medium-sized companies regime.
+true
+true
+true
+false
+true
+true
+false
+false
+false
+false
+true
+true
+false
+Fair value model
+Ordinary A
+0.0200
+Ordinary B
+0.0200
+Ordinary C
+0.0200
+Ordinary D
+0.0200
+Ordinary E
+0.0200
+iso4217:GBP
+iso4217:USD
+iso4217:EUR
+xbrli:shares
+xbrli:pure
+utr:tonnes
+utr:kWh
+01590744
+2024-03-31
+01590744
+2025-03-31
+01590744
+2024-04-01
+2025-03-31
+01590744
+2023-03-31
+01590744
+2023-04-01
+2024-03-31
+01590744
+2024-03-31
+01590744
+ns15:EnglandWales
+2024-04-01
+2025-03-31
+01590744
+ns14:PoundSterling
+2024-04-01
+2025-03-31
+01590744
+ns10:Director1
+2024-04-01
+2025-03-31
+01590744
+ns10:Consolidated
+=== page 2 ===
+2025-03-31
+01590744
+ns10:ConsolidatedGroupCompanyAccounts
+2024-04-01
+2025-03-31
+01590744
+ns10:PrivateLimitedCompanyLtd
+2024-04-01
+2025-03-31
+01590744
+ns10:Consolidated
+ns10:MediumEntities
+2024-04-01
+2025-03-31
+01590744
+ns10:Consolidated
+ns10:Audited
+2024-04-01
+2025-03-31
+01590744
+ns10:Medium-sizedCompaniesRegimeForDirectorsReport
+2024-04-01
+2025-03-31
+01590744
+ns10:Medium-sizedCompaniesRegimeForAccounts
+2024-04-01
+2025-03-31
+01590744
+ns10:Consolidated
+2024-04-01
+2025-03-31
+01590744
+ns10:Consolidated
+ns10:Medium-sizedCompaniesRegimeForDirectorsReport
+2024-04-01
+2025-03-31
+01590744
+ns10:Consolidated
+ns10:Medium-sizedCompaniesRegimeForAccounts
+2024-04-01
+2025-03-31
+01590744
+ns10:FullAccounts
+2024-04-01
+2025-03-31
+01590744
+ns5:Subsidiary1
+2024-04-01
+2025-03-31
+01590744
+ns5:Subsidiary2
+2024-04-01
+2025-03-31
+01590744
+ns10:OrdinaryShareClass1
+2024-04-01
+2025-03-31
+01590744
+ns10:OrdinaryShareClass2
+2024-04-01
+2025-03-31
+01590744
+ns10:OrdinaryShareClass3
+2024-04-01
+2025-03-31
+01590744
+ns10:OrdinaryShareClass4
+2024-04-01
+2025-03-31
+01590744
+=== page 3 ===
+ns10:OrdinaryShareClass5
+2024-04-01
+2025-03-31
+01590744
+ns10:RegisteredOffice
+2024-04-01
+2025-03-31
+01590744
+ns10:Consolidated
+2023-04-01
+2024-03-31
+01590744
+ns5:CurrentFinancialInstruments
+2025-03-31
+01590744
+ns5:CurrentFinancialInstruments
+2024-03-31
+01590744
+ns5:Non-currentFinancialInstruments
+2025-03-31
+01590744
+ns5:Non-currentFinancialInstruments
+2024-03-31
+01590744
+ns5:ShareCapital
+2025-03-31
+01590744
+ns5:ShareCapital
+2024-03-31
+01590744
+ns5:RevaluationReserve
+2025-03-31
+01590744
+ns5:RevaluationReserve
+2024-03-31
+01590744
+ns5:RetainedEarningsAccumulatedLosses
+2025-03-31
+01590744
+ns5:RetainedEarningsAccumulatedLosses
+2024-03-31
+01590744
+ns5:ShareCapital
+2023-03-31
+01590744
+ns5:RetainedEarningsAccumulatedLosses
+2023-03-31
+01590744
+ns5:RevaluationReserve
+2023-03-31
+01590744
+ns5:RetainedEarningsAccumulatedLosses
+2023-04-01
+2024-03-31
+01590744
+ns5:RevaluationReserve
+2023-04-01
+2024-03-31
+01590744
+ns5:RetainedEarningsAccumulatedLosses
+2024-04-01
+2025-03-31
+01590744
+ns5:RevaluationReserve
+2024-04-01
+2025-03-31
+01590744
+1
+2024-04-01
+2025-03-31
+=== page 4 ===
+01590744
+ns5:LandBuildings
+ns5:OwnedOrFreeholdAssets
+2024-04-01
+2025-03-31
+01590744
+ns5:PlantMachinery
+2024-04-01
+2025-03-31
+01590744
+ns5:MotorVehicles
+2024-04-01
+2025-03-31
+01590744
+ns5:ComputerEquipment
+2024-04-01
+2025-03-31
+01590744
+ns5:LandBuildings
+2024-03-31
+01590744
+ns5:PlantMachinery
+2024-03-31
+01590744
+ns5:MotorVehicles
+2024-03-31
+01590744
+ns5:LandBuildings
+2024-04-01
+2025-03-31
+01590744
+ns5:LandBuildings
+2025-03-31
+01590744
+ns5:PlantMachinery
+2025-03-31
+01590744
+ns5:MotorVehicles
+2025-03-31
+01590744
+ns5:LandBuildings
+2024-03-31
+01590744
+ns5:PlantMachinery
+2024-03-31
+01590744
+ns5:MotorVehicles
+2024-03-31
+01590744
+ns5:PlantMachinery
+ns5:LeasedAssetsHeldAsLessee
+2024-03-31
+01590744
+ns5:PlantMachinery
+ns5:LeasedAssetsHeldAsLessee
+2024-04-01
+2025-03-31
+01590744
+ns5:PlantMachinery
+ns5:LeasedAssetsHeldAsLessee
+2025-03-31
+01590744
+ns5:PlantMachinery
+ns5:LeasedAssetsHeldAsLessee
+2024-03-31
+01590744
+ns5:CostValuation
+2024-03-31
+01590744
+ns5:AdditionsToInvestments
+=== page 5 ===
+2025-03-31
+01590744
+ns5:CostValuation
+2025-03-31
+01590744
+1
+ns5:Subsidiary1
+2024-04-01
+2025-03-31
+01590744
+ns5:Subsidiary1
+2025-03-31
+01590744
+ns5:Subsidiary1
+2024-03-31
+01590744
+ns5:Subsidiary1
+2023-04-01
+2024-03-31
+01590744
+ns5:Subsidiary2
+3
+2024-04-01
+2025-03-31
+01590744
+ns5:Subsidiary2
+2025-03-31
+01590744
+ns5:Subsidiary2
+2024-03-31
+01590744
+ns5:Subsidiary2
+2023-04-01
+2024-03-31
+01590744
+ns5:WithinOneYear
+ns5:CurrentFinancialInstruments
+2025-03-31
+01590744
+ns5:WithinOneYear
+ns5:CurrentFinancialInstruments
+2024-03-31
+01590744
+ns5:WithinOneYear
+ns5:CurrentFinancialInstruments
+ns5:HirePurchaseContracts
+2025-03-31
+01590744
+ns5:WithinOneYear
+ns5:CurrentFinancialInstruments
+ns5:HirePurchaseContracts
+2024-03-31
+01590744
+ns5:BetweenOneFiveYears
+ns5:HirePurchaseContracts
+2025-03-31
+01590744
+ns5:BetweenOneFiveYears
+ns5:HirePurchaseContracts
+2024-03-31
+01590744
+ns5:HirePurchaseContracts
+2025-03-31
+01590744
+ns5:HirePurchaseContracts
+2024-03-31
+01590744
+ns5:AcceleratedTaxDepreciationDeferredTax
+2025-03-31
+01590744
+=== page 6 ===
+ns5:AcceleratedTaxDepreciationDeferredTax
+2024-03-31
+01590744
+ns5:TaxLossesCarry-forwardsDeferredTax
+2025-03-31
+01590744
+ns5:TaxLossesCarry-forwardsDeferredTax
+2024-03-31
+01590744
+ns5:DeferredTaxation
+2024-03-31
+01590744
+ns5:OtherProvisionsContingentLiabilities
+2024-03-31
+01590744
+ns5:DeferredTaxation
+2025-03-31
+01590744
+ns5:OtherProvisionsContingentLiabilities
+2025-03-31
+01590744
+ns10:OrdinaryShareClass1
+2025-03-31
+01590744
+ns10:OrdinaryShareClass2
+2025-03-31
+01590744
+ns10:OrdinaryShareClass3
+2025-03-31
+01590744
+ns10:OrdinaryShareClass4
+2025-03-31
+01590744
+ns10:OrdinaryShareClass5
+2025-03-31
+01590744
+ns5:RetainedEarningsAccumulatedLosses
+2024-03-31
+01590744
+ns5:RevaluationReserve
+2024-03-31
+REGISTERED NUMBER: 01590744 (England and Wales) 
+GROUP STRATEGIC REPORT, REPORT OF THE DIRECTOR AND
+ CONSOLIDATED FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED 31ST MARCH 2025
+FOR
+CHANTACRE LIMITED
+CHANTACRE LIMITED (REGISTERED NUMBER: 01590744)
+CONTENTS OF THE CONSOLIDATED FINANCIAL STATEMENTS
+FOR THE YEAR ENDED 31ST MARCH 2025
+Page
+Company Information  
+1
+Group Strategic Report  
+2
+Report of the Director  
+3
+Report of the Independent Auditors  
+5
+Consolidated Income Statement  
+9
+Consolidated Other Comprehensive Income  
+10
+Consolidated Balance Sheet  
+11
+Company Balance Sheet  
+12
+Consolidated Statement of Changes in Equity  
+13
+Company Statement of Changes in Equity  
+=== page 7 ===
+14
+Consolidated Cash Flow Statement  
+15
+Notes to the Consolidated Cash Flow Statement 
+16
+Notes to the Consolidated Financial Statements 
+17
+CHANTACRE LIMITED
+COMPANY INFORMATION
+FOR THE YEAR ENDED 31ST MARCH 2025
+DIRECTOR:
+R R Ransom
+REGISTERED OFFICE:
+Locks Farm Main Road
+Dibden
+Southampton
+Hampshire
+SO45 5TD
+REGISTERED NUMBER:
+01590744
+(England and Wales) 
+AUDITORS:
+M. D. Coxey and Co. Limited
+Chartered Accountants
+and Statutory Auditors
+25 Grosvenor Road
+Wrexham
+LL11 1BT
+BANKERS:
+National Westminster Bank
+68 Above Bar Street
+Southampton
+SO14 7DS
+Page 1
+CHANTACRE LIMITED (REGISTERED NUMBER: 01590744)
+GROUP STRATEGIC REPORT
+FOR THE YEAR ENDED 31ST MARCH 2025
+The director presents his strategic report of the company and the group for the year ended 31st March 2025. 
+REVIEW OF BUSINESS
+The business of Chantacre Limited ("Chantacre" or "the company") and its operating subsidiaries, R&W Environmental 
+Limited and R&W Langley Limited (together "the group") is in civil engineering and haulage and recycling services 
+across the south of England. Chantacre holds property and plant assets that are, inter alia, employed by its subsidiaries in 
+the operations of the group.
+KEY PERFORMANCE INDICATORS
+The directors believe that the key performance indicators are those that measure the financial performance of the group. 
+These are turnover, gross profit, overhead levels and cash flow.
+Group turnover has decreased on the previous year by 3%. The gross profit margin has decreased from 27.1%  in the 
+previous year to 25.5% in the current year.
+Profit before tax has increased this year to 14.7%.
+Non-financial performance indicators are also key to management's holistic approach to all stakeholders. These include 
+customer satisfaction, staff turnover, health and safety and environmental impact.
+The average number of employees has decreased from 71 to 62.
+PRINCIPAL RISKS AND UNCERTAINTIES
+The directors within the group are aware of the inherent risks associated with the industry within the group operates. The 
+market and the wider business environment is kept under close and continuous review to identify potential impacts on 
+current and future trading.
+Liquidity risks
+The group seeks to manage financial risk by ensuring sufficient liquidity is available to meet the needs of the group. 
+Fixed assets are financed by means of instalment credit where competitive facilities are available.
+Credit and commercial risks
+The directors of the group recognise the importance of risk management and have in place procedures which are 
+designed to ensure that the appropriate checks are undertaken on clients and prospective clients prior to exposing the 
+group to commercial and financial risk.
+The group's principal financial assets are trade debtors, amounts recoverable on contracts and cash at bank. The risks 
+associated with each are managed according to the nature of the asset concerned.
+HEALTH, SAFETY AND ENVIRONMENTAL MANAGEMENT
+The group's health, safety and environmental management policy is formulated to ensure the prevention of work related 
+injuries or illnesses to our employees and other persons that may arise in connection with the activities of the group. 
+These policies also seek to deliver the environmental objectives of the group.
+ON BEHALF OF THE BOARD:
+=== page 8 ===
+R R Ransom
+- Director 
+31st March 2026
+Page 2
+CHANTACRE LIMITED (REGISTERED NUMBER: 01590744)
+REPORT OF THE DIRECTOR
+FOR THE YEAR ENDED 31ST MARCH 2025
+The director presents his report with the financial statements of the company and the group for the year ended 
+31st March 2025. 
+PRINCIPAL ACTIVITY
+The principal activity of the group in the year under review was that of the provision of a range of civil engineering, 
+haulage and recycling services across the south of England. 
+DIVIDENDS
+Interim dividends per share were paid during the year as follows:
+Ordinary A 0.2p
+-
+£185.0123
+- 31st March 2025
+Ordinary B 0.2p
+-
+£277.5185
+- 31st March 2025
+Ordinary C 0.2p
+-
+£888.0592
+- 31st March 2025
+The total distribution of dividends for the year ended 31st March 2025 will be £ 266,418 . 
+FUTURE DEVELOPMENTS
+We continue to focus on being increasingly competitive with our marketing activity to further grow and taking the 
+business to new heights by building on the success of previous years.
+DIRECTOR
+R R Ransom
+held office during the whole of the period from 1st April 2024 to the date of this report. 
+His beneficial interests in the shares of the company, according to the register of directors' interests, were as follows: 
+31.3.25
+1.4.24
+Ordinary A shares of 0.2p each 
+480
+480
+Ordinary D shares of 0.2p each 
+30
+30
+Ordinary E shares of 0.2p each 
+1
+1
+He did not hold any beneficial interests in the following: 
+Ordinary B shares of 0.2p each 
+Ordinary C shares of 0.2p each 
+He did not hold any non-beneficial interests in any of the shares of the company. 
+FINANCIAL INSTRUMENTS
+The group's operations expose it to a variety of financial risks including liquidity risk, credit risk and price risk.
+The group's principal financial assets are trade debtors, amounts recoverable on contracts and cash at bank.  The risks 
+associated with each are managed according to the nature of the asset concerned.
+POLITICAL DONATIONS AND EXPENDITURE
+Charitable donations for the year amounted to £4,563 (2024: £5,080). There were no political donations.
+POST BALANCE SHEET EVENTS
+There have been no events since the year end which would materially affect the financial statements.
+GEOGRAPHICAL AREA
+No branches of the group exist outside the United Kingdom.
+Page 3
+CHANTACRE LIMITED (REGISTERED NUMBER: 01590744)
+REPORT OF THE DIRECTOR
+FOR THE YEAR ENDED 31ST MARCH 2025
+STATEMENT OF DIRECTOR'S RESPONSIBILITIES
+The director is responsible for preparing the Group Strategic Report, the Report of the Director and the financial 
+statements in accordance with applicable law and regulations. 
+Company law requires the director to prepare financial statements for each financial year.  Under that law the director 
+has elected to prepare the financial statements in accordance with United Kingdom Generally Accepted Accounting 
+Practice (United Kingdom Accounting Standards and applicable law). Under company law the director must not approve 
+the financial statements unless he is satisfied that they give a true and fair view of the state of affairs of the company and 
+=== page 9 ===
+the group and of the profit or loss of the group for that period.  In preparing these financial statements, the director is 
+required to: 
+-
+select suitable accounting policies and then apply them consistently; 
+-
+make judgements and accounting estimates that are reasonable and prudent; 
+-
+prepare the financial statements on the going concern basis unless it is inappropriate to presume that the company will 
+continue in business. 
+The director is responsible for keeping adequate accounting records that are sufficient to show and explain the 
+company's and the group's transactions and disclose with reasonable accuracy at any time the financial position of the 
+company and the group and enable him to ensure that the financial statements comply with the Companies Act 2006. He 
+is also responsible for safeguarding the assets of the company and the group and hence for taking reasonable steps for 
+the prevention and detection of fraud and other irregularities. 
+STATEMENT AS TO DISCLOSURE OF INFORMATION TO AUDITORS
+So far as the director is aware, there is no relevant audit information (as defined by Section 418 of the Companies Act 
+2006) of which the group's auditors are unaware, and he has taken all the steps that he ought to have taken as a director 
+in order to make himself aware of any relevant audit information and to establish that the group's auditors are aware of 
+that information. 
+AUDITORS
+The auditors,  M. D. Coxey and Co. Limited, will be proposed for re-appointment at the forthcoming Annual General 
+Meeting.
+ON BEHALF OF THE BOARD:
+R R Ransom
+- Director 
+31st March 2026
+Page 4
+REPORT OF THE INDEPENDENT AUDITORS TO THE MEMBERS OF
+CHANTACRE LIMITED
+Opinion
+We have audited the financial statements of Chantacre Limited (the 'parent company') and its subsidiaries (the 'group') 
+for the year ended 31st March 2025 which comprise the Consolidated Income Statement, Consolidated Other 
+Comprehensive Income, Consolidated Balance Sheet, Company Balance Sheet, Consolidated Statement of Changes in 
+Equity, Company Statement of Changes in Equity, Consolidated Cash Flow Statement and Notes to the Consolidated 
+Cash Flow Statement, Notes to the Financial Statements, including a summary of significant accounting policies. The 
+financial reporting framework that has been applied in their preparation is applicable law and United Kingdom 
+Accounting Standards, including Financial Reporting Standard 102 'The Financial Reporting Standard applicable in the 
+UK and Republic of Ireland' (United Kingdom Generally Accepted Accounting Practice). 
+In our opinion the financial statements: 
+-
+give a true and fair view of the state of the group's and of the parent company affairs as at 31st March 2025 and of the 
+group's profit for the year then ended; 
+-
+have been properly prepared in accordance with United Kingdom Generally Accepted Accounting Practice; and 
+-
+have been prepared in accordance with the requirements of the Companies Act 2006. 
+Basis for opinion
+We conducted our audit in accordance with International Standards on Auditing (UK) (ISAs (UK)) and applicable law. 
+Our responsibilities under those standards are further described in the Auditors' responsibilities for the audit of the 
+financial statements section of our report.  We are independent of the group in accordance with the ethical requirements 
+that are relevant to our audit of the financial statements in the UK, including the FRC's Ethical Standard, and we have 
+fulfilled our other ethical responsibilities in accordance with these requirements.  We believe that the audit evidence we 
+have obtained is sufficient and appropriate to provide a basis for our opinion. 
+Conclusions relating to going concern
+In auditing the financial statements, we have concluded that the director's use of the going concern basis of accounting in 
+the preparation of the financial statements is appropriate. 
+Based on the work we have performed, we have not identified any material uncertainties relating to events or conditions 
+that, individually or collectively, may cast significant doubt on the group's and the parent company's ability to continue 
+as a going concern for a period of at least twelve months from when the financial statements are authorised for issue. 
+Our responsibilities and the responsibilities of the director with respect to going concern are described in the relevant 
+sections of this report. 
+Other information
+The director is responsible for the other information. The other information comprises the information in the Group 
+Strategic Report and the Report of the Director, but does not include the financial statements and our Report of the 
+Auditors thereon. 
+Our opinion on the financial statements does not cover the other information and, except to the extent otherwise 
+explicitly stated in our report, we do not express any form of assurance conclusion thereon. 
+In connection with our audit of the financial statements, our responsibility is to read the other information and, in doing 
+so, consider whether the other information is materially inconsistent with the financial statements or our knowledge 
+obtained in the audit or otherwise appears to be materially misstated. If we identify such material inconsistencies or 
+=== page 10 ===
+apparent material misstatements, we are required to determine whether this gives rise to a material misstatement in the 
+financial statements themselves. If, based on the work we have performed, we conclude that there is a material 
+misstatement of this other information, we are required to report that fact.  We have nothing to report in this regard. 
+Opinions on other matters prescribed by the Companies Act 2006
+In our opinion, based on the work undertaken in the course of the audit:
+-
+the information given in the Group Strategic Report and the Report of the Director for the financial year for which the 
+financial statements are prepared is consistent with the financial statements; and 
+-
+the Group Strategic Report and the Report of the Director have been prepared in accordance with applicable legal 
+requirements. 
+Page 5
+REPORT OF THE INDEPENDENT AUDITORS TO THE MEMBERS OF
+CHANTACRE LIMITED
+Matters on which we are required to report by exception
+In the light of the knowledge and understanding of the group and the parent company and its environment obtained in 
+the course of the audit, we have not identified material misstatements in the Group Strategic Report or the Report of the 
+Director. 
+We have nothing to report in respect of the following matters where the Companies Act 2006 requires us to report to you 
+if, in our opinion: 
+-
+adequate accounting records have not been kept by the parent company, or returns adequate for our audit have not 
+been received from branches not visited by us; or 
+-
+the parent company financial statements are not in agreement with the accounting records and returns; or 
+-
+certain disclosures of director's remuneration specified by law are not made; or 
+-
+we have not received all the information and explanations we require for our audit. 
+Responsibilities of director
+As explained more fully in the Statement of Director's Responsibilities set out on page four, the director is responsible 
+for the preparation of the financial statements and for being satisfied that they give a true and fair view, and for such 
+internal control as the director determines necessary to enable the preparation of financial statements that are free from 
+material misstatement, whether due to fraud or error. 
+In preparing the financial statements, the director is responsible for assessing the group's and the parent company's 
+ability to continue as a going concern, disclosing, as applicable, matters related to going concern and using the going 
+concern basis of accounting unless the director either intends to liquidate the group or the parent company or to cease 
+operations, or has no realistic alternative but to do so. 
+Page 6
+REPORT OF THE INDEPENDENT AUDITORS TO THE MEMBERS OF
+CHANTACRE LIMITED
+Auditors' responsibilities for the audit of the financial statements
+Our objectives are to obtain reasonable assurance about whether the financial statements as a whole are free from 
+material misstatement, whether due to fraud or error, and to issue a Report of the Auditors that includes our opinion. 
+Reasonable assurance is a high level of assurance, but is not a guarantee that an audit conducted in accordance with ISAs 
+(UK) will always detect a material misstatement when it exists. Misstatements can arise from fraud or error and are 
+considered material if, individually or in the aggregate, they could reasonably be expected to influence the economic 
+decisions of users taken on the basis of these financial statements. 
+The extent to which our procedures are capable of detecting irregularities, including fraud is detailed below: 
+Our approach to identifying and assessing the risks of material misstatement in respect of irregularities, including
+fraud and non-compliance with laws and regulations, was as follows:
+- the engagement partner ensured that the engagement team collectively had the appropriate competence,
+  capabilities and skills to identify or recognise non-compliance with applicable laws and regulations;
+- we identified the laws and regulations applicable to the company through discussions with directors and other
+  management;
+- we assessed the extent of compliance with the laws and regulations identified above through making enquiries of
+  management and inspecting legal correspondence; and
+- identified laws and regulations were communicated within the audit team regularly and the team remained alert to
+  instances of non-compliance throughout the audit.
+We assessed the susceptibility of the company's financial statements to material misstatement, including obtaining
+an understanding of how fraud might occur, by:
+- making enquiries of management as to where they considered there was susceptibility to fraud, their knowledge of
+  actual, suspected and alleged fraud; and
+- considering the internal controls in place to mitigate risks of fraud and non-compliance with laws and regulations;
+To address the risk of fraud through management bias and override of controls, we:
+- performed analytical procedures to identify any unusual or unexpected relationships;
+- tested journal entries to identify unusual transactions;
+- assessed whether judgements and assumptions made in determining accounting estimates were indicative of
+  potential bias; and
+- investigated the rationale behind significant or unusual transactions;
+=== page 11 ===
+There are inherent limitations in our audit procedures described above. The more removed that laws and regulations are 
+from financial transactions, the less likely it is that we would become aware of non-compliance. Auditing standards also 
+limit the audit procedures required to identify non-compliance with laws and regulations to enquiry of the directors and 
+other management and the inspection of regulatory and legal correspondence, if any.
+Material misstatements that arise due to fraud can be harder to detect than those that arise from error as they may involve 
+deliberate concealment or collusion.
+A further description of our responsibilities for the audit of the financial statements is located on the Financial Reporting 
+Council's website at www.frc.org.uk/auditorsresponsibilities. This description forms part of our Report of the Auditors. 
+Page 7
+REPORT OF THE INDEPENDENT AUDITORS TO THE MEMBERS OF
+CHANTACRE LIMITED
+Use of our report
+This report is made solely to the company's members, as a body, in accordance with Chapter 3 of Part 16 of the 
+Companies Act 2006. Our audit work has been undertaken so that we might state to the company's members those 
+matters we are required to state to them in a Report of the Auditors and for no other purpose. To the fullest extent 
+permitted by law, we do not accept or assume responsibility to anyone other than the company and the company's 
+members as a body, for our audit work, for this report, or for the opinions we have formed. 
+Anthony Lewis FCCA ACA
+(Senior Statutory Auditor) 
+for and on behalf of 
+M. D. Coxey and Co. Limited
+Chartered Accountants
+and Statutory Auditors
+25 Grosvenor Road
+Wrexham
+LL11 1BT
+31st March 2026
+Page 8
+CHANTACRE LIMITED (REGISTERED NUMBER: 01590744)
+CONSOLIDATED
+INCOME STATEMENT
+FOR THE YEAR ENDED 31ST MARCH 2025
+31.3.25
+31.3.24
+Notes
+£   
+£   
+TURNOVER
+3
+13,348,480
+13,757,403
+Cost of sales
+9,948,489
+10,030,043
+GROSS PROFIT
+3,399,991
+3,727,360
+Administrative expenses
+2,377,899
+2,781,405
+1,022,092
+945,955
+Other operating income
+4
+-
+15,000
+OPERATING PROFIT
+6
+1,022,092
+960,955
+Interest receivable and similar income 
+33,359
+-
+1,055,451
+960,955
+Gain/loss on revaluation of investment 
+property 
+1,042,480
+-
+2,097,931
+=== page 12 ===
+960,955
+Interest payable and similar expenses 
+7
+137,747
+218,842
+PROFIT BEFORE TAXATION 
+1,960,184
+742,113
+Tax on profit
+8
+1,100,528
+(711,804
+)
+PROFIT FOR THE FINANCIAL YEAR 
+859,656
+1,453,917
+Profit attributable to:
+Owners of the parent
+838,746
+1,429,097
+Non-controlling interests
+20,910
+24,820
+859,656
+1,453,917
+The notes form part of these financial statements
+Page 9
+CHANTACRE LIMITED (REGISTERED NUMBER: 01590744)
+CONSOLIDATED
+OTHER COMPREHENSIVE INCOME
+FOR THE YEAR ENDED 31ST MARCH 2025
+31.3.25
+31.3.24
+Notes
+£   
+£   
+PROFIT FOR THE YEAR
+859,656
+1,453,917
+OTHER COMPREHENSIVE INCOME  
+Revaluation of freehold property
+198,678
+-
+Tax rate adjustment on revaluations
+(321,995
+)
+-
+Income tax relating to components of other 
+comprehensive income 
+272,325
+-
+OTHER COMPREHENSIVE INCOME 
+FOR THE YEAR, NET OF INCOME TAX
+149,008
+-
+TOTAL COMPREHENSIVE INCOME 
+FOR THE YEAR 
+1,008,664
+1,453,917
+Total comprehensive income attributable to:
+Owners of the parent
+987,754
+1,429,097
+Non-controlling interests
+20,910
+24,820
+1,008,664
+1,453,917
+The notes form part of these financial statements
+Page 10
+=== page 13 ===
+CHANTACRE LIMITED (REGISTERED NUMBER: 01590744)
+CONSOLIDATED BALANCE SHEET
+31ST MARCH 2025
+31.3.25
+31.3.24
+Notes
+£   
+£   
+£   
+£   
+FIXED ASSETS
+Tangible assets
+11
+5,979,985
+5,424,079
+Investments
+12
+-
+-
+Investment property
+13
+5,132,572
+5,031,345
+11,112,557
+10,455,424
+CURRENT ASSETS
+Stocks
+14
+20,470
+52,352
+Debtors
+15
+3,046,646
+4,200,293
+Cash at bank
+4,146,065
+2,611,751
+7,213,181
+6,864,396
+CREDITORS
+Amounts falling due within one year 
+16
+2,798,941
+3,712,817
+NET CURRENT ASSETS
+4,414,240
+3,151,579
+TOTAL ASSETS LESS CURRENT 
+LIABILITIES 
+15,526,797
+13,607,003
+CREDITORS
+Amounts falling due after more than one 
+year 
+17
+(564,845
+)
+(298,502
+)
+PROVISIONS FOR LIABILITIES
+20
+(5,709,316
+)
+(4,798,112
+)
+NET ASSETS
+9,252,636
+8,510,389
+CAPITAL AND RESERVES
+Called up share capital
+=== page 14 ===
+21
+2
+2
+Revaluation reserve
+22
+1,912,942
+2,085,929
+Retained earnings
+22
+6,877,192
+5,982,869
+SHAREHOLDERS' FUNDS
+8,790,136
+8,068,800
+NON-CONTROLLING INTERESTS
+462,500
+441,589
+TOTAL EQUITY
+9,252,636
+8,510,389
+The financial statements were approved by the director and authorised for issue on 31st March 2026 and were signed by:
+R R Ransom - Director 
+The notes form part of these financial statements
+Page 11
+CHANTACRE LIMITED (REGISTERED NUMBER: 01590744)
+COMPANY BALANCE SHEET
+31ST MARCH 2025
+31.3.25
+31.3.24
+Notes
+£   
+£   
+£   
+£   
+FIXED ASSETS
+Tangible assets
+11
+4,858,458
+4,334,343
+Investments
+12
+1,887,600
+487,600
+Investment property
+13
+5,132,572
+5,031,345
+11,878,630
+9,853,288
+CURRENT ASSETS
+Debtors
+15
+589,708
+2,403,545
+Cash at bank
+3,397,603
+1,356,725
+3,987,311
+3,760,270
+CREDITORS
+Amounts falling due within one year 
+16
+1,044,413
+415,428
+NET CURRENT ASSETS
+2,942,898
+3,344,842
+TOTAL ASSETS LESS CURRENT 
+LIABILITIES 
+14,821,528
+=== page 15 ===
+13,198,130
+CREDITORS
+Amounts falling due after more than one 
+year 
+17
+(
+324,774
+)
+(
+21,750
+)
+PROVISIONS FOR LIABILITIES
+20
+(
+5,572,458
+)
+(
+4,682,367
+)
+NET ASSETS
+8,924,296
+8,494,013
+CAPITAL AND RESERVES
+Called up share capital
+21
+2
+2
+Revaluation reserve
+1,912,942
+2,085,929
+Retained earnings
+7,011,352
+6,408,082
+SHAREHOLDERS' FUNDS
+8,924,296
+8,494,013
+Company's profit for the financial year 
+547,693
+883,609
+The financial statements were approved by the director and authorised for issue on 
+31st March 2026
+and were signed by:
+R R Ransom
+- Director 
+The notes form part of these financial statements
+Page 12
+CHANTACRE LIMITED (REGISTERED NUMBER: 01590744)
+CONSOLIDATED STATEMENT OF CHANGES IN EQUITY
+FOR THE YEAR ENDED 31ST MARCH 2025
+Called up
+share
+Retained
+Revaluation
+capital
+earnings
+reserve
+£   
+£   
+£   
+Balance at 1st April 2023
+2
+4,553,037
+2,086,664
+Changes in equity
+Total comprehensive income
+-
+1,429,832
+(735
+)
+Balance at 31st March 2024
+=== page 16 ===
+2
+5,982,869
+2,085,929
+Changes in equity
+Dividends
+-
+(266,418
+)
+-
+Total comprehensive income
+-
+1,160,741
+(172,987
+)
+Balance at 31st March 2025
+2
+6,877,192
+1,912,942
+Non-controlling
+Total
+Total
+interests
+equity
+£   
+£   
+£   
+Balance at 1st April 2023
+6,639,703
+416,769
+7,056,472
+Changes in equity
+Total comprehensive income
+1,429,097
+24,820
+1,453,917
+Balance at 31st March 2024
+8,068,800
+441,589
+8,510,389
+Changes in equity
+Dividends
+(266,418
+)
+-
+(266,418
+)
+Total comprehensive income
+987,754
+20,910
+1,008,664
+Balance at 31st March 2025
+8,790,136
+462,499
+9,252,635
+The notes form part of these financial statements
+Page 13
+CHANTACRE LIMITED (REGISTERED NUMBER: 01590744)
+COMPANY STATEMENT OF CHANGES IN EQUITY
+FOR THE YEAR ENDED 31ST MARCH 2025
+Called up
+share
+Retained
+Revaluation
+Total
+capital
+earnings
+reserve
+equity
+£   
+£   
+=== page 17 ===
+£   
+£   
+Balance at 1st April 2023
+2
+5,524,473
+2,085,929
+7,610,404
+Changes in equity
+Total comprehensive income
+-
+883,609
+-
+883,609
+Balance at 31st March 2024
+2
+6,408,082
+2,085,929
+8,494,013
+Changes in equity
+Dividends
+-
+(
+266,418
+)
+-
+(
+266,418
+)
+Total comprehensive income
+-
+869,688
+(
+172,987
+)
+696,701
+Balance at 31st March 2025
+2
+7,011,352
+1,912,942
+8,924,296
+The notes form part of these financial statements
+Page 14
+CHANTACRE LIMITED (REGISTERED NUMBER: 01590744)
+CONSOLIDATED CASH FLOW STATEMENT
+FOR THE YEAR ENDED 31ST MARCH 2025
+31.3.25
+31.3.24
+Notes
+£   
+£   
+Cash flows from operating activities
+Cash generated from operations
+1
+1,182,993
+(1,388,980
+)
+Interest paid
+(26,214
+)
+(114,436
+)
+Interest element of hire purchase payments 
+paid 
+(111,533
+)
+(104,406
+)
+Tax paid
+20,239
+(49,800
+=== page 18 ===
+)
+Net cash from operating activities
+1,065,485
+(1,657,622
+)
+Cash flows from investing activities
+Purchase of tangible fixed assets
+(1,603,886
+)
+(825,714
+)
+Purchase of investment property
+-
+(241,254
+)
+Sale of tangible fixed assets
+316,999
+7,173,637
+Sale of investment property
+1,691,254
+-
+Interest received
+33,359
+-
+Net cash from investing activities
+437,726
+6,106,669
+Cash flows from financing activities
+Loan repayments in year
+-
+(1,861,057
+)
+Capital repayments in year
+278,666
+(637,114
+)
+Amount introduced by directors
+53,629
+448,620
+Amount withdrawn by directors
+(34,774
+)
+(204,838
+)
+Equity dividends paid
+(266,418
+)
+-
+Net cash from financing activities
+31,103
+(2,254,389
+)
+Increase in cash and cash equivalents 
+1,534,314
+2,194,658
+Cash and cash equivalents at beginning of 
+year 
+2
+2,611,751
+417,093
+Cash and cash equivalents at end of year 
+2
+4,146,065
+2,611,751
+The notes form part of these financial statements
+Page 15
+CHANTACRE LIMITED (REGISTERED NUMBER: 01590744)
+NOTES TO THE CONSOLIDATED CASH FLOW STATEMENT
+FOR THE YEAR ENDED 31ST MARCH 2025
+1.
+=== page 19 ===
+RECONCILIATION OF PROFIT BEFORE TAXATION TO CASH GENERATED FROM 
+OPERATIONS 
+31.3.25
+31.3.24
+£   
+£   
+Profit before taxation
+1,960,184
+742,113
+Depreciation charges
+926,761
+691,333
+Profit on disposal of fixed assets
+(747,103
+)
+(1,715,230
+)
+Gain on revaluation of fixed assets
+(1,042,480
+)
+-
+Increase/(Decrease) in group creditor
+-
+(421,057
+)
+Finance costs
+137,747
+218,842
+Finance income
+(33,359
+)
+-
+1,201,750
+(483,999
+)
+Decrease in stocks
+31,882
+82,181
+Decrease/(increase) in trade and other debtors
+1,084,992
+(2,279,900
+)
+(Decrease)/increase in trade and other creditors
+(1,135,631
+)
+1,292,738
+Cash generated from operations 
+1,182,993
+(1,388,980
+)
+2.
+CASH AND CASH EQUIVALENTS
+The amounts disclosed on the Cash Flow Statement in respect of cash and cash equivalents are in respect of these 
+Balance Sheet amounts: 
+Year ended 31st March 2025
+31.3.25
+1.4.24
+£   
+£   
+Cash and cash equivalents
+4,146,065
+2,611,751
+Year ended 31st March 2024
+31.3.24
+1.4.23
+£   
+£   
+Cash and cash equivalents
+2,611,751
+417,093
+=== page 20 ===
+3.
+ANALYSIS OF CHANGES IN NET FUNDS 
+At 1.4.24
+Cash flow
+At 31.3.25
+£   
+£   
+£   
+Net cash 
+Cash at bank
+2,611,751
+1,534,314
+4,146,065
+2,611,751
+1,534,314
+4,146,065
+Debt
+Finance leases
+(830,732
+)
+(278,666
+)
+(1,109,398
+)
+(830,732
+)
+(278,666
+)
+(1,109,398
+)
+Total
+1,781,019
+1,255,648
+3,036,667
+The notes form part of these financial statements
+Page 16
+CHANTACRE LIMITED (REGISTERED NUMBER: 01590744)
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS
+FOR THE YEAR ENDED 31ST MARCH 2025
+1.
+STATUTORY INFORMATION
+Chantacre Limited is a 
+private company, limited by shares
+, registered in England and Wales. The company's 
+registered number and registered office address can be found on the General Information page. 
+The presentation currency of the financial statements is the Pound Sterling (£). 
+2.
+ACCOUNTING POLICIES
+Basis of preparing the financial statements
+These financial statements have been prepared in accordance with Financial Reporting Standard 102 "The Financial Reporting Standard applicable in the UK and Republic of Ireland" and the Companies Act 2006. The financial statements have been prepared under the historical cost convention as modified by the revaluation of certain assets.
+Basis of consolidation
+The group financial statements consolidate the financial statements of Chantacre Limited and its subsidiary 
+undertakings.  The results of subsidiary undertakings acquired are consolidated from the date of acquisition using 
+the acquisition method of accounting.  Uniform accounting policies are applied across the group.  Intra-group 
+transactions have been eliminated.
+Page 17
+continued...
+CHANTACRE LIMITED (REGISTERED NUMBER: 01590744)
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS - continued
+FOR THE YEAR ENDED 31ST MARCH 2025
+2.
+ACCOUNTING POLICIES - continued
+Critical accounting judgements and key sources of estimation uncertainty
+In the application of the company's accounting policies, management is required to make judgements, estimates 
+and assumptions about carrying values of assets and liabilities that are not readily available from other sources. 
+The estimates and underlying assumptions are based on historical experience and other factors that are 
+considered to be relevant. Actual results may differ from these estimates.
+The key judgements and sources of estimation uncertainty that have a significant effect on the amounts 
+recognised in the financial statements are described below:
+- Estimated useful lives and residual values of fixed assets:
+=== page 21 ===
+The carrying value of fixed assets are reviewed each year end for indicators of impairment triggers.  If such 
+triggers exist, management would be required to carry out a formal impairment review using a discounted cash 
+flow model to determine their value in use on a cash-generating unit basis.  The value in use calculation requires 
+management to estimate the future cash flows expected to arise from the cash-generating unit and a sustainable 
+discount rate in order to calculate the present value.
+Depreciation of tangible and intangible fixed assets has been based on estimated useful lives and residual values 
+deemed appropriate by the directors. Estimated useful lives and residual values are reviewed annually and 
+revised as appropriate. Revisions take into account estimated useful lives used by other companies operating in 
+the sector and actual asset lives and residual values, as evidenced by disposals during current and prior 
+accounting periods.
+- Estimated write down of stock to net realisable value:
+Stock valuation has been based on an estimated useful life and residual value deemed appropriate by the 
+directors. The estimated write down of stock to net realisable value is reviewed annually and revised as 
+appropriate by the directors.
+- Revenue recognition:
+In making its judgement, management consider the detailed criteria for the recognition of revenue as set out 
+within Section 23 of FRS 102.  The directors are satisfied that the recognition point being typically when the 
+service has taken place is correct.
+- Provisions
+Provisions are made where the potential liability is material in the context of the financial statements. 
+Specifically, a provision has been made for the potential liability arising from a claim made by Network Rail 
+against the company under a parental guarantee relating to the obligations of R & W Rail Limited (in 
+liquidation). The specific provision is for the sum claimed by Network Rail of £1,436,963.63 plus a reasonable 
+estimate of costs in defending the claim. A provision has also been made with respect to the potential liability to 
+the company from the parental guarantee arising from the audit waiver signed with respect to two subsidiaries, 
+BPMS and KCM where sums owed to R & W Civil Engineering Limited and R & W Limited (in administration) 
+could potentially be claimed from the parent company by the administrator.
+Turnover
+Turnover is measured at the fair value of the consideration received or receivable, excluding discounts, rebates, 
+value added tax and other sales taxes. 
+Tangible fixed assets
+Depreciation is provided at the following annual rates in order to write off each asset over its estimated useful life or, if held under a finance lease, over the lease term, whichever is the shorter.
+Freehold property
+- 
+Nil
+Plant and machinery
+-     
+25% on cost, 15% on reducing balance and 12.5% - 25% on cost
+Motor vehicles
+-   
+25% on cost and 25% on reducing balance
+Computer equipment
+- 
+33% on cost
+Investments in subsidiaries
+Investments in subsidiary undertakings are recognised at cost. 
+Page 18
+continued...
+CHANTACRE LIMITED (REGISTERED NUMBER: 01590744)
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS - continued
+FOR THE YEAR ENDED 31ST MARCH 2025
+2.
+ACCOUNTING POLICIES - continued
+Investment property
+Investment property is shown at most recent valuation.  Any aggregate surplus or deficit arising from changes in 
+fair value is recognised in profit or loss. 
+Stocks
+Stocks are valued at the lower of cost and net realisable value, after making due allowance for obsolete and slow 
+moving items. 
+Financial instruments
+Financial assets and financial liabilities are recognised when the company becomes party to the contractual 
+provisions of the financial instrument.
+Cash and cash equivalents:
+These comprise cash at bank.
+Debtors:
+Debtors do not carry any interest and are stated at their nominal value.  Appropriate allowances for estimated 
+irrecoverable amounts are recognised in the Profit and Loss account when there is objective evidence that the 
+asset is impaired.
+Trade creditors:
+Trade creditors are not interest bearing and are stated at their nominal value.
+=== page 22 ===
+Intra-group balances (being repayable on demand) are measured at the undiscounted amount of cash or other 
+consideration expected to be paid or received.
+Taxation
+Taxation for the year comprises current and deferred tax. Tax is recognised in the Consolidated Income 
+Statement, except to the extent that it relates to items recognised in other comprehensive income or directly in 
+equity.
+Current or deferred taxation assets and liabilities are not discounted.
+Current tax is recognised at the amount of tax payable using the tax rates and laws that have been enacted or 
+substantively enacted by the balance sheet date.
+Deferred tax
+Deferred tax is recognised in respect of all timing differences that have originated but not reversed at the balance 
+sheet date.
+Timing differences arise from the inclusion of income and expenses in tax assessments in periods different from 
+those in which they are recognised in financial statements. Deferred tax is measured using tax rates and laws that 
+have been enacted or substantively enacted by the year end and that are expected to apply to the reversal of the 
+timing difference.
+Unrelieved tax losses and other deferred tax assets are recognised only to the extent that it is probable that they 
+will be recovered against the reversal of deferred tax liabilities or other future taxable profits.
+Page 19
+continued...
+CHANTACRE LIMITED (REGISTERED NUMBER: 01590744)
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS - continued
+FOR THE YEAR ENDED 31ST MARCH 2025
+2.
+ACCOUNTING POLICIES - continued
+Hire purchase and leasing commitments
+Assets obtained under hire purchase contracts or finance leases are capitalised in the balance sheet.  Those held 
+under hire purchase contracts are depreciated over their estimated useful lives.  Those held under finance leases 
+are depreciated over their estimated useful lives or the lease term, whichever is the shorter. 
+The interest element of these obligations is charged to profit or loss over the relevant period. The capital element 
+of the future payments is treated as a liability. 
+Rentals paid under operating leases are charged to profit or loss on a straight line basis over the period of the 
+lease. 
+Pension costs and other post-retirement benefits
+The group operates a defined contribution pension scheme.  Contributions payable to the group's pension scheme 
+are charged to profit or loss in the period to which they relate.
+3.
+TURNOVER
+The turnover and profit before taxation are attributable to the one principal activity of the group. 
+The group's turnover arose wholly within the United Kingdom.
+4.
+OTHER OPERATING INCOME
+31.3.25
+31.3.24
+£   
+£   
+Rents received
+-
+15,000
+5.
+EMPLOYEES AND DIRECTORS
+31.3.25
+31.3.24
+£   
+£   
+Wages and salaries
+2,942,652
+4,101,408
+Social security costs
+354,439
+329,961
+Other pension costs
+59,640
+67,299
+3,356,731
+4,498,668
+The average number of employees during the year was as follows: 
+31.3.25
+31.3.24
+Director
+=== page 23 ===
+1
+1
+Administration
+15
+17
+Operations
+46
+53
+62
+71
+31.3.25
+31.3.24
+£   
+£   
+Directors' remuneration
+140,000
+20,000
+Key management are also the directors.
+Page 20
+continued...
+CHANTACRE LIMITED (REGISTERED NUMBER: 01590744)
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS - continued
+FOR THE YEAR ENDED 31ST MARCH 2025
+6.
+OPERATING PROFIT
+The operating profit is stated after charging/(crediting):
+31.3.25
+31.3.24
+£   
+£   
+Hire of plant and machinery
+1,328,789
+816,228
+Other operating leases
+96,819
+137,999
+Depreciation - owned assets
+549,739
+287,622
+Depreciation - assets on hire purchase contracts
+377,022
+403,711
+Profit on disposal of fixed assets
+(747,103
+)
+(1,715,230
+)
+Auditors' remuneration
+84,122
+55,335
+7.
+INTEREST PAYABLE AND SIMILAR EXPENSES 
+31.3.25
+31.3.24
+£   
+£   
+Interest and penalties on late
+paid tax
+26,214
+-
+Mortgage
+-
+114,436
+Hire purchase
+111,533
+104,406
+137,747
+218,842
+8.
+TAXATION
+=== page 24 ===
+Analysis of the tax charge/(credit)
+The tax charge/(credit) on the profit for the year was as follows: 
+31.3.25
+31.3.24
+£   
+£   
+Current tax:
+UK corporation tax
+205,766
+239,792
+Prior year adjustment
+33,227
+-
+Total current tax
+238,993
+239,792
+Deferred tax
+861,535
+(951,596
+)
+Tax on profit
+1,100,528
+(711,804
+)
+UK corporation tax has been charged at 25 % (2024 - 25 %). 
+Page 21
+continued...
+CHANTACRE LIMITED (REGISTERED NUMBER: 01590744)
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS - continued
+FOR THE YEAR ENDED 31ST MARCH 2025
+8.
+TAXATION - continued
+Reconciliation of total tax charge/(credit) included in profit and loss
+The tax assessed for the year is higher than the standard rate of corporation tax in the UK. The difference is 
+explained below: 
+31.3.25
+31.3.24
+£   
+£   
+Profit before tax
+1,960,185
+742,113
+Profit multiplied by the standard rate of corporation tax in the UK of 25 % 
+(2024 - 25 %)  
+490,046
+185,528
+Effects of:
+Group bad debt provision   
+-
+(257,468
+)
+Property disposal   
+-
+(655,551
+)
+Entertaining   
+6,736
+6,805
+Superdeduction disposal   
+-
+8,874
+Revaluation reserve   
+-
+8
+Prior year adjustment   
+33,227
+-
+Deferred tax rate adjustment   
+570,519
+-
+=== page 25 ===
+Total tax charge/(credit)
+1,100,528
+(711,804
+)
+**
+PROFIT BEFORE TAX FOR CURRENT YEAR ON CLIENT SCREEN OF 
+1,960,185
+DOES NOT AGREE TO AMOUNT ON INCOME STATEMENT OF 
+1,960,184
+Tax effects relating to effects of other comprehensive income 
+31.3.25
+Gross
+Tax
+Net
+£   
+£   
+£   
+Revaluation of freehold property
+198,678
+(49,670
+)
+149,008
+Tax rate adjustment on revaluations
+(321,995
+)
+321,995
+-
+(123,317
+)
+272,325
+149,008
+9.
+INDIVIDUAL INCOME STATEMENT
+As permitted by Section 408 of the Companies Act 2006, the Income Statement of the parent company is not 
+presented as part of these financial statements. 
+10.
+DIVIDENDS
+31.3.25
+31.3.24
+£   
+£   
+Ordinary A shares of 0.2p each 
+Interim
+88,806
+-
+Ordinary B shares of 0.2p each 
+Interim
+88,806
+-
+Ordinary C shares of 0.2p each 
+Interim
+88,806
+-
+266,418
+-
+Page 22
+continued...
+CHANTACRE LIMITED (REGISTERED NUMBER: 01590744)
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS - continued
+FOR THE YEAR ENDED 31ST MARCH 2025
+11.
+TANGIBLE FIXED ASSETS
+Group
+Freehold
+Plant and
+Motor
+Computer
+property
+machinery
+vehicles
+=== page 26 ===
+equipment
+Totals
+£   
+£   
+£   
+£   
+£   
+COST OR VALUATION
+At 1st April 2024 
+2,974,265
+5,558,404
+650,377
+20,218
+9,203,264
+Additions
+51,515
+1,429,246
+123,125
+-
+1,603,886
+Disposals
+-
+(623,650
+)
+(79,995
+)
+-
+(703,645
+)
+Revaluations
+198,678
+-
+-
+-
+198,678
+At 31st March 2025 
+3,224,458
+6,364,000
+693,507
+20,218
+10,302,183
+DEPRECIATION
+At 1st April 2024 
+17,199
+3,390,346
+364,901
+6,739
+3,779,185
+Charge for year 
+-
+803,857
+120,444
+2,460
+926,761
+Eliminated on disposal
+-
+(357,499
+)
+(26,249
+)
+-
+(383,748
+)
+At 31st March 2025 
+17,199
+3,836,704
+459,096
+9,199
+4,322,198
+NET BOOK VALUE
+=== page 27 ===
+At 31st March 2025 
+3,207,259
+2,527,296
+234,411
+11,019
+5,979,985
+At 31st March 2024 
+2,957,066
+2,168,058
+285,476
+13,479
+5,424,079
+Cost or valuation at 31st March 2025 is represented by:
+Freehold
+Plant and
+Motor
+Computer
+property
+machinery
+vehicles
+equipment
+Totals
+£   
+£   
+£   
+£   
+£   
+Valuation in 2022 
+2,351,911
+-
+-
+-
+2,351,911
+Valuation in 2025 
+198,678
+-
+-
+-
+198,678
+Cost
+673,869
+6,364,000
+693,507
+20,218
+7,751,594
+3,224,458
+6,364,000
+693,507
+20,218
+10,302,183
+Page 23
+continued...
+CHANTACRE LIMITED (REGISTERED NUMBER: 01590744)
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS - continued
+FOR THE YEAR ENDED 31ST MARCH 2025
+11.
+TANGIBLE FIXED ASSETS - continued
+Group
+Fixed assets, included in the above, which are held under hire purchase contracts are as follows: 
+Plant and
+Motor
+machinery
+vehicles
+Totals
+£   
+£   
+£   
+COST OR VALUATION
+At 1st April 2024
+1,996,789
+=== page 28 ===
+310,578
+2,307,367
+Additions
+1,192,246
+123,125
+1,315,371
+Disposals
+(80,000
+)
+(79,995
+)
+(159,995
+)
+Transfer to ownership
+(1,254,114
+)
+-
+(1,254,114
+)
+At 31st March 2025
+1,854,921
+353,708
+2,208,629
+DEPRECIATION
+At 1st April 2024
+653,690
+62,206
+715,896
+Charge for year 
+284,147
+92,875
+377,022
+Eliminated on disposal
+(15,250
+)
+(26,249
+)
+(41,499
+)
+Transfer to ownership
+(499,175
+)
+-
+(499,175
+)
+At 31st March 2025
+423,412
+128,832
+552,244
+NET BOOK VALUE
+At 31st March 2025
+1,431,509
+224,876
+1,656,385
+At 31st March 2024
+1,343,099
+248,372
+1,591,471
+Company
+Freehold
+Plant and
+Motor
+property
+machinery
+vehicles
+Totals
+£   
+£   
+£   
+£   
+=== page 29 ===
+COST OR VALUATION
+At 1st April 2024
+2,974,265
+4,219,472
+43,404
+7,237,141
+Additions
+51,515
+963,996
+-
+1,015,511
+Disposals
+-
+(
+451,400
+)
+-
+(
+451,400
+)
+Revaluations
+198,678
+-
+-
+198,678
+At 31st March 2025
+3,224,458
+4,732,068
+43,404
+7,999,930
+DEPRECIATION
+At 1st April 2024
+17,199
+2,844,528
+41,071
+2,902,798
+Charge for year 
+-
+505,036
+2,333
+507,369
+Eliminated on disposal
+-
+(
+268,695
+)
+-
+(
+268,695
+)
+At 31st March 2025
+17,199
+3,080,869
+43,404
+3,141,472
+NET BOOK VALUE
+At 31st March 2025
+3,207,259
+1,651,199
+-
+4,858,458
+At 31st March 2024
+2,957,066
+1,374,944
+2,333
+4,334,343
+Page 24
+continued...
+CHANTACRE LIMITED (REGISTERED NUMBER: 01590744)
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS - continued
+=== page 30 ===
+FOR THE YEAR ENDED 31ST MARCH 2025
+11.
+TANGIBLE FIXED ASSETS - continued
+Company
+Cost or valuation at 31st March 2025 is represented by:
+Freehold
+Plant and
+Motor
+property
+machinery
+vehicles
+Totals
+£   
+£   
+£   
+£   
+Valuation in 
+2022 
+2,351,911
+-
+-
+2,351,911
+Valuation in 
+2025 
+198,678
+-
+-
+198,678
+Cost
+673,869
+4,732,068
+43,404
+5,449,341
+3,224,458
+4,732,068
+43,404
+7,999,930
+If 
+freehold properties 
+had not been revalued they would have been included at the following historical cost: 
+31.3.25
+31.3.24
+£   
+£   
+Cost
+673,869
+622,354
+Freehold properties were 
+were valued on 
+an open market 
+basis on 
+16th September 2025 
+by 
+Christabelle Day MRICS  
+. 
+Fixed assets, included in the above, which are held under hire purchase contracts are as follows: 
+Plant and
+machinery
+£   
+COST OR VALUATION
+At 1st April 2024
+1,254,114
+Additions
+726,996
+Transfer to ownership
+(1,254,114
+)
+At 31st March 2025
+726,996
+DEPRECIATION
+=== page 31 ===
+At 1st April 2024
+499,175
+Charge for year 
+33,562
+Transfer to ownership
+(499,175
+)
+At 31st March 2025
+33,562
+NET BOOK VALUE
+At 31st March 2025
+693,434
+At 31st March 2024
+754,939
+Page 25
+continued...
+CHANTACRE LIMITED (REGISTERED NUMBER: 01590744)
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS - continued
+FOR THE YEAR ENDED 31ST MARCH 2025
+12.
+FIXED ASSET INVESTMENTS
+Company
+Shares in
+group
+undertakings
+£   
+COST
+At 1st April 2024
+487,600
+Additions
+1,400,000
+At 31st March 2025
+1,887,600
+NET BOOK VALUE
+At 31st March 2025
+1,887,600
+At 31st March 2024
+487,600
+The group or the company's investments at the Balance Sheet date in the share capital of companies include the 
+following: 
+Subsidiaries
+R&W Environmental Limited
+Registered office: 
+Locks Farm Main Road, Dibden, Southampton, Hampshire, SO45 5TD. 
+Nature of business: 
+Waste transport and disposal
+%
+Class of shares:
+holding
+Ordinary
+100.00
+31.3.25
+31.3.24
+£   
+£   
+Aggregate capital and reserves
+776,449
+(
+851,873
+)
+Profit for the year
+228,322
+471,032
+R&W Langley Limited
+Registered office: 
+Locks Farm Main Road, Dibden, Southampton, Hampshire, SO45 5TD. 
+Nature of business: 
+Civil Engineering
+%
+Class of shares:
+=== page 32 ===
+holding
+Ordinary
+75.00
+31.3.25
+31.3.24
+£   
+£   
+Aggregate capital and reserves
+1,439,490
+1,355,850
+Profit for the year
+83,640
+99,278
+Page 26
+continued...
+CHANTACRE LIMITED (REGISTERED NUMBER: 01590744)
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS - continued
+FOR THE YEAR ENDED 31ST MARCH 2025
+13.
+INVESTMENT PROPERTY
+Group
+Total
+£   
+FAIR VALUE
+At 1st April 2024
+5,031,345
+Disposals
+(941,253
+)
+Revaluations
+1,042,480
+At 31st March 2025
+5,132,572
+NET BOOK VALUE
+At 31st March 2025
+5,132,572
+At 31st March 2024
+5,031,345
+Fair value at 31st March 2025 is represented by: 
+£   
+Valuation in 2022 
+2,893,002
+Valuation in 2025 
+2,239,570
+5,132,572
+Company
+Total
+£   
+FAIR VALUE
+At 1st April 2024
+5,031,345
+Disposals
+(
+941,253
+)
+Revaluations
+1,042,480
+At 31st March 2025
+5,132,572
+NET BOOK VALUE
+At 31st March 2025
+5,132,572
+At 31st March 2024
+5,031,345
+Fair value at 31st March 2025 is represented by: 
+£   
+Valuation in 
+2022 
+2,893,002
+Valuation in 
+=== page 33 ===
+2025 
+2,239,570
+5,132,572
+If 
+investment properties 
+had not been revalued they would have been included at the following historical cost: 
+31.3.25
+31.3.24
+£   
+£   
+Cost
+1,506,078
+2,138,343
+Investment property 
+was valued on 
+an open market 
+basis on 
+16th September 2025 
+by 
+Christabelle Day MRICS 
+. 
+Page 27
+continued...
+CHANTACRE LIMITED (REGISTERED NUMBER: 01590744)
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS - continued
+FOR THE YEAR ENDED 31ST MARCH 2025
+14.
+STOCKS
+Group
+31.3.25
+31.3.24
+£   
+£   
+Stocks
+20,470
+52,352
+15.
+DEBTORS
+Group
+Company
+31.3.25
+31.3.24
+31.3.25
+31.3.24
+£   
+£   
+£   
+£   
+Amounts falling due within one year: 
+Trade debtors
+1,861,853
+2,453,101
+8,229
+483,728
+Amounts owed by group undertakings
+-
+-
+-
+1,336,398
+Other debtors
+981,178
+1,130,499
+344,074
+429,199
+Directors' current accounts
+94,300
+113,155
+147,929
+147,929
+Tax
+=== page 34 ===
+-
+49,800
+-
+-
+VAT
+-
+43,093
+-
+6,291
+Prepayments
+109,315
+65,000
+89,476
+-
+3,046,646
+3,854,648
+589,708
+2,403,545
+Amounts falling due after more than one 
+year: 
+Other debtors
+-
+345,645
+-
+-
+Aggregate amounts
+3,046,646
+4,200,293
+589,708
+2,403,545
+16.
+CREDITORS: AMOUNTS FALLING DUE WITHIN ONE YEAR 
+Group
+Company
+31.3.25
+31.3.24
+31.3.25
+31.3.24
+£   
+£   
+£   
+£   
+Hire purchase contracts  (see note 18) 
+544,553
+532,230
+195,130
+251,134
+Trade creditors
+1,149,196
+823,247
+130,566
+81,552
+Amounts owed to group undertakings
+-
+-
+297,851
+-
+Tax
+449,224
+239,792
+191,936
+68,742
+Social security and other taxes 
+107,369
+410,297
+-
+-
+VAT
+103,068
+-
+=== page 35 ===
+193,555
+-
+Other creditors
+368,923
+1,272,715
+-
+-
+Accrued expenses
+76,608
+434,536
+35,375
+14,000
+2,798,941
+3,712,817
+1,044,413
+415,428
+17.
+CREDITORS: AMOUNTS FALLING DUE AFTER MORE THAN ONE 
+YEAR 
+Group
+Company
+31.3.25
+31.3.24
+31.3.25
+31.3.24
+£   
+£   
+£   
+£   
+Hire purchase contracts  (see note 18) 
+564,845
+298,502
+324,774
+21,750
+Page 28
+continued...
+CHANTACRE LIMITED (REGISTERED NUMBER: 01590744)
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS - continued
+FOR THE YEAR ENDED 31ST MARCH 2025
+18.
+LEASING AGREEMENTS
+Minimum lease payments fall due as follows: 
+Group
+Hire purchase 
+contracts 
+31.3.25
+31.3.24
+£   
+£   
+Net obligations repayable:
+Within one year
+544,553
+532,230
+Between one and five years
+564,845
+298,502
+1,109,398
+830,732
+Company
+Hire purchase 
+contracts 
+31.3.25
+31.3.24
+£   
+£   
+Net obligations repayable:
+Within one year
+195,130
+251,134
+Between one and five years
+=== page 36 ===
+324,774
+21,750
+519,904
+272,884
+19.
+SECURED DEBTS
+The following secured debts are included within creditors:
+Group
+Company
+31.3.25
+31.3.24
+31.3.25
+31.3.24
+£   
+£   
+£   
+£   
+Hire purchase contracts
+1,109,398
+830,732
+519,904
+272,884
+20.
+PROVISIONS FOR LIABILITIES
+Group
+Company
+31.3.25
+31.3.24
+31.3.25
+31.3.24
+£   
+£   
+£   
+£   
+Deferred tax
+Accelerated capital allowances
+725,336
+683,484
+458,381
+411,050
+Tax losses carried forward
+(130,097
+)
+(156,689
+)
+-
+-
+Other timing differences
+1,430,738
+587,978
+1,430,738
+587,978
+2,025,977
+1,114,773
+1,889,119
+999,028
+Other provisions
+3,683,339
+3,683,339
+3,683,339
+3,683,339
+Aggregate amounts
+5,709,316
+4,798,112
+5,572,458
+4,682,367
+Page 29
+continued...
+CHANTACRE LIMITED (REGISTERED NUMBER: 01590744)
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS - continued
+=== page 37 ===
+FOR THE YEAR ENDED 31ST MARCH 2025
+20.
+PROVISIONS FOR LIABILITIES - continued
+Group
+Deferred
+tax
+£   
+Balance at 1st April 2024
+1,114,773
+Movement in the year due to:
+changes in tax allowances
+41,852
+changes in tax losses
+26,592
+changes in revaluations
+272,241
+changes in tax rates
+570,519
+Balance at 31st March 2025
+2,025,977
+Company
+Deferred
+Other
+tax
+provisions
+£   
+£   
+Balance at 1st April 2024
+999,028
+3,683,339
+Movement in the year due to:
+changes in tax rates
+570,519
+-
+changes in tax allowances
+47,331
+-
+changes in revaluations
+272,241
+-
+Balance at 31st March 2025
+1,889,119
+3,683,339
+There are two sums for the potential cost of parental guarantees given by the company have been provided for. 
+The guarantees relate to, firstly, contractual obligations with respect to a subsidiary in liquidation and secondly 
+to two non-trading subsidiaries. The quantification of the first guarantee was assessed in large measure on 
+placing the subsidiary into liquidation. The second is based on an assessment of the restated balance sheets of 
+each of the non-trading subsidiaries.
+21.
+CALLED UP SHARE CAPITAL
+Allotted, issued and fully paid:
+Number:
+Class:
+Nominal
+31.3.25
+31.3.24
+value:
+£   
+£   
+480
+Ordinary A
+0.2p
+1
+1
+320
+Ordinary B
+0.2p
+1
+1
+100
+=== page 38 ===
+Ordinary C
+0.2p
+-
+-
+100
+Ordinary D
+0.2p
+-
+-
+4
+Ordinary E
+0.2p
+-
+-
+2
+2
+Page 30
+continued...
+CHANTACRE LIMITED (REGISTERED NUMBER: 01590744)
+NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS - continued
+FOR THE YEAR ENDED 31ST MARCH 2025
+22.
+RESERVES
+Group
+Retained
+Revaluation
+earnings
+reserve
+Totals
+£   
+£   
+£   
+At 1st April 2024
+5,982,869
+2,085,929
+8,068,798
+Profit for the year 
+838,746
+838,746
+Dividends
+(266,418
+)
+(266,418
+)
+Disposal of revalued assets
+321,995
+(172,987
+)
+149,008
+At 31st March 2025
+6,877,192
+1,912,942
+8,790,134
+Company
+Retained
+Revaluation
+earnings
+reserve
+Totals
+£   
+£   
+£   
+At 1st April 2024
+6,408,082
+2,085,929
+8,494,011
+Profit for the year 
+547,693
+547,693
+Dividends
+=== page 39 ===
+(
+266,418
+)
+(
+266,418
+)
+Disposal of revalued assets
+321,995
+(172,987
+)
+149,008
+At 31st March 2025
+7,011,352
+1,912,942
+8,924,294
+23.
+CAPITAL COMMITMENTS
+31.3.25
+31.3.24
+£   
+£   
+Contracted but not provided for in the
+financial statements
+-
+-
+24.
+DIRECTOR'S ADVANCES, CREDITS AND GUARANTEES
+The following advances and credits to a director subsisted during the years ended 31st March 2025 and 
+31st March 2024: 
+31.3.25
+31.3.24
+£   
+£   
+R R Ransom 
+Balance outstanding at start of year
+147,929
+128,559
+Amounts advanced
+-
+19,370
+Amounts repaid
+(53,629
+)
+-
+Amounts written off
+-
+-
+Amounts waived
+-
+-
+Balance outstanding at end of year
+94,300
+147,929
+25.
+ULTIMATE CONTROLLING PARTY
+The company under the ultimate control of R R Ransom, a director of all of the Chantacre Group of companies.
+Page 31

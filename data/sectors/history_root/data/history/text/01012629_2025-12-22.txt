@@ -1,0 +1,1805 @@
+=== page 1 ===
+Huyton Asphalt Limited - Limited company accounts 25.1
+IRIS Accounts Production
+v25.4.0.155
+01012629
+director
+1.4.24
+31.3.25
+31.3.25
+true
+false
+true
+true
+false
+false
+true
+true
+true
+false
+Fair value model
+Ordinary shares
+1.00000
+iso4217:GBP
+iso4217:USD
+iso4217:EUR
+xbrli:shares
+xbrli:pure
+utr:tonnes
+utr:kWh
+01012629
+2024-03-31
+01012629
+2025-03-31
+01012629
+2024-04-01
+2025-03-31
+01012629
+2023-03-31
+01012629
+2023-04-01
+2024-03-31
+01012629
+2024-03-31
+01012629
+ns15:EnglandWales
+2024-04-01
+2025-03-31
+01012629
+ns14:PoundSterling
+2024-04-01
+2025-03-31
+01012629
+ns10:Director1
+2024-04-01
+2025-03-31
+01012629
+ns10:PrivateLimitedCompanyLtd
+2024-04-01
+2025-03-31
+01012629
+ns10:FRS102
+2024-04-01
+2025-03-31
+01012629
+ns10:Audited
+2024-04-01
+2025-03-31
+01012629
+ns10:LargeCompaniesRegimeForDirectorsReport
+2024-04-01
+2025-03-31
+=== page 2 ===
+01012629
+ns10:LargeCompaniesRegimeForAccounts
+2024-04-01
+2025-03-31
+01012629
+ns10:FullAccounts
+2024-04-01
+2025-03-31
+01012629
+ns10:OrdinaryShareClass1
+2024-04-01
+2025-03-31
+01012629
+ns10:CompanySecretary1
+2024-04-01
+2025-03-31
+01012629
+ns10:RegisteredOffice
+2024-04-01
+2025-03-31
+01012629
+ns5:CurrentFinancialInstruments
+2025-03-31
+01012629
+ns5:CurrentFinancialInstruments
+2024-03-31
+01012629
+ns5:Non-currentFinancialInstruments
+2025-03-31
+01012629
+ns5:Non-currentFinancialInstruments
+2024-03-31
+01012629
+ns5:ShareCapital
+2025-03-31
+01012629
+ns5:ShareCapital
+2024-03-31
+01012629
+ns5:RetainedEarningsAccumulatedLosses
+2025-03-31
+01012629
+ns5:RetainedEarningsAccumulatedLosses
+2024-03-31
+01012629
+ns5:ShareCapital
+2023-03-31
+01012629
+ns5:RetainedEarningsAccumulatedLosses
+2023-03-31
+01012629
+ns5:RetainedEarningsAccumulatedLosses
+2023-04-01
+2024-03-31
+01012629
+ns5:RetainedEarningsAccumulatedLosses
+2024-04-01
+2025-03-31
+01012629
+ns5:ReportableOperatingSegment1
+2024-04-01
+2025-03-31
+01012629
+ns5:ReportableOperatingSegment1
+2023-04-01
+2024-03-31
+01012629
+ns5:TotalReportableOperatingSegmentsIncludingAnyUnallocatedAmount
+2024-04-01
+2025-03-31
+=== page 3 ===
+01012629
+ns5:TotalReportableOperatingSegmentsIncludingAnyUnallocatedAmount
+2023-04-01
+2024-03-31
+01012629
+ns5:PlantEquipmentOtherAssetsUnderOperatingLeases
+2024-04-01
+2025-03-31
+01012629
+ns5:PlantEquipmentOtherAssetsUnderOperatingLeases
+2023-04-01
+2024-03-31
+01012629
+ns5:OwnedAssets
+2024-04-01
+2025-03-31
+01012629
+ns5:OwnedAssets
+2023-04-01
+2024-03-31
+01012629
+ns5:HirePurchaseContracts
+2024-04-01
+2025-03-31
+01012629
+ns5:HirePurchaseContracts
+2023-04-01
+2024-03-31
+01012629
+ns10:OrdinaryShareClass1
+2023-04-01
+2024-03-31
+01012629
+ns5:PlantMachinery
+2024-03-31
+01012629
+ns5:FurnitureFittings
+2024-03-31
+01012629
+ns5:MotorVehicles
+2024-03-31
+01012629
+ns5:PlantMachinery
+2024-04-01
+2025-03-31
+01012629
+ns5:FurnitureFittings
+2024-04-01
+2025-03-31
+01012629
+ns5:MotorVehicles
+2024-04-01
+2025-03-31
+01012629
+ns5:PlantMachinery
+2025-03-31
+01012629
+ns5:FurnitureFittings
+2025-03-31
+01012629
+ns5:MotorVehicles
+2025-03-31
+01012629
+ns5:PlantMachinery
+2024-03-31
+01012629
+ns5:FurnitureFittings
+2024-03-31
+01012629
+ns5:MotorVehicles
+=== page 4 ===
+2024-03-31
+01012629
+ns5:LeasedAssetsHeldAsLessee
+2024-04-01
+2025-03-31
+01012629
+ns5:WithinOneYear
+ns5:CurrentFinancialInstruments
+2025-03-31
+01012629
+ns5:WithinOneYear
+ns5:CurrentFinancialInstruments
+2024-03-31
+01012629
+ns5:CurrentFinancialInstruments
+2024-04-01
+2025-03-31
+01012629
+ns5:WithinOneYear
+ns5:CurrentFinancialInstruments
+ns5:FinanceLeases
+2025-03-31
+01012629
+ns5:WithinOneYear
+ns5:CurrentFinancialInstruments
+ns5:FinanceLeases
+2024-03-31
+01012629
+ns5:FinanceLeases
+ns5:BetweenOneFiveYears
+2025-03-31
+01012629
+ns5:FinanceLeases
+ns5:BetweenOneFiveYears
+2024-03-31
+01012629
+ns5:FinanceLeases
+2025-03-31
+01012629
+ns5:FinanceLeases
+2024-03-31
+01012629
+ns5:DeferredTaxation
+2024-03-31
+01012629
+ns5:DeferredTaxation
+2024-04-01
+2025-03-31
+01012629
+ns5:DeferredTaxation
+2025-03-31
+01012629
+ns10:OrdinaryShareClass1
+2025-03-31
+01012629
+ns5:RetainedEarningsAccumulatedLosses
+2024-03-31
+01012629
+ns5:EntitiesWithJointControlOrSignificantInfluenceOverReportingEntity
+2024-04-01
+2025-03-31
+01012629
+ns5:EntitiesWithJointControlOrSignificantInfluenceOverReportingEntity
+2023-04-01
+2024-03-31
+01012629
+ns5:EntitiesWithJointControlOrSignificantInfluenceOverReportingEntity
+2025-03-31
+01012629
+ns5:EntitiesWithJointControlOrSignificantInfluenceOverReportingEntity
+=== page 5 ===
+2024-03-31
+REGISTERED NUMBER: 
+01012629
+(England and Wales) 
+Strategic Report, Report of the Director and
+ Audited Financial Statements for the Year Ended 31 March 2025
+for
+Huyton Asphalt Limited
+DJH Audit Limited
+Statutory Auditor
+3rd Floor Pacific Chambers
+11-13 Victoria Street
+Liverpool
+Merseyside
+L2 5QQ
+Huyton Asphalt Limited (Registered number: 01012629)
+Contents of the Financial Statements
+for the Year Ended 31 March 2025
+Page
+Company Information  
+1
+Strategic Report  
+2
+Report of the Director  
+8
+Report of the Independent Auditors  
+11
+Statement of Comprehensive Income 
+13
+Statement of Financial Position  
+14
+Statement of Changes in Equity  
+15
+Notes to the Financial Statements 
+16
+Huyton Asphalt Limited
+Company Information 
+for the Year Ended 31 March 2025
+DIRECTOR:
+J Blennerhassett
+SECRETARY:
+Miss L T Lythgoe
+REGISTERED OFFICE:
+Merton Bank Road
+Parr
+St Helens
+Merseyside
+WA9 1HZ
+REGISTERED NUMBER:
+01012629
+(England and Wales) 
+AUDITORS:
+DJH Audit Limited
+Statutory Auditor
+3rd Floor Pacific Chambers
+11-13 Victoria Street
+Liverpool
+Merseyside
+L2 5QQ
+Page 1
+Huyton Asphalt Limited (Registered number: 01012629)
+Strategic Report 
+for the Year Ended 31 March 2025
+The principal activities of the Company during FY25 continued to be tarmacadam and asphalt surfacing,civil engineering 
+and groundworks. The Company typically undertakes contracts ranging from £10,000 to £10 million and operates across 
+Local Authority, Housing, Industrial and Commercial sectors.
+Our business model is built on:
+- Direct employment of a skilled workforce, enabling quality control, rapid mobilisation and strong safety performance
+- A structured training and apprenticeship pathway to develop future talent
+- Long-term relationships with Local Authorities and key framework clients
+=== page 6 ===
+- A focus on innovation, sustainability and Net Zero, including low-carbon materials and fleet transition
+- A disciplined approach to tendering and project selection to protect margins and manage risk
+REVIEW OF BUSINESS
+The year ended 31 March 2025 represented a period of resilient and stable performance for the Company despite 
+ongoing challenges across the construction and highways sectors. Inflationary pressures, competitive tendering 
+conditions and supply chain constraints continued, but the Company maintained strong operational delivery, a healthy 
+order book and robust financial stability.
+The Company continued to invest in its people, fleet and sustainability initiatives, reinforcing the four long-term strategic 
+pillars that guide our direction:
+1. Developing and retaining a skilled, engaged and directly employed workforce
+2. Advancing our Net Zero and sustainability commitments
+3. Driving operational excellence and innovation in delivery
+4. Creating social value and meaningful impact in the communities we serve
+A significant development during FY25 was the Board's approval of the HA Highways Academy, a major workforce and 
+skills initiative designed to address regional shortages and sustain long-term talent pipelines. Planning, curriculum 
+development and partnership formation were undertaken during the year, with formal launch in late 2025.
+Despite market pressures, the Company upheld its strong financial foundation, enabling continued investment in people, 
+technology and low-carbon solutions
+Turnover for the year was £43.4m (2024: £42.5m), which is a marginal 2% increase and a positive result following the 
+key focus from 2025 to retain profitability.
+The company reported a profit before tax of £3.6m (2024: profit before tax of £3.8m). The gross profit margin remained 
+fairly constant at 14.3% (2024:14.4%), which, again, is another positive result as we have managed to retain margins 
+whilst having to manage increasing inflationary pressures in our sectors.
+Administrative costs of £2.8m (2024: £2.5m) are in line with expectations for the year and the management has seen no 
+reason to make any significant cuts in overheads as these resources will be needed to support future growth.
+The company has a strong Statement of Financial Position at the year end with net assets of £29.2m (2024: £26.4m) 
+and has strong liquidity with year end cash balances of £7m (2024: £6.4m).
+Our pipeline of work remained strong throughout 2025, which supported the company ethos to maintain a stable 
+overhead base.
+The company maintains a healthy ratio of Net Assets to Turnover of 67% (2024: 62%). This continues to rank highly 
+against our industry competitors and is a good indicator that the company trades within its financial capabilities.
+Operational performance during FY25 remained resilient in a challenging marketplace. The Company maintained a 
+strong pipeline of work across its core sectors, ensuring stable utilisation of its direct workforce, and continued to invest 
+in technology and infrastructure to support long-term efficiency and high-quality service delivery.
+Supply chain pressures were effectively managed through proactive engagement with suppliers and careful planning 
+across projects, while a clear focus on quality, safety and timely delivery helped to protect and strengthen key client 
+relationships.
+The experience and flexibility of our workforce, supported by long-standing local partnerships, enabled the Company to 
+navigate operational risks and position itself well for future opportunities.
+The company has continued to invest time and resources into understanding Net Carbon Zero, looking at how we can 
+reduce our own carbon footprint but also positioning ourselves as a leading  solutions  provider for clients who are 
+looking to decarbonise their operations in order to meet their own Net Carbon Zero targets.
+Page 2
+Huyton Asphalt Limited (Registered number: 01012629)
+Strategic Report 
+for the Year Ended 31 March 2025
+PRINCIPAL RISKS AND UNCERTAINTIES
+The principal risks and uncertainties facing the Company remain broadly consistent with prior years.
+Market & Economic Risks
+The highly competitive tender market continues to place pressure on pricing and margins, particularly within the local 
+highways and construction sectors. Inflation and supply chain volatility, most notably in material and fuel costs, also 
+present ongoing challenges that must be carefully managed to maintain financial stability.
+People & Skills Risks
+In addition, the industry-wide shortage of skilled operatives and managers reinforces the importance of attracting, 
+training and retaining talent to support long-term workforce sustainability.
+Supply Chain Risks
+Wider economic and political uncertainty, including fluctuations in public spending and changes in regulatory 
+requirements, further contributes to the external risk landscape.
+Regulatory & Environmental Risks
+The Company also faces increasing expectations around environmental performance, carbon reduction and 
+compliance, all of which require continued attention and long-term planning.
+The Board manages these risks through a combination of robust financial management, operational discipline and 
+strategic investment. Detailed budgeting and forecasting support informed decision-making and ensure the Company 
+can respond effectively to market fluctuations.
+A selective approach to tendering and project risk assessment helps protect margins and maintain a balanced risk 
+profile across the workload. Continued investment in training, apprenticeships and employee engagement strengthens 
+the Company's ability to retain talent and build a skilled, motivated workforce.
+Long-standing relationships with key suppliers and framework partners enhance supply chain resilience and support 
+consistent service delivery. In parallel, active monitoring of regulatory developments and environmental performance 
+ensures that the Company remains compliant and aligned with evolving client and sector expectations.
+=== page 7 ===
+FUTURE OUTLOOK
+The Board remains confident in the Company's ability to deliver sustainable and profitable growth over the medium term. 
+A number of important developments will shape this next phase of progress.
+The Company intends to continue expanding its HALO low-carbon product range and further electrifying its fleet, 
+strengthening its contribution to client Net Zero objectives while improving environmental performance across 
+operations. At the same time, we will focus on reinforcing our position on key frameworks and cultivating new client 
+relationships where these align with our strategic priorities and operational capabilities.
+Investment in digital tools, operational excellence and process improvements will remain a priority, helping to enhance 
+productivity, strengthen quality and support more efficient project delivery. Social value will also continue to be an area 
+of strategic importance, with plans to build on existing programmes and introduce clearer measurement and reporting of 
+outcomes related to employment, education and community impact.
+By maintaining financial discipline, prioritising our people and embedding sustainability and innovation at the heart of 
+our business, the Company is well positioned to navigate future challenges and take advantage of emerging 
+opportunities across the highways and civil engineering market.
+FINANCIAL PERFORMANCE
+The Company delivered a stable financial performance in FY25, maintaining strong revenue streams and consistent 
+profitability despite a challenging external environment.
+Key characteristics of performance included:
+- Robust liquidity and cash position, supporting continued investment
+- Disciplined tendering to protect margins in a competitive market
+- Effective cost control across materials, fleet and operational expenditure
+- A resilient order book providing good visibility into FY26
+Page 3
+Huyton Asphalt Limited (Registered number: 01012629)
+Strategic Report 
+for the Year Ended 31 March 2025
+FINANCIAL KEY PERFORMANCE INDICATORS
+The director has monitored the progress of the company with reference to certain  financial  key performance indicators:
+2025
+2024
+Turnover 
+£43.4m
+£42.5m
+Gross profit %
+14.3%
+14.4%
+Net assets: Turnover ratio 
+67%
+62%
+The director also monitors certain non-financial key performance indicators:
+2025
+2024
+Average number of employees
+94
+92
+Apprentices as a proportion of direct workforce 
+6%
+6%
+SECTION 172(1) STATEMENT
+In accordance with section 172 of the Companies Act 2006, the directors confirm that they have acted in a way they 
+consider, in good faith, would promote the success of the Company for the benefit of its members as a whole, while 
+having regard to:
+- the interests of employees
+- the need to foster relationships with customers, suppliers and partners
+- the impact of operations on communities and the environment
+- the desirability of maintaining high standards of conduct
+- the need to act fairly between members
+How the Board Engages with Stakeholders
+The Board receives regular reporting on:
+- employee wellbeing, training and development
+- client feedback and contract performance metrics
+- supplier performance, quality and ESG compliance
+- community engagement and social value outcomes
+- environmental performance, including carbon reporting and fleet transition
+This information informs decision-making and long-term planning.
+Examples of Board Decisions Reflecting s172 Duties
+During FY25, the Board:
+- Enhanced the sustainability strategy, including fleet transition and low-carbon materials adoption
+- Maintained a selective tendering approach to protect workforce stability and margin discipline
+- Invested in wellbeing and mental health initiatives, strengthening support for employees
+=== page 8 ===
+- Reviewed suppliers to ensure alignment with quality, safety and environmental expectations
+Long-Term Impact Considerations
+The Board carefully evaluates long-term implications when making decisions, including:
+- the need to preserve a skilled workforce
+- environmental responsibilities and Net Zero commitments
+- maintaining strong client relationships and service standards
+- ongoing social value contributions to local communities
+The directors are satisfied that these considerations are embedded into governance, operations and strategic planning.
+Page 4
+Huyton Asphalt Limited (Registered number: 01012629)
+Strategic Report 
+for the Year Ended 31 March 2025
+ENGAGEMENT WITH EMPLOYEES
+At Huyton Asphalt, we prioritise our people and have embedded sustainability at the core of our operations, creating 
+shared value for both our business and the communities we serve. By employing our own workforce and apprentices, 
+we ensure continuity, sustainability, and long-term skills development within the organisation. We are committed to 
+fostering a workplace where our employees feel proud to be part of Huyton Asphalt and the broader construction 
+industry.
+Our HA Means More initiative underpins our commitment to delivering social value across all contracts. Over the past 
+year, we have welcomed three new apprentices, facilitated work placements for individuals from disadvantaged 
+backgrounds, and provided numerous hours of valuable work experience.
+We remain a certified Living Wage Employer dedicated to maintaining a healthy, inclusive workplace for employees and 
+subcontractors alike. We strive to offer quality work opportunities that positively impact the overall wellbeing of our 
+people. This year, we were reaccredited with the Workplace Wellbeing Charter, reflecting our proactive approach to 
+championing a positive workplace culture. By equipping our workforce with the knowledge, tools, and confidence to 
+manage their health and wellbeing and support their colleagues, we continue to see the benefits of prioritising employee 
+welfare.
+In 2024, we further strengthened our efforts to address mental health and wellbeing. We have promoted open 
+conversations about mental health through our internal mental health campaign, It's Time to Talk, and our renewed 
+Company Supporter status with the Lighthouse Construction Industry Charity. This partnership enables us to provide 
+emotional, physical, and financial support to construction workers and their families, reinforcing our commitment to the 
+wellbeing of all those connected to Huyton Asphalt.
+In addition, we have:
+-
+Maintained a direct workforce over 90 employees, providing flexibility and strong site-based capability;
+-
+Employee 7 apprentice, including 3 NEETs;
+-
+Recruited 3 individuals who has been long-term unemployed as a result of targeted recruitment programmes;
+-
+Supported 11 paid work placements of at least 2 weeks, providing exposure to real-world construction and 
+highways environments;
+-
+Continued to offer all employees and supply chain partners access to wellbeing support through the Lighthouse 
+Construction Industry Charity:
+-
+Delivered over 125 hours of Colleague Volunteering to Local charities and community organisations.
+The company was reaccredited with the Workplace Wellbeing Charter, reflecting our on going commitment to mental 
+health and wellbeing.
+Our internal mental health campaign, It's Time to Talk, continued during FY25, encouraging open conversations about 
+mental health, reducing stigma and signposting employees to available support. We will further build on this culture of 
+openness and support in the coming years.
+ENGAGEMENT WITH SUPPLIERS, CUSTOMERS AND OTHERS
+The culture of our business is based on a proactive approach to collaboration.  We continue to focus on ensuring our 
+customers enjoy  a  positive  experience,  with  building  relationships  being as  important  to  us  as  building projects. 
+We take enormous  pride  in  the  friendships  and  partnerships  we  make  in  this  industry,  in  local communities and 
+with our customers and employees.
+Our business units have developed their structures to provide clarity in the service to clients, with technical and sector 
+specific experts which enable us to deliver innovation for our customers, providing quality solutions,  on budget and on 
+time.  With strong relationships across a number of key frameworks  we have continued to grow the repeat customer 
+base and investigate new markets.
+Our supply chain partners continue to play a significant role in the delivery of goods and services across all our sectors. 
+Through the refinement process  to  achieve  our  approved supplier list  we  have created  a structured  mandatory 
+selection process which ensures our supply chain demonstrates the highest level of quality and health & safety.
+Page 5
+Huyton Asphalt Limited (Registered number: 01012629)
+Strategic Report 
+for the Year Ended 31 March 2025
+STAKEHOLDERS AND STRATEGY
+The Board's primary responsibility  is to  promote the  long-term  success of the  company by creating and delivering 
+=== page 9 ===
+sustainable shareholder value as well as contributing to wider society.
+The Board has set clear strategic priorities that will guide the business over the medium term:
+People & Skills
+- Strengthen our direct workforce model.
+-  Expand apprenticeship and training routes.
+- Increase leadership, technical and safety competencies across the organisation.
+Sustainability & Net Zero
+- Deliver on our Time for Change: Net Zero initiative and Carbon Reduction Strategy.
+- Increase deployment of low-carbon products such as the HALO range.
+- Continue transitioning the fleet to electric and hybrid vehicles.
+Operational Excellence & Innovation
+- Improve productivity through better planning, technology and process optimisation.
+- Adopt innovative construction methods that reduce programme durations, costs and environmental impact.
+Market Position & Selective Growth
+- Maintain a strong presence in key frameworks and local authority contracts.
+-  Pursue selective growth opportunities where they align with our risk appetite and capability.
+Social Value & Community Leadership
+- Deliver measurable social value outcomes on all major contracts.
+- Enhance community partnerships and targeted support for disadvantaged groups.
+MARKETING & OPERATING ENVIRONMENT
+The Company's strategy is shaped by a dynamic external environment. Key PESTLE factors during FY25 included:
+Political
+- Ongoing focus on both national Strategic Network and regional Key Network infrastructure investment.
+- Public sector procurement increasingly emphasises social value, local employment and environmental performance as 
+core evaluation criteria.
+Economic
+- Cost inflation and supply chain volatility continued, particularly in materials and fuel.
+- Competitive tension in the local market remains high, requiring selective tendering and close cost control to maintain 
+profitability.
+Social
+- Ageing work-force and ongoing skills shortages in construction and highways underline the importance of 
+apprenticeships, training and direct workforce investment.
+- Communities and clients place growing importance on local employment, fair pay and visible social value outcomes.
+Technological
+- Advances in sustainable materials, digital planning tools and asset management systems present opportunities to 
+enhance productivity and reduce environmental impact.
+- The Company continues to explore and adopt innovative construction methods and technologies where they deliver 
+measurable benefit.
+Legal / Regulatory
+- Increasing environmental reporting requirements, including SECR, mean energy and carbon performance must be 
+robustly measured and managed.
+- Health, safety and employment regulation remain key areas of focus, with the Company maintaining high compliance 
+standards.
+Environmental
+- The transition towards Net Zero within the highways sector is accelerating. Clients increasingly expect low-carbon 
+solutions, reduced waste and environmentally responsible operations.
+- Climate resilience and environmental risk considerations are increasingly integrated into infrastructure planning.
+The Board regularly reviews these external drivers and incorporates them into strategic prioritisation, risk assessment 
+and investment decisions.
+Page 6
+Huyton Asphalt Limited (Registered number: 01012629)
+Strategic Report 
+for the Year Ended 31 March 2025
+SOCIAL RESPONSIBILITY
+The Company continued to progress it's Time for Change: Net Zero initiative during FY25, building on earlier work to 
+measure, manage and reduce its carbon footprint. After being PAS 2080 accredited in FY24, we reached the level to be 
+re-accredited in FY25.  A major investment of FY25 has been the development of Huyton House, Lees Road, Knowsley, 
+which is the new Head Office, Plant/Logistics, depot for the company.
+Sustainability Actions in the Period:
+Key actions taken to improve environmental performance include:
+- Ongoing promotion and development of the HALO carbon-reducing asphalt product range
+- Establishment of a sustainability review team to assess orders, long-term agreements and suppliers against carbon 
+and sustainability criteria
+- Continued transfer of relevant fleet to hybrid or electric vehicles
+These initiatives demonstrate the Company's commitment to supporting clients' Net Zero objectives and improving its 
+own environmental performance over time.
+INNOVATION & SKILLS DEVELOPMENT
+Innovation in both delivery methods and workforce development is fundamental to the Company's strategy.
+During FY25 the Company:
+- Continued to investigate and adopt alternative construction methods and technologies to deliver more efficient, 
+=== page 10 ===
+lower-carbon solutions for clients
+- Invested time and resource into understanding Net Zero pathways and the implications for materials, fleet and 
+operations - for example, the ABG4820 HALO Tracked Paver and the Electric Ammann  EARX26-2 Light-Tandem 
+Roller, for carbon reduction and efficiency
+SOCIAL VALUE AND COMMUNITY IMPACT
+Social value is integral to how we operate and is embedded in our HA Means More culture. During FY25, the Company 
+focused on three primary social value themes:
+Employment & Skills
+- Provided apprenticeships, work placements and training opportunities, particularly for young people and those facing 
+labour-market barriers.
+- Engaged with schools, colleges and universities to promote careers in construction and highways.
+Community Support & Charitable Giving
+- Donated to more than 33 local charities, including those supporting families, children and vulnerable groups.
+- Provided Easter eggs, Christmas toys and care packages to local authority-led appeals and community initiatives.
+Education & Road Safety
+- Delivered road safety assemblies in local schools in partnership with organisations such as The Bobby Colleran Trust.
+- Promoted awareness of safe road use among children and vulnerable road users.
+During FY25, the Company also worked with partners such as the University of Liverpool and local careers fairs to 
+engage with students and graduates, promoting opportunities within the business and the wider industry.
+ON BEHALF OF THE BOARD:
+J Blennerhassett
+- Director 
+22 December 2025
+Page 7
+Huyton Asphalt Limited (Registered number: 01012629)
+Report of the Director 
+for the Year Ended 31 March 2025
+The director presents his report with the financial statements of the company for the year ended 31 March 2025. 
+PRINCIPAL ACTIVITY
+The principal activity of the company in the year under review was that of tarmacadam and asphalt surfacing and civil 
+engineering and ground works. 
+DIVIDENDS
+The profit for the year, after taxation, amounted to £2,830,933  (2024: £2,930,364).
+The director recommended and paid dividends of £758,148 (2024: £952,485).
+DIRECTOR
+J Blennerhassett
+held office during the whole of the period from 1 April 2024 to the date of this report. 
+GOING CONCERN
+As detailed in the financial statements the company meets its day-to-day  working capital requirements through 
+significant available cash balances.
+The director has prepared forecasts for the period to 31 March 2026 and, after reviewing these forecasts alongside the 
+Company's cash resources and the ongoing support of the ultimate parent company, have a reasonable expectation 
+that the Company has adequate resources to continue in operational existence for the foreseeable future, being a 
+period of at least 12 months from the date of approval of these financial statements.
+Accordingly, the directors continue to adopt the going concern basis in preparing the financial statements.
+QUALIFYING THIRD PARTY INDEMNITY PROVISIONS
+The company has agreed to indemnify its director against third party claims which may be brought against them and has 
+put in place a director and officers insurance policy.
+FUTURE DEVELOPMENTS
+Looking ahead to 2026, the Company intends to continue delivering its long-term strategy focused on:
+-  investing in innovation, digital capability and research;
+- advancing sustainability and low-carbon solutions;
+- progressing skills development initiatives, including the HA Highways Academy;
+- maintaining a disciplined and selective approach to large-scale activities.
+The Board will continue to balance growth opportunities with prudent risk management to ensure long-term stability and 
+resilience.
+FINANCIAL RISK MANAGEMENT
+The Company's principal financial assets comprise cash deposits, cash balances, amounts receivable on contracts and 
+trade debtors. The key financial risks relate to:
+- Credit risk - managed through customer approval procedures and the use of credit insurance where appropriate.
+- Liquidity risk - addressed through regular cash flow monitoring, strong cash reserves and robust forecasting 
+processes.
+The director constantly monitor and forecast cash flow and consider that the company is in a strong position in terms of 
+its ability to manage cash flow and liquidity risks.
+INVESTMENT  IN OUR PEOPLE
+With a workforce of over 90 employees, the director recognises that the Company's success depends on the dedication, 
+skills and commitment of its people. Direct employment provides flexibility, supports rapid mobilisation, and delivers a 
+consistently high-quality service.
+The Company continues to invest in training and development, including:
+- apprenticeship programmes
+=== page 11 ===
+- targeted upskilling
+- professional qualifications
+- structured work placements and development opportunities
+This commitment ensures a sustainable talent pipeline and supports long-term operational excellence.
+Page 8
+Huyton Asphalt Limited (Registered number: 01012629)
+Report of the Director 
+for the Year Ended 31 March 2025
+DISABLED EMPLOYEES
+Applications for employment by disabled persons are always fully considered, bearing in mind the aptitudes of the 
+applicant concerned.  In the event of members of staff becoming disabled, every effort is made to ensure that their 
+employment within the company continues and that the appropriate training is arranged.  It is the policy of the company 
+that the training, career development and promotion of disabled persons should, as far as possible, be identical to that 
+of other employees.
+STREAMLINED ENERGY AND CARBON REPORTING
+The SECR disclosure covers the Company's greenhouse gas emissions (scope 1 and 2), an appropriate intensity ratio, 
+the total energy usage of gas, electricity, fuel for transport and production.
+2025
+2024
+Emissions resulting from activities for which the company is responsible involving 
+the combustion of gas or consumption of fuel for the purposes of transport (in 
+tonnes of CO2 equivalent)
+739.18
+734.77
+Emissions resulting from the purchase of electricity by the company for its own use, 
+including for the purposes of transportation
+13.77
+15.58
+Energy consumed from activities for which the company is responsible involving the 
+combustion of gas, or the consumption of fuel for the purposes of transport, and the 
+annual quantity of energy consumed resulting from the purchase of electricity by the 
+company for its own use, including for the purposes of transport, in kWH
+3,035,728
+3,029,771
+An intensity ratio of 17.39 (2024: 17.2 has been calculated as tCO2e gross figure based on above fields/£m revenue.
+GHG emissions have been calculated through the application of BEIS '2022 Government Greenhouse Gas Conversion 
+Factors for Company Reporting' (June 2022) using the reporting standard 'The Greenhouse Gas Protocol - Corporate 
+Accounting and Reporting Standard (WBCSD & WRI 2015 updated edition)'.
+The following energy efficiency actions shave been initiated during the reporting period;
+-
+Promotion of our HALO™ range of carbon reducing products;
+-
+Employed a sustainability team  to review orders, long term agreements, and suppliers to ensure carbon and 
+sustainability requirements are considered; and
+-
+Ongoing transfer of relevant fleet to hybrid or electric vehicles.
+DISCLOSURE IN THE STRATEGIC REPORT
+The company has chosen in accordance with the Companies Act 2006, s. 414C (11) to set out in  the company's 
+strategic  report  information  required  by  Large  and  Medium-sized  Companies  and  Groups  (Accounts  and 
+Reports)  Regulations 2008,  Sch.  7 to be contained in the directors'  report,  including  employee  engagement 
+statement and stakeholder engagement statement (incorporated within the section 172 statement).
+STATEMENT OF DIRECTOR'S RESPONSIBILITIES
+The director is responsible for preparing the Strategic Report, the Report of the Director and the financial statements in 
+accordance with applicable law and regulations. 
+Company law requires the director to prepare financial statements for each financial year.  Under that law the director 
+has elected to prepare the financial statements in accordance with United Kingdom Generally Accepted Accounting 
+Practice (United Kingdom Accounting Standards and applicable law), including Financial Reporting Standard 102 'The 
+Financial Reporting Standard applicable in the UK and Republic of Ireland'. Under company law the director must not 
+approve the financial statements unless he is satisfied that they give a true and fair view of the state of affairs of the 
+company and of the profit or loss of the company for that period.  In preparing these financial statements, the director is 
+required to: 
+-
+select suitable accounting policies and then apply them consistently; 
+-
+make judgements and accounting estimates that are reasonable and prudent; 
+-
+state whether applicable accounting standards have been followed, subject to any material departures disclosed and 
+explained in the financial statements; 
+-
+prepare the financial statements on the going concern basis unless it is inappropriate to presume that the company 
+=== page 12 ===
+will continue in business. 
+The director is responsible for keeping adequate accounting records that are sufficient to show and explain the 
+company's transactions and disclose with reasonable accuracy at any time the financial position of the company and 
+enable him to ensure that the financial statements comply with the Companies Act 2006. He is also responsible for 
+safeguarding the assets of the company and hence for taking reasonable steps for the prevention and detection of fraud 
+and other irregularities. 
+Page 9
+Huyton Asphalt Limited (Registered number: 01012629)
+Report of the Director 
+for the Year Ended 31 March 2025
+STATEMENT AS TO DISCLOSURE OF INFORMATION TO AUDITORS
+So far as the director is aware, there is no relevant audit information (as defined by Section 418 of the Companies Act 
+2006) of which the company's auditors are unaware, and he has taken all the steps that he ought to have taken as a 
+director in order to make himself aware of any relevant audit information and to establish that the company's auditors 
+are aware of that information. 
+AUDITORS
+The DJH Audit Limiteddeemed, is deemed to be reappointed under section 487(2) of the Companies Act 2006.
+ON BEHALF OF THE BOARD:
+J Blennerhassett
+- Director 
+22 December 2025
+Page 10
+Report of the Independent Auditors to the Members of 
+Huyton Asphalt Limited
+Opinion
+We have audited the financial statements of Huyton Asphalt Limited (the 'company') for the year ended 31 March 2025 
+which comprise the Statement of Comprehensive Income, Statement of Financial Position, Statement of Changes in 
+Equity and Notes to the Financial Statements, including a summary of significant accounting policies. The financial 
+reporting framework that has been applied in their preparation is applicable law and United Kingdom Accounting 
+Standards, including Financial Reporting Standard 102 'The Financial Reporting Standard applicable in the UK and 
+Republic of Ireland' (United Kingdom Generally Accepted Accounting Practice). 
+In our opinion the financial statements: 
+-
+give a true and fair view of the state of the company's affairs as at 31 March 2025 and of its profit for the year then 
+ended; 
+-
+have been properly prepared in accordance with United Kingdom Generally Accepted Accounting Practice; and 
+-
+have been prepared in accordance with the requirements of the Companies Act 2006. 
+Basis for opinion
+We conducted our audit in accordance with International Standards on Auditing (UK) (ISAs (UK)) and applicable law. 
+Our responsibilities under those standards are further described in the Auditors' responsibilities for the audit of the 
+financial statements section of our report.  We are independent of the company in accordance with the ethical 
+requirements that are relevant to our audit of the financial statements in the UK, including the FRC's Ethical Standard, 
+and we have fulfilled our other ethical responsibilities in accordance with these requirements.  We believe that the audit 
+evidence we have obtained is sufficient and appropriate to provide a basis for our opinion. 
+Conclusions relating to going concern
+In auditing the financial statements, we have concluded that the director's use of the going concern basis of accounting 
+in the preparation of the financial statements is appropriate. 
+Based on the work we have performed, we have not identified any material uncertainties relating to events or conditions 
+that, individually or collectively, may cast significant doubt on the company's ability to continue as a going concern for a 
+period of at least twelve months from when the financial statements are authorised for issue. 
+Our responsibilities and the responsibilities of the director with respect to going concern are described in the relevant 
+sections of this report. 
+Other information
+The director is responsible for the other information. The other information comprises the information in the Strategic 
+Report and the Report of the Director, but does not include the financial statements and our Report of the Auditors 
+thereon. 
+Our opinion on the financial statements does not cover the other information and, except to the extent otherwise 
+explicitly stated in our report, we do not express any form of assurance conclusion thereon. 
+In connection with our audit of the financial statements, our responsibility is to read the other information and, in doing 
+so, consider whether the other information is materially inconsistent with the financial statements or our knowledge 
+obtained in the audit or otherwise appears to be materially misstated. If we identify such material inconsistencies or 
+apparent material misstatements, we are required to determine whether this gives rise to a material misstatement in the 
+financial statements themselves. If, based on the work we have performed, we conclude that there is a material 
+misstatement of this other information, we are required to report that fact.  We have nothing to report in this regard. 
+Opinions on other matters prescribed by the Companies Act 2006
+In our opinion, based on the work undertaken in the course of the audit:
+-
+the information given in the Strategic Report and the Report of the Director for the financial year for which the 
+=== page 13 ===
+financial statements are prepared is consistent with the financial statements; and 
+-
+the Strategic Report and the Report of the Director have been prepared in accordance with applicable legal 
+requirements. 
+Matters on which we are required to report by exception
+In the light of the knowledge and understanding of the company and its environment obtained in the course of the audit, 
+we have not identified material misstatements in the Strategic Report or the Report of the Director. 
+We have nothing to report in respect of the following matters where the Companies Act 2006 requires us to report to you 
+if, in our opinion: 
+-
+adequate accounting records have not been kept, or returns adequate for our audit have not been received from 
+branches not visited by us; or 
+-
+the financial statements are not in agreement with the accounting records and returns; or 
+-
+certain disclosures of director's remuneration specified by law are not made; or 
+-
+we have not received all the information and explanations we require for our audit. 
+Page 11
+Report of the Independent Auditors to the Members of 
+Huyton Asphalt Limited
+Responsibilities of director
+As explained more fully in the Statement of Director's Responsibilities set out on page nine, the director is responsible 
+for the preparation of the financial statements and for being satisfied that they give a true and fair view, and for such 
+internal control as the director determines necessary to enable the preparation of financial statements that are free from 
+material misstatement, whether due to fraud or error. 
+In preparing the financial statements, the director is responsible for assessing the company's ability to continue as a 
+going concern, disclosing, as applicable, matters related to going concern and using the going concern basis of 
+accounting unless the director either intends to liquidate the company or to cease operations, or has no realistic 
+alternative but to do so. 
+Auditors' responsibilities for the audit of the financial statements
+Our objectives are to obtain reasonable assurance about whether the financial statements as a whole are free from 
+material misstatement, whether due to fraud or error, and to issue a Report of the Auditors that includes our opinion. 
+Reasonable assurance is a high level of assurance, but is not a guarantee that an audit conducted in accordance with 
+ISAs (UK) will always detect a material misstatement when it exists. Misstatements can arise from fraud or error and are 
+considered material if, individually or in the aggregate, they could reasonably be expected to influence the economic 
+decisions of users taken on the basis of these financial statements. 
+The extent to which our procedures are capable of detecting irregularities, including fraud is detailed below: 
+- Identifying and assessing the design effectiveness of controls management has in place to prevent and detect fraud:
+- Understanding how those charged with governance considered and addressed the potential for override of controls or 
+other inappropriate influence over the financial reporting process:
+- Reviewing financial statements disclosures and testing to supporting documentation to assess compliance with 
+applicable law and regulations:
+- Challenging assumptions and judgements made by management in its significant accounting estimates in particular:
+- Depreciation- we carried out a review and recalculation of depreciation to assess it appropriateness for inclusion within 
+the financial statements:
+- Accruals & prepayments- we reviewed a sample of accruals and prepayments in the year to determine that those were 
+applied correctly:
+- Tax provisions- we carried out a review of the tax provision to assess its appropriateness for inclusion within the 
+financial statements:
+-Identifying and testing journal entries, in particular any journal enteries posted with unsual account combinations.
+Our audit did not identify any significant matters relating to the detection of irregularities including fraud. However, 
+despite the audit being planned and conducted in accordance with ISAs (UK) there remains an unavoidable risk that 
+material misstatements in the financial statements may not be detected owing to inherent limitations of the audit, and 
+that by their vary nature, any such instances of fraud or irregularity likely involve collusion, forgery, intertional 
+misrepresentations, or override of internal controls.
+A further description of our responsibilities for the audit of the financial statements is located on the Financial Reporting 
+Council's website at www.frc.org.uk/auditorsresponsibilities. This description forms part of our Report of the Auditors. 
+Use of our report
+This report is made solely to the company's members, as a body, in accordance with Chapter 3 of Part 16 of the 
+Companies Act 2006. Our audit work has been undertaken so that we might state to the company's members those 
+matters we are required to state to them in a Report of the Auditors and for no other purpose. To the fullest extent 
+permitted by law, we do not accept or assume responsibility to anyone other than the company and the company's 
+members as a body, for our audit work, for this report, or for the opinions we have formed. 
+Michael Forshaw BA FCA
+(Senior Statutory Auditor) 
+for and on behalf of 
+DJH Audit Limited
+Statutory Auditor
+3rd Floor Pacific Chambers
+=== page 14 ===
+11-13 Victoria Street
+Liverpool
+Merseyside
+L2 5QQ
+22 December 2025
+Page 12
+Huyton Asphalt Limited (Registered number: 01012629)
+Statement of Comprehensive Income 
+for the Year Ended 31 March 2025
+31.3.25
+31.3.24
+Notes
+£
+£
+TURNOVER
+3
+43,350,157
+42,496,389
+Cost of sales
+37,148,109
+36,394,063
+GROSS PROFIT
+6,202,048
+6,102,326
+Administrative expenses
+2,777,077
+2,543,512
+3,424,971
+3,558,814
+Other operating income
+128,050
+164,815
+OPERATING PROFIT
+5
+3,553,021
+3,723,629
+Interest receivable and similar income 
+90,788
+110,569
+3,643,809
+3,834,198
+Interest payable and similar expenses 
+6
+29,274
+23,167
+PROFIT BEFORE TAXATION 
+3,614,535
+3,811,031
+Tax on profit
+7
+783,602
+880,667
+PROFIT FOR THE FINANCIAL YEAR 
+2,830,933
+2,930,364
+OTHER COMPREHENSIVE INCOME
+-
+-
+TOTAL COMPREHENSIVE INCOME FOR 
+THE YEAR 
+2,830,933
+2,930,364
+The notes form part of these financial statements
+Page 13
+Huyton Asphalt Limited (Registered number: 01012629)
+Statement of Financial Position 
+31 March 2025
+31.3.25
+31.3.24
+Notes
+=== page 15 ===
+£
+£
+£
+£
+FIXED ASSETS
+Tangible assets
+9
+3,088,781
+2,233,668
+Investment property
+10
+739,431
+739,431
+3,828,212
+2,973,099
+CURRENT ASSETS
+Debtors
+11
+31,955,693
+27,274,512
+Cash at bank
+7,044,940
+6,447,414
+39,000,633
+33,721,926
+CREDITORS
+Amounts falling due within one year 
+12
+12,715,843
+9,631,417
+NET CURRENT ASSETS
+26,284,790
+24,090,509
+TOTAL ASSETS LESS CURRENT 
+LIABILITIES 
+30,113,002
+27,063,608
+CREDITORS
+Amounts falling due after more than one 
+year 
+13
+(
+886,864
+)
+(
+140,749
+)
+PROVISIONS FOR LIABILITIES
+16
+(
+757,864
+)
+(
+527,370
+)
+NET ASSETS
+28,468,274
+26,395,489
+CAPITAL AND RESERVES
+Called up share capital
+17
+500
+500
+Retained earnings
+18
+28,467,774
+26,394,989
+SHAREHOLDERS' FUNDS
+28,468,274
+26,395,489
+=== page 16 ===
+The financial statements were approved by the director and authorised for issue on 
+22 December 2025
+and were signed 
+by: 
+J Blennerhassett
+- Director 
+The notes form part of these financial statements
+Page 14
+Huyton Asphalt Limited (Registered number: 01012629)
+Statement of Changes in Equity 
+for the Year Ended 31 March 2025
+Called up
+share
+Retained
+Total
+capital
+earnings
+equity
+£
+£
+£
+Balance at 1 April 2023
+500
+24,417,110
+24,417,610
+Changes in equity
+Dividends
+-
+(
+952,485
+)
+(
+952,485
+)
+Total comprehensive income
+-
+2,930,364
+2,930,364
+Balance at 31 March 2024
+500
+26,394,989
+26,395,489
+Changes in equity
+Dividends
+-
+(
+758,148
+)
+(
+758,148
+)
+Total comprehensive income
+-
+2,830,933
+2,830,933
+Balance at 31 March 2025
+500
+28,467,774
+28,468,274
+The notes form part of these financial statements
+Page 15
+Huyton Asphalt Limited (Registered number: 01012629)
+Notes to the Financial Statements 
+for the Year Ended 31 March 2025
+1.
+STATUTORY INFORMATION
+Huyton Asphalt Limited is a 
+private company, limited by shares
+, registered in England and Wales. The 
+company's registered number and registered office address can be found on the Company Information page. 
+=== page 17 ===
+2.
+ACCOUNTING POLICIES
+Basis of preparing the financial statements
+These financial statements have been prepared in accordance with Financial Reporting Standard 102 "The Financial Reporting Standard applicable in the UK and Republic of Ireland" and the Companies Act 2006. The financial statements have been prepared under the historical cost convention.
+The financial statements are prepared in sterling, which is the functional currency of the company. Monetary 
+amounts in these financial statements are rounded to the nearest £.
+Financial Reporting Standard 102 - reduced disclosure exemptions
+The company has taken advantage of the following disclosure exemptions in preparing these financial 
+statements, as permitted by FRS 102 "The Financial Reporting Standard applicable in the UK and Republic of 
+Ireland": 
+•
+the requirements of Section 7 Statement of Cash Flows; 
+•
+the requirements of paragraphs 11.42, 11.44, 11.45, 11.47, 11.48(a)(iii), 11.48(a)(iv), 11.48(b) and 11.48(c);
+•
+the requirements of paragraphs 12.26, 12.27, 12.29(a), 12.29(b) and 12.29A; 
+•
+the requirement of paragraph 33.7. 
+Significant judgements and estimates
+Estimates and judgements are continually evaluated by the directors and are based on historical experience and 
+other factors, including expectation of future events that are believed to be reasonable under the circumstance.
+Critical judgements in applying the group's accounting policies
+The directors believe that no critical judgements have been made in applying the company's accounting policies 
+as documented within note 2.
+Key accounting estimates and assumptions
+The company have made estimates and assumptions concerning its future as part of the production of these 
+financial statements. The resulting accounting estimates will, by definition, seldom equal the related actual 
+results of the respective transaction. The estimates and assumptions that have a significant risk of causing a 
+material adjustment to the carrying amount of the respective assets and liabilities of the group within the next 
+financial year are addressed below:
+Market value of investment properties
+Annually, the directors consider the fair value of the investment properties held, with consideration of both 
+internal and external data, to ensure the carrying amount of the properties is materially consistent with their fair 
+value.
+Useful economic life of tangible fixed assets
+The useful economic lives, and related depreciation rates, of the fixed assets are are intended to reflect 
+management's expectation of the useful economic life of those assets based on both historical experience as 
+well as other external information. The depreciation rates applied are regularly reviewed by the directors to 
+ensure these are materially consistent with the use of the assets.
+Page 16
+continued...
+Huyton Asphalt Limited (Registered number: 01012629)
+Notes to the Financial Statements - continued 
+for the Year Ended 31 March 2025
+2.
+ACCOUNTING POLICIES - continued
+Turnover
+Turnover is generated through the provision of a range of tarmacadam and asphalt surfacing, civil engineering 
+and groundworks. Turnover is measured as the fair value of  the  consideration received or receivable, excluding 
+discounts, rebates, value added tax and other sales taxes. The following criteria must also be met before 
+revenue is recognised:
+Rendering of services
+Turnover from a contract to provide services is recognised in the period in which the services are provided in 
+accordance with the stage of completion of the contract when all of the following conditions are satisfied:
+-
+the amount of revenue can be measured reliably;
+-
+it is probable that the company will receive the consideration due under the contract;
+-
+the stage of completion of the contract at the end of the reporting period can be measured reliably; and
+-
+the costs incurred and the costs to complete the contract can be measured reliably.
+Interest income
+Interest income is recognised in profit or loss using the effective interest method.
+Finance costs
+Finance costs are charged to profit or loss over the term of the debt using the effective interest method so that 
+the amount charged is at a constant rate on the carrying amount. Issue costs are initially recognised as a 
+reduction in the proceeds of the associated capital instrument.
+Tangible fixed assets
+Tangible fixed assets under the cost model are stated at historical cost less accumulated depreciation and any 
+=== page 18 ===
+accumulated impairment losses.
+Depreciation is provided at the following annual rates in order to write off each asset over its estimated useful 
+life.
+Plant and machinery
+-
+10% on cost
+Fixtures and fittings
+-
+ 10%-20% reducing balance
+Motor vehicles
+- 
+10%- 25% reducing balance
+The assets' residual values, useful lives and depreciation methods are reviewed, and adjusted prospectively if 
+appropriate, or if there is an indication of a significant change since the last reporting date.
+The gain or loss arising on the disposal of an asset is determined as the difference between the sale proceeds 
+and the carrying value of the asset, and is recognised in the profit and loss account.
+Investment property
+Investment property is shown at most recent valuation.  Any aggregate surplus or deficit arising from changes in 
+fair value is recognised in profit or loss. 
+Taxation
+Taxation for the year comprises current and deferred tax. Tax is recognised in the Statement of Comprehensive 
+Income, except to the extent that it relates to items recognised in other comprehensive income or directly in 
+equity.
+Current or deferred taxation assets and liabilities are not discounted.
+Current tax is recognised at the amount of tax payable using the tax rates and laws that have been enacted or 
+substantively enacted by the statement of financial position date.
+Deferred tax
+Deferred tax is recognised in respect of all timing differences that have originated but not reversed at the 
+statement of financial position date.
+Timing differences arise from the inclusion of income and expenses in tax assessments in periods different from 
+those in which they are recognised in financial statements. Deferred tax is measured using tax rates and laws 
+that have been enacted or substantively enacted by the year end and that are expected to apply to the reversal 
+of the timing difference.
+Unrelieved tax losses and other deferred tax assets are recognised only to the extent that it is probable that they 
+will be recovered against the reversal of deferred tax liabilities or other future taxable profits.
+Page 17
+continued...
+Huyton Asphalt Limited (Registered number: 01012629)
+Notes to the Financial Statements - continued 
+for the Year Ended 31 March 2025
+2.
+ACCOUNTING POLICIES - continued
+Hire purchase and leasing commitments
+Rentals paid under operating leases are charged to profit or loss on a straight line basis over the period of the 
+lease. 
+Pension costs and other post-retirement benefits
+The Company operates a defined contribution plan for its employees. A defined contribution plan is a pension 
+plan under which the Company pays fixed contributions into a separate entity. Once the contributions have been 
+paid the Company has no further payment obligations.
+The contributions are recognised as an expense in profit or loss when they fall due. Amounts not paid are shown 
+in accruals as a liability in the Statement of Financial Position. The assets of the plan are held separately from 
+the Company in independently administered funds.
+Cash and cash equivalents
+Cash is represented by cash in hand and deposits with financial institutions repayable without penalty on notice 
+of not more than 24 hours. Cash equivalents are highly liquid investments that mature in no more than three 
+months from the date of acquisition and that are readily convertible to known amounts of cash with insignificant 
+risk of change in value.
+Provisions for liabilities
+Provisions are made where an event has taken place that gives the Company a legal or constructive obligation 
+that probably requires settlement by a transfer of economic benefit, and a reliable estimate can be made of the 
+amount of the obligation.
+Provisions are charged as an expense to profit or loss in the year that the Company becomes aware of the 
+obligation, and are measured at the best estimate at the Statement of Financial Position date of the expenditure 
+required to settle the obligation, taking into account relevant risks and uncertainties.
+When payments are eventually made, they are charged to the provision carried in the Statement of Financial 
+Position.
+Financial instruments
+The company has elected to apply the provisions of Section 11 'Basic Financial Instruments' of FRS 102 to all of 
+its financial instruments.
+The company only enters into basic financial instrument transactions that result in the recognition of financial 
+=== page 19 ===
+assets and liabilities like trade and other debtors and creditors, loans from banks and other third parties, loans to 
+related parties and investments in ordinary shares.
+Financial assets that are measured at cost and amortised cost are assessed at the end of each reporting period 
+for objective evidence of impairment. If objective evidence of impairment is found, an impairment loss is 
+recognised in the Statement of Comprehensive Income.
+For financial assets measured at amortised cost, the impairment loss is measured as the difference between an 
+asset's carrying amount and the present value of estimated cash flows discounted at the asset's original effective 
+interest rate. If a financial asset has a variable interest rate, the discount rate for measuring any impairment loss 
+is the current effective interest rate determined under the contract.
+For financial assets measured at cost less impairment, the impairment loss is measured as the difference 
+between an asset's carrying amount and best estimate of the recoverable amount, which is an approximation of 
+the amount that the company would receive for the asset if it were to be sold at the reporting date.
+Financial assets and liabilities are offset and the net amount reported in the Statement of Financial Position 
+when there is an enforceable right to set off the recognised amounts and there is an intention to settle on a net 
+basis or to realise the asset and settle the liability simultaneously.
+Page 18
+continued...
+Huyton Asphalt Limited (Registered number: 01012629)
+Notes to the Financial Statements - continued 
+for the Year Ended 31 March 2025
+3.
+TURNOVER
+The turnover and profit before taxation are attributable to the one principal activity of the company. 
+An analysis of turnover by class of business is given below: 
+31.3.25
+31.3.24
+£
+£
+Total Turnover
+43,350,157
+42,496,389
+43,350,157
+42,496,389
+All turnover arose within the United Kingdom.
+4.
+EMPLOYEES AND DIRECTORS
+31.3.25
+31.3.24
+£
+£
+Wages and salaries
+4,530,348
+4,349,680
+Social security costs
+517,287
+537,611
+Other pension costs
+377,450
+367,423
+5,425,085
+5,254,714
+The average number of employees during the year was as follows: 
+31.3.25
+31.3.24
+Site
+64
+63
+Office
+30
+29
+94
+92
+31.3.25
+31.3.24
+£
+£
+Directors' remuneration
+39,605
+11,500
+Directors' pension contributions to money purchase schemes  
+=== page 20 ===
+60,000
+80,000
+5.
+OPERATING PROFIT
+The operating profit is stated after charging/(crediting):
+31.3.25
+31.3.24
+£
+£
+Hire of plant and machinery
+773,017
+766,304
+Depreciation - owned assets
+444,183
+454,622
+Loss/(profit) on disposal of fixed assets
+38,926
+(
+10,463
+)
+Auditors' remuneration
+12,000
+11,500
+6.
+INTEREST PAYABLE AND SIMILAR EXPENSES 
+31.3.25
+31.3.24
+£
+£
+Hire purchase
+29,274
+23,167
+Page 19
+continued...
+Huyton Asphalt Limited (Registered number: 01012629)
+Notes to the Financial Statements - continued 
+for the Year Ended 31 March 2025
+7.
+TAXATION
+Analysis of the tax charge
+The tax charge on the profit for the year was as follows: 
+31.3.25
+31.3.24
+£
+£
+Current tax:
+UK corporation tax
+553,108
+893,853
+Deferred tax
+230,494
+(
+13,186
+)
+Tax on profit
+783,602
+880,667
+Reconciliation of total tax charge included in profit and loss
+The tax assessed for the year is lower than the standard rate of corporation tax in the UK. The difference is 
+explained below: 
+31.3.25
+31.3.24
+£
+£
+Profit before tax
+3,614,535
+3,811,031
+Profit multiplied by the standard rate of corporation tax in the UK of 
+25
+% 
+=== page 21 ===
+(2024 - 
+25
+%)  
+903,634
+952,758
+Effects of:
+Expenses not deductible for tax purposes
+39,957
+62,937
+Income not taxable for tax purposes
+(
+34,984
+)
+(
+31,796
+)
+Capital allowances in excess of depreciation
+(
+240,226
+)
+-
+Depreciation in excess of capital allowances
+-
+15,598
+Adjustment in research and development tax credit  
+(115,273
+)
+(105,645
+)
+Deferred tax charge   
+230,494
+(13,185
+)
+Total tax charge
+783,602
+880,667
+8.
+DIVIDENDS
+31.3.25
+31.3.24
+£
+£
+Ordinary shares shares of 1 each 
+Final
+-
+6,000
+Interim
+758,148
+946,485
+758,148
+952,485
+Page 20
+continued...
+Huyton Asphalt Limited (Registered number: 01012629)
+Notes to the Financial Statements - continued 
+for the Year Ended 31 March 2025
+9.
+TANGIBLE FIXED ASSETS
+Fixtures
+Plant and
+and
+Motor
+machinery
+fittings
+vehicles
+Totals
+£
+£
+£
+£
+=== page 22 ===
+COST
+At 1 April 2024
+3,721,510
+96,103
+1,159,433
+4,977,046
+Additions
+1,062,931
+64,962
+271,379
+1,399,272
+Disposals
+(
+368,850
+)
+-
+(
+98,396
+)
+(
+467,246
+)
+At 31 March 2025
+4,415,591
+161,065
+1,332,416
+5,909,072
+DEPRECIATION
+At 1 April 2024
+2,012,993
+78,851
+651,534
+2,743,378
+Charge for year 
+351,531
+5,740
+86,912
+444,183
+Eliminated on disposal
+(
+292,988
+)
+-
+(
+74,282
+)
+(
+367,270
+)
+At 31 March 2025
+2,071,536
+84,591
+664,164
+2,820,291
+NET BOOK VALUE
+At 31 March 2025
+2,344,055
+76,474
+668,252
+3,088,781
+At 31 March 2024
+1,708,517
+17,252
+507,899
+2,233,668
+The net book value of assets held under finance leases or hire purchase contracts, included above, are as 
+follows:
+2025
+2024
+£
+=== page 23 ===
+£
+Plant and machinery
+1,079,698
+206,450
+Motor vehicles
+421,034
+347,579
+1,500,733
+554,029
+10.
+INVESTMENT PROPERTY
+Total
+£
+FAIR VALUE
+At 1 April 2024
+and 31 March 2025
+739,431
+NET BOOK VALUE
+At 31 March 2025
+739,431
+At 31 March 2024
+739,431
+The director has performed an assessment of the fair value of the property as at 31 March 2025 and believes the 
+fair value of the property continues to be equal to the cost.
+If the investment properties had been accounted for under the historic cost accounting rules, the properties 
+would have been measured as follows:
+£   
+Historic cost
+At 1 April 2023 and 31 March 2024
+739,431
+Page 21
+continued...
+Huyton Asphalt Limited (Registered number: 01012629)
+Notes to the Financial Statements - continued 
+for the Year Ended 31 March 2025
+11.
+DEBTORS: AMOUNTS FALLING DUE WITHIN ONE YEAR 
+31.3.25
+31.3.24
+£
+£
+Trade debtors
+7,229,424
+4,258,234
+Amounts owed by group undertakings
+15,941,013
+15,935,013
+Amounts owed by participating interests
+5,625,695
+5,625,695
+Other debtors
+1,860,311
+867,980
+VAT
+1,184,936
+480,578
+Prepayments and accrued income
+114,314
+107,012
+31,955,693
+27,274,512
+The amounts owed by group undertakings and the amounts owed by participating interests are interest free, 
+unsecured loans which are repayable on demand.
+12.
+CREDITORS: AMOUNTS FALLING DUE WITHIN ONE YEAR 
+31.3.25
+31.3.24
+£
+£
+Finance leases  (see note 14) 
+=== page 24 ===
+276,511
+141,096
+Trade creditors
+5,879,838
+3,491,929
+Amounts owed to participating interests
+-
+30,596
+Tax
+553,110
+893,853
+Social security and other taxes 
+98,478
+42,621
+Other creditors
+80,465
+65,397
+Related party- Civils
+4,506,178
+2,879,382
+Directors' current accounts
+1,196,692
+2,000,000
+Accruals and deferred income
+124,571
+86,543
+12,715,843
+9,631,417
+Amounts owed to participating interests relates to unsecured, interest free loans which are repayable on 
+demand.
+13.
+CREDITORS: AMOUNTS FALLING DUE AFTER MORE THAN ONE YEAR 
+31.3.25
+31.3.24
+£
+£
+Finance leases  (see note 14) 
+886,864
+140,749
+14.
+LEASING AGREEMENTS
+Minimum lease payments under finance leases fall due as follows: 
+Finance leases  
+31.3.25
+31.3.24
+£
+£
+Net obligations repayable:
+Within one year
+276,511
+141,096
+Between one and five years
+886,864
+140,749
+1,163,375
+281,845
+15.
+SECURED DEBTS
+The following secured debts are included within creditors:
+31.3.25
+31.3.24
+£
+£
+Finance leases
+1,163,375
+281,845
+Finance lease liabilities are secured against the asset to which they relate.
+Page 22
+continued...
+Huyton Asphalt Limited (Registered number: 01012629)
+=== page 25 ===
+Notes to the Financial Statements - continued 
+for the Year Ended 31 March 2025
+16.
+PROVISIONS FOR LIABILITIES
+31.3.25
+31.3.24
+£
+£
+Deferred tax
+757,864
+527,370
+Deferred tax
+£
+Balance at 1 April 2024
+527,370
+Provided during year
+230,494
+Balance at 31 March 2025
+757,864
+The deferred tax liability set out above is expected to reverse within the foreseeable future and relates to 
+accelerated capital allowances and other short term timing differences.
+17.
+CALLED UP SHARE CAPITAL
+Allotted, issued and fully paid:
+Number:
+Class:
+Nominal
+31.3.25
+31.3.24
+value:
+£
+£
+500
+Ordinary shares
+1
+500
+500
+The company's ordinary shares, which carry no right to fixed income, each carry the right to one vote at general 
+meetings of the company.
+18.
+RESERVES
+Retained
+earnings
+£
+At 1 April 2024
+26,394,989
+Profit for the year 
+2,830,933
+Dividends
+(
+758,148
+)
+At 31 March 2025
+28,467,774
+Includes all current and prior period retained profits and losses less dividends paid.
+19.
+PENSION COMMITMENTS
+The company operates a defined contribution pension scheme.
+The assets of the scheme are held separately from those of the company in an independently administered fund. 
+The pension cost charge represents contributions payable by the company to the fund and amounted to 
+£380,068 (2024: £367,423)
+During the year, the company made contributions to the director's personal pension plans. Contributions paid in 
+respect of the director in aggregate is £60,000 (2024: £80,000).
+20.
+RELATED PARTY DISCLOSURES
+Entities with control, joint control or significant influence over the entity
+31.3.25
+31.3.24
+£
+£
+=== page 26 ===
+Sales  
+3,493,948
+7,115,215
+Purchases  
+10,617,297
+16,164,491
+Amount due from related party  
+6,458,222
+6,439,152
+Amount due to related party  
+3,036,738
+921,308
+Page 23
+continued...
+Huyton Asphalt Limited (Registered number: 01012629)
+Notes to the Financial Statements - continued 
+for the Year Ended 31 March 2025
+All related party transactions took place at arm's length and balances are repayable on demand and are unsecured, interest free loans. At year end, an amount of £1,695 is receivable from an entity connected through common directorship. In addition to this, an amount of £5,624,000 is receivable from an entity related by it holding a non-controlling interest in the company's immediate parent.
+The company has taken advantage of the exemption conferred under FRS 102, as a wholly owned subsidiary, not to disclose balances and transactions with other wholly owned group companies as consolidated accounts of the ultimate parent company are available.
+21.
+ULTIMATE PARENT COMPANY AND CONTROLLING PARTY
+Huyton Asphalt Limited is 100% owned by Huyton Asphalt Holdings Limited.
+Huyton Asphalt Management Limited is regarded by the director as being the company's ultimate parent 
+company, by virtue of their 65% shareholding in Huyton Asphalt Holdings Limited. Its registered address is 
+Merton Bank Road, St. Helens, WA9 1HZ and its registered number is 14174575.
+Huyton Asphalt Management Limited is the smallest and largest company for which consolidated accounts 
+including Huyton Asphalt Limited are prepared. The consolidated accounts of Huyton Asphalt Management 
+Limited are available to the public and may be obtained from Companies House, Cardiff, CF14 3UZ.
+Page 24

@@ -34,7 +34,9 @@ NETWORK = re.compile(r'telecom|network|fibre|fiber|broadband|connectivity|data c
                      r'internet service|isp\b|hosting|colocation|co-location|cloud communication', re.I)
 
 
-def list_companies():
+def download_bulk():
+    """The Companies House free company data product (one zip of every live company): (raw bytes, snapshot date).
+    Also used by first_pass.py for the new sectors."""
     H = {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36'}
     import time
     raw, page = None, ''
@@ -76,6 +78,11 @@ def list_companies():
         print('Could not download the free company data product. Download BasicCompanyDataAsOneFile-<date>.zip from '
               'https://download.companieshouse.gov.uk/en_output.html and attach it to a GitHub release of this repository.')
         raise SystemExit(1)
+    return raw, snapshot
+
+
+def list_companies():
+    raw, snapshot = download_bulk()
     z = zipfile.ZipFile(io.BytesIO(raw))
     name = z.namelist()[0]
     codes = {c: seg for seg, cs in EXTRA.items() for c in cs}

@@ -1,0 +1,1740 @@
+=== page 1 ===
+BCD Logistics Ltd - Limited company accounts 25.1
+IRIS Accounts Production
+v25.4.12.37
+08951921
+Board of Directors
+Board of Directors
+1.7.24
+30.6.25
+30.6.25
+Medium entities
+true
+false
+true
+true
+false
+false
+true
+false
+These accounts have been prepared in accordance with the provisions applicable to companies subject to the medium-sized companies regime.
+Ordinary
+1.00000
+Ordinary A
+1.00000
+iso4217:GBP
+iso4217:USD
+iso4217:EUR
+xbrli:shares
+xbrli:pure
+utr:tonnes
+utr:kWh
+08951921
+2024-06-30
+08951921
+2025-06-30
+08951921
+2024-07-01
+2025-06-30
+08951921
+2023-06-30
+08951921
+2023-07-01
+2024-06-30
+08951921
+2024-06-30
+08951921
+ns15:EnglandWales
+2024-07-01
+2025-06-30
+08951921
+ns14:PoundSterling
+2024-07-01
+2025-06-30
+08951921
+ns10:Director1
+2024-07-01
+2025-06-30
+08951921
+ns10:Director2
+2024-07-01
+2025-06-30
+08951921
+ns10:Director3
+2024-07-01
+2025-06-30
+08951921
+ns10:PrivateLimitedCompanyLtd
+2024-07-01
+2025-06-30
+08951921
+ns10:MediumEntities
+=== page 2 ===
+2024-07-01
+2025-06-30
+08951921
+ns10:Audited
+2024-07-01
+2025-06-30
+08951921
+ns10:Medium-sizedCompaniesRegimeForDirectorsReport
+2024-07-01
+2025-06-30
+08951921
+ns10:Medium-sizedCompaniesRegimeForAccounts
+2024-07-01
+2025-06-30
+08951921
+ns10:FullAccounts
+2024-07-01
+2025-06-30
+08951921
+ns10:OrdinaryShareClass1
+2024-07-01
+2025-06-30
+08951921
+ns10:OrdinaryShareClass2
+2024-07-01
+2025-06-30
+08951921
+ns10:Director4
+2024-07-01
+2025-06-30
+08951921
+ns10:Director5
+2024-07-01
+2025-06-30
+08951921
+ns10:RegisteredOffice
+2024-07-01
+2025-06-30
+08951921
+ns5:RetainedEarningsAccumulatedLosses
+2024-06-30
+08951921
+ns5:RetainedEarningsAccumulatedLosses
+2023-06-30
+08951921
+ns5:RetainedEarningsAccumulatedLosses
+2024-07-01
+2025-06-30
+08951921
+ns5:RetainedEarningsAccumulatedLosses
+2023-07-01
+2024-06-30
+08951921
+ns5:RetainedEarningsAccumulatedLosses
+2025-06-30
+08951921
+ns5:RetainedEarningsAccumulatedLosses
+2024-06-30
+08951921
+ns5:CurrentFinancialInstruments
+2025-06-30
+08951921
+ns5:CurrentFinancialInstruments
+2024-06-30
+08951921
+ns5:Non-currentFinancialInstruments
+2025-06-30
+08951921
+ns5:Non-currentFinancialInstruments
+2024-06-30
+=== page 3 ===
+08951921
+ns5:ShareCapital
+2025-06-30
+08951921
+ns5:ShareCapital
+2024-06-30
+08951921
+ns5:SharePremium
+2025-06-30
+08951921
+ns5:SharePremium
+2024-06-30
+08951921
+ns5:PlantMachinery
+2024-07-01
+2025-06-30
+08951921
+ns5:FurnitureFittings
+2024-07-01
+2025-06-30
+08951921
+ns5:MotorVehicles
+2024-07-01
+2025-06-30
+08951921
+ns5:ComputerEquipment
+2024-07-01
+2025-06-30
+08951921
+ns5:OwnedAssets
+2024-07-01
+2025-06-30
+08951921
+ns5:OwnedAssets
+2023-07-01
+2024-06-30
+08951921
+ns5:LeasedAssets
+2024-07-01
+2025-06-30
+08951921
+ns5:LeasedAssets
+2023-07-01
+2024-06-30
+08951921
+1
+2024-07-01
+2025-06-30
+08951921
+1
+2023-07-01
+2024-06-30
+08951921
+2
+2024-07-01
+2025-06-30
+08951921
+2
+2023-07-01
+2024-06-30
+08951921
+ns5:HirePurchaseContracts
+2024-07-01
+2025-06-30
+08951921
+ns5:HirePurchaseContracts
+2023-07-01
+2024-06-30
+08951921
+ns10:OrdinaryShareClass1
+=== page 4 ===
+2023-07-01
+2024-06-30
+08951921
+ns10:OrdinaryShareClass2
+2023-07-01
+2024-06-30
+08951921
+ns5:PlantMachinery
+2024-06-30
+08951921
+ns5:FurnitureFittings
+2024-06-30
+08951921
+ns5:MotorVehicles
+2024-06-30
+08951921
+ns5:ComputerEquipment
+2024-06-30
+08951921
+ns5:PlantMachinery
+2025-06-30
+08951921
+ns5:FurnitureFittings
+2025-06-30
+08951921
+ns5:MotorVehicles
+2025-06-30
+08951921
+ns5:ComputerEquipment
+2025-06-30
+08951921
+ns5:PlantMachinery
+2024-06-30
+08951921
+ns5:FurnitureFittings
+2024-06-30
+08951921
+ns5:MotorVehicles
+2024-06-30
+08951921
+ns5:ComputerEquipment
+2024-06-30
+08951921
+ns5:LeasedAssetsHeldAsLessee
+ns5:MotorVehicles
+2024-06-30
+08951921
+ns5:LeasedAssetsHeldAsLessee
+ns5:MotorVehicles
+2024-07-01
+2025-06-30
+08951921
+ns5:LeasedAssetsHeldAsLessee
+ns5:MotorVehicles
+2025-06-30
+08951921
+ns5:LeasedAssetsHeldAsLessee
+ns5:MotorVehicles
+2024-06-30
+08951921
+ns5:WithinOneYear
+ns5:CurrentFinancialInstruments
+2025-06-30
+08951921
+ns5:WithinOneYear
+ns5:CurrentFinancialInstruments
+2024-06-30
+08951921
+ns5:WithinOneYear
+ns5:HirePurchaseContracts
+=== page 5 ===
+2025-06-30
+08951921
+ns5:WithinOneYear
+ns5:HirePurchaseContracts
+2024-06-30
+08951921
+ns5:HirePurchaseContracts
+ns5:BetweenOneFiveYears
+2025-06-30
+08951921
+ns5:HirePurchaseContracts
+ns5:BetweenOneFiveYears
+2024-06-30
+08951921
+ns5:HirePurchaseContracts
+2025-06-30
+08951921
+ns5:HirePurchaseContracts
+2024-06-30
+08951921
+ns5:WithinOneYear
+ns5:CurrentFinancialInstruments
+ns5:HirePurchaseContracts
+2025-06-30
+08951921
+ns5:WithinOneYear
+ns5:CurrentFinancialInstruments
+ns5:HirePurchaseContracts
+2024-06-30
+08951921
+ns5:WithinOneYear
+2025-06-30
+08951921
+ns5:WithinOneYear
+2024-06-30
+08951921
+ns5:BetweenOneFiveYears
+2025-06-30
+08951921
+ns5:BetweenOneFiveYears
+2024-06-30
+08951921
+ns5:AllPeriods
+2025-06-30
+08951921
+ns5:AllPeriods
+2024-06-30
+08951921
+ns5:AcceleratedTaxDepreciationDeferredTax
+2025-06-30
+08951921
+ns5:AcceleratedTaxDepreciationDeferredTax
+2024-06-30
+08951921
+ns5:DeferredTaxation
+2024-06-30
+08951921
+ns5:OtherProvisionsContingentLiabilities
+2024-06-30
+08951921
+ns5:DeferredTaxation
+2024-07-01
+2025-06-30
+08951921
+ns5:OtherProvisionsContingentLiabilities
+2024-07-01
+2025-06-30
+08951921
+ns5:DeferredTaxation
+2025-06-30
+=== page 6 ===
+08951921
+ns5:OtherProvisionsContingentLiabilities
+2025-06-30
+08951921
+ns10:OrdinaryShareClass1
+2025-06-30
+08951921
+ns10:OrdinaryShareClass2
+2025-06-30
+08951921
+ns5:SharePremium
+2024-06-30
+REGISTERED NUMBER: 
+08951921
+(England and Wales) 
+STRATEGIC REPORT, REPORT OF THE DIRECTORS AND
+ AUDITED FINANCIAL STATEMENTS FOR THE YEAR ENDED 30 JUNE 2025
+FOR
+BCD LOGISTICS LTD
+RFM Audit Services LLP, Statutory Auditor
+Unit 1, Guest House Farm
+Runshaw Lane
+Euxton
+Chorley
+Lancashire
+PR7 6HD
+BCD LOGISTICS LTD (REGISTERED NUMBER: 08951921)
+CONTENTS OF THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED 30 JUNE 2025
+Page
+Company Information  
+1
+Strategic Report  
+2
+Report of the Directors  
+4
+Report of the Independent Auditors  
+6
+Statement of Income and Retained Earnings  
+10
+Balance Sheet  
+11
+Cash Flow Statement  
+12
+Notes to the Cash Flow Statement  
+13
+Notes to the Financial Statements 
+15
+BCD LOGISTICS LTD
+COMPANY INFORMATION
+FOR THE YEAR ENDED 30 JUNE 2025
+DIRECTORS:
+Mr G W Bethel
+Mr M Dixon
+Mr S A Blackburn
+Ms A Colleton
+Mr J L Baker
+REGISTERED OFFICE:
+Cedar House
+123 Worsley Road
+Manchester
+Greater Manchester
+M28 2WG
+BUSINESS ADDRESS:
+c/o The Green Group
+Barton Dock Road
+Trafford Park
+Manchester
+M32 0ZG
+REGISTERED NUMBER:
+=== page 7 ===
+08951921
+(England and Wales) 
+AUDITORS:
+RFM Audit Services LLP, Statutory Auditor
+Unit 1, Guest House Farm
+Runshaw Lane
+Euxton
+Chorley
+Lancashire
+PR7 6HD
+Page 1
+BCD LOGISTICS LTD (REGISTERED NUMBER: 08951921)
+STRATEGIC REPORT
+FOR THE YEAR ENDED 30 JUNE 2025
+The directors present their strategic report for the year ended 30 June 2025. 
+REVIEW OF BUSINESS
+During the year, the Company experienced continued growth in overall activity levels, although demand patterns 
+remained uneven across operating periods. Despite ongoing variability in workflow volumes, BCD Logistics Ltd has 
+delivered another robust year of trading, supported by strong financial controls and disciplined operational management.
+Turnover increased in line with the expansion of service offerings, and the Company once again achieved improved gross 
+profitability and cash generation. Liquidity remains strong, enabling a consistent control over gearing. The Directors 
+consider this sustained financial resilience to be a key strength of the business.
+A continued focus on customer relationships and service quality has supported the expansion of the customer base and 
+the retention of key contracts. Investment in operational infrastructure, including fleet renewal and technology, has 
+enhanced efficiency, improved service reliability, and positioned the Company to manage demand fluctuations more 
+effectively.
+The Company's ongoing commitment to workforce development remains central to operational performance. Continued 
+investment in personnel, systems, and fleet technology reflects the Directors' long-term strategy of delivering consistent 
+service standards while maintaining cost discipline.
+PRINCIPAL RISKS AND UNCERTAINTIES
+The principal risks facing the business remain broadly consistent with the prior year. The most significant operational 
+challenge continues to be variability in freight volumes, particularly within sea freight and downstream distribution 
+services.
+While inflationary pressures have begun to moderate, increased operating costs and reduced consumer demand continue 
+to affect certain sectors serviced by the Company. These conditions have contributed to margin pressure within some 
+service lines, requiring careful pricing and cost management.
+The Company's established strategy of operating local, hub-based infrastructure has helped mitigate the impact of volume 
+volatility. However, the Directors remain mindful of heightened competition within the logistics sector, alongside 
+increasing customer expectations, regulatory requirements, and ongoing obligations under VOSA compliance standards.
+Fleet risk management remains a priority. Continued investment in telematics, safety systems, and driver training supports 
+the Company's commitment to reducing accident exposure and maintaining high safety standards. Compliance with 
+environmental and operational regulations is actively monitored and embedded within day-to-day operations.
+The investment in JME Transport & Distribution Ltd remains classified as a non-core asset. While the loan balance has 
+been managed prudently and is adequately provided for within the accounts, the Directors anticipate repayment over an 
+extended time frame and do not consider additional provisioning to be necessary at this stage.
+DEVELOPMENT AND PERFORMANCE
+The Company continues to build on its existing customer relationships while actively pursuing new business opportunities 
+to support sustainable growth. Local hub operations remain a key strategic focus, enabling flexible capacity management 
+and improved responsiveness to customer requirements.
+Fleet renewal has progressed further during the year, with the introduction of newer, more efficient vehicles contributing 
+to reduced running costs and enhanced environmental performance. The Directors continue to explore alternative fuels 
+and low-emission technologies as part of the Company's long-term sustainability objectives.
+Profitability and liquidity remained strong during the year, leaving the Company well positioned entering the 2026 
+financial year. The Directors remain confident that the Company's strong financial position, experienced management 
+team, and continued investment in people, fleet, and technology provide a solid platform for future growth.
+Ongoing investment in workforce development, fleet efficiency, and customer service, together with prudent financial 
+management, underpins the Directors' confidence in the Company's ability to deliver long-term value and maintain a 
+resilient and sustainable business model.
+Page 2
+BCD LOGISTICS LTD (REGISTERED NUMBER: 08951921)
+STRATEGIC REPORT
+FOR THE YEAR ENDED 30 JUNE 2025
+FINANCIAL KEY PERFORMANCE INDICATORS
+The financial key performance indicators used by the company to assess performance are as follows:
+- Turnover grew by 7.3% when compared to 2024. This was due to increased volumes but reduced rates (in some cases) 
+and reduced fuel surcharges, suppressed the total value of the volume growth.
+- Gross Profit Margin remained strong at 26%.
+- Current liquidity remains strong, showing current assets at over 3.8 times current liabilities.
+- Overall company gearing increasing slightly compared to last year, due to ongoing fleet investment, but remains low at 
+10.3%.
+=== page 8 ===
+ON BEHALF OF THE BOARD:
+Mr S A Blackburn
+- Director 
+26 March 2026
+Page 3
+BCD LOGISTICS LTD (REGISTERED NUMBER: 08951921)
+REPORT OF THE DIRECTORS
+FOR THE YEAR ENDED 30 JUNE 2025
+The directors present their report with the financial statements of the company for the year ended 30 June 2025. 
+PRINCIPAL ACTIVITY
+The principal activity of the company in the year under review was that of road haulage and distribution. 
+DIVIDENDS
+Interim dividends per share of £22.84 on Ordinary £1 shares and £21.76 on Ordinary A £1 shares were paid. The directors 
+recommend that no final dividends be paid.
+The total distribution of dividends for the year ended 30 June 2025 was £1,608,485.
+DIRECTORS
+The directors shown below have held office during the whole of the period from 1 July 2024 to the date of this report. 
+Mr G W Bethel
+Mr M Dixon
+Other changes in directors holding office are as follows: 
+Mr S A Blackburn
+, 
+Ms A Colleton
+and 
+Mr J L Baker
+ were appointed as directors after 30 June 2025 but prior to the date of 
+this report. 
+STATEMENT OF DIRECTORS' RESPONSIBILITIES
+The directors are responsible for preparing the Strategic Report, the Report of the Directors and the financial statements 
+in accordance with applicable law and regulations. 
+Company law requires the directors to prepare financial statements for each financial year.  Under that law the directors 
+have elected to prepare the financial statements in accordance with United Kingdom Generally Accepted Accounting 
+Practice (United Kingdom Accounting Standards and applicable law). Under company law the directors must not approve 
+the financial statements unless they are satisfied that they give a true and fair view of the state of affairs of the company 
+and of the profit or loss of the company for that period.  In preparing these financial statements, the directors are 
+required to: 
+-
+select suitable accounting policies and then apply them consistently; 
+-
+make judgements and accounting estimates that are reasonable and prudent; 
+-
+prepare the financial statements on the going concern basis unless it is inappropriate to presume that the company will 
+continue in business. 
+The directors are responsible for keeping adequate accounting records that are sufficient to show and explain the 
+company's transactions and disclose with reasonable accuracy at any time the financial position of the company and 
+enable them to ensure that the financial statements comply with the Companies Act 2006. They are also responsible for 
+safeguarding the assets of the company and hence for taking reasonable steps for the prevention and detection of fraud 
+and other irregularities. 
+STATEMENT AS TO DISCLOSURE OF INFORMATION TO AUDITORS
+So far as the directors are aware, there is no relevant audit information (as defined by Section 418 of the Companies Act 
+2006) of which the company's auditors are unaware, and each director has taken all the steps that he or she ought to have 
+taken as a director in order to make himself or herself aware of any relevant audit information and to establish that the 
+company's auditors are aware of that information. 
+Page 4
+BCD LOGISTICS LTD (REGISTERED NUMBER: 08951921)
+REPORT OF THE DIRECTORS
+FOR THE YEAR ENDED 30 JUNE 2025
+AUDITORS
+The auditors,  RFM Audit Services LLP, Statutory Auditor, will be proposed for re-appointment at the forthcoming Annual 
+General Meeting.
+ON BEHALF OF THE BOARD:
+Mr S A Blackburn
+- Director 
+26 March 2026
+Page 5
+REPORT OF THE INDEPENDENT AUDITORS TO THE MEMBERS OF
+BCD LOGISTICS LTD
+Opinion
+We have audited the financial statements of BCD Logistics Ltd (the 'company') for the year ended 30 June 2025 which 
+comprise the Statement of Income and Retained Earnings, Balance Sheet, Cash Flow Statement and Notes to the Cash 
+=== page 9 ===
+Flow Statement, Notes to the Financial Statements, including a summary of significant accounting policies. The financial 
+reporting framework that has been applied in their preparation is applicable law and United Kingdom Accounting 
+Standards, including Financial Reporting Standard 102 'The Financial Reporting Standard applicable in the UK and Republic 
+of Ireland' (United Kingdom Generally Accepted Accounting Practice). 
+In our opinion the financial statements: 
+-
+give a true and fair view of the state of the company's affairs as at 30 June 2025 and of its profit for the year then 
+ended; 
+-
+have been properly prepared in accordance with United Kingdom Generally Accepted Accounting Practice; and 
+-
+have been prepared in accordance with the requirements of the Companies Act 2006. 
+Basis for opinion
+We conducted our audit in accordance with International Standards on Auditing (UK) (ISAs (UK)) and applicable law. Our 
+responsibilities under those standards are further described in the Auditors' responsibilities for the audit of the financial 
+statements section of our report.  We are independent of the company in accordance with the ethical requirements that 
+are relevant to our audit of the financial statements in the UK, including the FRC's Ethical Standard, and we have fulfilled 
+our other ethical responsibilities in accordance with these requirements.  We believe that the audit evidence we have 
+obtained is sufficient and appropriate to provide a basis for our opinion. 
+Conclusions relating to going concern
+In auditing the financial statements, we have concluded that the directors' use of the going concern basis of accounting in 
+the preparation of the financial statements is appropriate. 
+Based on the work we have performed, we have not identified any material uncertainties relating to events or conditions 
+that, individually or collectively, may cast significant doubt on the company's ability to continue as a going concern for a 
+period of at least twelve months from when the financial statements are authorised for issue. 
+Our responsibilities and the responsibilities of the directors with respect to going concern are described in the relevant 
+sections of this report. 
+Other information
+The directors are responsible for the other information. The other information comprises the information in the Strategic 
+Report and the Report of the Directors, but does not include the financial statements and our Report of the Auditors 
+thereon. 
+Our opinion on the financial statements does not cover the other information and, except to the extent otherwise 
+explicitly stated in our report, we do not express any form of assurance conclusion thereon. 
+In connection with our audit of the financial statements, our responsibility is to read the other information and, in doing 
+so, consider whether the other information is materially inconsistent with the financial statements or our knowledge 
+obtained in the audit or otherwise appears to be materially misstated. If we identify such material inconsistencies or 
+apparent material misstatements, we are required to determine whether this gives rise to a material misstatement in the 
+financial statements themselves. If, based on the work we have performed, we conclude that there is a material 
+misstatement of this other information, we are required to report that fact.  We have nothing to report in this regard. 
+Opinions on other matters prescribed by the Companies Act 2006
+In our opinion, based on the work undertaken in the course of the audit:
+-
+the information given in the Strategic Report and the Report of the Directors for the financial year for which the 
+financial statements are prepared is consistent with the financial statements; and 
+-
+the Strategic Report and the Report of the Directors have been prepared in accordance with applicable legal 
+requirements. 
+Page 6
+REPORT OF THE INDEPENDENT AUDITORS TO THE MEMBERS OF
+BCD LOGISTICS LTD
+Matters on which we are required to report by exception
+In the light of the knowledge and understanding of the company and its environment obtained in the course of the audit, 
+we have not identified material misstatements in the Strategic Report or the Report of the Directors. 
+We have nothing to report in respect of the following matters where the Companies Act 2006 requires us to report to you 
+if, in our opinion: 
+-
+adequate accounting records have not been kept, or returns adequate for our audit have not been received from 
+branches not visited by us; or 
+-
+the financial statements are not in agreement with the accounting records and returns; or 
+-
+certain disclosures of directors' remuneration specified by law are not made; or 
+-
+we have not received all the information and explanations we require for our audit. 
+Responsibilities of directors
+As explained more fully in the Statement of Directors' Responsibilities set out on page four, the directors are responsible 
+for the preparation of the financial statements and for being satisfied that they give a true and fair view, and for such 
+internal control as the directors determine necessary to enable the preparation of financial statements that are free from 
+material misstatement, whether due to fraud or error. 
+In preparing the financial statements, the directors are responsible for assessing the company's ability to continue as a 
+=== page 10 ===
+going concern, disclosing, as applicable, matters related to going concern and using the going concern basis of accounting 
+unless the directors either intend to liquidate the company or to cease operations, or have no realistic alternative but to 
+do so. 
+Page 7
+REPORT OF THE INDEPENDENT AUDITORS TO THE MEMBERS OF
+BCD LOGISTICS LTD
+Auditors' responsibilities for the audit of the financial statements
+Our objectives are to obtain reasonable assurance about whether the financial statements as a whole are free from 
+material misstatement, whether due to fraud or error, and to issue a Report of the Auditors that includes our opinion. 
+Reasonable assurance is a high level of assurance, but is not a guarantee that an audit conducted in accordance with ISAs 
+(UK) will always detect a material misstatement when it exists. Misstatements can arise from fraud or error and are 
+considered material if, individually or in the aggregate, they could reasonably be expected to influence the economic 
+decisions of users taken on the basis of these financial statements. 
+Irregularities, including fraud, are instances of non-compliance with laws and regulations. We design
+procedures in line with our responsibilities, outlined above, to detect material misstatements in respect of irregularities, 
+including fraud. The extent to which our procedures are capable of detecting irregularities, including fraud is detailed 
+below:
+Our approach to identifying and assessing the risks of material misstatement in respect of irregularities, including fraud 
+and non-compliance with laws and regulations, is detailed below.
+- the engagement partner ensured that the engagement team collectively had the appropriate competence, capabilities 
+and skills to identify or recognise non-compliance with applicable laws and regulations;
+- we identified the laws and regulations applicable to the company through discussions with the directors and other 
+management, and from our commercial knowledge and experience of the haulage industry;
+- we focused on specific laws and regulations which we considered may have a direct material effect on the financial 
+statements or the operations of the company, including the Companies Act 2006, taxation legislation and data protection, 
+VOSA, health and safety, employment and environmental legislation;
+- we assessed the extent of compliance with the laws and regulations identified above through making enquiries of 
+management and inspecting legal correspondence; and
+- identified laws and regulations were communicated within the audit team regularly and the team remained alert to 
+instances of non-compliance throughout the audit.
+We assessed the susceptibility of the company's financial statements to material misstatement, including obtaining an 
+understanding of how fraud might occur, by:
+- making enquiries of management as to where they considered there was susceptibility to fraud, their knowledge of 
+actual, suspected and alleged fraud; and
+- considering the internal controls in place to mitigate risks of fraud and non-compliance with laws and regulations.
+To address the risk of fraud through management bias and override of controls, we:
+- performed analytical procedures to identify any unusual or unexpected relationships;
+- tested journal entries to identify unusual transactions;
+- assessed whether judgements and assumptions made in determining the accounting estimates were indicative of 
+potential bias and investigated the rationale behind significant or unusual transactions.
+In response to the risk of irregularities and non-compliance with laws and regulations, we designed procedures which 
+included, but were not limited to:
+- agreeing financial statement disclosures to underlying supporting documentation;
+- enquiring of management as to actual and potential litigation and claims; and
+- reviewing correspondence with VOSA, HMRC, relevant regulators including the Health and Safety Executive, and the 
+company's legal advisors.
+There are inherent limitations in our audit procedures described above. The more removed that laws and regulations are 
+from financial transactions, the less likely it is that we would become aware of non-compliance. Auditing standards also 
+limit the audit procedures required to identify non-compliance with laws and regulations to enquiry of the directors and 
+other management and the inspection of regulatory and legal correspondence, if any.
+Material misstatements that arise due to fraud can be harder to detect than those that arise from error as they may 
+involve deliberate concealment or collusion.
+Page 8
+REPORT OF THE INDEPENDENT AUDITORS TO THE MEMBERS OF
+BCD LOGISTICS LTD
+A further description of our responsibilities for the audit of the financial statements is located on the Financial Reporting 
+Council's website at www.frc.org.uk/auditorsresponsibilities. This description forms part of our Report of the Auditors. 
+Use of our report
+This report is made solely to the company's members, as a body, in accordance with Chapter 3 of Part 16 of the 
+Companies Act 2006. Our audit work has been undertaken so that we might state to the company's members those 
+matters we are required to state to them in a Report of the Auditors and for no other purpose. To the fullest extent 
+permitted by law, we do not accept or assume responsibility to anyone other than the company and the company's 
+members as a body, for our audit work, for this report, or for the opinions we have formed. 
+Sarah Flynn
+(Senior Statutory Auditor) 
+for and on behalf of 
+RFM Audit Services LLP, Statutory Auditor
+Unit 1, Guest House Farm
+Runshaw Lane
+Euxton
+=== page 11 ===
+Chorley
+Lancashire
+PR7 6HD
+26 March 2026
+Page 9
+BCD LOGISTICS LTD (REGISTERED NUMBER: 08951921)
+STATEMENT OF INCOME AND
+RETAINED EARNINGS
+FOR THE YEAR ENDED 30 JUNE 2025
+2025
+2024
+Notes
+£   
+£   
+TURNOVER
+21,645,914
+20,177,782
+Cost of sales
+16,006,659
+14,725,343
+GROSS PROFIT
+5,639,255
+5,452,439
+Administrative expenses
+3,804,832
+3,117,311
+OPERATING PROFIT
+4
+1,834,423
+2,335,128
+Interest receivable and similar income 
+88,727
+86,601
+1,923,150
+2,421,729
+Interest payable and similar expenses 
+5
+84,928
+124,706
+PROFIT BEFORE TAXATION 
+1,838,222
+2,297,023
+Tax on profit
+6
+472,220
+586,451
+PROFIT FOR THE FINANCIAL YEAR 
+1,366,002
+1,710,572
+Retained earnings at beginning of year 
+7,992,539
+6,643,467
+Dividends
+7
+(
+1,608,485
+)
+(
+361,500
+)
+RETAINED EARNINGS AT END OF YEAR 
+7,750,056
+7,992,539
+The notes form part of these financial statements
+Page 10
+BCD LOGISTICS LTD (REGISTERED NUMBER: 08951921)
+BALANCE SHEET
+30 JUNE 2025
+2025
+2024
+=== page 12 ===
+Notes
+£   
+£   
+£   
+£   
+FIXED ASSETS
+Tangible assets
+8
+4,973,594
+4,232,646
+CURRENT ASSETS
+Stocks
+9
+29,345
+26,795
+Debtors
+10
+5,786,187
+7,031,092
+Cash at bank and in hand
+2,222,124
+1,646,618
+8,037,656
+8,704,505
+CREDITORS
+Amounts falling due within one year 
+11
+2,216,160
+1,991,544
+NET CURRENT ASSETS
+5,821,496
+6,712,961
+TOTAL ASSETS LESS CURRENT LIABILITIES 
+10,795,090
+10,945,607
+CREDITORS
+Amounts falling due after more than one year
+12
+(
+486,756
+)
+(
+605,510
+)
+PROVISIONS FOR LIABILITIES
+15
+(
+2,478,278
+)
+(
+2,267,558
+)
+NET ASSETS
+7,830,056
+8,072,539
+CAPITAL AND RESERVES
+Called up share capital
+16
+71,428
+71,428
+Share premium
+17
+8,572
+8,572
+Retained earnings
+17
+7,750,056
+7,992,539
+SHAREHOLDERS' FUNDS
+7,830,056
+=== page 13 ===
+8,072,539
+The financial statements were approved by the Board of Directors and authorised for issue on 
+26 March 2026
+and were 
+signed on its behalf by: 
+Mr G W Bethel
+- Director 
+Mr M Dixon
+- Director 
+The notes form part of these financial statements
+Page 11
+BCD LOGISTICS LTD (REGISTERED NUMBER: 08951921)
+CASH FLOW STATEMENT
+FOR THE YEAR ENDED 30 JUNE 2025
+2025
+2024
+Notes
+£   
+£   
+Cash flows from operating activities
+Cash generated from operations
+1
+4,659,952
+4,113,252
+Interest paid
+(
+13,337
+)
+(
+14,485
+)
+Interest element of hire purchase payments 
+paid 
+(
+71,591
+)
+(
+110,221
+)
+Tax paid
+(
+633,716
+)
+(
+745,105
+)
+Net cash from operating activities
+3,941,308
+3,243,441
+Cash flows from investing activities
+Purchase of tangible fixed assets
+(
+230,915
+)
+(
+206,537
+)
+Sale of tangible fixed assets
+1,085
+47,600
+Interest received
+88,727
+86,601
+Net cash from investing activities
+(
+141,103
+)
+(
+72,336
+)
+=== page 14 ===
+Cash flows from financing activities
+Loan repayments in year
+-
+(
+108,400
+)
+Capital repayments in year
+(
+1,606,486
+)
+(
+1,252,342
+)
+Amount introduced by directors
+1,608,485
+361,500
+Amount withdrawn by directors
+(1,618,213
+)
+(380,231
+)
+Equity dividends paid
+(
+1,608,485
+)
+(
+361,500
+)
+Net cash from financing activities
+(
+3,224,699
+)
+(
+1,740,973
+)
+Increase in cash and cash equivalents 
+575,506
+1,430,132
+Cash and cash equivalents at beginning of 
+year 
+2
+1,646,618
+216,486
+Cash and cash equivalents at end of year 
+2
+2,222,124
+1,646,618
+The notes form part of these financial statements
+Page 12
+BCD LOGISTICS LTD (REGISTERED NUMBER: 08951921)
+NOTES TO THE CASH FLOW STATEMENT
+FOR THE YEAR ENDED 30 JUNE 2025
+1.
+RECONCILIATION OF PROFIT BEFORE TAXATION TO CASH GENERATED FROM OPERATIONS 
+2025
+2024
+£   
+£   
+Profit before taxation
+1,838,222
+2,297,023
+Depreciation charges
+1,218,709
+1,057,804
+Loss on disposal of fixed assets
+21,671
+9,775
+Finance costs
+84,928
+124,706
+=== page 15 ===
+Finance income
+(88,727
+)
+(86,601
+)
+3,074,803
+3,402,707
+Increase in stocks
+(
+2,550
+)
+(
+2,742
+)
+Decrease in trade and other debtors
+1,446,114
+575,464
+Increase in trade and other creditors
+141,585
+137,823
+Cash generated from operations 
+4,659,952
+4,113,252
+2.
+CASH AND CASH EQUIVALENTS
+The amounts disclosed on the Cash Flow Statement in respect of cash and cash equivalents are in respect of these 
+Balance Sheet amounts: 
+Year ended 30 June 2025
+30/6/25
+1/7/24
+£   
+£   
+Cash and cash equivalents
+2,222,124
+1,646,618
+Year ended 30 June 2024
+30/6/24
+1/7/23
+£   
+£   
+Cash and cash equivalents
+1,646,618
+216,486
+The notes form part of these financial statements
+Page 13
+BCD LOGISTICS LTD (REGISTERED NUMBER: 08951921)
+NOTES TO THE CASH FLOW STATEMENT
+FOR THE YEAR ENDED 30 JUNE 2025
+3.
+ANALYSIS OF CHANGES IN NET FUNDS/(DEBT) 
+Other
+non-cash
+At 1/7/24
+Cash flow
+changes
+At 30/6/25
+£   
+£   
+£   
+£   
+Net cash 
+Cash at bank
+and in hand
+1,646,618
+575,506
+2,222,124
+1,646,618
+575,506
+2,222,124
+Debt
+=== page 16 ===
+Finance leases
+(1,175,474
+)
+1,606,488
+(1,751,500
+)
+(1,320,486
+)
+(1,175,474
+)
+1,606,488
+(1,751,500
+)
+(1,320,486
+)
+Total
+471,144
+2,181,994
+(1,751,500
+)
+901,638
+The notes form part of these financial statements
+Page 14
+BCD LOGISTICS LTD (REGISTERED NUMBER: 08951921)
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED 30 JUNE 2025
+1.
+STATUTORY INFORMATION
+BCD Logistics Ltd is a 
+private company, limited by shares
+, registered in England and Wales. The company's 
+registered number and registered office address can be found on the Company Information page. 
+2.
+ACCOUNTING POLICIES
+BASIS OF PREPARING THE FINANCIAL STATEMENTS
+These financial statements have been prepared in accordance with Financial Reporting Standard 102 "The Financial Reporting Standard applicable in the UK and Republic of Ireland" and the Companies Act 2006. The financial statements have been prepared under the historical cost convention.
+TURNOVER
+Turnover is measured at the fair value of the consideration received or receivable, excluding discounts, rebates, 
+value added tax and other sales taxes. 
+TANGIBLE FIXED ASSETS
+Depreciation is provided at the following annual rates in order to write off the cost less estimated residual value of each asset over its estimated useful life or, if held under a finance lease, over the lease term, whichever is the shorter.
+Plant and machinery
+-     
+50% on cost, 33% on cost and 20% on cost
+Fixtures and fittings
+-   
+50% on cost and 33% on cost
+Motor vehicles
+-           
+50% on cost, 33% on cost, 25% on cost, 20% on cost, 15% on cost and 10% on cost
+Computer equipment
+-   
+50% on cost and 33% on cost
+STOCKS
+Stocks are valued at the lower of cost and estimated selling price less costs to complete and sell.
+TAXATION
+Taxation for the year comprises current and deferred tax. Tax is recognised in the Income Statement, except to the 
+extent that it relates to items recognised in other comprehensive income or directly in equity.
+Current or deferred taxation assets and liabilities are not discounted.
+Current tax is recognised at the amount of tax payable using the tax rates and laws that have been enacted or 
+substantively enacted by the balance sheet date.
+DEFERRED TAX
+Deferred tax is recognised in respect of all timing differences that have originated but not reversed at the balance 
+sheet date.
+Timing differences arise from the inclusion of income and expenses in tax assessments in periods different from 
+those in which they are recognised in financial statements. Deferred tax is measured using tax rates and laws that 
+have been enacted or substantively enacted by the year end and that are expected to apply to the reversal of the 
+timing difference.
+Unrelieved tax losses and other deferred tax assets are recognised only to the extent that it is probable that they 
+will be recovered against the reversal of deferred tax liabilities or other future taxable profits.
+=== page 17 ===
+Page 15
+continued...
+BCD LOGISTICS LTD (REGISTERED NUMBER: 08951921)
+NOTES TO THE FINANCIAL STATEMENTS - continued
+FOR THE YEAR ENDED 30 JUNE 2025
+2.
+ACCOUNTING POLICIES - continued
+HIRE PURCHASE AND LEASING COMMITMENTS
+Assets obtained under hire purchase contracts or finance leases are capitalised in the balance sheet.
+Those held under hire purchase contracts are depreciated over their estimated useful lives. Those
+held under finance leases are depreciated over their estimated useful lives or the lease term,
+whichever is the shorter.
+The interest element of these obligations is charged to profit or loss over the relevant period. The
+capital element of the future payments is treated as a liability.
+Rentals payable and receivable under operating leases are charged to the profit and loss account on
+a straight line basis over the period of the lease.
+PENSION COSTS AND OTHER POST-RETIREMENT BENEFITS
+The company operates a defined contribution pension scheme.  Contributions payable to the company's pension 
+scheme are charged to profit or loss in the period to which they relate.
+SIGNIFICANT JUDGEMENTS AND ESTIMATES
+Significant judgements and estimates made by management in preparing these financial statements which also 
+have a significant risk of causing a material adjustment to the carrying amounts of assets and liabilities within the 
+next financial year include:
+- Depreciation and impairment of fixed assets
+- Connected party loan provision
+3.
+EMPLOYEES AND DIRECTORS
+2025
+2024
+£   
+£   
+Wages and salaries
+3,971,419
+3,376,324
+Social security costs
+399,773
+336,298
+Other pension costs
+86,058
+70,820
+4,457,250
+3,783,442
+The average number of employees during the year was as follows: 
+2025
+2024
+Directors
+2
+2
+Staff
+99
+90
+101
+92
+2025
+2024
+£   
+£   
+Directors' remuneration
+12,535
+12,535
+Page 16
+continued...
+BCD LOGISTICS LTD (REGISTERED NUMBER: 08951921)
+NOTES TO THE FINANCIAL STATEMENTS - continued
+FOR THE YEAR ENDED 30 JUNE 2025
+3.
+EMPLOYEES AND DIRECTORS - continued
+The number of directors to whom retirement benefits were accruing was as follows: 
+Money purchase schemes
+2
+=== page 18 ===
+2
+4.
+OPERATING PROFIT
+The operating profit is stated after charging:
+2025
+2024
+£   
+£   
+Depreciation - owned assets
+845,447
+707,704
+Depreciation - assets on hire purchase contracts
+373,264
+350,099
+Loss on disposal of fixed assets
+21,671
+9,775
+Auditors' remuneration
+15,500
+15,000
+5.
+INTEREST PAYABLE AND SIMILAR EXPENSES 
+2025
+2024
+£   
+£   
+Bank loan interest payable
+-
+3
+Factoring Interest
+7,053
+13,727
+Other interest payable
+6,284
+755
+Hire purchase interest
+71,591
+110,221
+84,928
+124,706
+6.
+TAXATION
+Analysis of the tax charge
+The tax charge on the profit for the year was as follows: 
+2025
+2024
+£   
+£   
+Current tax:
+UK corporation tax
+261,500
+637,786
+Deferred tax:
+Origination and reversal of
+timing differences
+210,720
+(
+51,335
+)
+Tax on profit
+472,220
+586,451
+UK corporation tax has been charged at 
+25
+% (2024 - 
+25
+%). 
+Page 17
+continued...
+BCD LOGISTICS LTD (REGISTERED NUMBER: 08951921)
+=== page 19 ===
+NOTES TO THE FINANCIAL STATEMENTS - continued
+FOR THE YEAR ENDED 30 JUNE 2025
+6.
+TAXATION - continued
+RECONCILIATION OF TOTAL TAX CHARGE INCLUDED IN PROFIT AND LOSS
+The tax assessed for the year is higher than the standard rate of corporation tax in the UK. The difference is 
+explained below: 
+2025
+2024
+£   
+£   
+Profit before tax
+1,838,222
+2,297,023
+Profit multiplied by the standard rate of corporation tax in the UK of 
+25
+% 
+(2024 - 
+25
+%)  
+459,556
+574,256
+Effects of:
+Expenses not deductible for tax purposes
+18,081
+14,639
+Capital allowances in excess of depreciation
+(
+216,137
+)
+-
+Depreciation in excess of capital allowances
+-
+48,891
+of tax 
+provision 
+Deferred Tax debit / (credit)   
+210,720
+(51,335
+)
+Total tax charge
+472,220
+586,451
+Factors that affect future tax charges: The UK Finance Act 2021 was substantially enacted 24 May 2021, which has 
+increased the UK Corporation tax rate from 19% to 25% from 1 April 2023. The provision for deferred tax has been 
+made at 25%, the rate at which timing differences are expected to reverse.
+7.
+DIVIDENDS
+2025
+2024
+£   
+£   
+Ordinary shares of £1 each 
+Dividends paid
+1,142,180
+215,000
+Ordinary A shares of £1 each 
+Dividends paid
+466,305
+146,500
+1,608,485
+361,500
+Page 18
+continued...
+BCD LOGISTICS LTD (REGISTERED NUMBER: 08951921)
+NOTES TO THE FINANCIAL STATEMENTS - continued
+FOR THE YEAR ENDED 30 JUNE 2025
+8.
+TANGIBLE FIXED ASSETS
+Fixtures
+=== page 20 ===
+Plant and
+and
+Motor
+Computer
+machinery
+fittings
+vehicles
+equipment
+Totals
+£   
+£   
+£   
+£   
+£   
+COST
+At 1 July 2024 
+269,032
+153,065
+7,676,656
+101,694
+8,200,447
+Additions
+60,770
+10,367
+1,901,087
+10,191
+1,982,415
+Disposals
+-
+-
+(
+76,000
+)
+-
+(
+76,000
+)
+At 30 June 2025 
+329,802
+163,432
+9,501,743
+111,885
+10,106,862
+DEPRECIATION
+At 1 July 2024 
+202,567
+127,078
+3,547,027
+91,129
+3,967,801
+Charge for year 
+30,633
+18,568
+1,161,766
+7,744
+1,218,711
+Eliminated on disposal
+-
+-
+(
+53,244
+)
+-
+(
+53,244
+)
+At 30 June 2025 
+233,200
+145,646
+4,655,549
+=== page 21 ===
+98,873
+5,133,268
+NET BOOK VALUE
+At 30 June 2025 
+96,602
+17,786
+4,846,194
+13,012
+4,973,594
+At 30 June 2024 
+66,465
+25,987
+4,129,629
+10,565
+4,232,646
+Fixed assets, included in the above, which are held under hire purchase contracts are as follows: 
+Motor
+vehicles
+£   
+COST
+At 1 July 2024
+3,136,516
+Additions
+1,751,500
+Reclassification/transfer
+(
+1,165,300
+)
+At 30 June 2025
+3,722,716
+DEPRECIATION
+At 1 July 2024
+854,266
+Charge for year 
+373,264
+Reclassification/transfer
+(
+545,673
+)
+At 30 June 2025
+681,857
+NET BOOK VALUE
+At 30 June 2025
+3,040,859
+At 30 June 2024
+2,282,250
+Page 19
+continued...
+BCD LOGISTICS LTD (REGISTERED NUMBER: 08951921)
+NOTES TO THE FINANCIAL STATEMENTS - continued
+FOR THE YEAR ENDED 30 JUNE 2025
+9.
+STOCKS
+2025
+2024
+£   
+£   
+Fuel stock
+29,345
+26,795
+10.
+DEBTORS: AMOUNTS FALLING DUE WITHIN ONE YEAR 
+2025
+2024
+£   
+£   
+Trade debtors
+2,961,661
+2,620,112
+Other debtors
+=== page 22 ===
+1,755,523
+3,526,527
+Corporation tax
+201,209
+-
+VAT
+177,795
+197,298
+Prepayments and accrued income
+689,999
+687,155
+5,786,187
+7,031,092
+11.
+CREDITORS: AMOUNTS FALLING DUE WITHIN ONE YEAR 
+2025
+2024
+£   
+£   
+Hire purchase contracts  (see note 13) 
+833,730
+569,964
+Trade creditors
+753,150
+688,256
+Corporation tax
+-
+171,007
+Social security and other taxes 
+127,455
+94,439
+Wages Control
+50,353
+40,125
+Other creditors
+32,872
+16,499
+Directors' current accounts
+72,092
+81,820
+Accruals and deferred income
+346,508
+329,434
+2,216,160
+1,991,544
+12.
+CREDITORS: AMOUNTS FALLING DUE AFTER MORE THAN ONE YEAR 
+2025
+2024
+£   
+£   
+Hire purchase contracts  (see note 13) 
+486,756
+605,510
+Page 20
+continued...
+BCD LOGISTICS LTD (REGISTERED NUMBER: 08951921)
+NOTES TO THE FINANCIAL STATEMENTS - continued
+FOR THE YEAR ENDED 30 JUNE 2025
+13.
+LEASING AGREEMENTS
+Minimum lease payments fall due as follows: 
+Hire purchase 
+contracts 
+2025
+2024
+£   
+£   
+Gross obligations repayable:
+Within one year
+=== page 23 ===
+905,782
+621,540
+Between one and five years
+544,037
+680,498
+1,449,819
+1,302,038
+Finance charges repayable:
+Within one year
+72,052
+51,576
+Between one and five years
+57,281
+74,988
+129,333
+126,564
+Net obligations repayable:
+Within one year
+833,730
+569,964
+Between one and five years
+486,756
+605,510
+1,320,486
+1,175,474
+Non-cancellable 
+operating leases 
+2025
+2024
+£   
+£   
+Within one year
+68,484
+45,107
+Between one and five years
+95,235
+30,120
+163,719
+75,227
+14.
+SECURED DEBTS
+The following secured debts are included within creditors:
+2025
+2024
+£   
+£   
+Hire purchase contracts
+1,320,486
+1,175,474
+Hire Purchase creditors are secured against the individual assets to which the agreement applies.
+Page 21
+continued...
+BCD LOGISTICS LTD (REGISTERED NUMBER: 08951921)
+NOTES TO THE FINANCIAL STATEMENTS - continued
+FOR THE YEAR ENDED 30 JUNE 2025
+15.
+PROVISIONS FOR LIABILITIES
+2025
+2024
+£   
+£   
+Deferred tax
+Accelerated capital allowances
+1,128,278
+917,558
+Related Party loan provision
+1,350,000
+1,350,000
+2,478,278
+2,267,558
+=== page 24 ===
+Deferred
+Other
+tax
+provisions
+£   
+£   
+Balance at 1 July 2024
+917,558
+1,350,000
+Provided during year
+210,720
+-
+Balance at 30 June 2025
+1,128,278
+1,350,000
+During the year, there was a charge of £210,720 (2024 - credit of £51,335) for Deferred Tax.
+Related party loan provision has not been increased in the year and remains at £1,350,000. The provision is against 
+the connected company loan to JME Transport & Distribution Ltd and provides against the potential risk the loan is 
+not fully recovered.
+16.
+CALLED UP SHARE CAPITAL
+Allotted, issued and fully paid:
+Number:
+Class:
+Nominal
+2025
+2024
+value:
+£   
+£   
+50,000
+Ordinary
+£1
+50,000
+50,000
+21,428
+Ordinary A
+£1
+21,428
+21,428
+71,428
+71,428
+17.
+RESERVES
+Retained
+Share
+earnings
+premium
+Totals
+£   
+£   
+£   
+At 1 July 2024
+7,992,539
+8,572
+8,001,111
+Profit for the year 
+1,366,002
+1,366,002
+Dividends
+(
+1,608,485
+)
+(
+1,608,485
+)
+At 30 June 2025
+7,750,056
+8,572
+7,758,628
+=== page 25 ===
+Page 22
+continued...
+BCD LOGISTICS LTD (REGISTERED NUMBER: 08951921)
+NOTES TO THE FINANCIAL STATEMENTS - continued
+FOR THE YEAR ENDED 30 JUNE 2025
+18.
+CHARGES
+At the year end, HSBC Bank Plc and HSBC Invoice Finance (UK) Ltd hold charges over the assets of the company, 
+including fixed and floating charges and negative pledge, relating to an invoice discounting facility.
+The invoice discounting facility balance at the year end was £nil as the facility was closed 6th February 2025 (2024 
+- £1,401,598 Debtor). This balance is included within Other Debtors.
+19.
+RELATED PARTY DISCLOSURES
+During the year, the company entered into transactions with PMG Logistics Ltd; a related party by virtue of 
+common shareholders and directors. Transactions charged by PMG Logistics Ltd of £234,983 (2024: £246,925) and 
+transactions charged to PMG Logistics Ltd of £267,822 (2024: £371,527). At the balance sheet, the company was 
+owed £53,362 (2024: £23,546) from PMG Logistics Ltd, which was included in trade debtors and owed £12,014 
+(2024: £12,647) to PMG Logistics Ltd, which was included in trade creditors.
+During the year, the company entered into transactions with JME Transport & Distribution Ltd; a related party by 
+virtue of common shareholders and directors. Transactions charged by JME Transport & Distribution Ltd of 
+£119,536 (2024: £50,076) and transactions charged to JME Transport & Distribution Ltd of £529,160 (2024: 
+£425,870). At the balance sheet, the company was owed £122,335 (2024: £96,499) from JME Transport & 
+Distribution Ltd, which was included in trade debtors and owed £51,812 (2024: £2,045) to JME Transport & 
+Distribution Ltd, which was included in trade creditors.The company has made an interest free loan to JME 
+Transport & Distribution Ltd of £1,750,000 (2024: £1,750,000) which is included within Other Debtors and is 
+repayable on demand.Provision has been made against this loan for £1,350,000 (2024: £1,350,000).
+At the year end the company owed £72,092 (2024: £81,820) to key management personnel. The loans were made 
+on an interest free basis and are repayable on demand.
+Dividends paid during the year to the directors and their partners in respect of shares held in the company were 
+£1,608,485 (2024: £361,500).
+20.
+ULTIMATE CONTROLLING PARTY
+The ultimate controlling party is 
+Mr G W Bethel.
+Page 23

@@ -1,0 +1,19 @@
+CompanyNumber,CompanyName,filed,field,value,note
+10754572,HV ENERGY SYSTEMS LTD,2026-11-17,turnover,22347029,"Accounts cover 10 months (1 Jun 2025 to 31 Mar 2026, £18,622,524); scaled to 12 months"
+10754572,HV ENERGY SYSTEMS LTD,2026-11-17,operating_profit,6311615,10-month operating profit scaled to 12 months
+10754572,HV ENERGY SYSTEMS LTD,2026-11-17,ebitda,6581968,"10-month EBITDA £5,484,973 scaled to 12 months"
+10754572,HV ENERGY SYSTEMS LTD,2026-11-17,ebitda_basis,"Operating profit + D&A, 10-month period scaled to 12 months",
+08191027,RENDESCO LIMITED,2026-07-09,turnover,14922223,"Year to 31 Dec 2025 (P&L), read by hand; OCR missed it"
+08191027,RENDESCO LIMITED,2026-07-09,turnover_prior,7976105,P&L comparative
+08191027,RENDESCO LIMITED,2026-07-09,operating_profit,-1335439,Operating loss (P&L)
+08191027,RENDESCO LIMITED,2026-07-09,ebitda,-1335439,Operating loss; D&A not separately read (loss-making either way)
+08191027,RENDESCO LIMITED,2026-07-09,ebitda_basis,ESTIMATE: operating loss only (read by hand),
+04611637,ESM POWER LIMITED,2025-12-22,turnover,30912000,"11 months to 31 Mar 2025 (£28,336,000), scaled to 12 months"
+04611637,ESM POWER LIMITED,2025-12-22,turnover_prior,23546000,Year to 30 Apr 2024
+04611637,ESM POWER LIMITED,2025-12-22,operating_profit,-4795636,"11-month operating loss £4,396,000, scaled to 12 months"
+04611637,ESM POWER LIMITED,2025-12-22,ebitda,-4738909,"Operating loss + depreciation £52,000 (11 months), scaled to 12 months"
+04611637,ESM POWER LIMITED,2025-12-22,ebitda_basis,"Operating profit + D&A, 11-month period scaled to 12 months",
+11534385,LAST MILE INFRASTRUCTURE GROUP LIMITED,2026-12-17,turnover,195599000,Year to 31 Mar 2026
+11534385,LAST MILE INFRASTRUCTURE GROUP LIMITED,2026-12-17,turnover_prior,191948000,Year to 31 Mar 2025
+11534385,LAST MILE INFRASTRUCTURE GROUP LIMITED,2026-12-17,operating_profit,71425000,Year to 31 Mar 2026
+11534385,LAST MILE INFRASTRUCTURE GROUP LIMITED,2026-12-17,ebitda,98702000,Operating profit plus depreciation £19.9m and amortisation £7.4m; matches reported EBITDA

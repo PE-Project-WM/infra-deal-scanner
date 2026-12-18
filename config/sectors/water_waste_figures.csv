@@ -1,0 +1,30 @@
+CompanyNumber,CompanyName,filed,field,value,note
+04928476,FIRST MILE LIMITED,2026-08-24,turnover,54507638,Year to 31 Dec 2025 (P&L)
+04928476,FIRST MILE LIMITED,2026-08-24,turnover_prior,50543628,P&L comparative
+04928476,FIRST MILE LIMITED,2026-08-24,operating_profit,-1750789,Operating loss after non-recurring items (P&L)
+04928476,FIRST MILE LIMITED,2026-08-24,ebitda,3015202,"Reported: operating loss -1,750,789 + depreciation 3,885,811 + amortisation 880,180. The company states EBITDA before non-recurring items of £6.79m; non-recurring items are not detailed, so the reported figure is used"
+04928476,FIRST MILE LIMITED,2026-08-24,ebitda_basis,Operating profit + D&A (read by hand from the filing),
+04928476,FIRST MILE LIMITED,2026-08-24,net_assets,1674645,Balance sheet
+03734986,FUTURE INDUSTRIAL SERVICES LIMITED,2026-07-11,turnover,37412000,£000 (P&L); OCR missed the thousands
+03734986,FUTURE INDUSTRIAL SERVICES LIMITED,2026-07-11,turnover_prior,38185000,£000 comparative
+03734986,FUTURE INDUSTRIAL SERVICES LIMITED,2026-07-11,operating_profit,2329000,£000 (P&L)
+03734986,FUTURE INDUSTRIAL SERVICES LIMITED,2026-07-11,ebitda,4359000,"Operating profit 2,329 + depreciation of owned assets 1,904 + amortisation 126 (£000); right-of-use depreciation 1,699 left out, as for other companies"
+03734986,FUTURE INDUSTRIAL SERVICES LIMITED,2026-07-11,ebitda_basis,Operating profit + D&A (read by hand from the filing),
+03734986,FUTURE INDUSTRIAL SERVICES LIMITED,2026-07-11,net_assets,14557000,£000 balance sheet
+14772284,HICKLING HOLDINGS LIMITED,2026-06-29,turnover,14765830,"Accounts cover 17 months to 31 Aug 2025 (£20,918,259); scaled to 12 months so growth compares like with like"
+14772284,HICKLING HOLDINGS LIMITED,2026-06-29,ebitda,1472687,"Operating profit for 17 months (£2,086,306), scaled to 12 months; no D&A found"
+14772284,HICKLING HOLDINGS LIMITED,2026-06-29,operating_profit,1472687,Scaled to 12 months
+14772284,HICKLING HOLDINGS LIMITED,2026-06-29,ebitda_basis,"ESTIMATE: operating profit only, 17-month period scaled to 12 months",
+NI020460,MCALLISTER BROS LIMITED,2026-08-12,turnover,40166797,"Accounts cover 16 months (1 Sep 2024 to 31 Dec 2025, £53,555,729); scaled to 12 months so growth compares with the prior 12-month year"
+NI020460,MCALLISTER BROS LIMITED,2026-08-12,operating_profit,4083867,"16-month operating profit £5,445,156, scaled to 12 months"
+NI020460,MCALLISTER BROS LIMITED,2026-08-12,ebitda,5540792,"16-month EBITDA £7,387,722 (operating profit + D&A), scaled to 12 months"
+NI020460,MCALLISTER BROS LIMITED,2026-08-12,ebitda_basis,"Operating profit + D&A, 16-month period scaled to 12 months",
+01886862,P A WRIGHT & SONS LIMITED,2025-12-19,ebitda,12842072,"Group operating profit 9,795,006 + depreciation of owned assets 1,583,636 + assets under finance leases 1,463,430 (year to 31 Mar 2025)"
+01886862,P A WRIGHT & SONS LIMITED,2025-12-19,ebitda_basis,Operating profit + D&A (read by hand from the group accounts),
+SC683607,SHARP GROUP LTD,2025-12-22,ebitda,5430784,"Group operating profit 4,161,533 + depreciation 1,269,251 (year to 30 Apr 2025)"
+SC683607,SHARP GROUP LTD,2025-12-22,ebitda_basis,Operating profit + D&A (read by hand from the group accounts),
+10090444,ASH GROUP (UK) LIMITED,2026-12-17,turnover,63289933,Year to 31 Mar 2026 (strategic report KPIs)
+10090444,ASH GROUP (UK) LIMITED,2026-12-17,turnover_prior,55778795,Year to 31 Mar 2025
+10090444,ASH GROUP (UK) LIMITED,2026-12-17,operating_profit,8558659,Year to 31 Mar 2026
+10090444,ASH GROUP (UK) LIMITED,2026-12-17,ebitda,13172474,EBITDA as reported in the strategic report (operating profit plus depreciation charges in the cash flow gives £13.33m)
+10090444,ASH GROUP (UK) LIMITED,2026-12-17,cash,8345328,At 31 Mar 2026
