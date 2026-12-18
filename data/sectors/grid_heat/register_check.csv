@@ -1,0 +1,42 @@
+rank,CompanyName,CompanyNumber,flags,status,period_start,period_end,period_months,latest_accounts_filed,controllers
+1,GLOBAL SUBSTATION SOLUTIONS LIMITED,05727574,,active,2024-04-01,2025-03-30,12.0,2026-04-30,no-individual-or-entity-with-signficant-control
+2,AVIDETY LTD,09112352,,active,2024-08-01,2025-07-31,12.0,2026-04-30,3 individual(s)
+3,PRESTIGE PIPELAYING JV LTD,12334803,,active,2024-12-01,2025-11-30,12.0,2026-08-24,Prestige Pipelaying Holdings Ltd
+4,SINEWAVE ENERGY SOLUTIONS LIMITED,09585850,"we say owned by individuals, but the register shows a company in control",active,2024-06-01,2025-05-31,12.0,2026-01-29,Amplitude Bidco Limited
+5,HV ENERGY SYSTEMS LTD,10754572,"latest accounts cover 10 months (2025-06-01 to 2026-03-31): turnover and profit are not a 12-month year, so growth and size need scaling",active,2025-06-01,2026-03-31,10.0,2026-11-17,Rsk Environment Limited
+6,INFRASTRUCTURE GATEWAY LIMITED,04546642,,active,2024-04-01,2025-03-31,12.0,2026-08-24,The Gateway Group Of Companies Limited
+7,FERNS GROUP LIMITED,09415041,,active,2024-06-01,2025-05-31,12.0,2026-02-26,3 individual(s)
+8,AMEON UTILITIES (GROUP) LIMITED,13179183,"we say owned by individuals, but the register shows a company in control",active,2024-04-01,2025-03-31,12.0,2025-12-18,Ameon Utilities Group (2024) Limited
+9,C. & P. ENGINEERING SERVICES LIMITED,01140574,"we say owned by individuals, but the register shows a company in control",active,2025-01-01,2025-12-31,12.0,2026-11-26,C. & P. Group Holdings Limited
+10,LAST MILE INFRASTRUCTURE GROUP LIMITED,11534385,newer accounts filed 2026-12-17 than the ones ranked (2025-12-15),active,2025-04-01,2026-03-31,12.0,2026-12-17,Last Mile Infrastructure Holdco2 Limited
+11,FIELD SYSTEMS DESIGNS HOLDINGS LIMITED,03626335,,active,2024-06-01,2025-05-31,12.0,2026-03-03,Fsd Group Limited
+12,AES SMART METERING LTD,08568952,,active,2024-12-01,2025-11-30,12.0,2026-11-27,4 individual(s)
+13,ESP UTILITIES GROUP LIMITED,02612105,,active,2025-01-01,2025-12-31,12.0,2026-09-16,Zoom Gas Pipelines Limited
+14,UK POWER NETWORKS SERVICES (CONTRACTING) LIMITED,02228168,,active,2025-04-01,2026-03-31,12.0,2026-08-19,Uk Power Networks Services Holdings Limited
+15,INDIGO PIPELINES HOLDCO 1 LIMITED,08998658,,active,2025-04-01,2026-03-31,12.0,2026-08-09,Edingho Bidco Limited
+16,NATIONAL GRID INTERCONNECTORS LIMITED,03385525,,active,2025-04-01,2026-03-31,12.0,2026-08-21,National Grid Holdings One Plc
+17,LEEP ELECTRICITY NETWORKS LIMITED,06684589,,active,2025-04-01,2026-03-31,12.0,2026-10-15,Leep Utilities Electricity Limited
+18,TRANSMISSION CAPITAL SERVICES LIMITED,07164386,,active,2025-01-01,2025-12-31,12.0,2026-04-15,Transmission Capital Partners Holdings Limited
+19,H&MV ENGINEERING SERVICES LIMITED,12164983,1 charge(s) created since 2026-06-21,active,2025-01-01,2025-12-31,12.0,2026-09-15,Ohms Ukco Limited
+20,UNIPER UK GAS LIMITED,02436332,,active,2025-01-01,2025-12-31,12.0,2026-08-04,Uniper Uk Limited
+21,NATIONAL GRID NORTH SEA LINK LIMITED,08082344,,active,2025-04-01,2026-03-31,12.0,2026-08-21,National Grid Interconnector Holdings Limited
+22,ERSA TWO LIMITED,13813223,,active,2025-01-01,2025-12-31,12.0,2026-04-12,Ersa Three Limited
+23,NATIONAL GRID IFA 2 LIMITED,09129992,,active,2025-04-01,2026-03-31,12.0,2026-08-20,National Grid Interconnector Holdings Limited
+24,CLARKSON EVANS GROUP LIMITED,13925034,1 charge(s) created since 2026-06-21,active,2024-10-01,2025-09-30,12.0,2026-10-06,no-individual-or-entity-with-signficant-control
+25,IPSUM POWER (PRIVATE NETWORKS) LIMITED,04051023,,active,2025-01-01,2025-12-31,12.0,2026-10-06,Ipsum Utilities Limited
+26,EXCALON LIMITED,04450846,,active,2024-10-01,2025-09-30,12.0,2025-12-24,Excalon Holdings Limited
+27,MURPHY POWER NETWORKS LIMITED,11101645,,active,2025-01-01,2025-12-31,12.0,2026-08-06,J. Murphy & Sons Limited
+28,TOTAL UTILITY CONNECTIONS LTD,07655073,,active,2024-01-01,2024-12-31,12.0,2025-09-18,2 individual(s)
+29,HVSS GROUP LIMITED,13198327,,active,2025-04-01,2026-03-31,12.0,2026-11-27,M Group Energy (Network Infrastructure) Limited; 1 individual(s)
+30,BASINGSTOKE TOPCO LIMITED,13935953,,active,2025-04-01,2026-03-31,12.0,2026-07-10,no-individual-or-entity-with-signficant-control
+31,GWYNT Y MOR OFTO HOLDINGS LIMITED,08796189,,active,2025-04-01,2026-03-31,12.0,2026-10-27,Equitix Capital Eurobond 7 Limited; Equitix Transmission 2 Limited
+32,KEMSLEY CHP LIMITED,10082985,,active,2025-01-01,2025-12-31,12.0,2026-09-29,E.On Se
+33,NORPOWER LTD.,SC258471,,active,2025-01-01,2025-12-31,12.0,2026-09-18,Vinci Energies Uk Holding Limited
+34,ELECLINK LIMITED,07595420,,active,2025-01-01,2025-12-31,12.0,2026-09-29,Get Elec Limited
+35,UK POWER NETWORKS SERVICES (COMMERCIAL) LIMITED,02965182,,active,2025-04-01,2026-03-31,12.0,2026-08-20,Uk Power Networks Services (Asset Management) Limited
+36,WINGATE LIMITED,05168477,,active,2024-10-01,2025-09-30,12.0,2026-02-06,1 individual(s)
+37,KEMADA LIMITED,06654928,,active,2024-10-01,2025-09-30,12.0,2025-12-24,K M D Holdings Limited
+38,WINNINGTON CHP LIMITED,08568552,,active,2025-04-01,2026-03-31,12.0,2026-11-24,Tata Chemicals Europe Limited
+39,MATRIX NETWORKS GROUP LIMITED,11227977,,active,2025-04-01,2026-03-31,12.0,2026-11-13,Taranis Bidco Limited
+40,DEKA ENERGY ASSOCIATES LIMITED,08876169,,active,2025-01-01,2025-12-31,12.0,2026-09-11,Equitix Rory Limited
+41,INTEGRATED UTILITY SERVICES LIMITED,02964844,,active,2025-01-01,2025-12-31,12.0,2026-10-06,Northern Electric Plc

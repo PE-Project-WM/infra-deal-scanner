@@ -13,3 +13,7 @@ CompanyNumber,CompanyName,filed,field,value,note
 04611637,ESM POWER LIMITED,2025-12-22,operating_profit,-4795636,"11-month operating loss £4,396,000, scaled to 12 months"
 04611637,ESM POWER LIMITED,2025-12-22,ebitda,-4738909,"Operating loss + depreciation £52,000 (11 months), scaled to 12 months"
 04611637,ESM POWER LIMITED,2025-12-22,ebitda_basis,"Operating profit + D&A, 11-month period scaled to 12 months",
+11534385,LAST MILE INFRASTRUCTURE GROUP LIMITED,2026-12-17,turnover,195599000,Year to 31 Mar 2026
+11534385,LAST MILE INFRASTRUCTURE GROUP LIMITED,2026-12-17,turnover_prior,191948000,Year to 31 Mar 2025
+11534385,LAST MILE INFRASTRUCTURE GROUP LIMITED,2026-12-17,operating_profit,71425000,Year to 31 Mar 2026
+11534385,LAST MILE INFRASTRUCTURE GROUP LIMITED,2026-12-17,ebitda,98702000,Operating profit plus depreciation £19.9m and amortisation £7.4m; matches reported EBITDA
