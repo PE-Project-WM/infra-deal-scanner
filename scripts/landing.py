@@ -144,7 +144,7 @@ def build(data):
     def provisional(k):
         sec = PROV.get(k)
         p_ = f'{ROOT}/data/sectors/{sec}/ranking_provisional.csv' if sec else ''
-        if not sec or sec not in SITE.get('provisional_sectors', []) or not os.path.exists(p_):
+        if not sec or sec not in SITE.get('provisional_sectors', []) + SITE.get('ranked_sectors', []) or not os.path.exists(p_):
             return None
         import pandas as pd
         R_ = pd.read_csv(p_, dtype={'CompanyNumber': str})
@@ -188,8 +188,9 @@ def build(data):
                        f'<span>{e(band(r))}</span></li>' for _, r in top.iterrows())
         asof = date.fromisoformat(str(R_['scored_on'].iloc[0])[:10]).strftime('%-d %b %Y') if 'scored_on' in R_ else ''
         return (f'<p class="sx-sum">{len(R_)} companies ranked, {real} of them realistic targets (owned by individuals, a sponsor or a UK holding company). '
-                f'Provisional: deep-pass checks on the leaders, the same method as digital.</p>'
-                f'<div class="sg-bar" aria-hidden="true">{bar}</div><p class="sg-note">{e(key)}</p>'
+                + ('Figures and owners of the top 50 checked by hand against the filings and the live register; refreshed weekly.</p>'
+                   if sec in SITE.get('ranked_sectors', []) else 'Provisional: deep-pass checks on the leaders, the same method as digital.</p>')
+                + f'<div class="sg-bar" aria-hidden="true">{bar}</div><p class="sg-note">{e(key)}</p>'
                 f'<p class="sx-lbl">Top 10 · value band is a guide to enterprise value, not a price</p><ol class="sx-list sx-top">{rows}</ol>'
                 f'<p class="sg-note">Ranked {e(asof)}. Figures, owners and the full list are in the portal.</p>')
 
@@ -197,8 +198,8 @@ def build(data):
     for i, (k, nm, short, st, subs) in enumerate(SECTORS5):
         live = subs is None
         if not live and provisional(k) is not None:
-            st = 'Ranked, provisional'
-        tiles.append(f'<button type="button" role="tab" class="sx-t{" sx-live" if live else ""}" id="sx-t-{k}" aria-controls="sx-p-{k}" '
+            st = 'Ranked' if PROV.get(k) in SITE.get('ranked_sectors', []) else 'Ranked, provisional'
+        tiles.append(f'<button type="button" role="tab" class="sx-t{" sx-live" if live or PROV.get(k) in SITE.get('ranked_sectors', []) else ""}" id="sx-t-{k}" aria-controls="sx-p-{k}" '
                      f'aria-selected="{"true" if i == 0 else "false"}" tabindex="{0 if i == 0 else -1}">'
                      f'<span class="sx-i">{svg(k, 30)}</span><span class="sx-n"><span class="sx-long">{e(nm)}</span><span class="sx-short">{e(short)}</span></span>'
                      f'<span class="sx-pill">{e("Ranked" if live else st)}</span></button>')
@@ -216,9 +217,13 @@ def build(data):
                       f'<button type="button" class="sx-x" aria-label="Close {e(nm)}"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l5-5 5 5"/></svg></button></div>'
                       f'{body}</div>')
     sub_links = ''.join(tiles)
-    prov_names = [nm for k, nm, short, st, subs in SECTORS5[1:] if provisional(k) is not None]
+    ranked_names = ['Digital'] + [nm.lower() for k, nm, short, st, subs in SECTORS5[1:] if PROV.get(k) in SITE.get('ranked_sectors', []) and provisional(k) is not None]
+    prov_names = [nm for k, nm, short, st, subs in SECTORS5[1:] if PROV.get(k) in SITE.get('provisional_sectors', []) and provisional(k) is not None]
     nxt = next((nm for k, nm, short, st, subs in SECTORS5[1:] if provisional(k) is None and st == 'Next'), None)
-    sectors_lead = ('Our analysis across five UK infrastructure sectors. Digital is ranked now'
+    # 'Digital, and water and waste, are ranked now' (sector names themselves contain 'and')
+    sectors_lead = ('Our analysis across five UK infrastructure sectors. '
+                    + (ranked_names[0] + ' is' if len(ranked_names) == 1 else ', '.join(ranked_names[:-1]) + ', and ' + ranked_names[-1] + ', are')
+                    + ' ranked now'
                     + (f', and {" and ".join(n.lower() for n in prov_names)} provisionally' if prov_names else '')
                     + (f'; {nxt.lower()} is next.' if nxt else '.'))
     later = ''.join(panels)
