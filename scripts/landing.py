@@ -195,11 +195,12 @@ def build(data):
                 f'<p class="sg-note">Ranked {e(asof)}. Figures, owners and the full list are in the portal.</p>')
 
     tiles, panels = [], []
+    ranked_set = set(SITE.get('ranked_sectors', []))
     for i, (k, nm, short, st, subs) in enumerate(SECTORS5):
         live = subs is None
         if not live and provisional(k) is not None:
             st = 'Ranked' if PROV.get(k) in SITE.get('ranked_sectors', []) else 'Ranked, provisional'
-        tiles.append(f'<button type="button" role="tab" class="sx-t{" sx-live" if live or PROV.get(k) in SITE.get('ranked_sectors', []) else ""}" id="sx-t-{k}" aria-controls="sx-p-{k}" '
+        tiles.append(f'<button type="button" role="tab" class="sx-t{" sx-live" if live or PROV.get(k) in ranked_set else ""}" id="sx-t-{k}" aria-controls="sx-p-{k}" '
                      f'aria-selected="{"true" if i == 0 else "false"}" tabindex="{0 if i == 0 else -1}">'
                      f'<span class="sx-i">{svg(k, 30)}</span><span class="sx-n"><span class="sx-long">{e(nm)}</span><span class="sx-short">{e(short)}</span></span>'
                      f'<span class="sx-pill">{e("Ranked" if live else st)}</span></button>')
