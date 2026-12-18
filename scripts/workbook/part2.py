@@ -48,12 +48,13 @@ def _company(num, name, fy, src, note):
                 note=note)
 
 
-COS = [_company(*p) for p in PICK]
+COS = [_company(*p) for p in PICK] if _os.environ.get('SECTOR', 'digital') == 'digital' else []   # other sectors set COS themselves (sector_build.py)
 YEARS = 5
 
-def build_assumptions(wb):
+def build_assumptions(wb, overrides=None):
     ws = wb.create_sheet('Assumptions')
     title(ws, 'Valuation assumptions (blue = input, yellow = key lever)', 'Change any blue cell and the Valuation sheet recalculates. Every figure has a source or a stated reason.')
+    overrides = overrides or {}   # label -> (value, reason) for another sector
     rows = [
         ('Price range (EV / EBITDA)', None, None, None),
         ('Default price range: low', 6.0, '0.0"x"', 'Repeat-revenue services: Gamma traded at about 6x before its bid; UK private deals under £250m median 6.2x (H1 2025). Each company has its own range on the Models sheet.'),
@@ -79,6 +80,7 @@ def build_assumptions(wb):
         ('Target IRR (hurdle)', 0.20, PCT, 'Assumption: typical lower mid-market buyout hurdle.'),
         ('Minimum interest cover', 2.5, '0.0"x"', 'Assumption: (EBITDA - capex - tax) / interest; below this lenders push back.'),
     ]
+    rows = [(lab, overrides[lab][0] if lab in overrides else val, fmt, overrides[lab][1] if lab in overrides else why) for lab, val, fmt, why in rows]
     for i, (lab, val, fmt, why) in enumerate(rows, 4):
         a = ws.cell(row=i, column=2, value=lab)
         if val is None:
@@ -226,9 +228,9 @@ def build_models(wb):
         ws.column_dimensions[c].width = 12
     return out
 
-def build_valuation(wb, out):
+def build_valuation(wb, out, sub=None, notes_override=None):
     ws = wb.create_sheet('Valuation', 1)
-    title(ws, 'Valuation check: the three realistic mid-market targets (illustrative)', 'VEA, Clarus and Beacon: the top-ten companies a mid-market buyer could approach today. Price range, DCF and a buyout (LBO) check, in £m. Links to Models and Assumptions; nothing is typed in here.')
+    title(ws, 'Valuation check: the three realistic mid-market targets (illustrative)', sub or 'VEA, Clarus and Beacon: the top-ten companies a mid-market buyer could approach today. Price range, DCF and a buyout (LBO) check, in £m. Links to Models and Assumptions; nothing is typed in here.')
     hdr = ['Company', 'Turnover (£m)', 'Adj. EBITDA (£m)', 'Adj. margin', 'Net debt (£m)', 'EV at low (£m)', 'EV at middle (£m)', 'EV at high (£m)',
            'DCF EV (£m)', 'DCF EV / EBITDA', 'Buyout IRR', 'Buyout MOIC', 'Lowest interest cover', 'Max entry multiple for hurdle', 'Verdict']
     header_row(ws, 4, hdr)
@@ -249,6 +251,7 @@ def build_valuation(wb, out):
              'Buyout IRR and MOIC: buy at the middle multiple with senior debt (2.5x EBITDA for contractors, 3.0x for services), repay debt from cash flow, sell after 5 years at the same multiple.',
              'Max entry multiple for hurdle: the highest price (EV / EBITDA) at which the buyout still earns the target IRR. Compare it with the price range.',
              'Illustrative only: projections are simple percentage assumptions, not management forecasts. Public data only; not investment advice.']
+    notes = notes_override or notes
     for i, t in enumerate(notes, 11):
         ws.cell(row=i, column=1, value=t).font = font(size=9, color='595959')
     for i, w in enumerate([24, 11, 11, 10, 11, 11, 11, 13, 11, 11, 10, 10, 12, 14, 28], 1):

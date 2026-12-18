@@ -1,0 +1,66 @@
+sector,target,deal_number,buyer_type,found_name,found_number,sic_codes,in_sector_codes
+grid_heat,Equans UK district heating & cooling portfolio (12 networks; 432MW heat),06307742,sponsor,EAST LONDON ENERGY LIMITED,06307742,35110 35140 35300,True
+grid_heat,Pinnacle Power (heat networks incl. Greenwich Peninsula),,sponsor,PINNACLE POWER SOLUTIONS LIMITED,14963156,43210,True
+grid_heat,Vattenfall Heat UK (renamed Tendrel),,sponsor,,,,
+grid_heat,Rendesco (heat network platform; majority stake),,sponsor,RENDESCO LIMITED,08191027,71121,False
+grid_heat,ThamesWey Central Milton Keynes (heat and private electricity network),,sponsor platform,,,,
+grid_heat,Vattenfall Networks (IDNO),,sponsor platform,,,,
+grid_heat,Aurora Utilities (IDNO; controlling stake),,sponsor,AURORA UTILITIES (ELECTRICITY) LIMITED,14668032,42220 70229,True
+grid_heat,Moray East OFTO,,sponsor,TC MORAY EAST OFTO LIMITED,13992749,35120,True
+grid_heat,Moray East OFTO (49% of INPP holding; secondary),,sponsor,TC MORAY EAST OFTO LIMITED,13992749,35120,True
+grid_heat,ScottishPower smart meters business (2.7m meters),,sponsor,,,,
+grid_heat,National Grid Smart (meter asset provider),,sponsor platform,NATIONAL GRID PLC,04031152,70100,False
+grid_heat,Hornbill (ICP / HV-LV contractor),,sponsor platform,OCU HORNBILL GROUP LIMITED,13296183,32990,False
+grid_heat,ESM Power (grid connections; £25.5m revenue),,trade,ESM POWER LIMITED,04611637,43210,True
+grid_heat,Excalon Holdings (HV/EHV contractor),04450846,trade,EXCALON HOLDINGS LIMITED,15509906,64203,False
+grid_heat,HVSS (HV connections; £48m turnover),,sponsor platform,HVSS GROUP LIMITED,13198327,64209,False
+grid_heat,Avove (power and water contractor; £227m revenue),,sponsor,AVOVE LIMITED,02578069,82990,False
+grid_heat,Pod Point (EV charging; £52.9m revenue),,trade,POD POINT GROUP HOLDINGS LIMITED,12431376,70100,False
+grid_heat,Mer UK public charging network,,sponsor platform,,,,
+water_waste,Future Industrial Services (hazardous/industrial waste),03734986,sponsor platform,FUTURE INDUSTRIAL SERVICES LIMITED,03734986,39000 81299,True
+water_waste,Enva (specialist waste and resource recovery),,sponsor,ENVA BATTERY RECYCLING LIMITED,06431208,38110,True
+water_waste,"Urbaser UK (EfW, composting, MRF, landfill)",,trade,,,,
+water_waste,Last Mile Infrastructure (50%; owns Icosa Water NAV),,sponsor,LAST MILE INFRASTRUCTURE GROUP LIMITED,11534385,64301,False
+water_waste,Cumbria Waste Group (majority stake),02665973,sponsor,CUMBRIA WASTE MANAGEMENT LTD.,02665973,38210,True
+water_waste,Renewi UK Municipal (5 residual waste PFI contracts),,sponsor platform,,,,
+water_waste,Aqua Operations (water/wastewater O&M),,trade,AQUA OPERATIONS LIMITED,12730099,96090,False
+water_waste,JLEN anaerobic digestion portfolio (51% of 6 plants),,sponsor platform,,,,
+water_waste,BGEN (water/utility MEICA contractor; £225m sales),,sponsor platform,BGEN LIMITED,10946823,64209,False
+water_waste,Keenan Recycling (food waste),,sponsor platform,KEENAN (RECYCLING) LIMITED,SC254053,38210,True
+water_waste,First Mile (commercial waste; c.£50m sales),04928476,sponsor,FIRST MILE LIMITED,04928476,38110,True
+water_waste,Glanville Environmental (drainage/civils),,sponsor platform,,,,
+water_waste,Peter Duffy Ltd (water civils),01051852,trade,PETER DUFFY LIMITED,01051852,42210 42990,True
+water_waste,Cumbria Waste Group,02665973,trade,CUMBRIA WASTE MANAGEMENT LTD.,02665973,38210,True
+water_waste,"ESG / ECS Engineering Services (water civils, M&E)",,trade,,,,
+water_waste,Vertase (remediation),03944198,sponsor platform,VERTASE LIMITED,03944198,39000,True
+water_waste,"Avove (water, wastewater and power contractor; £227m sales)",,sponsor,AVOVE LIMITED,02578069,82990,False
+transport,Intelli-Park (parking management),,sponsor,INTELLI-PARK LIMITED,14607810,52219 82990,True
+transport,Britannia Parking,,trade,BRITANNIA PARKING LIMITED,03175808,99999,False
+transport,National Car Parks business (out of administration),,trade,,,,
+transport,London Southend Airport (82.5%),,sponsor,LONDON SOUTHEND AIRPORT COMPANY LIMITED,02881745,51101 52103 82990,True
+transport,"Regional & City Airports (Exeter, Bournemouth, Norwich)",,sponsor,REGIONAL & CITY AIRPORTS LIMITED,08009760,52230,True
+transport,Leeds Bradford Airport and 49% of Newcastle Airport (51% of holdco),,trade,LEEDS BRADFORD AIRPORT LIMITED,02065958,51101,False
+transport,Port of Nigg,,trade,GLOBAL ENERGY RESOURCES INTERNATIONAL HOLDING LIMITED,10371052,99999,False
+transport,Solent Gateway (Marchwood Port),09370825,trade,SOLENT GATEWAY LIMITED,09370825,52220 52241,True
+transport,Ports of Fleetwood and Silloth,,trade,,,,
+transport,HES Humber Bulk Terminal,,trade,,,,
+transport,Dragon LNG terminal (50%),,trade,DRAGON LNG LIMITED,04562711,35210,False
+transport,Coatbridge Rail Terminal,,trade,,,,
+transport,Keltbray Infrastructure Services (rail and energy networks),,sponsor,,,,
+transport,Linbrooke Services rail business (£54m turnover),,sponsor platform,,,,
+transport,1stinrail (track renewal),,trade,,,,
+transport,Octavius Infrastructure (road and rail civils),10735268,trade,OCTAVIUS INFRASTRUCTURE LTD.,10735268,41201 42110 43290,True
+transport,Mason Street Furniture (highways; £61m turnover),,trade,MASON STREET FURNITURE LTD,07704832,43999,False
+transport,Babcock UK rail business (£116m turnover),,trade,,,,
+transport,Wild Water Group (cold stores),,sponsor,WILD WATER COLD STORAGE LTD,11435002,52103,True
+transport,McCulla Ireland (cold storage),,sponsor platform,MCCULLA (IRELAND) LIMITED,NI015613,49410,False
+social,Queen Alexandra Hospital PFI (Portsmouth),,sponsor,ALEXANDRA COURT (QUEEN'S WALK) MANAGEMENT COMPANY LIMITED,03209257,98000,False
+social,Bradford BSF Phase 1 and Phase 2,,,,,,
+social,Oxford John Radcliffe Hospital; Queen's Hospital Romford; South Ayrshire Schools; PSBP North East (portfolio),,sponsor,THE HOSPITAL COMPANY (OXFORD JOHN RADCLIFFE) LIMITED,04868478,86101,False
+social,Javelin Park energy from waste (Gloucestershire),,trade,UBB WASTE (ESSEX) LIMITED,07984024,38210,False
+social,Merseyside energy from waste PFI,,sponsor,MERSEYSIDE ENERGY RECOVERY HOLDINGS LTD,07983197,70100,False
+social,"Seven BSF projects (Barking & Dagenham, Barnsley x3, Cambridgeshire, Derbyshire, Essex)",,sponsor,,,,
+social,Southmead Hospital; Pinderfields and Pontefract Hospitals; four LIFT projects; Edinburgh Schools (portfolio),,sponsor,,,,
+social,"Five street lighting PFIs, a road concession, a biomass plant, three OFTOs (portfolio)",,sponsor,,,,
+social,Gateshead Schools PPP; Redcar Primary Care Hospital PPP; City of Glasgow College PPP,,sponsor,,,,
+social,"Nine London BSF projects (Ealing, Islington, Southwark, Lewisham)",,sponsor,,,,

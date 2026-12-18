@@ -1,0 +1,326 @@
+{
+  "hard_stops": {
+    "company_status": [
+      "Active"
+    ],
+    "allowed_company_types": [
+      "Private Limited Company",
+      "Public Limited Company"
+    ],
+    "exclude_if_listed": true,
+    "accounts_categories_allowed": [
+      "FULL",
+      "GROUP",
+      "MEDIUM"
+    ],
+    "min_years_since_incorporation": 3,
+    "country": "United Kingdom"
+  },
+  "size_band_gbp": {
+    "turnover_min": 10000000,
+    "turnover_max": 250000000,
+    "note": "Turnover comes from filed accounts in a later step; the bulk company file has no financials."
+  },
+  "sector_gate": {
+    "ranked_if_relevance_in": [
+      "IN",
+      "ADJACENT"
+    ],
+    "otherwise": "Listed separately as needing a sector check, not ranked"
+  },
+  "fit_scores": {
+    "IN": 1.0,
+    "ADJACENT": 0.6
+  },
+  "scoring_weights": {
+    "revenue_visibility": 20,
+    "growth": 15,
+    "strategy_fit": 15,
+    "size_fit": 15,
+    "margin_quality": 20,
+    "balance_sheet": 15
+  },
+  "default_type": "recurring_services",
+  "small_ebitda_threshold_gbp": 3000000,
+  "small_ebitda_discount": 0.5,
+  "growth_scale": {
+    "floor": -0.1,
+    "full_marks": 0.15,
+    "_rule": "Score 0 at -10% a year or worse, rising in a straight line to 1 at +15% a year or better. Zero growth scores 0.4."
+  },
+  "contract_life_full_marks_years": 15,
+  "building_list": {
+    "_rule": "Network owners with EBITDA at or below zero are not dropped: they go on a separate list (still building), shown with sales, growth, losses and funding, because buyers price them on the network (premises, sites, MW), not on EBITDA.",
+    "types": [
+      "network_owner"
+    ]
+  },
+  "accessibility": {
+    "Founder or family-owned": "High: privately owned by individuals, direct approach possible",
+    "Founder-led, minority investor": "Medium-High: founder-led with a long-held minority investor, so an exit may be due",
+    "Likely sponsor-owned (check)": "Medium: sponsor-owned, sale timing depends on hold year",
+    "UK group, owner-managed": "Medium: owned via a UK holding company",
+    "Employee-owned (EOT)": "Low: employee-owned, rarely for sale",
+    "Foreign parent, founder group": "Low-Medium: UK arm of an overseas founder group, carve-out needed",
+    "Part of a larger group": "Low: part of a larger UK group, buyable only as a carve-out",
+    "Foreign-owned subsidiary": "Low: UK arm of a foreign group, buyable only as a carve-out",
+    "Sponsor-owned, recent entry": "Low: sponsor bought in the last 2 years, unlikely to sell soon",
+    "Unknown": "Check: ownership not found",
+    "Fund-owned project company": "Medium: project company held by infrastructure investors; stakes trade between funds",
+    "Recently sold": "Low: changed hands in the last 2 years, unlikely to sell soon"
+  },
+  "confidence": {
+    "_rule": "How far the inputs can be trusted. Shown beside the score, never added to it. Points start from where the figures came from, then move for history, gaps and fit. High at 0.85 or more, Medium at 0.6 or more, otherwise Low.",
+    "source": {
+      "tagged": 1.0,
+      "checked_against_filing": 0.9,
+      "confirmed_by_two_filings": 0.85,
+      "text_unchecked": 0.6,
+      "ocr_unchecked": 0.5
+    },
+    "three_years_read": 0.05,
+    "one_year_only": -0.15,
+    "ebitda_estimated": -0.2,
+    "missing_item": -0.05,
+    "revenue_mix_estimated": -0.05,
+    "adjacent": -0.1,
+    "high": 0.85,
+    "medium": 0.6
+  },
+  "_about": "Thesis settings for one sector (first pass, Dec 2026). Same scoring method and weights as digital (v4); only the universe, the sector calls and the business types differ. Scores are provisional: no figures checked by hand, one year of accounts read, no deal history yet. Run with SECTOR=grid_heat scripts/first_pass.py.",
+  "sector": "grid_heat",
+  "sub_sector": "UK grid and heat (energy transition, first pass)",
+  "version": "2026-12-15",
+  "method_version": "v4-first-pass (15 Dec 2026): digital v4 scoring applied to a new sector, provisional",
+  "scope": "Heat networks, last-mile electricity (connections, independent distribution and transmission networks), grid-deferral batteries under network contracts. Generation and smart-grid software are left out of this sector (confirmed by William, 16 Dec 2026). Batteries only where income is contracted with a network operator or under long-term contract (William, 16 Dec 2026).",
+  "business_types": {
+    "_rule": "Each company gets one type (config/business_type.csv, else the default for its sector below). The type sets the size sweet spot, what counts as a good margin, how much debt is comfortable, the price range and the debt a buyer would raise.",
+    "network_owner": {
+      "label": "Network owner",
+      "about": "Owns the network or site and earns from access to it: fibre networks, towers, data centres, owned wifi networks.",
+      "ebitda_sweet_spot_gbp": [
+        3000000,
+        20000000
+      ],
+      "ebitda_min_useful_gbp": 1000000,
+      "ebitda_upper_fade_to_gbp": 40000000,
+      "margin_full_marks": 0.5,
+      "net_debt_comfort_x": 5.0,
+      "visibility_default": 0.8,
+      "price_range": {
+        "low": 10.0,
+        "mid": 13.0,
+        "high": 17.0,
+        "why": "Owners of electricity and heat networks (IDNOs, private wire, heat networks, interconnector and OFTO stakes): UK regulated distribution sold at 10.6x EBITDA (Electricity North West to Iberdrola, Aug 2024) and about 10-12x (UK Power Networks to Engie, Feb 2026); listed National Grid and SSE trade at 11-13x; large European heat platforms at 18-19.5x (Idex, Coriance) and index-linked meter owners at 20x (Smart Metering Systems to KKR, 2023). Small UK targets sit below the scaled platforms; no UK IDNO deal published its price. Early-stage heat networks: cross-check at about £0.60m per MW of heat (Equans' 12 UK networks, EV about £260m, 2023). Grid and heat deep pass, 17 Dec 2026.",
+        "sources": [
+          "https://iberdrola.com/press-room/news/detail/iberdrola-acquires-5-billion-valued-electricity-north-west-in-the-uk",
+          "https://en.newsroom.engie.com/news/engie-announces-the-acquisition-of-uk-power-networks-uk-s-best-in-class-electricity-distribution-network-42503-314df.html",
+          "https://www.lse.co.uk/rns/recommended-cash-acquisition-qfdfg5iz6q4x7ac.html",
+          "https://ionanalytics.com/insights/infralogic/idexs-value-nearly-tripled-in-antins-exit-to-jpmam/",
+          "https://echanges.dila.gouv.fr/OPENDATA/AMF/MKW/2023/09/FCMKW119899_20230918.pdf"
+        ]
+      },
+      "debt_turns": 5.5,
+      "hurdle_irr": 0.12
+    },
+    "recurring_services": {
+      "label": "Recurring services",
+      "about": "Sells services that repeat under contract or by subscription: managed networks, business connectivity, cloud communications.",
+      "ebitda_sweet_spot_gbp": [
+        2000000,
+        15000000
+      ],
+      "ebitda_min_useful_gbp": 1000000,
+      "ebitda_upper_fade_to_gbp": 30000000,
+      "margin_full_marks": 0.3,
+      "net_debt_comfort_x": 1.0,
+      "visibility_default": 0.6,
+      "price_range": {
+        "low": 8.0,
+        "mid": 10.0,
+        "high": 13.0,
+        "why": "Network maintenance, metering and energy services under repeat contracts: UK utility services platforms bought by private equity at about 7.7-10.3x (M Group to CVC 2024 about 7.7x; OCU, Network Plus, Ipsum, United Living and Sureserve 8.3-10.3x, directional estimates from statutory accounts); listed Mitie and SPIE at about 8-9x; heat sub-metering and billing at about 13.6x (Techem, 2024). Grid and heat deep pass, 17 Dec 2026.",
+        "sources": [
+          "https://mgroupltd.com/media/jsxktra2/m-group-services-limited-31-march-2024-final.pdf",
+          "https://www.mainsights.io/articles/infrastructure-services-platforms-valuation-dynamics-and-consolidation-trends-website-edition",
+          "https://www.techem.com/corp/en/news-and-media/press-releases/techem-acquired-with-investment-from-tpg-and-gic"
+        ]
+      },
+      "debt_turns": 4.0,
+      "hurdle_irr": 0.2
+    },
+    "contractor": {
+      "label": "Contractor",
+      "about": "Builds, installs and maintains networks for their owners, mostly project by project.",
+      "ebitda_sweet_spot_gbp": [
+        2000000,
+        15000000
+      ],
+      "ebitda_min_useful_gbp": 1000000,
+      "ebitda_upper_fade_to_gbp": 30000000,
+      "margin_full_marks": 0.15,
+      "net_debt_comfort_x": 1.0,
+      "visibility_default": 0.35,
+      "price_range": {
+        "low": 4.5,
+        "mid": 6.5,
+        "high": 9.0,
+        "why": "Electricity network and connections contractors: small UK trade deals at 2.5-7.3x up front and 3.9-9.1x with earn-outs (ESM Power to Mitie 2024; Excalon to Renew 2024, 7.3x/8.7x; Emerald Power 2025; Porter Brothers 2026, 5.7x/9.1x); listed Renew at 7.4-8.1x and large UK contractors at about 6.5-9.6x. 9x is for scaled high-voltage or transmission specialists. Grid and heat deep pass, 17 Dec 2026.",
+        "sources": [
+          "https://business-sale.com/news/business-sale/electrical-engineering-business-acquired-by-mitie-at-38x-ebitda-226194",
+          "https://www.stockopedia.com/share-prices/renew-holdings-LON:RNWH/news/reg-renew-holdings-plc-acquisition-of-excalon-limited-urn:newsml:reuters.com:20240611:nRSK8775Ra",
+          "https://pdf.dfcfw.com/pdf/H22_AN202610280006839332_1.pdf"
+        ]
+      },
+      "debt_turns": 2.5,
+      "hurdle_irr": 0.2
+    },
+    "project_company": {
+      "label": "Project company",
+      "about": "Exists to deliver one long contract (for example a PFI contract) and ends with it: valued on the cash left in the contract, not on a multiple. Grid and heat: OFTOs and interconnector project companies; value by DCF on equity cash flows at about 8.5% (7.5-9.5%: listed funds INPP 9.1%, HICL 8.5%, TRIG 9.0%, BBGI 7.6%); EV/EBITDA only as a cross-check, falling with remaining licence life (about 12.6-14.6x at licence start, about 9x with 12 years left; modelled, not observed). Grid and heat deep pass, 17 Dec 2026.",
+      "ebitda_sweet_spot_gbp": [
+        2000000,
+        15000000
+      ],
+      "ebitda_min_useful_gbp": 1000000,
+      "ebitda_upper_fade_to_gbp": 30000000,
+      "margin_full_marks": 0.5,
+      "net_debt_comfort_x": 5.0,
+      "visibility_default": 0.95,
+      "price_range": null,
+      "debt_turns": null,
+      "hurdle_irr": null
+    },
+    "_hurdle": "Network owners are bought by infrastructure funds, which target lower returns (about 10-15% a year for core-plus and value-add funds) than private equity's 20%; the price check uses 12% for them."
+  },
+  "sector_default_type": {},
+  "first_pass": {
+    "_rule": "Each industry code has a default sector call. IN and ADJACENT apply to every company under the code. GATE codes are broad: the company is IN (or the gate_to call) only if its principal activity or name matches in_words, OUT if it matches out_words or nothing, so a general electrician or a solar farm is not ranked as grid infrastructure.",
+    "codes": {
+      "35300": {
+        "segment": "Heat networks and cooling",
+        "relevance": "GATE",
+        "type": "network_owner",
+        "in_words": "heat network|district heat|communal heat|heat and power|heat & power|energy centre|heat supply|supply of heat|supply heat|steam supply|supply of steam|heating network|\\bchp\\b|combined heat",
+        "min_years": 1
+      },
+      "35130": {
+        "segment": "Electricity distribution networks",
+        "relevance": "IN",
+        "type": "network_owner",
+        "min_years": 1
+      },
+      "35120": {
+        "segment": "Electricity transmission (incl. offshore transmission owners)",
+        "relevance": "IN",
+        "type": "project_company",
+        "min_years": 1
+      },
+      "35220": {
+        "segment": "Gas distribution networks",
+        "relevance": "ADJACENT",
+        "type": "network_owner"
+      },
+      "35140": {
+        "segment": "Electricity trading, charging and flexibility",
+        "relevance": "GATE",
+        "type": "recurring_services",
+        "in_words": "charging|charge ?point|electric vehicle|\\bev\\b|metering|smart meter|distribution network|network operator|((battery|energy storage).*(network operator|\\bdno\\b|distribution network|grid services|contracted|under contract|long[- ]term contract|capacity market|tolling))|((network operator|\\bdno\\b|distribution network|grid services|contracted|under contract|long[- ]term contract|capacity market|tolling).*(battery|energy storage))",
+        "out_words": "supplier|supply of (gas|electricity) to|retail|trading of energy|energy trading|software|platform|\\bsaas\\b|\\bapp\\b",
+        "unsure_words": "battery|energy storage",
+        "also": [
+          {
+            "words": "heat network|district heat|communal heat|heat and power|heat & power|energy centre|heat supply|supply of heat|supply heat|steam supply|supply of steam|heating network|\\bchp\\b|combined heat",
+            "segment": "Heat networks and cooling",
+            "call": "IN",
+            "out_words": "heat pump install|plumbing|boiler install|domestic heating"
+          }
+        ]
+      },
+      "35110": {
+        "segment": "Battery storage (generation codes, storage only)",
+        "relevance": "GATE",
+        "type": "project_company",
+        "gate_to": "ADJACENT",
+        "in_words": "((battery|energy storage).*(network operator|\\bdno\\b|distribution network|grid services|contracted|under contract|long[- ]term contract|capacity market|tolling))|((network operator|\\bdno\\b|distribution network|grid services|contracted|under contract|long[- ]term contract|capacity market|tolling).*(battery|energy storage))",
+        "out_words": "solar|wind|biomass|hydro|anaerobic|landfill gas|generation of electricity from",
+        "unsure_words": "battery|energy storage",
+        "_rule": "Batteries count only where income is contracted with a network operator or under long-term contract (William, 16 Dec 2026); battery companies whose accounts do not say so need a check by hand and are not ranked.",
+        "also": [
+          {
+            "words": "heat network|district heat|communal heat|heat and power|heat & power|energy centre|heat supply|supply of heat|supply heat|steam supply|supply of steam|heating network|\\bchp\\b|combined heat",
+            "segment": "Heat networks and cooling",
+            "call": "IN",
+            "out_words": "heat pump install|plumbing|boiler install|domestic heating"
+          }
+        ]
+      },
+      "42220": {
+        "segment": "Building electricity networks",
+        "relevance": "GATE",
+        "type": "contractor",
+        "in_words": "grid|substation|high voltage|\\bhv\\b|\\bev\\b|electric vehicle|charging|charge ?point|grid connection|independent connection|distribution network|network operator|idno|independent distribution|transmission|ofto|heat network|district heat|battery|energy storage|flexibility services|demand response|smart meter|metering|power cable|cable laying|overhead line|power network|utility|utilities",
+        "out_words": "telecom|fibre|broadband|mobile|mast",
+        "also": [
+          {
+            "words": "heat network|district heat|communal heat|heat and power|heat & power|energy centre|heat supply|supply of heat|supply heat|steam supply|supply of steam|heating network|\\bchp\\b|combined heat",
+            "segment": "Heat networks and cooling",
+            "call": "ADJACENT",
+            "out_words": "heat pump install|plumbing|boiler install|domestic heating"
+          }
+        ]
+      },
+      "43210": {
+        "segment": "Electrical installation for networks",
+        "relevance": "GATE",
+        "type": "contractor",
+        "in_words": "grid|substation|high voltage|\\bhv\\b|\\bev\\b|electric vehicle|charging|charge ?point|grid connection|independent connection|distribution network|network operator|idno|independent distribution|transmission|ofto|heat network|district heat|battery|energy storage|flexibility services|demand response|smart meter|metering|power cable|cable laying|overhead line|power network|utility|utilities",
+        "also": [
+          {
+            "words": "heat network|district heat|communal heat|heat and power|heat & power|energy centre|heat supply|supply of heat|supply heat|steam supply|supply of steam|heating network|\\bchp\\b|combined heat",
+            "segment": "Heat networks and cooling",
+            "call": "ADJACENT",
+            "out_words": "heat pump install|plumbing|boiler install|domestic heating"
+          }
+        ]
+      }
+    },
+    "ocr_skip_codes": [
+      "35110"
+    ],
+    "_ocr": "Scanned accounts are read by OCR for every code except these: the ~1,000 scanned filings under 35110 are almost all solar and wind farms, which the battery gate would drop anyway.",
+    "ocr_include_names": "storage|batter|\\bbess\\b|flexib|grid|heat|steam|\\bchp\\b",
+    "_heat_note": "Heat networks also register under generation (35110), trading (35140) and contractor codes; those are found by heat words in the accounts (17 Dec 2026).",
+    "_min_years_note": "Transmission (incl. OFTOs), distribution (IDNOs) and heat-network companies need only 1 year since incorporation: OFTOs and new network companies are set up as new legal entities with long licences, so the 3-year rule missed them (e.g. TC Moray East OFTO, Aurora Utilities). Other codes keep 3 years (17 Dec 2026)."
+  },
+  "visibility_rules": [
+    [
+      0.9,
+      "heat network|district heat|distribution network|transmission|ofto|idno|regulated"
+    ],
+    [
+      0.7,
+      "metering|charg|maintenance|operation"
+    ],
+    [
+      0.5,
+      "battery|storage|flexib"
+    ],
+    [
+      0.35,
+      "contractor|installation|construction|build|connection"
+    ]
+  ],
+  "segment_default_visibility": {},
+  "sector_measures": {
+    "_rule": "Sector measures (homes passed, take-up, sites, MW, order book) are shown but not scored. A measure starts to count in the score only when it has been collected from filings or company disclosures for at least 80% of the ranked companies of that business type in the sector, so that no company is marked down for a figure nobody collected. Until then it informs the price check and the company page only.",
+    "scored": [],
+    "to_collect": [
+      "homes and buildings connected",
+      "MW of heat",
+      "connections delivered",
+      "MWh of storage under contract"
+    ]
+  },
+  "_price_ranges_set": "Price ranges set from grid and heat deals and listed peers (17 Dec 2026); gaps: no UK IDNO or heat-network deal published an EBITDA multiple, and contractor debt rests on one buyout."
+}

@@ -1,0 +1,58 @@
+{
+ "sector": "social",
+ "universe": 618,
+ "accounts_read": 534,
+ "read_by_ocr": 400,
+ "status": {
+  "Outside size band": 382,
+  "Shortlist": 113,
+  "PDF scan, OCR could not read the figures": 61,
+  "In band, EBITDA unknown": 28,
+  "Digital accounts, turnover not found": 16,
+  "Watchlist (loss-making)": 11,
+  "No accounts found": 4,
+  "PDF scan (check by hand or OCR later)": 3
+ },
+ "in_size_band": 152,
+ "groups_added": 68,
+ "after_sector_call_and_cleaning": 143,
+ "profitable_ranked": 111,
+ "needs_sector_check": 0,
+ "loss_making": 11,
+ "realistic_targets": 82,
+ "realistic_in_thesis": 82,
+ "by_ownership": {
+  "Likely sponsor-owned (check)": 65,
+  "Foreign-owned subsidiary": 20,
+  "UK group, owner-managed": 16,
+  "Part of a larger group": 8,
+  "Founder or family-owned": 1,
+  "Unknown": 1
+ },
+ "by_type": {
+  "project_company": 111
+ },
+ "by_segment": {
+  "PFI/PF2: Department of Health and Social Care (DHSC)": 28,
+  "PFI/PF2: Scottish Government": 20,
+  "PFI/PF2: Department for Environment, Food and Rural Affairs (DEFRA)": 13,
+  "PFI/PF2: Department for Education (DfE)": 10,
+  "PFI/PF2: Department for Transport (DfT)": 9,
+  "PFI/PF2: Ministry of Defence (MOD)": 8,
+  "PFI/PF2: Ministry of Justice (MOJ)": 5,
+  "PFI/PF2: Northern Ireland Executive (NI Executive)": 4,
+  "PFI/PF2: Ministry of Housing, Communities and Local Government (MHCLG)": 4,
+  "PFI/PF2: Cabinet Office (CO)": 3,
+  "PFI/PF2: Welsh Government": 3,
+  "PFI/PF2: Department for Work and Pensions (DWP)": 1,
+  "PFI/PF2: Security and Intelligence Agencies (SIA)": 1,
+  "PFI/PF2 project company": 1,
+  "PFI/PF2: Home Office (HO)": 1
+ },
+ "confidence": {
+  "Low": 96,
+  "Medium": 10,
+  "High": 5
+ },
+ "built": "2026-12-17"
+}

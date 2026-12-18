@@ -1,0 +1,2210 @@
+=== page 1 ===
+Johnson Bros (Tours) Limited - Limited company accounts 25.1
+IRIS Accounts Production
+v25.1.3.33
+02921086
+Board of Directors
+1.9.23
+31.8.24
+31.8.24
+true
+true
+false
+true
+true
+false
+false
+true
+false
+Fair value model
+A Ordinary
+1.00000
+B Ordinary
+1.00000
+C Ordinary
+1.00000
+D Ordinary
+1.00000
+E Ordinary
+1.00000
+iso4217:GBP
+iso4217:USD
+iso4217:EUR
+xbrli:shares
+xbrli:pure
+utr:tonnes
+utr:kWh
+02921086
+2023-08-31
+02921086
+2024-08-31
+02921086
+2023-09-01
+2024-08-31
+02921086
+2022-08-31
+02921086
+2022-09-01
+2023-08-31
+02921086
+2023-08-31
+02921086
+ns15:EnglandWales
+2023-09-01
+2024-08-31
+02921086
+ns14:PoundSterling
+2023-09-01
+2024-08-31
+02921086
+ns10:Director1
+2023-09-01
+2024-08-31
+02921086
+ns10:PrivateLimitedCompanyLtd
+2023-09-01
+2024-08-31
+02921086
+ns10:FRS102
+2023-09-01
+2024-08-31
+02921086
+=== page 2 ===
+ns10:Audited
+2023-09-01
+2024-08-31
+02921086
+ns10:LargeMedium-sizedCompaniesRegimeForDirectorsReport
+2023-09-01
+2024-08-31
+02921086
+ns10:LargeMedium-sizedCompaniesRegimeForAccounts
+2023-09-01
+2024-08-31
+02921086
+ns10:FullAccounts
+2023-09-01
+2024-08-31
+02921086
+ns10:OrdinaryShareClass1
+2023-09-01
+2024-08-31
+02921086
+ns10:OrdinaryShareClass2
+2023-09-01
+2024-08-31
+02921086
+ns10:OrdinaryShareClass3
+2023-09-01
+2024-08-31
+02921086
+ns10:OrdinaryShareClass4
+2023-09-01
+2024-08-31
+02921086
+ns10:OrdinaryShareClass5
+2023-09-01
+2024-08-31
+02921086
+ns10:Director2
+2023-09-01
+2024-08-31
+02921086
+ns10:Director3
+2023-09-01
+2024-08-31
+02921086
+ns10:Director4
+2023-09-01
+2024-08-31
+02921086
+ns10:CompanySecretary1
+2023-09-01
+2024-08-31
+02921086
+ns10:RegisteredOffice
+2023-09-01
+2024-08-31
+02921086
+ns5:PreviouslyStatedAmount
+2023-09-01
+2024-08-31
+02921086
+ns5:PriorPeriodIncreaseDecrease
+ns5:RetainedEarningsAccumulatedLosses
+2023-09-01
+2024-08-31
+02921086
+ns5:CurrentFinancialInstruments
+2024-08-31
+02921086
+ns5:CurrentFinancialInstruments
+2023-08-31
+=== page 3 ===
+02921086
+ns5:Non-currentFinancialInstruments
+2024-08-31
+02921086
+ns5:Non-currentFinancialInstruments
+2023-08-31
+02921086
+ns5:ShareCapital
+2024-08-31
+02921086
+ns5:ShareCapital
+2023-08-31
+02921086
+ns5:SharePremium
+2024-08-31
+02921086
+ns5:SharePremium
+2023-08-31
+02921086
+ns5:RevaluationReserve
+2024-08-31
+02921086
+ns5:RevaluationReserve
+2023-08-31
+02921086
+ns5:RetainedEarningsAccumulatedLosses
+2024-08-31
+02921086
+ns5:ShareCapital
+2022-08-31
+02921086
+ns5:RetainedEarningsAccumulatedLosses
+2022-08-31
+02921086
+ns5:SharePremium
+2022-08-31
+02921086
+ns5:RevaluationReserve
+2022-08-31
+02921086
+ns5:RetainedEarningsAccumulatedLosses
+2022-09-01
+2023-08-31
+02921086
+ns5:PreviouslyStatedAmount
+ns5:RetainedEarningsAccumulatedLosses
+2022-09-01
+2023-08-31
+02921086
+ns5:RevaluationReserve
+2022-09-01
+2023-08-31
+02921086
+ns5:PreviouslyStatedAmount
+2022-09-01
+2023-08-31
+02921086
+ns5:PreviouslyStatedAmount
+ns5:RetainedEarningsAccumulatedLosses
+2023-08-31
+02921086
+ns5:PreviouslyStatedAmount
+2023-08-31
+02921086
+ns5:PriorPeriodIncreaseDecrease
+2023-09-01
+2024-08-31
+02921086
+ns5:ShareCapital
+2023-08-31
+=== page 4 ===
+02921086
+ns5:RetainedEarningsAccumulatedLosses
+2023-08-31
+02921086
+ns5:SharePremium
+2023-08-31
+02921086
+ns5:RevaluationReserve
+2023-08-31
+02921086
+ns5:RetainedEarningsAccumulatedLosses
+2023-09-01
+2024-08-31
+02921086
+ns5:RevaluationReserve
+2023-09-01
+2024-08-31
+02921086
+1
+2023-09-01
+2024-08-31
+02921086
+1
+2022-09-01
+2023-08-31
+02921086
+1
+2023-09-01
+2024-08-31
+02921086
+ns5:OwnedOrFreeholdAssets
+ns5:LandBuildings
+2023-09-01
+2024-08-31
+02921086
+ns5:LongLeaseholdAssets
+ns5:LandBuildings
+2023-09-01
+2024-08-31
+02921086
+ns5:PlantMachinery
+2023-09-01
+2024-08-31
+02921086
+ns5:FurnitureFittings
+2023-09-01
+2024-08-31
+02921086
+ns5:MotorVehicles
+2023-09-01
+2024-08-31
+02921086
+ns5:ReportableOperatingSegment1
+2023-09-01
+2024-08-31
+02921086
+ns5:ReportableOperatingSegment1
+2022-09-01
+2023-08-31
+02921086
+ns5:ReportableOperatingSegment2
+2023-09-01
+2024-08-31
+02921086
+ns5:ReportableOperatingSegment2
+2022-09-01
+2023-08-31
+02921086
+ns5:TotalReportableOperatingSegmentsIncludingAnyUnallocatedAmount
+2023-09-01
+=== page 5 ===
+2024-08-31
+02921086
+ns5:TotalReportableOperatingSegmentsIncludingAnyUnallocatedAmount
+2022-09-01
+2023-08-31
+02921086
+ns5:PlantEquipmentOtherAssetsUnderOperatingLeases
+2023-09-01
+2024-08-31
+02921086
+ns5:PlantEquipmentOtherAssetsUnderOperatingLeases
+2022-09-01
+2023-08-31
+02921086
+ns5:OwnedAssets
+2023-09-01
+2024-08-31
+02921086
+ns5:OwnedAssets
+2022-09-01
+2023-08-31
+02921086
+ns10:OrdinaryShareClass2
+2022-09-01
+2023-08-31
+02921086
+ns10:OrdinaryShareClass3
+2022-09-01
+2023-08-31
+02921086
+ns10:OrdinaryShareClass4
+2022-09-01
+2023-08-31
+02921086
+ns10:OrdinaryShareClass5
+2022-09-01
+2023-08-31
+02921086
+ns5:LandBuildings
+2023-08-31
+02921086
+ns5:LongLeaseholdAssets
+ns5:LandBuildings
+2023-08-31
+02921086
+ns5:PlantMachinery
+2023-08-31
+02921086
+ns5:LandBuildings
+2023-09-01
+2024-08-31
+02921086
+ns5:LandBuildings
+2024-08-31
+02921086
+ns5:LongLeaseholdAssets
+ns5:LandBuildings
+2024-08-31
+02921086
+ns5:PlantMachinery
+2024-08-31
+02921086
+ns5:LandBuildings
+2023-08-31
+02921086
+ns5:LongLeaseholdAssets
+ns5:LandBuildings
+2023-08-31
+02921086
+ns5:PlantMachinery
+=== page 6 ===
+2023-08-31
+02921086
+ns5:FurnitureFittings
+2023-08-31
+02921086
+ns5:MotorVehicles
+2023-08-31
+02921086
+ns5:FurnitureFittings
+2024-08-31
+02921086
+ns5:MotorVehicles
+2024-08-31
+02921086
+ns5:FurnitureFittings
+2023-08-31
+02921086
+ns5:MotorVehicles
+2023-08-31
+02921086
+ns5:CostValuation
+2023-08-31
+02921086
+ns5:Subsidiary1
+2023-09-01
+2024-08-31
+02921086
+ns5:Subsidiary1
+1
+2023-09-01
+2024-08-31
+02921086
+ns5:Subsidiary2
+2023-09-01
+2024-08-31
+02921086
+3
+ns5:Subsidiary2
+2023-09-01
+2024-08-31
+02921086
+ns5:CurrentFinancialInstruments
+ns5:WithinOneYear
+2024-08-31
+02921086
+ns5:CurrentFinancialInstruments
+ns5:WithinOneYear
+2023-08-31
+02921086
+ns5:WithinOneYear
+2024-08-31
+02921086
+ns5:WithinOneYear
+2023-08-31
+02921086
+ns5:BetweenOneFiveYears
+2024-08-31
+02921086
+ns5:BetweenOneFiveYears
+2023-08-31
+02921086
+ns5:MoreThanFiveYears
+2024-08-31
+02921086
+ns5:MoreThanFiveYears
+2023-08-31
+02921086
+ns5:AllPeriods
+2024-08-31
+02921086
+=== page 7 ===
+ns5:AllPeriods
+2023-08-31
+02921086
+ns5:DeferredTaxation
+2023-08-31
+02921086
+ns5:DeferredTaxation
+2024-08-31
+02921086
+ns10:OrdinaryShareClass1
+2024-08-31
+02921086
+ns10:OrdinaryShareClass2
+2024-08-31
+02921086
+ns10:OrdinaryShareClass3
+2024-08-31
+02921086
+ns10:OrdinaryShareClass4
+2024-08-31
+02921086
+ns10:OrdinaryShareClass5
+2024-08-31
+02921086
+ns5:PreviouslyStatedAmount
+ns5:RetainedEarningsAccumulatedLosses
+2023-08-31
+02921086
+ns5:EntitiesWithJointControlOrSignificantInfluenceOverReportingEntity
+2023-09-01
+2024-08-31
+02921086
+ns5:EntitiesWithJointControlOrSignificantInfluenceOverReportingEntity
+2022-09-01
+2023-08-31
+02921086
+ns5:EntitiesWithJointControlOrSignificantInfluenceOverReportingEntity
+2024-08-31
+02921086
+ns5:EntitiesWithJointControlOrSignificantInfluenceOverReportingEntity
+2023-08-31
+02921086
+ns5:OtherRelatedParties
+2023-09-01
+2024-08-31
+02921086
+ns5:OtherRelatedParties
+2022-09-01
+2023-08-31
+02921086
+ns5:OtherRelatedParties
+2024-08-31
+02921086
+ns5:OtherRelatedParties
+2023-08-31
+REGISTERED NUMBER: 
+02921086
+(England and Wales) 
+STRATEGIC REPORT, REPORT OF THE DIRECTORS AND
+ FINANCIAL STATEMENTS FOR THE YEAR ENDED 31 AUGUST 2024
+FOR
+JOHNSON BROS (TOURS) LIMITED
+JOHNSON BROS (TOURS) LIMITED (REGISTERED NUMBER: 02921086)
+CONTENTS OF THE FINANCIAL STATEMENTS
+for the Year Ended 31 August 2024
+Page
+Company Information  
+1
+Strategic Report  
+2
+=== page 8 ===
+Report of the Directors  
+3
+Report of the Independent Auditors  
+5
+Income Statement  
+9
+Other Comprehensive Income  
+10
+Balance Sheet  
+11
+Statement of Changes in Equity  
+12
+Cash Flow Statement  
+13
+Notes to the Cash Flow Statement  
+14
+Notes to the Financial Statements 
+15
+JOHNSON BROS (TOURS) LIMITED
+COMPANY INFORMATION
+for the Year Ended 31 August 2024
+DIRECTORS:
+L P Johnson
+S P Johnson
+A Johnson
+Ms C Johnson
+SECRETARY:
+Mrs S Johnson
+REGISTERED OFFICE:
+Green Acres
+Green Lane
+Hodthorpe
+Worksop
+Nottinghamshire
+S80 4XR
+REGISTERED NUMBER:
+02921086
+(England and Wales) 
+AUDITORS:
+Beeley Hawley & Co. Ltd
+Chartered Accountants
+Statutory Auditors
+42-44 Nottingham Road
+Mansfield
+Nottinghamshire
+NG18 1BL
+Page 1
+JOHNSON BROS (TOURS) LIMITED (REGISTERED NUMBER: 02921086)
+STRATEGIC REPORT
+for the Year Ended 31 August 2024
+The directors present their strategic report for the year ended 31 August 2024. 
+REVIEW OF BUSINESS
+We aim to present a balanced and comprehensive review of the development and performance of the business during 
+the year and its position at the year end. Our review is consistent with the size and non-complex nature of the business 
+and is written in the context of the risks and uncertainties faced.
+The results for the year and the financial position at the year end were considered satisfactory by the directors.
+2024  proved to be a challenging year with regards to staffing costs together with a tightening of the coach and tour 
+market.
+The directors addressed the need to control costs and continue to recruit suitable staff whenever possible. Despite these 
+challenging times the directors are pleased to report that the company made a profit before tax.
+The company's key financial and other performance indicators during the year were as follows:
+2024
+2023
+Turnover
+£12,785,560
+£13.312,719
+Gross profit margin (percent)
+26.87%,
+28.95%
+Profit before tax
+=== page 9 ===
+£744,619
+£1,408,800
+At the balance sheet date, the company held cash reserves of £4.2m and net assets of £ 11.6m.
+PRINCIPAL RISKS AND UNCERTAINTIES
+We face competition from both large nationals and smaller local players, as the retail market is very much consumer 
+and price driven. There are of course also risks outside our control as there are for any business.
+The forthcoming year will present further challenges to the company as staffing costs are set to rise , but the Company 
+is prepared to deal with this by ensuring it retains necessary cash balances and a strong balance sheet position.
+The company's financial instruments comprise bank balances, trade creditors, trade debtors and loans to the company. 
+The main purpose of these instruments is to raise funds and finance the company's operations. Due to the nature of the 
+financial instruments used by the company exposure to price risk is minimised. The company's approach to managing 
+other risks applicable to the financial instruments concerned is shown below.
+The company manages the liquidity risk by ensuring there are sufficient funds to meet the payments.
+Trade debtors are managed in respect of credit and cash flow risk by policies concerning the credit offered to 
+customers and the regular monitoring of amounts outstanding for both time and credit limits. Trade creditors liquidity 
+risk is managed by ensuring sufficient funds are available to meet amounts due.
+ON BEHALF OF THE BOARD:
+L P Johnson
+- Director 
+30 May 2025
+Page 2
+JOHNSON BROS (TOURS) LIMITED (REGISTERED NUMBER: 02921086)
+REPORT OF THE DIRECTORS
+for the Year Ended 31 August 2024
+The directors present their report with the financial statements of the company for the year ended 31 August 2024. 
+PRINCIPAL ACTIVITY
+The principal activity of the company in the year under review was that of a coach and tour operator and the repairs 
+and servicing of coaches and other commercial vehicles. 
+DIVIDENDS
+The total distribution of dividends for the year ended 31 August 2024 will be £ 
+323,396
+ . 
+DIRECTORS
+The directors shown below have held office during the whole of the period from 1 September 2023 to the date of this 
+report. 
+L P Johnson
+S P Johnson
+A Johnson
+Ms C Johnson
+FINANCIAL INSTRUMENTS
+The company has a normal level of exposure to price, credit, liquidity and cash flow risks arising from trading 
+activities which are only conducted in sterling. The company does not enter into any hedging transactions.
+STATEMENT OF DIRECTORS' RESPONSIBILITIES
+The directors are responsible for preparing the Strategic Report, the Report of the Directors and the financial 
+statements in accordance with applicable law and regulations. 
+Company law requires the directors to prepare financial statements for each financial year.  Under that law the 
+directors have elected to prepare the financial statements in accordance with United Kingdom Generally Accepted 
+Accounting Practice (United Kingdom Accounting Standards and applicable law). Under company law the directors 
+must not approve the financial statements unless they are satisfied that they give a true and fair view of the state of 
+affairs of the company and of the profit or loss of the company for that period.  In preparing these financial statements, 
+the directors are required to: 
+-
+select suitable accounting policies and then apply them consistently; 
+-
+make judgements and accounting estimates that are reasonable and prudent; 
+-
+prepare the financial statements on the going concern basis unless it is inappropriate to presume that the company 
+will continue in business. 
+The directors are responsible for keeping adequate accounting records that are sufficient to show and explain the 
+company's transactions and disclose with reasonable accuracy at any time the financial position of the company and 
+enable them to ensure that the financial statements comply with the Companies Act 2006. They are also responsible 
+for safeguarding the assets of the company and hence for taking reasonable steps for the prevention and detection of 
+fraud and other irregularities. 
+STATEMENT AS TO DISCLOSURE OF INFORMATION TO AUDITORS
+So far as the directors are aware, there is no relevant audit information (as defined by Section 418 of the Companies 
+Act 2006) of which the company's auditors are unaware, and each director has taken all the steps that he or she ought 
+to have taken as a director in order to make himself or herself aware of any relevant audit information and to establish 
+that the company's auditors are aware of that information. 
+Page 3
+JOHNSON BROS (TOURS) LIMITED (REGISTERED NUMBER: 02921086)
+=== page 10 ===
+REPORT OF THE DIRECTORS
+for the Year Ended 31 August 2024
+AUDITORS
+The auditors,  Beeley Hawley & Co. Ltd, will be proposed for re-appointment at the forthcoming Annual General 
+Meeting.
+ON BEHALF OF THE BOARD:
+L P Johnson
+- Director 
+30 May 2025
+Page 4
+REPORT OF THE INDEPENDENT AUDITORS TO THE MEMBERS OF
+JOHNSON BROS (TOURS) LIMITED
+Opinion
+We have audited the financial statements of Johnson Bros (Tours) Limited (the 'company') for the year ended 
+31 August 2024 which comprise the Income Statement, Other Comprehensive Income, Balance Sheet, Statement of 
+Changes in Equity, Cash Flow Statement and Notes to the Cash Flow Statement, Notes to the Financial Statements, 
+including a summary of significant accounting policies. The financial reporting framework that has been applied in 
+their preparation is applicable law and United Kingdom Accounting Standards, including Financial Reporting 
+Standard 102 'The Financial Reporting Standard applicable in the UK and Republic of Ireland' (United Kingdom 
+Generally Accepted Accounting Practice). 
+In our opinion the financial statements: 
+-
+give a true and fair view of the state of the company's affairs as at 31 August 2024 and of its profit for the year then 
+ended; 
+-
+have been properly prepared in accordance with United Kingdom Generally Accepted Accounting Practice; and 
+-
+have been prepared in accordance with the requirements of the Companies Act 2006. 
+Basis for opinion
+We conducted our audit in accordance with International Standards on Auditing (UK) (ISAs (UK)) and applicable 
+law. Our responsibilities under those standards are further described in the Auditors' responsibilities for the audit of 
+the financial statements section of our report.  We are independent of the company in accordance with the ethical 
+requirements that are relevant to our audit of the financial statements in the UK, including the FRC's Ethical 
+Standard, and we have fulfilled our other ethical responsibilities in accordance with these requirements.  We believe 
+that the audit evidence we have obtained is sufficient and appropriate to provide a basis for our opinion. 
+Conclusions relating to going concern
+In auditing the financial statements, we have concluded that the directors' use of the going concern basis of accounting 
+in the preparation of the financial statements is appropriate. 
+Based on the work we have performed, we have not identified any material uncertainties relating to events or 
+conditions that, individually or collectively, may cast significant doubt on the company's ability to continue as a going 
+concern for a period of at least twelve months from when the financial statements are authorised for issue. 
+Our responsibilities and the responsibilities of the directors with respect to going concern are described in the relevant 
+sections of this report. 
+Other information
+The directors are responsible for the other information. The other information comprises the information in the 
+Strategic Report and the Report of the Directors, but does not include the financial statements and our Report of the 
+Auditors thereon. 
+Our opinion on the financial statements does not cover the other information and, except to the extent otherwise 
+explicitly stated in our report, we do not express any form of assurance conclusion thereon. 
+In connection with our audit of the financial statements, our responsibility is to read the other information and, in 
+doing so, consider whether the other information is materially inconsistent with the financial statements or our 
+knowledge obtained in the audit or otherwise appears to be materially misstated. If we identify such material 
+inconsistencies or apparent material misstatements, we are required to determine whether this gives rise to a material 
+misstatement in the financial statements themselves. If, based on the work we have performed, we conclude that there 
+is a material misstatement of this other information, we are required to report that fact.  We have nothing to report in 
+this regard. 
+Opinions on other matters prescribed by the Companies Act 2006
+In our opinion, based on the work undertaken in the course of the audit:
+-
+the information given in the Strategic Report and the Report of the Directors for the financial year for which the 
+financial statements are prepared is consistent with the financial statements; and 
+-
+the Strategic Report and the Report of the Directors have been prepared in accordance with applicable legal 
+requirements. 
+Page 5
+REPORT OF THE INDEPENDENT AUDITORS TO THE MEMBERS OF
+JOHNSON BROS (TOURS) LIMITED
+Matters on which we are required to report by exception
+In the light of the knowledge and understanding of the company and its environment obtained in the course of the 
+audit, we have not identified material misstatements in the Strategic Report or the Report of the Directors. 
+=== page 11 ===
+We have nothing to report in respect of the following matters where the Companies Act 2006 requires us to report to 
+you if, in our opinion: 
+-
+adequate accounting records have not been kept, or returns adequate for our audit have not been received from 
+branches not visited by us; or 
+-
+the financial statements are not in agreement with the accounting records and returns; or 
+-
+certain disclosures of directors' remuneration specified by law are not made; or 
+-
+we have not received all the information and explanations we require for our audit. 
+Responsibilities of directors
+As explained more fully in the Statement of Directors' Responsibilities set out on page three, the directors are 
+responsible for the preparation of the financial statements and for being satisfied that they give a true and fair view, 
+and for such internal control as the directors determine necessary to enable the preparation of financial statements that 
+are free from material misstatement, whether due to fraud or error. 
+In preparing the financial statements, the directors are responsible for assessing the company's ability to continue as a 
+going concern, disclosing, as applicable, matters related to going concern and using the going concern basis of 
+accounting unless the directors either intend to liquidate the company or to cease operations, or have no realistic 
+alternative but to do so. 
+Page 6
+REPORT OF THE INDEPENDENT AUDITORS TO THE MEMBERS OF
+JOHNSON BROS (TOURS) LIMITED
+Auditors' responsibilities for the audit of the financial statements
+Our objectives are to obtain reasonable assurance about whether the financial statements as a whole are free from 
+material misstatement, whether due to fraud or error, and to issue a Report of the Auditors that includes our opinion. 
+Reasonable assurance is a high level of assurance, but is not a guarantee that an audit conducted in accordance with 
+ISAs (UK) will always detect a material misstatement when it exists. Misstatements can arise from fraud or error and 
+are considered material if, individually or in the aggregate, they could reasonably be expected to influence the 
+economic decisions of users taken on the basis of these financial statements. 
+The extent to which our procedures are capable of detecting irregularities, including fraud is detailed below: 
+Based on our understanding of the company and industry, we identify the key laws and regulations affecting the 
+company. We identified that the principle risk of fraud or non-compliance with laws and regulations related to:
+- management bias in respect of accounting estimates and judgements made;
+- management override of control;
+- posting of unusual journals or transactions.
+We focused on those areas that could give rise to a materials misstatement in the company financial statements.  Our 
+procedures included, but were not limited to:
+- enquiry of management and those charged with governance around actual and potential litigation and claims, 
+including instances of non-compliance with laws and regulations and fraud;
+- reviewing minutes of meetings of those charged with governance where available;
+- reviewing legal expenditure in the year to identify instances of non-compliance with laws and regulations and fraud;
+- reviewing financial statement disclosures and testing to support documentation to assess compliance with applicable 
+laws and regulations;
+- performing audit work over the risk of management  override controls, including testing of journal entries  and other 
+adjustments for appropriateness, evaluating the business rationale of significant transactions outside the normal course 
+of business and reviewing accounting estimates for bias.
+It is the primary responsibility of management, with the oversight of those charged with governance, to ensure that the 
+entity's operations are conducted in accordance with the provisions of laws and regulations and for the prevention and 
+detection of fraud.
+Because of the inherent limitations of an audit, there is a risk that we will not detect all irregularities, including those 
+leading to a material misstatement in the financial statements or non-compliance with regulations.  This risk increases 
+the more that compliance with a law or regulation is removed from the events and transactions reflected in the 
+financial statements, as we will be less likely to become aware of instances of non-compliance.  The risk is also greater 
+regarding irregularities occurring due to fraud rather than error, as fraud involves intentional concealment, forgery, 
+collusion, omission or misrepresentation.
+A further description of our responsibilities for the audit of the financial statements is located on the Financial 
+Reporting Council's website at www.frc.org.uk/auditorsresponsibilities. This description forms part of our Report of 
+the Auditors. 
+Page 7
+REPORT OF THE INDEPENDENT AUDITORS TO THE MEMBERS OF
+JOHNSON BROS (TOURS) LIMITED
+Use of our report
+This report is made solely to the company's members, as a body, in accordance with Chapter 3 of Part 16 of the 
+Companies Act 2006. Our audit work has been undertaken so that we might state to the company's members those 
+matters we are required to state to them in a Report of the Auditors and for no other purpose. To the fullest extent 
+permitted by law, we do not accept or assume responsibility to anyone other than the company and the company's 
+members as a body, for our audit work, for this report, or for the opinions we have formed. 
+G M Beeley
+(Senior Statutory Auditor) 
+=== page 12 ===
+Beeley Hawley & Co Ltd 
+Beeley Hawley & Co. Ltd
+Chartered Accountants
+Statutory Auditors
+42-44 Nottingham Road
+Mansfield
+Nottinghamshire
+NG18 1BL
+30 May 2025
+Page 8
+JOHNSON BROS (TOURS) LIMITED (REGISTERED NUMBER: 02921086)
+INCOME STATEMENT
+for the Year Ended 31 August 2024
+2024
+2023
+as restated 
+Notes
+£   
+£   
+TURNOVER
+3
+12,785,558
+13,312,179
+Cost of sales
+9,349,859
+9,458,297
+GROSS PROFIT
+3,435,699
+3,853,882
+Administrative expenses
+2,902,575
+2,581,703
+533,124
+1,272,179
+Other operating income
+4
+149,509
+153,283
+OPERATING PROFIT
+6
+682,633
+1,425,462
+Interest receivable and similar income 
+40,468
+-
+723,101
+1,425,462
+Gain/loss on revaluation of investment 
+property 
+21,188
+(9,959
+)
+744,289
+1,415,503
+Interest payable and similar expenses 
+7
+(
+330
+)
+6,703
+PROFIT BEFORE TAXATION 
+744,619
+1,408,800
+Tax on profit
+8
+216,398
+432,913
+PROFIT FOR THE FINANCIAL YEAR 
+528,221
+975,887
+=== page 13 ===
+The notes form part of these financial statements
+Page 9
+JOHNSON BROS (TOURS) LIMITED (REGISTERED NUMBER: 02921086)
+OTHER COMPREHENSIVE INCOME
+for the Year Ended 31 August 2024
+2024
+2023
+as restated 
+Notes
+£   
+£   
+PROFIT FOR THE YEAR
+528,221
+975,887
+OTHER COMPREHENSIVE INCOME
+-
+-
+TOTAL COMPREHENSIVE INCOME 
+FOR THE YEAR 
+528,221
+975,887
+Note
+Prior year adjustment
+10
+(
+439,314
+)
+TOTAL COMPREHENSIVE INCOME 
+SINCE LAST ANNUAL REPORT 
+88,907
+The notes form part of these financial statements
+Page 10
+JOHNSON BROS (TOURS) LIMITED (REGISTERED NUMBER: 02921086)
+BALANCE SHEET
+31 August 2024
+2024
+2023
+as restated
+Notes
+£   
+£   
+£   
+FIXED ASSETS
+Tangible assets
+11
+7,445,589
+7,705,547
+Investments
+12
+-
+-
+Investment property
+13
+1,206,192
+1,056,004
+8,651,781
+8,761,551
+CURRENT ASSETS
+Stocks
+14
+86,000
+86,000
+Debtors
+15
+1,679,541
+1,656,668
+Cash at bank and in hand
+4,210,684
+4,096,637
+5,976,225
+=== page 14 ===
+5,839,305
+CREDITORS
+Amounts falling due within one year 
+16
+1,825,386
+1,987,113
+NET CURRENT ASSETS
+4,150,839
+3,852,192
+TOTAL ASSETS LESS CURRENT 
+LIABILITIES 
+12,802,620
+12,613,743
+CREDITORS
+Amounts falling due after more than one 
+year 
+17
+-
+(
+3,153
+)
+PROVISIONS FOR LIABILITIES
+19
+(
+1,161,908
+)
+(
+1,174,703
+)
+NET ASSETS
+11,640,712
+11,435,887
+CAPITAL AND RESERVES
+Called up share capital
+20
+100
+100
+Share premium
+21
+1,563,237
+1,563,237
+Fair value reserve
+21
+211,230
+190,042
+Retained earnings
+21
+9,866,145
+9,682,508
+SHAREHOLDERS' FUNDS
+25
+11,640,712
+11,435,887
+The financial statements were approved by the Board of Directors and authorised for issue on 
+30 May 2025
+and were 
+signed on its behalf by: 
+L P Johnson
+- Director 
+The notes form part of these financial statements
+Page 11
+JOHNSON BROS (TOURS) LIMITED (REGISTERED NUMBER: 02921086)
+STATEMENT OF CHANGES IN EQUITY
+for the Year Ended 31 August 2024
+Called up
+Fair
+share
+Retained
+Share
+value
+=== page 15 ===
+Total
+capital
+earnings
+premium
+reserve
+equity
+£   
+£   
+£   
+£   
+£   
+Balance at 1 September 2022
+100
+9,065,082
+1,563,237
+200,001
+10,828,420
+Changes in equity
+Dividends
+-
+(
+368,420
+)
+-
+-
+(
+368,420
+)
+Total comprehensive income
+-
+1,425,160
+-
+(
+9,959
+)
+1,415,201
+Balance at 31 August 2023
+100
+10,121,822
+1,563,237
+190,042
+11,875,201
+Prior year adjustment
+-
+(
+439,314
+)
+-
+-
+(
+439,314
+)
+As restated
+100
+9,682,508
+1,563,237
+190,042
+11,435,887
+Changes in equity
+Dividends
+-
+(
+323,396
+)
+-
+-
+(
+323,396
+)
+Total comprehensive income
+=== page 16 ===
+-
+507,033
+-
+21,188
+528,221
+Balance at 31 August 2024
+100
+9,866,145
+1,563,237
+211,230
+11,640,712
+The notes form part of these financial statements
+Page 12
+JOHNSON BROS (TOURS) LIMITED (REGISTERED NUMBER: 02921086)
+CASH FLOW STATEMENT
+for the Year Ended 31 August 2024
+2024
+2023
+as restated 
+Notes
+£   
+£   
+Cash flows from operating activities
+Cash generated from operations
+1
+1,421,252
+2,563,420
+Interest paid
+330
+(
+6,703
+)
+Tax paid
+(
+304,312
+)
+-
+Net cash from operating activities
+1,117,270
+2,556,717
+Cash flows from investing activities
+Purchase of tangible fixed assets
+(
+503,137
+)
+(
+588,332
+)
+Purchase of investment property
+(
+129,000
+)
+-
+Sale of tangible fixed assets
+21,548
+249,573
+Interest received
+40,468
+-
+Net cash from investing activities
+(
+570,121
+)
+(
+338,759
+)
+Cash flows from financing activities
+Loan repayments in year
+(
+142,313
+=== page 17 ===
+)
+(
+60,313
+)
+Amount introduced by directors
+224,808
+178,521
+Amount withdrawn by directors
+(192,201
+)
+(186,962
+)
+Associated company funding
+-
+(
+146,971
+)
+Equity dividends paid
+(
+323,396
+)
+(
+368,420
+)
+Net cash from financing activities
+(
+433,102
+)
+(
+584,145
+)
+Increase in cash and cash equivalents 
+114,047
+1,633,813
+Cash and cash equivalents at beginning of 
+year 
+2
+4,096,637
+2,462,824
+Cash and cash equivalents at end of year 
+2
+4,210,684
+4,096,637
+The notes form part of these financial statements
+Page 13
+JOHNSON BROS (TOURS) LIMITED (REGISTERED NUMBER: 02921086)
+NOTES TO THE CASH FLOW STATEMENT
+for the Year Ended 31 August 2024
+1.
+RECONCILIATION OF PROFIT BEFORE TAXATION TO CASH GENERATED FROM 
+OPERATIONS 
+2024
+2023
+as restated 
+£   
+£   
+Profit before taxation
+744,619
+1,408,800
+Depreciation charges
+755,597
+866,321
+Profit on disposal of fixed assets
+(
+14,050
+)
+(
+95,417
+)
+(Gain)/loss on revaluation of fixed assets
+=== page 18 ===
+(21,188
+)
+9,959
+Finance costs
+(330
+)
+6,703
+Finance income
+(40,468
+)
+-
+1,424,180
+2,196,366
+(Increase)/decrease in trade and other debtors
+(
+37,476
+)
+199,574
+Increase in trade and other creditors
+34,548
+167,480
+Cash generated from operations 
+1,421,252
+2,563,420
+2.
+CASH AND CASH EQUIVALENTS
+The amounts disclosed on the Cash Flow Statement in respect of cash and cash equivalents are in respect of 
+these Balance Sheet amounts: 
+Year ended 31 August 2024
+31.8.24
+1.9.23
+£   
+£   
+Cash and cash equivalents
+4,210,684
+4,096,637
+Year ended 31 August 2023
+31.8.23
+1.9.22
+as restated
+£   
+£   
+Cash and cash equivalents
+4,096,637
+2,462,824
+3.
+ANALYSIS OF CHANGES IN NET FUNDS 
+At 1.9.23
+Cash flow
+At 31.8.24
+£   
+£   
+£   
+Net cash 
+Cash at bank and in hand
+4,096,637
+114,047
+4,210,684
+4,096,637
+114,047
+4,210,684
+Total
+4,096,637
+114,047
+4,210,684
+The notes form part of these financial statements
+Page 14
+JOHNSON BROS (TOURS) LIMITED (REGISTERED NUMBER: 02921086)
+NOTES TO THE FINANCIAL STATEMENTS
+for the Year Ended 31 August 2024
+=== page 19 ===
+1.
+STATUTORY INFORMATION
+Johnson Bros (Tours) Limited is a 
+private company, limited by shares
+, registered in England and Wales. The 
+company's registered number and registered office address can be found on the Company Information page. 
+The presentation currency of the financial statements is the Pound Sterling (£). 
+2.
+ACCOUNTING POLICIES
+Basis of preparing the financial statements
+These financial statements have been prepared in accordance with Financial Reporting Standard 102 "The Financial Reporting Standard applicable in the UK and Republic of Ireland" and the Companies Act 2006. The financial statements have been prepared under the historical cost convention as modified by the revaluation of certain assets.
+Consolidated accounts have not been prepared on the basis that the subsidiary accounts are dormant and 
+therefore have no trade or assets.
+Critical accounting judgements and key sources of estimation uncertainty
+The company makes estimates and assumptions concerning the future. The directors are also required to 
+exercise judgement in the process of applying the company's accounting policies. Estimates and judgements are 
+continually evaluated and are based on historical experience and other factors, including expectations of future 
+events that are believed to be reasonable under the circumstances.
+The estimates and assumptions that have a significant risk of causing material adjustment to the carrying 
+amounts of assets and liabilities within the next financial year are addressed below.
+In preparing these financial statements, the directors have made the following judgements:
+Impairment of non-current assets
+The company assesses the impairment of freehold property, leasehold alterations, plant and machinery, motor 
+vehicles and fixtures and fittings, subject to depreciation whenever events or changes in circumstances indicate 
+that the carrying value may not be recoverable. Factors considered important that could trigger an impairment 
+review include the following:
+• significant underperformance relative to historical or projected future operating results;
+• significant changes in the manner of the use of the acquired assets or the strategy for the overall business;
+  and
+• significant negative industry or economic trends.
+Carrying value of investment property
+The directors review the market value of the company's investment property annually. The directors use their 
+knowledge of market conditions, historical experiences and published indices to assess market value.
+Recoverability of trade debtors
+Trade debtors are recognised to the extent that they are judged recoverable. The directors' reviews are 
+performed to estimate the level of reserves required for irrecoverable debt. Provisions are made specifically 
+against invoices where recoverability is uncertain.
+The directors make allowances for doubtful debts based on an assessment of recoverability of debtors. 
+Allowances are applied to debtors where events or changes in circumstances indicate that the carrying amounts 
+may not be recoverable. The directors specifically analyse historical bad debts, customer creditworthiness, 
+current economic trends and changes in customer payment terms when making a judgement to evaluate the 
+adequacy of the provision for doubtful debts. Where the expectation is different from the original estimate, 
+such difference will impact the carrying value of debtors and the charge in the profit and loss account.
+Page 15
+continued...
+JOHNSON BROS (TOURS) LIMITED (REGISTERED NUMBER: 02921086)
+NOTES TO THE FINANCIAL STATEMENTS - continued
+for the Year Ended 31 August 2024
+2.
+ACCOUNTING POLICIES - continued
+Turnover
+Turnover is measured at the fair value of the consideration received or receivable, excluding discounts, rebates, 
+value added tax and other sales taxes. 
+Tangible fixed assets
+Depreciation is provided at the following annual rates in order to write off each asset over its estimated useful life.
+Freehold property
+- 
+2% on cost
+Long leasehold
+- 
+in accordance with the property
+Plant and machinery
+- 
+at variable rates on reducing balance
+Fixtures and fittings
+- 
+15% on reducing balance
+Motor vehicles
+- 
+25% on reducing balance
+=== page 20 ===
+Tangible fixed assets are held under the cost model and are stated at historical cost less accumulated 
+depreciation and any accumulated impairment losses. Historical cost includes expenditure that is directly 
+attributable to bringing the asset to the location and condition necessary for it to be capable of operating in the 
+manner intended by management.
+Repairs and maintenance are charged to the profit and loss account during the period in which they are 
+incurred.
+Investments in subsidiaries
+Investments in subsidiary undertakings are recognised at cost less any provision for impairment. 
+Investment property
+Investment property is shown at most recent valuation.  Any aggregate surplus or deficit arising from changes 
+in fair value is recognised in profit or loss. 
+Stocks
+Stocks are valued at the lower of cost and net realisable value, after making due allowance for obsolete and 
+slow moving items. 
+Financial instruments
+The company only enters into basic financial instrument transactions that result in the recognition of financial 
+assets and liabilities like trade and other debtors and creditors, loans from banks and other third parties and 
+loans to and from related parties.
+All financial assets and liabilities are initially measured at transaction price and subsequently measured at 
+amortised costs.
+For financial assets measured at cost less impairment, the impairment loss is measured as the difference 
+between an asset's carrying amount, and best estimate, which is an approximation of the amount that the 
+company would receive for the assets if it were to be sold at the balance sheet date.
+Taxation
+Taxation for the year comprises current and deferred tax. Tax is recognised in the Income Statement, except to 
+the extent that it relates to items recognised in other comprehensive income or directly in equity.
+Current or deferred taxation assets and liabilities are not discounted.
+Current tax is recognised at the amount of tax payable using the tax rates and laws that have been enacted or 
+substantively enacted by the balance sheet date.
+Page 16
+continued...
+JOHNSON BROS (TOURS) LIMITED (REGISTERED NUMBER: 02921086)
+NOTES TO THE FINANCIAL STATEMENTS - continued
+for the Year Ended 31 August 2024
+2.
+ACCOUNTING POLICIES - continued
+Deferred tax
+Deferred tax is recognised in respect of all timing differences that have originated but not reversed at the 
+balance sheet date.
+Timing differences arise from the inclusion of income and expenses in tax assessments in periods different 
+from those in which they are recognised in financial statements. Deferred tax is measured using tax rates and 
+laws that have been enacted or substantively enacted by the year end and that are expected to apply to the 
+reversal of the timing difference.
+Unrelieved tax losses and other deferred tax assets are recognised only to the extent that it is probable that they 
+will be recovered against the reversal of deferred tax liabilities or other future taxable profits.
+Hire purchase and leasing commitments
+Rentals paid under operating leases are charged to profit or loss on a straight line basis over the period of the 
+lease. 
+Pension costs and other post-retirement benefits
+The company operates a defined contribution pension scheme.  Contributions payable to the company's pension 
+scheme are charged to profit or loss in the period to which they relate.
+Going concern
+At the balance sheet date the Company had a significant cash balance of £4.2m and a strong net current asset 
+position of £4.2m. At the time of signing these accounts, the directors have considered future prospects  on the 
+going concern position and consider that the company will continue to trade for a period of at least 12 months 
+from the date of signing these accounts with the current level of funding available to it.
+On that basis, the directors have prepared these financial statements on a going concern basis.
+3.
+TURNOVER
+The turnover and profit before taxation are attributable to the one principal activity of the company. 
+An analysis of turnover by class of business is given below: 
+2024
+2023
+as restated 
+£   
+£   
+Coach & tour operations
+8,773,100
+9,330,108
+Repairs & servicing of coaches
+=== page 21 ===
+4,012,458
+3,982,071
+12,785,558
+13,312,179
+4.
+OTHER OPERATING INCOME
+2024
+2023
+as restated 
+£   
+£   
+Rents received
+143,751
+147,524
+Revenue grants receivable
+5,758
+5,759
+149,509
+153,283
+Page 17
+continued...
+JOHNSON BROS (TOURS) LIMITED (REGISTERED NUMBER: 02921086)
+NOTES TO THE FINANCIAL STATEMENTS - continued
+for the Year Ended 31 August 2024
+5.
+EMPLOYEES AND DIRECTORS
+2024
+2023
+as restated 
+£   
+£   
+Wages and salaries
+4,364,842
+4,140,999
+Social security costs
+337,816
+308,761
+Other pension costs
+231,263
+150,458
+4,933,921
+4,600,218
+The average number of employees during the year was as follows: 
+2024
+2023
+as restated 
+Office, management & drivers
+141
+152
+2024
+2023
+as restated 
+£   
+£   
+Directors' remuneration
+54,336
+53,310
+Directors' pension contributions to money purchase schemes  
+109,045
+80,570
+The number of directors to whom retirement benefits were accruing was as follows: 
+Money purchase schemes
+3
+3
+6.
+OPERATING PROFIT
+The operating profit is stated after charging/(crediting):
+2024
+2023
+as restated 
+=== page 22 ===
+£   
+£   
+Hire of plant and machinery
+21,498
+23,322
+Depreciation - owned assets
+755,597
+866,321
+Profit on disposal of fixed assets
+(
+14,050
+)
+(
+95,417
+)
+Auditors' remuneration
+15,000
+15,000
+Other non- audit services
+24,640
+9,870
+7.
+INTEREST PAYABLE AND SIMILAR EXPENSES 
+2024
+2023
+as restated 
+£   
+£   
+Loan interest
+(
+1,271
+)
+6,703
+Other interest
+941
+-
+(
+330
+)
+6,703
+Page 18
+continued...
+JOHNSON BROS (TOURS) LIMITED (REGISTERED NUMBER: 02921086)
+NOTES TO THE FINANCIAL STATEMENTS - continued
+for the Year Ended 31 August 2024
+8.
+TAXATION
+Analysis of the tax charge
+The tax charge on the profit for the year was as follows: 
+2024
+2023
+as restated 
+£   
+£   
+Current tax:
+UK corporation tax
+229,193
+304,313
+Deferred tax
+(
+12,795
+)
+128,600
+Tax on profit
+216,398
+432,913
+Reconciliation of total tax charge included in profit and loss
+The tax assessed for the year is higher than the standard rate of corporation tax in the UK. The difference is 
+explained below: 
+2024
+=== page 23 ===
+2023
+as restated 
+£   
+£   
+Profit before tax
+744,619
+1,408,800
+Profit multiplied by the standard rate of corporation tax in the UK of 
+25
+% 
+(2023 - 
+21.510
+%)  
+186,155
+303,033
+Effects of:
+Depreciation in excess of capital allowances
+30,243
+144,133
+Utilisation of tax losses
+-
+(
+14,253
+)
+Total tax charge
+216,398
+432,913
+9.
+DIVIDENDS
+2024
+2023
+as restated 
+£   
+£   
+B Ordinary shares of 1 each 
+Interim
+98,008
+86,668
+C Ordinary shares of 1 each 
+Interim
+66,668
+76,668
+D Ordinary shares of 1 each 
+Interim
+26,832
+13,416
+E Ordinary shares of 1 each 
+Interim
+131,888
+191,668
+323,396
+368,420
+Page 19
+continued...
+JOHNSON BROS (TOURS) LIMITED (REGISTERED NUMBER: 02921086)
+NOTES TO THE FINANCIAL STATEMENTS - continued
+for the Year Ended 31 August 2024
+10.
+PRIOR YEAR ADJUSTMENT
+The comparative figures have been adjusted as follows:-
+£   
+To restate the value of investment properties based on current valuation methods adopted
+(233,996
+)
+To provide for deferred taxation on the balance of revaluation
+(47,511
+)
+To increase deferred taxation to reflect expected rate of unwinding
+(157,807
+)
+=== page 24 ===
+Adjustment to profit
+(439,314
+)
+The comparatives have also been restated to recategorise various balance sheet headings.
+11.
+TANGIBLE FIXED ASSETS
+Freehold
+Long
+Plant and
+property
+leasehold
+machinery
+£   
+£   
+£   
+COST
+At 1 September 2023
+1,101,074
+3,290,786
+9,094,176
+Additions
+-
+-
+183,663
+Disposals
+-
+-
+(
+30,150
+)
+At 31 August 2024
+1,101,074
+3,290,786
+9,247,689
+DEPRECIATION
+At 1 September 2023
+271,929
+1,289,579
+4,550,131
+Charge for year 
+22,021
+98,999
+501,467
+Eliminated on disposal
+-
+-
+(
+23,741
+)
+At 31 August 2024
+293,950
+1,388,578
+5,027,857
+NET BOOK VALUE
+At 31 August 2024
+807,124
+1,902,208
+4,219,832
+At 31 August 2023
+829,145
+2,001,207
+4,544,045
+Page 20
+continued...
+JOHNSON BROS (TOURS) LIMITED (REGISTERED NUMBER: 02921086)
+NOTES TO THE FINANCIAL STATEMENTS - continued
+for the Year Ended 31 August 2024
+11.
+TANGIBLE FIXED ASSETS - continued
+Fixtures
+=== page 25 ===
+and
+Motor
+fittings
+vehicles
+Totals
+£   
+£   
+£   
+COST
+At 1 September 2023
+298,316
+1,152,239
+14,936,591
+Additions
+122,720
+196,754
+503,137
+Disposals
+(
+4,263
+)
+(
+26,916
+)
+(
+61,329
+)
+At 31 August 2024
+416,773
+1,322,077
+15,378,399
+DEPRECIATION
+At 1 September 2023
+253,846
+865,559
+7,231,044
+Charge for year 
+11,970
+121,140
+755,597
+Eliminated on disposal
+(
+3,174
+)
+(
+26,916
+)
+(
+53,831
+)
+At 31 August 2024
+262,642
+959,783
+7,932,810
+NET BOOK VALUE
+At 31 August 2024
+154,131
+362,294
+7,445,589
+At 31 August 2023
+44,470
+286,680
+7,705,547
+12.
+FIXED ASSET INVESTMENTS
+Shares in
+group
+undertakings
+£   
+COST
+=== page 26 ===
+At 1 September 2023
+and 31 August 2024
+1,563,335
+PROVISIONS
+At 1 September 2023
+and 31 August 2024
+1,563,335
+NET BOOK VALUE
+At 31 August 2024
+-
+At 31 August 2023
+-
+The company's investments at the Balance Sheet date in the share capital of companies include the following: 
+S&G Coachworks Ltd
+Registered office: 
+The Sidings, Mansfield Woodhouse, Notts NG19 7FE 
+Nature of business: 
+Dormant company
+%
+Class of shares:
+holding
+Ordinary
+100.00
+Page 21
+continued...
+JOHNSON BROS (TOURS) LIMITED (REGISTERED NUMBER: 02921086)
+NOTES TO THE FINANCIAL STATEMENTS - continued
+for the Year Ended 31 August 2024
+12.
+FIXED ASSET INVESTMENTS - continued
+Redfern Coaches (Mansfield) Ltd
+Registered office: 
+Green Lane, Hodthorpe, Notts S80 4XR 
+Nature of business: 
+Dormant company
+%
+Class of shares:
+holding
+Ordinary
+100.00
+13.
+INVESTMENT PROPERTY
+Total
+£   
+FAIR VALUE
+At 1 September 2023
+1,056,004
+Additions
+129,000
+Revaluations
+21,188
+At 31 August 2024
+1,206,192
+NET BOOK VALUE
+At 31 August 2024
+1,206,192
+At 31 August 2023
+1,056,004
+Fair value at 31 August 2024 is represented by: 
+£   
+Valuation in 
+2019 
+45,000
+Valuation in 
+2020 
+95,000
+Valuation in 
+2021 
+60,001
+Valuation in 
+=== page 27 ===
+2023 
+(9,959
+)
+Valuation in 
+2024 
+21,188
+Cost
+994,962
+1,206,192
+If 
+the investment properties 
+had not been revalued they would have been included at the following historical 
+cost: 
+2024
+2023
+as restated 
+£   
+£   
+Cost
+994,962
+865,962
+The investment properties 
+were valued on 
+an open market 
+basis on 
+31 August 2024 
+by 
+the directors of the company  
+. 
+The investment properties were valued using movements in the Nationwide House Price Index.
+Page 22
+continued...
+JOHNSON BROS (TOURS) LIMITED (REGISTERED NUMBER: 02921086)
+NOTES TO THE FINANCIAL STATEMENTS - continued
+for the Year Ended 31 August 2024
+14.
+STOCKS
+2024
+2023
+as restated 
+£   
+£   
+Raw materials
+20,000
+20,000
+Finished goods
+66,000
+66,000
+86,000
+86,000
+15.
+DEBTORS: AMOUNTS FALLING DUE WITHIN ONE YEAR 
+2024
+2023
+as restated 
+£   
+£   
+Trade debtors
+1,126,979
+1,379,865
+Other debtors
+233,126
+65,287
+Directors' current accounts
+118,076
+132,679
+VAT
+32,002
+10,596
+Prepayments and accrued income
+=== page 28 ===
+169,358
+68,241
+1,679,541
+1,656,668
+16.
+CREDITORS: AMOUNTS FALLING DUE WITHIN ONE YEAR 
+2024
+2023
+as restated 
+£   
+£   
+Trade creditors
+614,717
+387,402
+Tax
+229,194
+304,313
+Social security and other taxes 
+71,151
+52,774
+Other creditors
+69,809
+418,128
+Directors' current accounts
+273,186
+255,182
+Deferred income
+516,066
+498,259
+Accrued expenses
+51,263
+71,055
+1,825,386
+1,987,113
+17.
+CREDITORS: AMOUNTS FALLING DUE AFTER MORE THAN ONE 
+YEAR 
+2024
+2023
+as restated 
+£   
+£   
+Accruals and deferred income
+-
+3,153
+Page 23
+continued...
+JOHNSON BROS (TOURS) LIMITED (REGISTERED NUMBER: 02921086)
+NOTES TO THE FINANCIAL STATEMENTS - continued
+for the Year Ended 31 August 2024
+18.
+LEASING AGREEMENTS
+Minimum lease payments under non-cancellable operating leases fall due as follows: 
+2024
+2023
+as restated 
+£   
+£   
+Within one year
+36,000
+36,000
+Between one and five years
+144,000
+144,000
+In more than five years
+249,000
+285,000
+429,000
+465,000
+19.
+=== page 29 ===
+PROVISIONS FOR LIABILITIES
+2024
+2023
+as restated 
+£   
+£   
+Deferred tax
+1,161,908
+1,174,703
+Deferred
+tax
+£   
+Balance at 1 September 2023
+1,174,703
+Accelerated capital allowances
+(18,092
+)
+Revaluations
+5,297
+Balance at 31 August 2024
+1,161,908
+20.
+CALLED UP SHARE CAPITAL
+Allotted, issued and fully paid:
+Number:
+Class:
+Nominal
+2024
+2023
+value:
+as restated 
+£   
+£   
+52
+A Ordinary
+1
+52
+52
+12
+B Ordinary
+1
+12
+12
+12
+C Ordinary
+1
+12
+12
+12
+D Ordinary
+1
+12
+12
+12
+E Ordinary
+1
+12
+12
+100
+100
+All share classes rank pari passu except in respect of dividends whereby differing dividends may be paid in 
+respect of differing classes of shares.
+Page 24
+continued...
+JOHNSON BROS (TOURS) LIMITED (REGISTERED NUMBER: 02921086)
+NOTES TO THE FINANCIAL STATEMENTS - continued
+for the Year Ended 31 August 2024
+21.
+RESERVES
+Fair
+=== page 30 ===
+Retained
+Share
+value
+earnings
+premium
+reserve
+Totals
+£   
+£   
+£   
+£   
+At 1 September 2023
+10,121,822
+1,563,237
+190,042
+11,875,101
+Prior year adjustment
+(
+439,314
+)
+(
+439,314
+)
+9,682,508
+11,435,787
+Profit for the year 
+528,221
+528,221
+Dividends
+(
+323,396
+)
+(
+323,396
+)
+Fair value transfer
+(21,188
+)
+-
+21,188
+-
+At 31 August 2024
+9,866,145
+1,563,237
+211,230
+11,640,612
+22.
+DIRECTORS' ADVANCES, CREDITS AND GUARANTEES
+The following transactions took place between the company and its directors:
+2024
+2023
+£   
+£   
+Advances
+(192,201
+)
+(230,306
+)
+Repayments
+224,808
+206,376
+Loans due to
+273,186
+255,182
+Loans due from
+118,076
+132,679
+23.
+RELATED PARTY DISCLOSURES
+Entities controlled by individuals with significant influence over the entity
+=== page 31 ===
+2024
+2023
+as restated 
+£   
+£   
+Sales  
+54,036
+51,864
+Purchases  
+513,353
+575,741
+Amount due from related party  
+3,527
+20,552
+Amount due to related party  
+108,192
+138,471
+Loans amount due/ to are payable on demand.
+Controlling parties
+2024
+2023
+as restated 
+£   
+£   
+Rental cost  
+36,000
+36,000
+Amount due to related party  
+36,000
+108,000
+The directors are considered to be the key management personnel. Please see note 5 for appropriate 
+disclosures.
+24.
+ULTIMATE CONTROLLING PARTY
+The company is controlled by the trustees of C A Johnson Discretionary Will Trust by virtue of its majority 
+shareholding..
+Page 25
+continued...
+JOHNSON BROS (TOURS) LIMITED (REGISTERED NUMBER: 02921086)
+NOTES TO THE FINANCIAL STATEMENTS - continued
+for the Year Ended 31 August 2024
+25.
+RECONCILIATION OF MOVEMENTS IN SHAREHOLDERS' FUNDS
+2024
+2023
+as restated 
+£   
+£   
+Profit for the financial year
+528,221
+975,887
+Dividends
+(
+323,396
+)
+(
+368,420
+)
+Net addition to shareholders' funds
+204,825
+607,467
+Opening shareholders' funds
+(originally £11,875,201 before
+prior year adjustment of £(439,314))
+11,435,887
+10,828,420
+Closing shareholders' funds
+11,640,712
+11,435,887
+26.
+=== page 32 ===
+PENSION COMMITMENTS
+The company operates a defined contribution pension scheme. The assets of the scheme are held separately 
+from those of the company in an independently administered fund.
+The pension cost charge represents contributions payable by the company to the fund and amounted to 
+£207,894 (2023: £146,664).
+Contributions totalling £15,738 (2023: £7,381) were payable to the fund at the balance sheet date and are 
+included in other creditors.
+Page 26

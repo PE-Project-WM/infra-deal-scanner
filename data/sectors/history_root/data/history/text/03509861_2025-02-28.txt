@@ -1,0 +1,1546 @@
+=== page 1 ===
+D .A. Cant Limited - Limited company accounts 24.3
+IRIS Accounts Production
+v24.3.2.46
+03509861
+Board of Directors
+Board of Directors
+1.3.23
+29.2.24
+29.2.24
+civil engineering and the construction of road surfaces.
+true
+false
+true
+true
+false
+false
+true
+false
+Ordinary
+1.00000
+iso4217:GBP
+iso4217:USD
+iso4217:EUR
+xbrli:shares
+xbrli:pure
+utr:tonnes
+utr:kWh
+03509861
+2023-02-28
+03509861
+2024-02-29
+03509861
+2023-03-01
+2024-02-29
+03509861
+2022-02-28
+03509861
+2022-03-01
+2023-02-28
+03509861
+2023-02-28
+03509861
+ns15:EnglandWales
+2023-03-01
+2024-02-29
+03509861
+ns14:PoundSterling
+2023-03-01
+2024-02-29
+03509861
+ns10:Director1
+2023-03-01
+2024-02-29
+03509861
+ns10:Director2
+2023-03-01
+2024-02-29
+03509861
+ns10:PrivateLimitedCompanyLtd
+2023-03-01
+2024-02-29
+03509861
+ns10:FRS102
+2023-03-01
+2024-02-29
+03509861
+ns10:Audited
+2023-03-01
+2024-02-29
+03509861
+=== page 2 ===
+ns10:LargeMedium-sizedCompaniesRegimeForDirectorsReport
+2023-03-01
+2024-02-29
+03509861
+ns10:LargeMedium-sizedCompaniesRegimeForAccounts
+2023-03-01
+2024-02-29
+03509861
+ns10:FullAccounts
+2023-03-01
+2024-02-29
+03509861
+ns10:OrdinaryShareClass1
+2023-03-01
+2024-02-29
+03509861
+ns10:CompanySecretary1
+2023-03-01
+2024-02-29
+03509861
+ns10:RegisteredOffice
+2023-03-01
+2024-02-29
+03509861
+ns5:CurrentFinancialInstruments
+2024-02-29
+03509861
+ns5:CurrentFinancialInstruments
+2023-02-28
+03509861
+ns5:Non-currentFinancialInstruments
+2024-02-29
+03509861
+ns5:Non-currentFinancialInstruments
+2023-02-28
+03509861
+ns5:ShareCapital
+2024-02-29
+03509861
+ns5:ShareCapital
+2023-02-28
+03509861
+ns5:CapitalRedemptionReserve
+2024-02-29
+03509861
+ns5:CapitalRedemptionReserve
+2023-02-28
+03509861
+ns5:RetainedEarningsAccumulatedLosses
+2024-02-29
+03509861
+ns5:RetainedEarningsAccumulatedLosses
+2023-02-28
+03509861
+ns5:ShareCapital
+2022-02-28
+03509861
+ns5:RetainedEarningsAccumulatedLosses
+2022-02-28
+03509861
+ns5:CapitalRedemptionReserve
+2022-02-28
+03509861
+ns5:RetainedEarningsAccumulatedLosses
+2022-03-01
+2023-02-28
+03509861
+ns5:CapitalRedemptionReserve
+2022-03-01
+2023-02-28
+=== page 3 ===
+03509861
+ns5:RetainedEarningsAccumulatedLosses
+2023-03-01
+2024-02-29
+03509861
+ns5:CapitalRedemptionReserve
+2023-03-01
+2024-02-29
+03509861
+ns5:ReportableOperatingSegment1
+2023-03-01
+2024-02-29
+03509861
+ns5:ReportableOperatingSegment1
+2022-03-01
+2023-02-28
+03509861
+ns5:TotalReportableOperatingSegmentsIncludingAnyUnallocatedAmount
+2023-03-01
+2024-02-29
+03509861
+ns5:TotalReportableOperatingSegmentsIncludingAnyUnallocatedAmount
+2022-03-01
+2023-02-28
+03509861
+ns5:OwnedAssets
+2023-03-01
+2024-02-29
+03509861
+ns5:OwnedAssets
+2022-03-01
+2023-02-28
+03509861
+ns5:LeasedAssets
+2023-03-01
+2024-02-29
+03509861
+ns5:LeasedAssets
+2022-03-01
+2023-02-28
+03509861
+ns5:HirePurchaseContracts
+2023-03-01
+2024-02-29
+03509861
+ns5:HirePurchaseContracts
+2022-03-01
+2023-02-28
+03509861
+ns5:PlantMachinery
+2023-02-28
+03509861
+ns5:FurnitureFittings
+2023-02-28
+03509861
+ns5:MotorVehicles
+2023-02-28
+03509861
+ns5:ComputerEquipment
+2023-02-28
+03509861
+ns5:PlantMachinery
+2023-03-01
+2024-02-29
+03509861
+ns5:FurnitureFittings
+2023-03-01
+2024-02-29
+03509861
+ns5:MotorVehicles
+=== page 4 ===
+2023-03-01
+2024-02-29
+03509861
+ns5:ComputerEquipment
+2023-03-01
+2024-02-29
+03509861
+ns5:PlantMachinery
+2024-02-29
+03509861
+ns5:FurnitureFittings
+2024-02-29
+03509861
+ns5:MotorVehicles
+2024-02-29
+03509861
+ns5:ComputerEquipment
+2024-02-29
+03509861
+ns5:PlantMachinery
+2023-02-28
+03509861
+ns5:FurnitureFittings
+2023-02-28
+03509861
+ns5:MotorVehicles
+2023-02-28
+03509861
+ns5:ComputerEquipment
+2023-02-28
+03509861
+ns5:MotorVehicles
+ns5:LeasedAssetsHeldAsLessee
+2023-02-28
+03509861
+ns5:MotorVehicles
+ns5:LeasedAssetsHeldAsLessee
+2023-03-01
+2024-02-29
+03509861
+ns5:MotorVehicles
+ns5:LeasedAssetsHeldAsLessee
+2024-02-29
+03509861
+ns5:MotorVehicles
+ns5:LeasedAssetsHeldAsLessee
+2023-02-28
+03509861
+ns5:CurrentFinancialInstruments
+ns5:WithinOneYear
+2024-02-29
+03509861
+ns5:CurrentFinancialInstruments
+ns5:WithinOneYear
+2023-02-28
+03509861
+ns5:HirePurchaseContracts
+ns5:CurrentFinancialInstruments
+ns5:WithinOneYear
+2024-02-29
+03509861
+ns5:HirePurchaseContracts
+ns5:CurrentFinancialInstruments
+ns5:WithinOneYear
+2023-02-28
+03509861
+ns5:BetweenOneFiveYears
+ns5:HirePurchaseContracts
+2024-02-29
+03509861
+=== page 5 ===
+ns5:BetweenOneFiveYears
+ns5:HirePurchaseContracts
+2023-02-28
+03509861
+ns5:HirePurchaseContracts
+2024-02-29
+03509861
+ns5:HirePurchaseContracts
+2023-02-28
+03509861
+ns5:DeferredTaxation
+2023-02-28
+03509861
+ns5:DeferredTaxation
+2024-02-29
+03509861
+ns10:OrdinaryShareClass1
+2024-02-29
+03509861
+ns5:RetainedEarningsAccumulatedLosses
+2023-02-28
+03509861
+ns5:CapitalRedemptionReserve
+2023-02-28
+03509861
+ns10:Director2
+2
+2023-02-28
+03509861
+ns10:Director2
+2
+2022-02-28
+03509861
+ns10:Director2
+2
+2023-03-01
+2024-02-29
+03509861
+ns10:Director2
+2
+2022-03-01
+2023-02-28
+03509861
+ns10:Director2
+2
+2024-02-29
+03509861
+ns10:Director2
+2
+2023-02-28
+03509861
+1
+ns10:Director1
+2023-02-28
+03509861
+1
+ns10:Director1
+2022-02-28
+03509861
+1
+ns10:Director1
+2023-03-01
+2024-02-29
+03509861
+1
+ns10:Director1
+2022-03-01
+2023-02-28
+03509861
+1
+=== page 6 ===
+ns10:Director1
+2024-02-29
+03509861
+1
+ns10:Director1
+2023-02-28
+03509861
+ns5:EntitiesWithJointControlOrSignificantInfluenceOverReportingEntity
+2023-03-01
+2024-02-29
+03509861
+ns5:OtherRelatedParties
+2023-03-01
+2024-02-29
+03509861
+ns5:OtherRelatedParties
+2022-03-01
+2023-02-28
+03509861
+ns5:OtherRelatedParties
+2024-02-29
+03509861
+ns5:OtherRelatedParties
+2023-02-28
+REGISTERED NUMBER: 
+03509861
+(England and Wales) 
+Strategic Report, Report of the Directors and
+ Financial Statements for the Year Ended 29th February 2024
+for
+D .A. Cant Limited
+D .A. Cant Limited (Registered number: 03509861)
+Contents of the Financial Statements
+for the Year Ended 29th February 2024
+Page
+Company Information  
+1
+Strategic Report  
+2
+Report of the Directors  
+4
+Report of the Independent Auditors  
+6
+Income Statement  
+9
+Other Comprehensive Income  
+10
+Balance Sheet  
+11
+Statement of Changes in Equity  
+12
+Notes to the Financial Statements 
+13
+D .A. Cant Limited
+Company Information 
+for the Year Ended 29th February 2024
+DIRECTORS:
+Mr C Peterson BSc
+Mr K Lord BSc
+SECRETARY:
+Mr C Peterson BSc
+REGISTERED OFFICE:
+Ground Floor
+Southway House
+29 Southway
+Colchester
+Essex
+CO2 7BA
+BUSINESS ADDRESS:
+Level One, Gun Hill Trading Estate
+=== page 7 ===
+Ipswich Road
+Dedham
+Colchester
+Essex
+CO7 6HR
+REGISTERED NUMBER:
+03509861
+(England and Wales) 
+Page 1
+D .A. Cant Limited (Registered number: 03509861)
+Strategic Report 
+for the Year Ended 29th February 2024
+The directors present their strategic report for the year ended 29th February 2024. 
+REVIEW OF BUSINESS
+The directors are satisfied with the results of the Civil Engineering side of the business.
+As predicted last year was a difficult year for the company as in the main our turnover relies on the buoyancy of the 
+house building market.
+The abolition of the help to buy scheme, high inflation and interest rates continued to stifle new build sales, with 
+developers reporting vastly reduced monthly sales and completions.
+Stock on site, work in progress and forward workload programmes were restricted by clients looking to minimise large 
+forward cash outlays.
+As a result of this much of our work was ' second phase ' finishing works which generates less turnover and 
+consequentially less profit.
+PRINCIPAL RISKS AND UNCERTAINTIES
+Credit Risk
+Credit risk is the risk that counterparties will not be able to meet their obligations as they fall due. The company closely 
+monitors outstanding debts from all sources resulting in minimal exposure to bad debts. The company's credit risk is 
+managed by active credit control including the use of credit checking.
+Operational Risk
+Operational risk is caused by failures in business processes or the systems or physical infrastructure that support them 
+that have the potential to result in financial loss or reputation damage. This includes errors, omissions, systems failure, 
+lack of resources or physical assets and deliberate acts such as fraud.
+The directors impose continuing self assessment and appraisals along with continually seeking to improve its operating 
+efficiencies and standards. The directors endeavour to limit cost increases wherever possible and actively negotiate best 
+terms with their major suppliers. The company governs its own price risk based on the director's expectations for the 
+company.
+Liquidity Risk
+The company utilises short-term committed facilities in order to manage its liquidity and cashflow risk in order to meet 
+its current and forecast financial requirements as cost effectively as possible. Liquidity and cashflow risks are monitored 
+by the directors on a regular basis.
+Foreign Currency Risk
+All of the company's operations are in the UK, consequently the group has no exposure to foreign exchange risk.
+Page 2
+D .A. Cant Limited (Registered number: 03509861)
+Strategic Report 
+for the Year Ended 29th February 2024
+The directors monitor financial indicators during the year by quarterly reporting. There are no non-financial performance 
+indicators that are individually key. The key financial performance indicators during the year were as follows;
+                                                   2024                     2023
+                                                         £                           £
+Turnover                              19,077,200              19,422,760
+Gross profit                            2,119,378                2,594,361
+Gross profit %                             11.11                       13.36
+Net profit/(loss)                       895,204                  1,171,555
+ON BEHALF OF THE BOARD:
+Mr C Peterson BSc
+- Director 
+28th February 2025
+Page 3
+D .A. Cant Limited (Registered number: 03509861)
+Report of the Directors 
+for the Year Ended 29th February 2024
+The directors present their report with the financial statements of the company for the year ended 29th February 2024. 
+DIVIDENDS
+The directors do not intend paying a final ordinary dividend which leaves a profit of £895,204 for the year.
+DIRECTORS
+The directors shown below have held office during the whole of the period from 1st March 2023 to the date of this 
+report. 
+Mr C Peterson BSc
+Mr K Lord BSc
+=== page 8 ===
+ENGAGEMENT WITH CUSTOMERS & SUPPLIERS
+Our ambition is to deliver best-in-class service to customers. We build strong lasting relationships with our customers 
+and spend considerable time with them to understand their needs and views and listen to how we can improve our 
+service for them. We use this knowledge to inform our decision-making, for example to tailor our proposition to suit 
+customer demands.
+We build strong relationships with our suppliers to develop mutually beneficial and lasting partnerships. Engagement 
+with suppliers is primarily through a series of interactions and reviews. Key areas of focus include innovation, 
+development, health and safety and sustainability. We recognises that relationships with suppliers are important to 
+long-term success and monitor supplier feedback and issues on a regular basis.
+STATEMENT OF DIRECTORS' RESPONSIBILITIES
+The directors are responsible for preparing the Strategic Report, the Report of the Directors and the financial statements 
+in accordance with applicable law and regulations. 
+Company law requires the directors to prepare financial statements for each financial year.  Under that law the directors 
+have elected to prepare the financial statements in accordance with United Kingdom Generally Accepted Accounting 
+Practice (United Kingdom Accounting Standards and applicable law). Under company law the directors must not 
+approve the financial statements unless they are satisfied that they give a true and fair view of the state of affairs of the 
+company and of the profit or loss of the company for that period.  In preparing these financial statements, the directors 
+are required to: 
+-
+select suitable accounting policies and then apply them consistently; 
+-
+make judgements and accounting estimates that are reasonable and prudent; 
+-
+prepare the financial statements on the going concern basis unless it is inappropriate to presume that the company will 
+continue in business. 
+The directors are responsible for keeping adequate accounting records that are sufficient to show and explain the 
+company's transactions and disclose with reasonable accuracy at any time the financial position of the company and 
+enable them to ensure that the financial statements comply with the Companies Act 2006. They are also responsible for 
+safeguarding the assets of the company and hence for taking reasonable steps for the prevention and detection of fraud 
+and other irregularities. 
+Page 4
+D .A. Cant Limited (Registered number: 03509861)
+Report of the Directors 
+for the Year Ended 29th February 2024
+STATEMENT AS TO DISCLOSURE OF INFORMATION TO AUDITORS
+So far as the directors are aware, there is no relevant audit information (as defined by Section 418 of the Companies Act 
+2006) of which the company's auditors are unaware, and each director has taken all the steps that he ought to have taken 
+as a director in order to make himself aware of any relevant audit information and to establish that the company's 
+auditors are aware of that information. 
+ON BEHALF OF THE BOARD:
+Mr C Peterson BSc
+- Director 
+28th February 2025
+Page 5
+Report of the Independent Auditors to the Members of 
+D .A. Cant Limited
+Opinion
+We have audited the financial statements of D .A. Cant Limited (the 'company') for the year ended 29th February 2024 
+which comprise the Income Statement, Other Comprehensive Income, Balance Sheet, Statement of Changes in Equity 
+and Notes to the Financial Statements, including a summary of significant accounting policies. The financial reporting 
+framework that has been applied in their preparation is applicable law and United Kingdom Accounting Standards, 
+including Financial Reporting Standard 102 'The Financial Reporting Standard applicable in the UK and Republic of 
+Ireland' (United Kingdom Generally Accepted Accounting Practice). 
+In our opinion the financial statements: 
+-
+give a true and fair view of the state of the company's affairs as at 29th February 2024 and of its profit for the year 
+then ended; 
+-
+have been properly prepared in accordance with United Kingdom Generally Accepted Accounting Practice; and 
+-
+have been prepared in accordance with the requirements of the Companies Act 2006. 
+Basis for opinion
+We conducted our audit in accordance with International Standards on Auditing (UK) (ISAs (UK)) and applicable law. 
+Our responsibilities under those standards are further described in the Auditors' responsibilities for the audit of the 
+financial statements section of our report.  We are independent of the company in accordance with the ethical 
+requirements that are relevant to our audit of the financial statements in the UK, including the FRC's Ethical Standard, 
+and we have fulfilled our other ethical responsibilities in accordance with these requirements.  We believe that the audit 
+evidence we have obtained is sufficient and appropriate to provide a basis for our opinion. 
+Conclusions relating to going concern
+In auditing the financial statements, we have concluded that the directors' use of the going concern basis of accounting in 
+=== page 9 ===
+the preparation of the financial statements is appropriate. 
+Based on the work we have performed, we have not identified any material uncertainties relating to events or conditions 
+that, individually or collectively, may cast significant doubt on the company's ability to continue as a going concern for a 
+period of at least twelve months from when the financial statements are authorised for issue. 
+Our responsibilities and the responsibilities of the directors with respect to going concern are described in the relevant 
+sections of this report. 
+Other information
+The directors are responsible for the other information. The other information comprises the information in the Strategic 
+Report and the Report of the Directors, but does not include the financial statements and our Report of the Auditors 
+thereon. 
+Our opinion on the financial statements does not cover the other information and, except to the extent otherwise 
+explicitly stated in our report, we do not express any form of assurance conclusion thereon. 
+In connection with our audit of the financial statements, our responsibility is to read the other information and, in doing 
+so, consider whether the other information is materially inconsistent with the financial statements or our knowledge 
+obtained in the audit or otherwise appears to be materially misstated. If we identify such material inconsistencies or 
+apparent material misstatements, we are required to determine whether this gives rise to a material misstatement in the 
+financial statements themselves. If, based on the work we have performed, we conclude that there is a material 
+misstatement of this other information, we are required to report that fact.  We have nothing to report in this regard. 
+Opinions on other matters prescribed by the Companies Act 2006
+In our opinion, based on the work undertaken in the course of the audit:
+-
+the information given in the Strategic Report and the Report of the Directors for the financial year for which the 
+financial statements are prepared is consistent with the financial statements; and 
+-
+the Strategic Report and the Report of the Directors have been prepared in accordance with applicable legal 
+requirements. 
+Page 6
+Report of the Independent Auditors to the Members of 
+D .A. Cant Limited
+Matters on which we are required to report by exception
+In the light of the knowledge and understanding of the company and its environment obtained in the course of the audit, 
+we have not identified material misstatements in the Strategic Report or the Report of the Directors. 
+We have nothing to report in respect of the following matters where the Companies Act 2006 requires us to report to you 
+if, in our opinion: 
+-
+adequate accounting records have not been kept, or returns adequate for our audit have not been received from 
+branches not visited by us; or 
+-
+the financial statements are not in agreement with the accounting records and returns; or 
+-
+certain disclosures of directors' remuneration specified by law are not made; or 
+-
+we have not received all the information and explanations we require for our audit. 
+Responsibilities of directors
+As explained more fully in the Statement of Directors' Responsibilities set out on page four, the directors are responsible 
+for the preparation of the financial statements and for being satisfied that they give a true and fair view, and for such 
+internal control as the directors determine necessary to enable the preparation of financial statements that are free from 
+material misstatement, whether due to fraud or error. 
+In preparing the financial statements, the directors are responsible for assessing the company's ability to continue as a 
+going concern, disclosing, as applicable, matters related to going concern and using the going concern basis of 
+accounting unless the directors either intend to liquidate the company or to cease operations, or have no realistic 
+alternative but to do so. 
+Auditors' responsibilities for the audit of the financial statements
+Our objectives are to obtain reasonable assurance about whether the financial statements as a whole are free from 
+material misstatement, whether due to fraud or error, and to issue a Report of the Auditors that includes our opinion. 
+Reasonable assurance is a high level of assurance, but is not a guarantee that an audit conducted in accordance with ISAs 
+(UK) will always detect a material misstatement when it exists. Misstatements can arise from fraud or error and are 
+considered material if, individually or in the aggregate, they could reasonably be expected to influence the economic 
+decisions of users taken on the basis of these financial statements. 
+Irregularities, including fraud, are instances of non-compliance with laws and regulations. We design procedures in line 
+with our responsibilities, outlined above, to detect material misstatements in respect of irregularities, including fraud. 
+The extent to which our procedures are capable of detecting irregularities, including fraud is detailed below:
+We enquired of management concerning the company's policies and procedures relating to:
+     - The identification, evaluation and compliance with laws and regulations:
+     - The detection and response to the risks of fraud; and
+    - The establishment of internal controls to mitigate risks related to fraud and non-compliance with laws and       
+regulations.
+As a result of these procedures we consider the most significant laws and regulations that have a direct impact on the 
+financial statements are FRS102 and the Companies Act 2006.
+The most significant laws and regulations that have an indirect impact on the financial statements are those in relation to 
+=== page 10 ===
+health and safety. We performed audit procedures to enquire of management whether the company is in compliance with 
+these laws and regulations, reviewed legal expense accounts and completed searches for reportable incidents in the 
+public domain.
+The audit engagement team identified the risk of management override of controls and the risk of management bias 
+when making accounting estimates as the areas where the financial statements were most susceptible to material 
+misstatement due to fraud. Audit procedures performed included, but were not limited to, testing journal entries, testing 
+the accuracy of the directors' estimates of revenue and profit on long term contracts, and reviewing the directors' 
+provision against retention debtors.
+A further description of our responsibilities for the audit of the financial statements is located on the Financial Reporting 
+Council's website at www.frc.org.uk/auditorsresponsibilities. This description forms part of our Report of the Auditors. 
+Page 7
+Report of the Independent Auditors to the Members of 
+D .A. Cant Limited
+Use of our report
+This report is made solely to the company's members, as a body, in accordance with Chapter 3 of Part 16 of the 
+Companies Act 2006. Our audit work has been undertaken so that we might state to the company's members those 
+matters we are required to state to them in a Report of the Auditors and for no other purpose. To the fullest extent 
+permitted by law, we do not accept or assume responsibility to anyone other than the company and the company's 
+members as a body, for our audit work, for this report, or for the opinions we have formed. 
+Jacqueline Frost ACA
+(Senior Statutory Auditor) 
+for and on behalf of 
+TC Group
+Statutory Auditor
+11 De Grey Square
+De Grey Road
+Colchester
+Essex
+CO4 5YQ
+28th February 2025
+Page 8
+D .A. Cant Limited (Registered number: 03509861)
+Income Statement 
+for the Year Ended 29th February 2024
+2024
+2023
+Notes
+£   
+£   
+TURNOVER
+3
+19,077,200
+19,422,760
+Cost of sales
+16,957,822
+16,828,399
+GROSS PROFIT
+2,119,378
+2,594,361
+Administrative expenses
+1,136,638
+1,265,026
+982,740
+1,329,335
+Other operating income
+31,563
+8,106
+OPERATING PROFIT
+5
+1,014,303
+1,337,441
+Interest receivable and similar income 
+29,401
+5,778
+1,043,704
+1,343,219
+Interest payable and similar expenses 
+6
+8,960
+3,604
+=== page 11 ===
+PROFIT BEFORE TAXATION 
+1,034,744
+1,339,615
+Tax on profit
+7
+139,540
+168,060
+PROFIT FOR THE FINANCIAL YEAR 
+895,204
+1,171,555
+The notes form part of these financial statements
+Page 9
+D .A. Cant Limited (Registered number: 03509861)
+Other Comprehensive Income 
+for the Year Ended 29th February 2024
+2024
+2023
+Notes
+£   
+£   
+PROFIT FOR THE YEAR
+895,204
+1,171,555
+OTHER COMPREHENSIVE INCOME
+-
+-
+TOTAL COMPREHENSIVE INCOME 
+FOR THE YEAR 
+895,204
+1,171,555
+The notes form part of these financial statements
+Page 10
+D .A. Cant Limited (Registered number: 03509861)
+Balance Sheet 
+29th February 2024
+2024
+2023
+Notes
+£   
+£   
+£   
+£   
+FIXED ASSETS
+Tangible assets
+8
+495,045
+429,118
+CURRENT ASSETS
+Stocks and work in progress
+9
+226,000
+3,000
+Debtors
+10
+7,242,206
+6,649,003
+Cash at bank
+2,821,190
+3,150,562
+10,289,396
+9,802,565
+CREDITORS
+Amounts falling due within one year 
+11
+1,656,685
+2,064,121
+NET CURRENT ASSETS
+8,632,711
+7,738,444
+TOTAL ASSETS LESS CURRENT 
+=== page 12 ===
+LIABILITIES 
+9,127,756
+8,167,562
+CREDITORS
+Amounts falling due after more than one 
+year 
+12
+(
+66,821
+)
+(
+28,979
+)
+PROVISIONS FOR LIABILITIES
+15
+(
+122,599
+)
+(
+95,451
+)
+NET ASSETS
+8,938,336
+8,043,132
+CAPITAL AND RESERVES
+Called up share capital
+16
+2
+2
+Capital redemption reserve
+17
+2
+2
+Retained earnings
+17
+8,938,332
+8,043,128
+SHAREHOLDERS' FUNDS
+8,938,336
+8,043,132
+The financial statements were approved by the Board of Directors and authorised for issue on 
+28th February 2025
+and 
+were signed on its behalf by: 
+Mr C Peterson BSc
+- Director 
+Mr K Lord BSc
+- Director 
+The notes form part of these financial statements
+Page 11
+D .A. Cant Limited (Registered number: 03509861)
+Statement of Changes in Equity 
+for the Year Ended 29th February 2024
+Called up
+Capital
+share
+Retained
+redemption
+Total
+capital
+earnings
+reserve
+equity
+£   
+£   
+£   
+£   
+Balance at 1st March 2022
+2
+6,871,573
+=== page 13 ===
+2
+6,871,577
+Changes in equity
+Total comprehensive income
+-
+1,171,555
+-
+1,171,555
+Balance at 28th February 2023
+2
+8,043,128
+2
+8,043,132
+Changes in equity
+Total comprehensive income
+-
+895,204
+-
+895,204
+Balance at 29th February 2024
+2
+8,938,332
+2
+8,938,336
+The notes form part of these financial statements
+Page 12
+D .A. Cant Limited (Registered number: 03509861)
+Notes to the Financial Statements 
+for the Year Ended 29th February 2024
+1.
+STATUTORY INFORMATION
+D .A. Cant Limited is a 
+private company, limited by shares
+, registered in England and Wales. The company's 
+registered number and registered office address can be found on the Company Information page. 
+The presentation currency of the financial statements is the Pound Sterling (£). 
+Monetary amounts in these financial statements are rounded to the nearest whole £1, except where otherwise 
+indicated.
+2.
+ACCOUNTING POLICIES
+Basis of preparing the financial statements
+These financial statements have been prepared in accordance with Financial Reporting Standard 102 "The Financial Reporting Standard applicable in the UK and Republic of Ireland" and the Companies Act 2006. The financial statements have been prepared under the historical cost convention.
+Financial Reporting Standard 102 - reduced disclosure exemptions
+The company has taken advantage of the following disclosure exemption in preparing these financial statements, 
+as permitted by FRS 102 "The Financial Reporting Standard applicable in the UK and Republic of Ireland": 
+•
+the requirements of Section 7 Statement of Cash Flows. 
+Significant judgements and estimates
+In the application of the company's accounting policies, the directors are to make judgements, estimates and 
+assumptions about the carrying amount of assets and liabilities that are not readily apparent from other sources. 
+The estimates and associated assumptions are based on historical experience and other factors that are 
+considered to be relevant. Actual results may differ from these estimates.
+The estimates and underlying assumptions are reviewed on an ongoing basis. Revisions to accounting estimates 
+are recognised in the period in which the estimate is revised where the revision affects only that period, or in the 
+period of the revision and future periods where the revision affects both current and future periods.
+The key estimates and judgements made by the directors are in relation to the recoverable value of trade debtors, 
+including retentions receivable, the valuation of amounts recoverable on contracts, the valuation of an accrual for 
+remedial costs and the recoverable value of loans made to non-group related parties.
+The directors have recognised an accrual of £40,000 in the financial statements relating to the costs of remedial 
+works to be carried out after the year end. The decision to recognise the accrual was taken on the basis that it was 
+more likely than not that the company would be required to carry out the remedial works.
+Page 13
+continued...
+D .A. Cant Limited (Registered number: 03509861)
+Notes to the Financial Statements - continued 
+for the Year Ended 29th February 2024
+2.
+ACCOUNTING POLICIES - continued
+Turnover
+Turnover consists of income derived from short and long term contracts, housebuilding and the sale of land.
+=== page 14 ===
+Turnover is recognised at the fair value of the consideration received or receivable for services provided in the
+normal course of business, and is shown net of VAT and other sales related taxes. The fair value of
+consideration takes into account trade discounts, settlement discounts and volume rebates.
+Revenue from long term contracts is recognised by reference to the stage of completion where costs to complete 
+can be estimated reliably. The stage of completion is calculated by comparing certified income against contract 
+value, and costs incurred and total expected costs. Where the outcome cannot be estimated reliably, revenue is 
+recognised only to the extent of the expenses recognised that it is probable will be recovered.
+Amounts recoverable on contracts are included as turnover at the directors estimate of their market value at the
+balance sheet date.
+Other turnover is recognised at point of exchange of contracts.
+Retentions are recognised as turnover to the extent that there is no reasonable expectation of not being
+recovered without incurring further costs.
+Tangible fixed assets
+Assets are recorded at cost less depreciation. Depreciation is provided at the following annual rates in order to 
+write off each asset over its estimated useful life.
+Plant and machinery etc -  25% on reducing balance
+Stocks
+Stock is valued at the lower of cost and net realisable value.
+Financial instruments
+The company has elected to apply the provisions of Section 11 'Basic Financial Instruments' and Section 12 
+'Other Financial Instruments Issues' of FRS 102 to all of its financial instruments.
+Financial instruments are recognised when the company becomes party to the contractual provisions of the 
+instrument.
+Financial assets and liabilities are offset and the net amounts presented in the financial statements when there is a 
+legal enforceable right to set off the recognised amounts and there is an intention to settle on a net basis or to 
+realise the asset and settle the liability simultaneously.
+Basic financial assets
+Basic financial assets, which include debtors and cash and bank balances, are initially measured at transaction 
+price including transaction costs and are subsequently carried at amortised cost using the effective interest 
+method unless the arrangement constitutes a financing transaction, where the transaction is measured at the 
+present value of the future receipts discounted at a market rate of interest. Financial assets classified as 
+receivable within one year are not amortised.
+Basic financial liabilities
+Basic financial liabilities, including creditors and bank loans, are initially recognised at transaction price unless 
+the arrangement constitutes a financing transaction, where the debt instrument is measured at the present value of 
+the future payments discounted at a market rate of interest. Financial liabilities classified as payable within one 
+year are not amortised.
+Page 14
+continued...
+D .A. Cant Limited (Registered number: 03509861)
+Notes to the Financial Statements - continued 
+for the Year Ended 29th February 2024
+2.
+ACCOUNTING POLICIES - continued
+Taxation
+Taxation for the year comprises current and deferred tax. Tax is recognised in the Income Statement, except to 
+the extent that it relates to items recognised in other comprehensive income or directly in equity.
+Current or deferred taxation assets and liabilities are not discounted.
+Current tax is recognised at the amount of tax payable using the tax rates and laws that have been enacted or 
+substantively enacted by the balance sheet date.
+Deferred tax
+Deferred tax is recognised in respect of all timing differences that have originated but not reversed at the balance 
+sheet date.
+Timing differences arise from the inclusion of income and expenses in tax assessments in periods different from 
+those in which they are recognised in financial statements. Deferred tax is measured using tax rates and laws that 
+have been enacted or substantively enacted by the year end and that are expected to apply to the reversal of the 
+timing difference.
+Unrelieved tax losses and other deferred tax assets are recognised only to the extent that it is probable that they 
+will be recovered against the reversal of deferred tax liabilities or other future taxable profits.
+Hire purchase and leasing commitments
+Assets obtained under hire purchase contracts or finance leases are capitalised in the balance sheet.  Those held 
+under hire purchase contracts are depreciated over their estimated useful lives.  Those held under finance leases 
+are depreciated over their estimated useful lives or the lease term, whichever is the shorter. 
+The interest element of these obligations is charged to profit or loss over the relevant period. The capital element 
+of the future payments is treated as a liability. 
+Rentals paid under operating leases are charged to income on a straight line basis over the lease term.
+Pension costs and other post-retirement benefits
+The company operates a defined contribution pension scheme.  Contributions payable to the company's pension 
+scheme are charged to profit or loss in the period to which they relate.
+3.
+=== page 15 ===
+TURNOVER
+The turnover and profit before taxation are attributable to the principal activities of the company. 
+An analysis of turnover by class of business is given below: 
+2024
+2023
+£   
+£   
+Ground working
+19,077,200
+19,422,760
+19,077,200
+19,422,760
+4.
+EMPLOYEES AND DIRECTORS
+2024
+2023
+£   
+£   
+Wages and salaries
+2,595,874
+2,523,521
+Social security costs
+279,576
+283,994
+Other pension costs
+55,505
+53,189
+2,930,955
+2,860,704
+Page 15
+continued...
+D .A. Cant Limited (Registered number: 03509861)
+Notes to the Financial Statements - continued 
+for the Year Ended 29th February 2024
+4.
+EMPLOYEES AND DIRECTORS - continued
+The average number of employees during the year was as follows: 
+2024
+2023
+Administration
+2
+2
+Direct
+51
+59
+53
+61
+5.
+OPERATING PROFIT
+The operating profit is stated after charging:
+2024
+2023
+£   
+£   
+Depreciation - owned assets
+88,826
+88,200
+Depreciation - assets on hire purchase contracts
+44,948
+22,418
+Loss on disposal of fixed assets
+3,066
+9,277
+Auditors' remuneration
+3,750
+7,400
+Other legal and professional
+2,172
+934
+6.
+=== page 16 ===
+INTEREST PAYABLE AND SIMILAR EXPENSES 
+2024
+2023
+£   
+£   
+Bank interest
+-
+(
+210
+)
+Hire purchase
+8,960
+3,814
+8,960
+3,604
+7.
+TAXATION
+Analysis of the tax charge
+The tax charge on the profit for the year was as follows: 
+2024
+2023
+£   
+£   
+Current tax:
+UK corporation tax
+228,455
+141,281
+Tax adjustment for prior year
+(116,064
+)
+-
+Total current tax
+112,391
+141,281
+Deferred tax
+27,149
+26,779
+Tax on profit
+139,540
+168,060
+Page 16
+continued...
+D .A. Cant Limited (Registered number: 03509861)
+Notes to the Financial Statements - continued 
+for the Year Ended 29th February 2024
+7.
+TAXATION - continued
+Reconciliation of total tax charge included in profit and loss
+The tax assessed for the year is lower than the standard rate of corporation tax in the UK. The difference is 
+explained below: 
+2024
+2023
+£   
+£   
+Profit before tax
+1,034,744
+1,339,615
+Profit multiplied by the standard rate of corporation tax in the UK of 
+25
+% 
+(2023 - 
+19
+%)  
+258,686
+254,527
+Effects of:
+Change in tax rate during year   
+(4,742
+)
+-
+=== page 17 ===
+Deferred tax rate adjustment   
+2,162
+5,649
+Prior year Research & Development claim  
+(116,064
+)
+-
+Superdeduction   
+(502
+)
+(2,295
+)
+Group Relief   
+-
+(89,821
+)
+Total tax charge
+139,540
+168,060
+8.
+TANGIBLE FIXED ASSETS
+Fixtures
+Plant and
+and
+Motor
+Office
+machinery
+fittings
+vehicles
+equipment
+Totals
+£   
+£   
+£   
+£   
+£   
+COST
+At 1st March 2023 
+375,550
+24,500
+544,710
+10,808
+955,568
+Additions
+54,031
+2,410
+171,237
+2,335
+230,013
+Disposals
+(
+31,129
+)
+-
+(
+53,242
+)
+-
+(
+84,371
+)
+At 29th February 2024 
+398,452
+26,910
+662,705
+13,143
+1,101,210
+DEPRECIATION
+At 1st March 2023 
+262,080
+=== page 18 ===
+16,309
+242,399
+5,662
+526,450
+Charge for year 
+34,183
+2,383
+95,579
+1,629
+133,774
+Eliminated on disposal
+(
+21,227
+)
+-
+(
+32,832
+)
+-
+(
+54,059
+)
+At 29th February 2024 
+275,036
+18,692
+305,146
+7,291
+606,165
+NET BOOK VALUE
+At 29th February 2024 
+123,416
+8,218
+357,559
+5,852
+495,045
+At 28th February 2023 
+113,470
+8,191
+302,311
+5,146
+429,118
+Page 17
+continued...
+D .A. Cant Limited (Registered number: 03509861)
+Notes to the Financial Statements - continued 
+for the Year Ended 29th February 2024
+8.
+TANGIBLE FIXED ASSETS - continued
+Fixed assets, included in the above, which are held under hire purchase contracts are as follows: 
+Motor
+vehicles
+£   
+COST
+At 1st March 2023
+102,345
+Additions
+151,237
+Transfer to ownership
+(38,634
+)
+At 29th February 2024
+214,948
+DEPRECIATION
+At 1st March 2023
+22,418
+Charge for year 
+44,948
+Transfer to ownership
+(16,902
+)
+=== page 19 ===
+At 29th February 2024
+50,464
+NET BOOK VALUE
+At 29th February 2024
+164,484
+At 28th February 2023
+79,927
+9.
+STOCKS AND WORK IN PROGRESS
+2024
+2023
+£   
+£   
+Stocks
+226,000
+3,000
+10.
+DEBTORS
+2024
+2023
+£   
+£   
+Amounts falling due within one year:
+Trade debtors
+1,438,941
+807,938
+Amounts owed by group undertakings
+4,271,752
+4,008,022
+Amounts recoverable on contract 
+1,034,085
+1,348,376
+Other debtors
+4,769
+10,978
+VAT
+176,662
+149,117
+Prepayments and accrued income
+14,614
+18,042
+6,940,823
+6,342,473
+Amounts falling due after more than one year:
+Trade debtors
+301,383
+306,530
+Aggregate amounts
+7,242,206
+6,649,003
+Page 18
+continued...
+D .A. Cant Limited (Registered number: 03509861)
+Notes to the Financial Statements - continued 
+for the Year Ended 29th February 2024
+11.
+CREDITORS: AMOUNTS FALLING DUE WITHIN ONE YEAR 
+2024
+2023
+£   
+£   
+Hire purchase contracts  (see note 13) 
+63,962
+53,163
+Trade creditors
+1,214,629
+1,553,724
+Tax
+98,335
+141,280
+=== page 20 ===
+Social security and other taxes 
+108,352
+108,645
+Other creditors
+3,932
+3,932
+Accruals and deferred income
+167,475
+203,377
+1,656,685
+2,064,121
+12.
+CREDITORS: AMOUNTS FALLING DUE AFTER MORE THAN ONE 
+YEAR 
+2024
+2023
+£   
+£   
+Hire purchase contracts  (see note 13) 
+66,821
+28,979
+13.
+LEASING AGREEMENTS
+Minimum lease payments under hire purchase fall due as follows: 
+2024
+2023
+£   
+£   
+Net obligations repayable:
+Within one year
+63,962
+53,163
+Between one and five years
+66,821
+28,979
+130,783
+82,142
+14.
+SECURED DEBTS
+The following secured debts are included within creditors:
+2024
+2023
+£   
+£   
+Hire purchase contracts
+130,783
+82,142
+The liabilities under hire purchase agreements are secured on the assets concerned.
+15.
+PROVISIONS FOR LIABILITIES
+2024
+2023
+£   
+£   
+Deferred tax
+122,599
+95,451
+Deferred
+tax
+£   
+Balance at 1st March 2023
+95,451
+Accelerated capital allowances
+27,148
+Balance at 29th February 2024
+122,599
+Page 19
+continued...
+D .A. Cant Limited (Registered number: 03509861)
+Notes to the Financial Statements - continued 
+=== page 21 ===
+for the Year Ended 29th February 2024
+16.
+CALLED UP SHARE CAPITAL
+Allotted, issued and fully paid:
+Number:
+Class:
+Nominal
+2024
+2023
+value:
+£   
+£   
+2
+Ordinary
+£1
+2
+2
+17.
+RESERVES
+Capital
+Retained
+redemption
+earnings
+reserve
+Totals
+£   
+£   
+£   
+At 1st March 2023
+8,043,128
+2
+8,043,130
+Profit for the year 
+895,204
+895,204
+At 29th February 2024
+8,938,332
+2
+8,938,334
+18.
+FINANCIAL GUARANTEES
+The company has provided a guarantee of £530,000 as security for the bank borrowings of DAC Group Limited, 
+the company's parent company. The accounts of DAC Group Ltd are available at Companies House.
+19.
+DIRECTORS' ADVANCES, CREDITS AND GUARANTEES
+The following advances and credits to directors subsisted during the years ended 29th February 2024 and 
+28th February 2023: 
+2024
+2023
+£   
+£   
+Mr K Lord BSc
+Balance outstanding at start of year
+3,180
+3,180
+Amounts repaid
+-
+-
+Amounts written off
+-
+-
+Amounts waived
+-
+-
+Balance outstanding at end of year
+3,180
+3,180
+Mr C Peterson BSc
+Balance outstanding at start of year
+3,180
+=== page 22 ===
+3,180
+Amounts repaid
+-
+-
+Amounts written off
+-
+-
+Amounts waived
+-
+-
+Balance outstanding at end of year
+3,180
+3,180
+Directors advances and credits are repayable on demand and interest free.
+20.
+RELATED PARTY DISCLOSURES
+The company has not disclosed details of transactions with DAC Group Limited on the grounds that the company 
+is a wholly owned subsidiary of DAC Group Ltd, a company incorporated in England and Wales. The balance 
+due from other related parties is interest-free and repayable on demand.
+Page 20
+continued...
+D .A. Cant Limited (Registered number: 03509861)
+Notes to the Financial Statements - continued 
+for the Year Ended 29th February 2024
+Entities with control, joint control or significant influence over the entity
+2024
+2023
+£   
+£   
+Costs incurred on a project to be recharged at cost & included in stock 
+223,000
+-
+Other related parties
+2024
+2023
+£   
+£   
+Sales  
+41,646
+80,471
+Purchases  
+1,952,091
+1,319,444
+Purchase of Fixed Assets  
+-
+9,000
+Amount due from related party  
+413,746
+450,611
+21.
+ULTIMATE CONTROLLING PARTY
+100% of the company's issued share capital is owned by DAC Group Ltd. The company's ultimate controlling 
+parties are Karl Lord and Craig Peterson who own 100% of the issued share capital of DAC Group Ltd.
+Page 21

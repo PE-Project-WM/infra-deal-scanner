@@ -1,0 +1,4 @@
+CompanyName,CompanyNumber,relevance,relevance_reason,segment,turnover,ebitda,ownership
+ASSOCIATED UTILITY SUPPLIES LIMITED,03492030,UNSURE,"Activity not stated in the accounts; owned by Osmose (pole services) (call checked by hand, 2026-12-17)",Building electricity networks,13853552.0,2843275.0,Unknown
+D200 ENERGY LIMITED,08883806,UNSURE,"Activity not stated plainly in the accounts (call checked by hand, 2026-12-17)",Electricity transmission (incl. offshore transmission owners),18601000.0,1921000.0,Likely sponsor-owned (check)
+UK ENERGY RESERVE LIMITED,10260309,UNSURE,"Flexible generation and energy storage sites (Sembcorp): the accounts do not show whether income is contracted (principal activity in the filed accounts) (call checked by hand, 2026-12-17)",Electricity distribution networks,10142000.0,4809000.0,Likely sponsor-owned (check)

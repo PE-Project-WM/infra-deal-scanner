@@ -1,0 +1,1782 @@
+=== page 1 ===
+Blackpool Waste Services Limited - Limited company accounts 25.1
+IRIS Accounts Production
+v25.1.4.42
+11645026
+Board of Directors
+1.4.24
+31.3.25
+31.3.25
+Medium entities
+true
+false
+true
+true
+false
+false
+true
+false
+These accounts have been prepared in accordance with the provisions applicable to companies subject to the medium-sized companies regime.
+Ordinary
+1.00000
+iso4217:GBP
+iso4217:USD
+iso4217:EUR
+xbrli:shares
+xbrli:pure
+utr:tonnes
+utr:kWh
+11645026
+2024-03-31
+11645026
+2025-03-31
+11645026
+2024-04-01
+2025-03-31
+11645026
+2023-03-31
+11645026
+2023-04-01
+2024-03-31
+11645026
+2024-03-31
+11645026
+ns15:EnglandWales
+2024-04-01
+2025-03-31
+11645026
+ns14:PoundSterling
+2024-04-01
+2025-03-31
+11645026
+ns10:Director1
+2024-04-01
+2025-03-31
+11645026
+ns10:PrivateLimitedCompanyLtd
+2024-04-01
+2025-03-31
+11645026
+ns10:MediumEntities
+2024-04-01
+2025-03-31
+11645026
+ns10:Audited
+2024-04-01
+2025-03-31
+11645026
+ns10:Medium-sizedCompaniesRegimeForDirectorsReport
+2024-04-01
+2025-03-31
+11645026
+=== page 2 ===
+ns10:Medium-sizedCompaniesRegimeForAccounts
+2024-04-01
+2025-03-31
+11645026
+ns10:FullAccounts
+2024-04-01
+2025-03-31
+11645026
+ns10:OrdinaryShareClass1
+2024-04-01
+2025-03-31
+11645026
+ns10:Director3
+2024-04-01
+2025-03-31
+11645026
+ns10:Director4
+2024-04-01
+2025-03-31
+11645026
+ns10:Director5
+2024-04-01
+2025-03-31
+11645026
+ns10:Director6
+2024-04-01
+2025-03-31
+11645026
+ns10:Director7
+2024-04-01
+2025-03-31
+11645026
+ns10:Director8
+2024-04-01
+2025-03-31
+11645026
+ns10:CompanySecretary1
+2024-04-01
+2025-03-31
+11645026
+ns10:RegisteredOffice
+2024-04-01
+2025-03-31
+11645026
+ns10:Director2
+2024-04-01
+2025-03-31
+11645026
+ns5:CurrentFinancialInstruments
+2025-03-31
+11645026
+ns5:CurrentFinancialInstruments
+2024-03-31
+11645026
+ns5:Non-currentFinancialInstruments
+2025-03-31
+11645026
+ns5:Non-currentFinancialInstruments
+2024-03-31
+11645026
+ns5:ShareCapital
+2025-03-31
+11645026
+ns5:ShareCapital
+2024-03-31
+11645026
+ns5:RevaluationReserve
+2025-03-31
+11645026
+ns5:RevaluationReserve
+=== page 3 ===
+2024-03-31
+11645026
+ns5:RetainedEarningsAccumulatedLosses
+2025-03-31
+11645026
+ns5:RetainedEarningsAccumulatedLosses
+2024-03-31
+11645026
+ns5:ShareCapital
+2023-03-31
+11645026
+ns5:RetainedEarningsAccumulatedLosses
+2023-03-31
+11645026
+ns5:RevaluationReserve
+2023-03-31
+11645026
+ns5:RetainedEarningsAccumulatedLosses
+2023-04-01
+2024-03-31
+11645026
+ns5:RevaluationReserve
+2023-04-01
+2024-03-31
+11645026
+ns5:RetainedEarningsAccumulatedLosses
+2024-04-01
+2025-03-31
+11645026
+ns5:RevaluationReserve
+2024-04-01
+2025-03-31
+11645026
+ns5:PlantEquipmentOtherAssetsUnderOperatingLeases
+2024-04-01
+2025-03-31
+11645026
+ns5:PlantEquipmentOtherAssetsUnderOperatingLeases
+2023-04-01
+2024-03-31
+11645026
+ns5:OwnedAssets
+2024-04-01
+2025-03-31
+11645026
+ns5:OwnedAssets
+2023-04-01
+2024-03-31
+11645026
+ns5:LeasedAssets
+2024-04-01
+2025-03-31
+11645026
+ns5:LeasedAssets
+2023-04-01
+2024-03-31
+11645026
+ns5:FinanceLeases
+2024-04-01
+2025-03-31
+11645026
+ns5:FinanceLeases
+2023-04-01
+2024-03-31
+11645026
+ns10:OrdinaryShareClass1
+2023-04-01
+2024-03-31
+11645026
+ns5:LandBuildings
+=== page 4 ===
+2024-03-31
+11645026
+ns5:MotorVehicles
+2024-03-31
+11645026
+ns5:LandBuildings
+2024-04-01
+2025-03-31
+11645026
+ns5:MotorVehicles
+2024-04-01
+2025-03-31
+11645026
+ns5:LandBuildings
+2025-03-31
+11645026
+ns5:MotorVehicles
+2025-03-31
+11645026
+ns5:LandBuildings
+2024-03-31
+11645026
+ns5:MotorVehicles
+2024-03-31
+11645026
+ns5:MotorVehicles
+ns5:LeasedAssetsHeldAsLessee
+2024-03-31
+11645026
+ns5:MotorVehicles
+ns5:LeasedAssetsHeldAsLessee
+2024-04-01
+2025-03-31
+11645026
+ns5:MotorVehicles
+ns5:LeasedAssetsHeldAsLessee
+2025-03-31
+11645026
+ns5:MotorVehicles
+ns5:LeasedAssetsHeldAsLessee
+2024-03-31
+11645026
+ns5:WithinOneYear
+ns5:CurrentFinancialInstruments
+2025-03-31
+11645026
+ns5:WithinOneYear
+ns5:CurrentFinancialInstruments
+2024-03-31
+11645026
+ns5:FinanceLeases
+ns5:WithinOneYear
+ns5:CurrentFinancialInstruments
+2025-03-31
+11645026
+ns5:FinanceLeases
+ns5:WithinOneYear
+ns5:CurrentFinancialInstruments
+2024-03-31
+11645026
+ns5:FinanceLeases
+ns5:BetweenOneFiveYears
+2025-03-31
+11645026
+ns5:FinanceLeases
+ns5:BetweenOneFiveYears
+2024-03-31
+11645026
+ns5:FinanceLeases
+2025-03-31
+=== page 5 ===
+11645026
+ns5:FinanceLeases
+2024-03-31
+11645026
+ns5:WithinOneYear
+2025-03-31
+11645026
+ns5:WithinOneYear
+2024-03-31
+11645026
+ns5:BetweenOneFiveYears
+2025-03-31
+11645026
+ns5:BetweenOneFiveYears
+2024-03-31
+11645026
+ns5:MoreThanFiveYears
+2025-03-31
+11645026
+ns5:MoreThanFiveYears
+2024-03-31
+11645026
+ns5:AllPeriods
+2025-03-31
+11645026
+ns5:AllPeriods
+2024-03-31
+11645026
+ns5:AcceleratedTaxDepreciationDeferredTax
+2025-03-31
+11645026
+ns5:AcceleratedTaxDepreciationDeferredTax
+2024-03-31
+11645026
+ns5:DeferredTaxation
+2024-03-31
+11645026
+ns5:DeferredTaxation
+2024-04-01
+2025-03-31
+11645026
+ns5:DeferredTaxation
+2025-03-31
+11645026
+ns10:OrdinaryShareClass1
+2025-03-31
+11645026
+ns5:RetainedEarningsAccumulatedLosses
+2024-03-31
+11645026
+ns5:RevaluationReserve
+2024-03-31
+REGISTERED NUMBER: 
+11645026
+(England and Wales) 
+BLACKPOOL WASTE SERVICES LIMITED
+TRADING AS
+ENVECO NW ENVIRONMENTAL SERVICES
+STRATEGIC REPORT,
+REPORT OF THE DIRECTORS AND
+ FINANCIAL STATEMENTS
+ FOR THE YEAR ENDED
+ 31 MARCH 2025
+BLACKPOOL WASTE SERVICES LIMITED (REGISTERED NUMBER: 11645026)
+TRADING AS ENVECO NW ENVIRONMENTAL SERVICES
+CONTENTS OF THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED 31 MARCH 2025
+Page
+Company Information  
+1
+=== page 6 ===
+Strategic Report  
+2
+Report of the Directors  
+4
+Report of the Independent Auditors  
+6
+Income Statement  
+10
+Other Comprehensive Income  
+11
+Balance Sheet  
+12
+Statement of Changes in Equity  
+13
+Cash Flow Statement  
+14
+Notes to the Cash Flow Statement  
+15
+Notes to the Financial Statements 
+16
+BLACKPOOL WASTE SERVICES LIMITED
+TRADING AS ENVECO NW ENVIRONMENTAL SERVICES
+COMPANY INFORMATION
+FOR THE YEAR ENDED 31 MARCH 2025
+DIRECTORS:
+Mr R McIlwain
+Mr N K Brinn
+Mr E M Harrison-Holt
+Councillor J E Jones
+Councillor P W Wilshaw
+Councillor A S Hoyle
+Mr C P Beighton
+SECRETARY:
+Ms A Kerr
+REGISTERED OFFICE:
+Number One Bickerstaffe Square
+Talbot Road
+Blackpool
+Lancashire
+FY1 3AH
+REGISTERED NUMBER:
+11645026
+(England and Wales) 
+AUDITORS:
+Xeinadin Audit Limited
+Sidings House
+Sidings Court
+Lakeside
+Doncaster
+South Yorkshire
+DN4 5NU
+Page 1
+BLACKPOOL WASTE SERVICES LIMITED (REGISTERED NUMBER: 11645026)
+TRADING AS ENVECO NW ENVIRONMENTAL SERVICES
+STRATEGIC REPORT
+FOR THE YEAR ENDED 31 MARCH 2025
+The directors present their strategic report for the year ended 31 March 2025. 
+ACTIVITIES
+Blackpool Waste Services (trading as Enveco) is responsible for delivering front-line waste and environmental services 
+on behalf of Blackpool Council. These include Residential kerbside waste collection, trade waste collection, street scene 
+operations, grounds maintenance and parks operations as well as the operation of the Household Waste Recycling 
+Centre located in the town.
+REVIEW OF BUSINESS
+Turnover for the year was £14,323,785 which represented a 3.91% increase on the previous year. £13,330,121 of the 
+turnover came directly from the contract with Blackpool Council to provide services with an additional £993,664 of 
+additional income from other sources.
+The Company made a trading loss for the year of £164,027 after a transfer from the Revaluation Reserve of £219,529. 
+Salary costs were significantly in excess of budget due to a larger than expected pay settlement. This was partially offset 
+by savings elsewhere and the Company is in a strong position to return to profitability.
+FINANCIAL POSITION
+=== page 7 ===
+Total fixed assets at the end of the year were £1,643,126 with current assets of £785,283. The revaluation of assets in 
+March 2022 and the subsequent depreciation leave a revaluation reserve of £544,662 which combined with accumulated 
+profits of £217,779 gave total reserves of £762,441. The Company made a divided payment to its sole shareholder in the 
+year of £500,000.
+The Company continues to enjoy the support of Blackpool Council as its sole shareholder and the Directors will 
+continue to monitor performance, increase revenue and control costs where practical.
+Page 2
+BLACKPOOL WASTE SERVICES LIMITED (REGISTERED NUMBER: 11645026)
+TRADING AS ENVECO NW ENVIRONMENTAL SERVICES
+STRATEGIC REPORT
+FOR THE YEAR ENDED 31 MARCH 2025
+PRINCIPAL RISKS AND UNCERTAINTIES
+A key element of focus remains the implementation of the national Resources and Waste Strategy. Food waste 
+collections for businesses of over 10 people commenced on 1st April 2025 with domestic collections due to start in 
+April 2026. One key challenge has been sourcing specialist food waste collection vehicles. Due to the national nature of 
+the implementation demand has outstripped the capacity of suppliers to deliver vehicles within the required timescales. 
+BWS has begun trials with alternative vehicles already in its ownership and these have been successful. Challenges 
+around the remaining legislative changes emanating from the strategy are the subject of regular planning assessments to 
+ensure these can be delivered within required timescales.
+A principal area of uncertainty relates to emerging proposals around Local Government Reorganisation (LGR). As a 
+Company wholly owned by Blackpool Council, legal and financial planning advice will be required should Blackpool 
+Borough Council become part of a larger entity. Given the Council's existing status as a Unitary local Authority 
+delivering a wider range of services than many neighbouring councils, BWS is well placed to be the leading provider of 
+a wide range of services across the new geographical and political entity.
+The directors of Blackpool Waste Services Limited recognise the importance of engaging effectively with employees 
+and considering their interests when making key decisions. Throughout the financial year, the company maintained open 
+channels of communication across all levels of the organisation, providing regular updates on operational changes, 
+company performance, and health and safety matters through digital communications. Formal and informal consultation 
+with employees and their representatives was undertaken on matters likely to impact their roles, including service 
+changes and workforce development. The company operates a range of staff recognition and reward schemes and 
+promotes ongoing training, development, and internal progression opportunities. In principal decisions during the year, 
+including those relating to operational restructuring and investment in fleet and equipment, the views and welfare of 
+employees were actively considered. These steps have contributed to improved employee morale, increased staff 
+retention, and a stronger alignment between workforce engagement and the company’s long-term strategic goals.
+ON BEHALF OF THE BOARD:
+Councillor A S Hoyle
+- Director 
+16 July 2025
+Page 3
+BLACKPOOL WASTE SERVICES LIMITED (REGISTERED NUMBER: 11645026)
+TRADING AS ENVECO NW ENVIRONMENTAL SERVICES
+REPORT OF THE DIRECTORS
+FOR THE YEAR ENDED 31 MARCH 2025
+The directors present their report with the financial statements of the Company for the year ended 31 March 2025. 
+PRINCIPAL ACTIVITY
+The principal activity of the Company in the year under review was that of waste collection services. 
+DIVIDENDS
+On 16th July 2024 the Board approved a dividend of £500,000 per share.
+DIRECTORS
+The directors shown below have held office during the whole of the period from 1 April 2024 to the date of this report. 
+Mr R McIlwain
+Mr N K Brinn
+Mr E M Harrison-Holt
+Councillor J E Jones
+Councillor P W Wilshaw
+Councillor A S Hoyle
+Mr C P Beighton
+Other changes in directors holding office are as follows: 
+Ms R J Henderson
+- resigned 6 January 2025 
+STATEMENT OF DIRECTORS' RESPONSIBILITIES
+The directors are responsible for preparing the Strategic Report, the Report of the Directors and the financial statements 
+in accordance with applicable law and regulations. 
+Company law requires the directors to prepare financial statements for each financial year.  Under that law the directors 
+have elected to prepare the financial statements in accordance with United Kingdom Generally Accepted Accounting 
+Practice (United Kingdom Accounting Standards and applicable law). Under company law the directors must not 
+approve the financial statements unless they are satisfied that they give a true and fair view of the state of affairs of the 
+Company and of the profit or loss of the Company for that period.  In preparing these financial statements, the directors 
+are required to: 
+-
+=== page 8 ===
+select suitable accounting policies and then apply them consistently; 
+-
+make judgements and accounting estimates that are reasonable and prudent; 
+-
+prepare the financial statements on the going concern basis unless it is inappropriate to presume that the Company 
+will continue in business. 
+The directors are responsible for keeping adequate accounting records that are sufficient to show and explain the 
+Company's transactions and disclose with reasonable accuracy at any time the financial position of the Company and 
+enable them to ensure that the financial statements comply with the Companies Act 2006. They are also responsible for 
+safeguarding the assets of the Company and hence for taking reasonable steps for the prevention and detection of fraud 
+and other irregularities. 
+STATEMENT AS TO DISCLOSURE OF INFORMATION TO AUDITORS
+So far as the directors are aware, there is no relevant audit information (as defined by Section 418 of the Companies Act 
+2006) of which the Company's auditors are unaware, and each director has taken all the steps that he or she ought to 
+have taken as a director in order to make himself or herself aware of any relevant audit information and to establish that 
+the Company's auditors are aware of that information. 
+Page 4
+BLACKPOOL WASTE SERVICES LIMITED (REGISTERED NUMBER: 11645026)
+TRADING AS ENVECO NW ENVIRONMENTAL SERVICES
+REPORT OF THE DIRECTORS
+FOR THE YEAR ENDED 31 MARCH 2025
+AUDITORS
+The auditors,  Xeinadin Audit Limited, will be proposed for re-appointment at the forthcoming Annual General Meeting.
+ON BEHALF OF THE BOARD:
+Councillor A S Hoyle
+- Director 
+16 July 2025
+Page 5
+REPORT OF THE INDEPENDENT AUDITORS TO THE MEMBERS OF
+BLACKPOOL WASTE SERVICES LIMITED
+Opinion
+We have audited the financial statements of Blackpool Waste Services Limited (the 'Company') for the year ended 
+31 March 2025 which comprise the Income Statement, Other Comprehensive Income, Balance Sheet, Statement of 
+Changes in Equity, Cash Flow Statement and Notes to the Cash Flow Statement, Notes to the Financial Statements, 
+including a summary of significant accounting policies. The financial reporting framework that has been applied in their 
+preparation is applicable law and United Kingdom Accounting Standards, including Financial Reporting Standard 102 
+'The Financial Reporting Standard applicable in the UK and Republic of Ireland' (United Kingdom Generally Accepted 
+Accounting Practice). 
+In our opinion the financial statements: 
+-
+give a true and fair view of the state of the Company's affairs as at 31 March 2025 and of its loss for the year then 
+ended; 
+-
+have been properly prepared in accordance with United Kingdom Generally Accepted Accounting Practice; and 
+-
+have been prepared in accordance with the requirements of the Companies Act 2006. 
+Basis for opinion
+We conducted our audit in accordance with International Standards on Auditing (UK) (ISAs (UK)) and applicable law. 
+Our responsibilities under those standards are further described in the Auditors' responsibilities for the audit of the 
+financial statements section of our report.  We are independent of the Company in accordance with the ethical 
+requirements that are relevant to our audit of the financial statements in the UK, including the FRC's Ethical Standard, 
+and we have fulfilled our other ethical responsibilities in accordance with these requirements.  We believe that the audit 
+evidence we have obtained is sufficient and appropriate to provide a basis for our opinion. 
+Conclusions relating to going concern
+In auditing the financial statements, we have concluded that the directors' use of the going concern basis of accounting in 
+the preparation of the financial statements is appropriate. 
+Based on the work we have performed, we have not identified any material uncertainties relating to events or conditions 
+that, individually or collectively, may cast significant doubt on the Company's ability to continue as a going concern for 
+a period of at least twelve months from when the financial statements are authorised for issue. 
+Our responsibilities and the responsibilities of the directors with respect to going concern are described in the relevant 
+sections of this report. 
+Other information
+The directors are responsible for the other information. The other information comprises the information in the Strategic 
+Report and the Report of the Directors, but does not include the financial statements and our Report of the Auditors 
+thereon. 
+Our opinion on the financial statements does not cover the other information and, except to the extent otherwise 
+explicitly stated in our report, we do not express any form of assurance conclusion thereon. 
+In connection with our audit of the financial statements, our responsibility is to read the other information and, in doing 
+so, consider whether the other information is materially inconsistent with the financial statements or our knowledge 
+obtained in the audit or otherwise appears to be materially misstated. If we identify such material inconsistencies or 
+=== page 9 ===
+apparent material misstatements, we are required to determine whether this gives rise to a material misstatement in the 
+financial statements themselves. If, based on the work we have performed, we conclude that there is a material 
+misstatement of this other information, we are required to report that fact.  We have nothing to report in this regard. 
+Opinions on other matters prescribed by the Companies Act 2006
+In our opinion, based on the work undertaken in the course of the audit:
+-
+the information given in the Strategic Report and the Report of the Directors for the financial year for which the 
+financial statements are prepared is consistent with the financial statements; and 
+-
+the Strategic Report and the Report of the Directors have been prepared in accordance with applicable legal 
+requirements. 
+Page 6
+REPORT OF THE INDEPENDENT AUDITORS TO THE MEMBERS OF
+BLACKPOOL WASTE SERVICES LIMITED
+Matters on which we are required to report by exception
+In the light of the knowledge and understanding of the Company and its environment obtained in the course of the audit, 
+we have not identified material misstatements in the Strategic Report or the Report of the Directors. 
+We have nothing to report in respect of the following matters where the Companies Act 2006 requires us to report to you 
+if, in our opinion: 
+-
+adequate accounting records have not been kept, or returns adequate for our audit have not been received from 
+branches not visited by us; or 
+-
+the financial statements are not in agreement with the accounting records and returns; or 
+-
+certain disclosures of directors' remuneration specified by law are not made; or 
+-
+we have not received all the information and explanations we require for our audit. 
+Responsibilities of directors
+As explained more fully in the Statement of Directors' Responsibilities set out on page four, the directors are responsible 
+for the preparation of the financial statements and for being satisfied that they give a true and fair view, and for such 
+internal control as the directors determine necessary to enable the preparation of financial statements that are free from 
+material misstatement, whether due to fraud or error. 
+In preparing the financial statements, the directors are responsible for assessing the Company's ability to continue as a 
+going concern, disclosing, as applicable, matters related to going concern and using the going concern basis of 
+accounting unless the directors either intend to liquidate the Company or to cease operations, or have no realistic 
+alternative but to do so. 
+Page 7
+REPORT OF THE INDEPENDENT AUDITORS TO THE MEMBERS OF
+BLACKPOOL WASTE SERVICES LIMITED
+Auditors' responsibilities for the audit of the financial statements
+Our objectives are to obtain reasonable assurance about whether the financial statements as a whole are free from 
+material misstatement, whether due to fraud or error, and to issue a Report of the Auditors that includes our opinion. 
+Reasonable assurance is a high level of assurance, but is not a guarantee that an audit conducted in accordance with ISAs 
+(UK) will always detect a material misstatement when it exists. Misstatements can arise from fraud or error and are 
+considered material if, individually or in the aggregate, they could reasonably be expected to influence the economic 
+decisions of users taken on the basis of these financial statements. 
+The extent to which our procedures are capable of detecting irregularities, including fraud is detailed below: 
+Based on our understanding of the Company, we identified that the principal risks of non-compliance with laws and 
+regulations related to corporation tax legislation and we considered the extent to which non-compliance might have a 
+material effect on the financial statements.
+As part of this assessment we considered both quantitative and qualitative factors. We also considered those laws and 
+regulations that have a direct impact on the preparation on the financial statements, such as the Companies Act 2006 and 
+FRS 102.
+We evaluated management's incentives and opportunities for fraudulent manipulation of the financial statements which 
+included the risk of management override of controls. We determined that the principal risks were related to posting 
+inappropriate journal entries, omitting, advancing or delaying recognition of events and transactions that have occurred 
+during or after the reporting period, and potential management bias in the determination of accounting estimates or 
+judgements to manipulate results.
+Audit procedures performed by the engagement team include:
+-
+Enquiring of and obtaining written representation from management in relation to known or suspected instances 
+of non-compliance with laws and regulations and fraud;
+-
+Enquiring of entity staff in tax and compliance functions to identify any instances of non-compliance with laws 
+and regulations;
+-
+Evaluation of management's controls designed to prevent and detect irregularities;
+-
+Review of board meeting minutes and meetings of those charged with governance;
+=== page 10 ===
+-
+Identifying and, where relevant, testing journal entries posted by senior management or with unusual 
+combinations;
+-
+Assessing and evaluating the business rationale of significant transactions outside the normal course of 
+business;
+-
+Reviewing financial statement disclosures and testing to supporting documentation to assess compliance with 
+applicable laws and regulations;
+-
+Review of correspondence with regulators in so far as they are related to the financial statements;
+-
+Incorporating elements of unpredictability into the nature, timing and/or extent of audit procedures performed.
+There are inherent limitations in the audit procedures described above and the further removed non-compliance with 
+laws and regulations is from the events and transactions reflected in the financial statements, the less likely we would 
+become aware of it. Also, the risk of not detecting a material misstatement due to fraud is higher than the risk of not 
+detecting one resulting from error, as fraud may involve deliberate concealment by, for example, forgery or intentional 
+misrepresentation, or through collusion.
+A further description of our responsibilities for the audit of the financial statements is located on the Financial Reporting 
+Council's website at www.frc.org.uk/auditorsresponsibilities. This description forms part of our Report of the Auditors. 
+Page 8
+REPORT OF THE INDEPENDENT AUDITORS TO THE MEMBERS OF
+BLACKPOOL WASTE SERVICES LIMITED
+Use of our report
+This report is made solely to the Company's members, as a body, in accordance with Chapter 3 of Part 16 of the 
+Companies Act 2006. Our audit work has been undertaken so that we might state to the Company's members those 
+matters we are required to state to them in a Report of the Auditors and for no other purpose. To the fullest extent 
+permitted by law, we do not accept or assume responsibility to anyone other than the Company and the Company's 
+members as a body, for our audit work, for this report, or for the opinions we have formed. 
+Mr Kelvin Fitton BA FCA
+(Senior Statutory Auditor) 
+for and on behalf of 
+Xeinadin Audit Limited
+Sidings House
+Sidings Court
+Lakeside
+Doncaster
+South Yorkshire
+DN4 5NU
+16 July 2025
+Page 9
+BLACKPOOL WASTE SERVICES LIMITED (REGISTERED NUMBER: 11645026)
+TRADING AS ENVECO NW ENVIRONMENTAL SERVICES
+INCOME STATEMENT
+FOR THE YEAR ENDED 31 MARCH 2025
+2025
+2024
+Notes
+£   
+£   
+TURNOVER
+14,323,785
+13,784,635
+Cost of sales
+1,945,665
+1,900,985
+GROSS PROFIT
+12,378,120
+11,883,650
+Administrative expenses
+12,419,156
+12,350,230
+(41,036
+)
+(466,580
+)
+Other operating income
+-
+(
+98
+=== page 11 ===
+)
+OPERATING LOSS
+4
+(
+41,036
+)
+(
+466,678
+)
+Interest payable and similar expenses 
+5
+261,641
+261,641
+LOSS BEFORE TAXATION 
+(
+302,677
+)
+(
+728,319
+)
+Tax on loss
+6
+(
+138,650
+)
+(
+127,224
+)
+LOSS FOR THE FINANCIAL YEAR 
+(
+164,027
+)
+(
+601,095
+)
+The notes form part of these financial statements
+Page 10
+BLACKPOOL WASTE SERVICES LIMITED (REGISTERED NUMBER: 11645026)
+TRADING AS ENVECO NW ENVIRONMENTAL SERVICES
+OTHER COMPREHENSIVE INCOME
+FOR THE YEAR ENDED 31 MARCH 2025
+2025
+2024
+Notes
+£   
+£   
+LOSS FOR THE YEAR
+(
+164,027
+)
+(
+601,095
+)
+OTHER COMPREHENSIVE INCOME
+-
+-
+TOTAL COMPREHENSIVE INCOME 
+FOR THE YEAR 
+(
+164,027
+)
+(
+601,095
+)
+The notes form part of these financial statements
+Page 11
+BLACKPOOL WASTE SERVICES LIMITED (REGISTERED NUMBER: 11645026)
+TRADING AS ENVECO NW ENVIRONMENTAL SERVICES
+BALANCE SHEET
+31 MARCH 2025
+=== page 12 ===
+2025
+2024
+Notes
+£   
+£   
+£   
+£   
+FIXED ASSETS
+Tangible assets
+8
+1,643,126
+2,478,455
+CURRENT ASSETS
+Stocks
+9
+41,418
+41,418
+Debtors
+10
+432,513
+713,051
+Cash at bank
+311,352
+399,590
+785,283
+1,154,059
+CREDITORS
+Amounts falling due within one year 
+11
+1,470,312
+1,464,461
+NET CURRENT LIABILITIES
+(
+685,029
+)
+(
+310,402
+)
+TOTAL ASSETS LESS CURRENT 
+LIABILITIES 
+958,097
+2,168,053
+CREDITORS
+Amounts falling due after more than one 
+year 
+12
+(
+101,820
+)
+(
+509,099
+)
+PROVISIONS FOR LIABILITIES
+14
+(
+93,835
+)
+(
+232,485
+)
+NET ASSETS
+762,442
+1,426,469
+CAPITAL AND RESERVES
+Called up share capital
+15
+1
+1
+Revaluation reserve
+16
+=== page 13 ===
+544,662
+764,191
+Retained earnings
+16
+217,779
+662,277
+SHAREHOLDERS' FUNDS
+762,442
+1,426,469
+The financial statements were approved by the Board of Directors and authorised for issue on 
+16 July 2025
+and were 
+signed on its behalf by: 
+Councillor A S Hoyle
+- Director 
+The notes form part of these financial statements
+Page 12
+BLACKPOOL WASTE SERVICES LIMITED (REGISTERED NUMBER: 11645026)
+TRADING AS ENVECO NW ENVIRONMENTAL SERVICES
+STATEMENT OF CHANGES IN EQUITY
+FOR THE YEAR ENDED 31 MARCH 2025
+Called up
+share
+Retained
+Revaluation
+Total
+capital
+earnings
+reserve
+equity
+£   
+£   
+£   
+£   
+Balance at 1 April 2023
+1
+953,570
+1,073,993
+2,027,564
+Changes in equity
+Total comprehensive income
+-
+(
+291,293
+)
+(
+309,802
+)
+(
+601,095
+)
+Balance at 31 March 2024
+1
+662,277
+764,191
+1,426,469
+Changes in equity
+Dividends
+-
+(
+500,000
+)
+-
+(
+500,000
+)
+Total comprehensive income
+-
+55,502
+(
+=== page 14 ===
+219,529
+)
+(
+164,027
+)
+Balance at 31 March 2025
+1
+217,779
+544,662
+762,442
+The notes form part of these financial statements
+Page 13
+BLACKPOOL WASTE SERVICES LIMITED (REGISTERED NUMBER: 11645026)
+TRADING AS ENVECO NW ENVIRONMENTAL SERVICES
+CASH FLOW STATEMENT
+FOR THE YEAR ENDED 31 MARCH 2025
+2025
+2024
+Notes
+£   
+£   
+Cash flows from operating activities
+Cash generated from operations
+1
+1,301,106
+701,215
+Interest element of finance lease payments 
+paid 
+(
+261,641
+)
+(
+261,641
+)
+Net cash from operating activities
+1,039,465
+439,574
+Cash flows from investing activities
+Purchase of tangible fixed assets
+(
+91,344
+)
+(
+231,009
+)
+Sale of tangible fixed assets
+4,700
+64,928
+Net cash from investing activities
+(
+86,644
+)
+(
+166,081
+)
+Cash flows from financing activities
+Capital repayments in year
+(
+541,059
+)
+(
+541,059
+)
+Equity dividends paid
+(
+500,000
+)
+-
+Net cash from financing activities
+(
+=== page 15 ===
+1,041,059
+)
+(
+541,059
+)
+Decrease in cash and cash equivalents 
+(
+88,238
+)
+(
+267,566
+)
+Cash and cash equivalents at beginning of 
+year 
+2
+399,590
+667,156
+Cash and cash equivalents at end of year 
+2
+311,352
+399,590
+The notes form part of these financial statements
+Page 14
+BLACKPOOL WASTE SERVICES LIMITED (REGISTERED NUMBER: 11645026)
+TRADING AS ENVECO NW ENVIRONMENTAL SERVICES
+NOTES TO THE CASH FLOW STATEMENT
+FOR THE YEAR ENDED 31 MARCH 2025
+1.
+RECONCILIATION OF LOSS BEFORE TAXATION TO CASH GENERATED FROM OPERATIONS 
+2025
+2024
+£   
+£   
+Loss before taxation
+(
+302,677
+)
+(
+728,319
+)
+Depreciation charges
+920,673
+1,059,555
+Loss on disposal of fixed assets
+1,300
+17,072
+Finance costs
+261,641
+261,641
+880,937
+609,949
+Decrease/(increase) in trade and other debtors
+280,538
+(
+476
+)
+Increase in trade and other creditors
+139,631
+91,742
+Cash generated from operations 
+1,301,106
+701,215
+2.
+CASH AND CASH EQUIVALENTS
+The amounts disclosed on the Cash Flow Statement in respect of cash and cash equivalents are in respect of these 
+Balance Sheet amounts: 
+Year ended 31 March 2025
+31.3.25
+1.4.24
+£   
+=== page 16 ===
+£   
+Cash and cash equivalents
+311,352
+399,590
+Year ended 31 March 2024
+31.3.24
+1.4.23
+£   
+£   
+Cash and cash equivalents
+399,590
+667,156
+3.
+ANALYSIS OF CHANGES IN NET DEBT 
+At 1.4.24
+Cash flow
+At 31.3.25
+£   
+£   
+£   
+Net cash 
+Cash at bank
+399,590
+(88,238
+)
+311,352
+399,590
+(
+88,238
+)
+311,352
+Debt
+Finance leases
+(1,050,158
+)
+541,059
+(509,099
+)
+(1,050,158
+)
+541,059
+(509,099
+)
+Total
+(650,568
+)
+452,821
+(197,747
+)
+The notes form part of these financial statements
+Page 15
+BLACKPOOL WASTE SERVICES LIMITED (REGISTERED NUMBER: 11645026)
+TRADING AS ENVECO NW ENVIRONMENTAL SERVICES
+NOTES TO THE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED 31 MARCH 2025
+1.
+STATUTORY INFORMATION
+Blackpool Waste Services Limited is a 
+private company, limited by shares
+, registered in England and Wales. 
+The company's registered number and registered office address can be found on the Company Information page. 
+The presentation currency of the financial statements is the Pound Sterling (£). 
+The Company's principal place of trading is Layton Depot, Plymouth Road, Blackpool, FY3 7HW.
+2.
+ACCOUNTING POLICIES
+Basis of preparing the financial statements
+These financial statements have been prepared in accordance with Financial Reporting Standard 102 "The Financial Reporting Standard applicable in the UK and Republic of Ireland" and the Companies Act 2006. The financial statements have been prepared under the historical cost convention as modified by the revaluation of certain assets.
+Going Concern
+The directors are satisfied that, having reviewed the budgets and forecasts, ongoing shareholder support and 
+available facilities, the Company can meet its liabilities as they fall due for the foreseeable future.
+=== page 17 ===
+The Service Agreement with the Company's main customer runs through to 30 June 2033 and thereafter on a 
+rolling basis.
+The directors are therefore of the opinion that it is appropriate to prepare these statements on a going concern 
+basis.
+Related party exemption
+The company has taken advantage of exemption, under the terms of Financial Reporting Standard 102 'The 
+Financial Reporting Standard applicable in the UK and Republic of Ireland', not to disclose related party 
+transactions with wholly owned subsidiaries within the group.
+Significant judgements and estimates
+Tangible fixed assets
+The annual depreciation charge is sensitive to the residual values of the assets. These are reviewed regularly to 
+ensure that appropriate charges are made for depreciation.
+The following principal accounting policies have been applied consistently throughout the period:
+Turnover
+Turnover is measured at the fair value of the consideration received or receivable, excluding discounts, rebates, 
+value added tax and other sales taxes. 
+Turnover from the rendering of services is recognised over the term of contract.
+Page 16
+continued...
+BLACKPOOL WASTE SERVICES LIMITED (REGISTERED NUMBER: 11645026)
+TRADING AS ENVECO NW ENVIRONMENTAL SERVICES
+NOTES TO THE FINANCIAL STATEMENTS - continued
+FOR THE YEAR ENDED 31 MARCH 2025
+2.
+ACCOUNTING POLICIES - continued
+Tangible fixed assets
+Leasehold property improvements
+Improvements to leasehold property are stated at cost less accumulated depreciation and any accumulated 
+impairment losses.  Cost includes expenditure that is directly attributable to bringing the asset to the location and 
+condition necessary for it to be capable of operating in the manner intended by management.
+Depreciation is charged so as to allocate the cost of assets less their residual value over their estimated useful 
+lives, using the straight line method.
+Leasehold property improvements
+- 10 years
+Motor fleet
+Motor fleet assets are carried at a revalued amount, being its fair value at the date of revaluation less subsequent 
+depreciation and impairment, provided that fair value can be measured reliably.
+Depreciation is charged so as to allocate the revalued cost of assets less their residual value over their estimated 
+useful lives, using the straight line method or, if held under a finance lease, over the lease term, whichever is 
+shorter.
+Motor vehicles 
+- 2 to 7 years
+Stocks
+Stocks are valued at the lower of cost and net realisable value, after making due allowance for obsolete and slow 
+moving items. 
+Page 17
+continued...
+BLACKPOOL WASTE SERVICES LIMITED (REGISTERED NUMBER: 11645026)
+TRADING AS ENVECO NW ENVIRONMENTAL SERVICES
+NOTES TO THE FINANCIAL STATEMENTS - continued
+FOR THE YEAR ENDED 31 MARCH 2025
+2.
+ACCOUNTING POLICIES - continued
+Financial instruments
+The Company only enters into basic financial instrument transactions that result in the recognition of financial 
+assets and liabilities like trade and other debtors and creditors, loans from banks and other third parties, loans to 
+related parties and investments in non-puttable ordinary shares.
+Debt instruments (other than those wholly repayable or receivable within one year), including loans and other 
+accounts receivable and payable, are initially measured at present value of the future cash flows and subsequently 
+at amortised cost using the effective interest method. Debt instruments that are payable or receivable within one 
+year, typically trade debtors and creditors, are measured, initially and subsequently, at the undiscounted amount 
+of the cash or other consideration expected to be paid or received. However, if the arrangements of a short-term 
+instrument constitute a financing transaction, like the payments of a trade debt deferred beyond normal business 
+terms or financed at a rate of interest that is not a market rate or, in the case of an out-right short-term loan, not at 
+market rate, the financial asset or liability is measured, initially, at the present value of the future cash flow 
+discounted at a market rate of interest for a similar debt instrument and subsequently at amortised cost.
+Financial assets that are measured at cost and amortised cost are assessed at the end of each reporting period for 
+objective evidence of impairment. If objective evidence of impairment is found, an impairment loss is recognised 
+in the Income Statement.
+For financial assets measured at amortised cost, the impairment loss is measured as the difference between an 
+=== page 18 ===
+asset's carrying amount and the present value of estimated cash flows discounted at the asset's original effective 
+interest rate. If a financial asset has a variable interest rate, the discount rate for measuring any impairment loss is 
+the current effective interest rate determined under the contract.
+For financial assets measured at cost less impairment, the impairment loss is measured as the difference between 
+an asset's carrying amount and best estimate of the recoverable amount, which is an approximation of the amount 
+that the Company would receive for the asset if it were to be sold at the Statement of Financial Position date.
+Financial assets and liabilities are offset and the net amount reported in the Statement of Financial Position when 
+there is an enforceable right to set off the recognised amounts and there is an intention to settle on a net basis or 
+to realise the asset and settle the liability simultaneously.
+Taxation
+Taxation for the year comprises current and deferred tax. Tax is recognised in the Income Statement, except to 
+the extent that it relates to items recognised in other comprehensive income or directly in equity.
+Current or deferred taxation assets and liabilities are not discounted.
+Current tax is recognised at the amount of tax payable using the tax rates and laws that have been enacted or 
+substantively enacted by the balance sheet date.
+Deferred tax
+Deferred tax is recognised in respect of all timing differences that have originated but not reversed at the balance 
+sheet date.
+Timing differences arise from the inclusion of income and expenses in tax assessments in periods different from 
+those in which they are recognised in financial statements. Deferred tax is measured using tax rates and laws that 
+have been enacted or substantively enacted by the year end and that are expected to apply to the reversal of the 
+timing difference.
+Unrelieved tax losses and other deferred tax assets are recognised only to the extent that it is probable that they 
+will be recovered against the reversal of deferred tax liabilities or other future taxable profits.
+Page 18
+continued...
+BLACKPOOL WASTE SERVICES LIMITED (REGISTERED NUMBER: 11645026)
+TRADING AS ENVECO NW ENVIRONMENTAL SERVICES
+NOTES TO THE FINANCIAL STATEMENTS - continued
+FOR THE YEAR ENDED 31 MARCH 2025
+2.
+ACCOUNTING POLICIES - continued
+Hire purchase and leasing commitments
+Assets obtained under hire purchase contracts or finance leases are capitalised in the balance sheet.  Those held 
+under hire purchase contracts are depreciated over their estimated useful lives.  Those held under finance leases 
+are depreciated over their estimated useful lives or the lease term, whichever is the shorter. 
+The interest element of these obligations is charged to profit or loss over the relevant period. The capital element 
+of the future payments is treated as a liability. 
+Rentals paid under operating leases are charged to profit or loss on a straight line basis over the period of the 
+lease. 
+Pension costs and other post-retirement benefits
+Defined contribution plans
+The Company operates a defined contribution pension scheme. The assets of the scheme are held separately from 
+those of the Company in an independently administered fund. The amounts charged to the Income Statement 
+represent the contributions payable to the scheme in respect of the accounting period.
+Defined benefit plan
+The Company also operates a pension scheme to certain employees providing benefits based on final 
+pensionable pay. The assets of the scheme are held separately from those of the Company, with Lancashire 
+County Council Scheme.
+Blackpool Council have undertaken to eliminate any surplus or deficit which could arise in this scheme. 
+Accordingly the scheme has been accounted for as a defined contribution scheme, the amount expensed in the 
+Income Statement in connection with this scheme is made of the contributions payable.
+3.
+EMPLOYEES AND DIRECTORS
+2025
+2024
+£   
+£   
+Wages and salaries
+7,313,783
+6,683,586
+Social security costs
+680,672
+610,245
+Other pension costs
+646,650
+692,378
+8,641,105
+7,986,209
+The average number of employees during the year was as follows: 
+=== page 19 ===
+2025
+2024
+Board
+7
+7
+Admin
+16
+15
+Operations
+214
+214
+Support
+11
+12
+Management
+10
+10
+258
+258
+2025
+2024
+£   
+£   
+Directors' remuneration
+28,525
+23,645
+Page 19
+continued...
+BLACKPOOL WASTE SERVICES LIMITED (REGISTERED NUMBER: 11645026)
+TRADING AS ENVECO NW ENVIRONMENTAL SERVICES
+NOTES TO THE FINANCIAL STATEMENTS - continued
+FOR THE YEAR ENDED 31 MARCH 2025
+4.
+OPERATING LOSS
+The operating loss is stated after charging:
+2025
+2024
+£   
+£   
+Hire of plant and machinery
+67,134
+55,466
+Other operating leases
+212,067
+272,042
+Depreciation - owned assets
+379,614
+518,497
+Depreciation - assets on finance leases
+541,059
+541,059
+Loss on disposal of fixed assets
+1,300
+17,072
+Auditors' remuneration
+9,290
+8,725
+5.
+INTEREST PAYABLE AND SIMILAR EXPENSES 
+2025
+2024
+£   
+£   
+Leasing
+261,641
+261,641
+6.
+TAXATION
+Analysis of the tax credit
+The tax credit on the loss for the year was as follows: 
+=== page 20 ===
+2025
+2024
+£   
+£   
+Deferred tax
+(
+138,650
+)
+(
+127,224
+)
+Tax on loss
+(
+138,650
+)
+(
+127,224
+)
+Reconciliation of total tax credit included in profit and loss
+The tax assessed for the year is lower than the standard rate of corporation tax in the UK. The difference is 
+explained below: 
+2025
+2024
+£   
+£   
+Loss before tax
+(
+302,677
+)
+(
+728,319
+)
+Loss multiplied by the standard rate of corporation tax in the UK of 
+25
+% 
+(2024 - 
+25
+%)  
+(
+75,669
+)
+(
+182,080
+)
+Effects of:
+Expenses not deductible for tax purposes
+1,056
+1,056
+(Utilised)/Unutilised tax losses  
+(53,800
+)
+53,800
+Group Relief   
+(10,237
+)
+-
+Total tax credit
+(138,650
+)
+(127,224
+)
+Page 20
+continued...
+BLACKPOOL WASTE SERVICES LIMITED (REGISTERED NUMBER: 11645026)
+TRADING AS ENVECO NW ENVIRONMENTAL SERVICES
+NOTES TO THE FINANCIAL STATEMENTS - continued
+FOR THE YEAR ENDED 31 MARCH 2025
+7.
+DIVIDENDS
+2025
+=== page 21 ===
+2024
+£   
+£   
+Ordinary share of £1 
+Interim
+500,000
+-
+8.
+TANGIBLE FIXED ASSETS
+Freehold
+Motor
+property
+vehicles
+Totals
+£   
+£   
+£   
+COST OR VALUATION
+At 1 April 2024
+42,246
+5,580,179
+5,622,425
+Additions
+-
+91,344
+91,344
+Disposals
+-
+(
+18,000
+)
+(
+18,000
+)
+At 31 March 2025
+42,246
+5,653,523
+5,695,769
+DEPRECIATION
+At 1 April 2024
+8,449
+3,135,521
+3,143,970
+Charge for year 
+4,225
+916,448
+920,673
+Eliminated on disposal
+-
+(
+12,000
+)
+(
+12,000
+)
+At 31 March 2025
+12,674
+4,039,969
+4,052,643
+NET BOOK VALUE
+At 31 March 2025
+29,572
+1,613,554
+1,643,126
+At 31 March 2024
+33,797
+2,444,658
+2,478,455
+Cost or valuation at 31 March 2025 is represented by:
+Freehold
+=== page 22 ===
+Motor
+property
+vehicles
+Totals
+£   
+£   
+£   
+Valuation in 
+2022 
+-
+1,727,390
+1,727,390
+Cost
+42,246
+3,926,133
+3,968,379
+42,246
+5,653,523
+5,695,769
+If 
+owned motor fleet 
+had not been revalued they would have been included at the following historical cost: 
+2025
+2024
+£   
+£   
+Cost
+1
+1
+Owned Motor Fleet 
+were valued on 
+an open market 
+basis on 
+31 March 2022 
+by 
+Fleet and operations managers 
+. 
+Page 21
+continued...
+BLACKPOOL WASTE SERVICES LIMITED (REGISTERED NUMBER: 11645026)
+TRADING AS ENVECO NW ENVIRONMENTAL SERVICES
+NOTES TO THE FINANCIAL STATEMENTS - continued
+FOR THE YEAR ENDED 31 MARCH 2025
+8.
+TANGIBLE FIXED ASSETS - continued
+On 1 September 2021, the Shareholder transferred 143 motor vehicles to the Company for consideration of £1, 
+the transfer was as a result  of contract variation for the Company to supply additional services to Blackpool 
+Council.
+On 31 March 2022 the vehicles were revalued to reflect their value in use to the operation, The Directors 
+consider the  carrying value of the Motor Fleet at 31 March 2025 to be stated correctly.
+Fixed assets, included in the above, which are held under finance leases are as follows: 
+Motor
+vehicles
+£   
+COST OR VALUATION
+At 1 April 2024
+and 31 March 2025
+3,252,293
+DEPRECIATION
+At 1 April 2024
+2,202,134
+Charge for year 
+541,059
+At 31 March 2025
+2,743,193
+NET BOOK VALUE
+At 31 March 2025
+509,100
+At 31 March 2024
+1,050,159
+=== page 23 ===
+9.
+STOCKS
+2025
+2024
+£   
+£   
+Stocks
+41,418
+41,418
+10.
+DEBTORS: AMOUNTS FALLING DUE WITHIN ONE YEAR 
+2025
+2024
+£   
+£   
+Trade debtors
+367,089
+447,894
+Prepayments and accrued income
+65,424
+265,157
+432,513
+713,051
+Page 22
+continued...
+BLACKPOOL WASTE SERVICES LIMITED (REGISTERED NUMBER: 11645026)
+TRADING AS ENVECO NW ENVIRONMENTAL SERVICES
+NOTES TO THE FINANCIAL STATEMENTS - continued
+FOR THE YEAR ENDED 31 MARCH 2025
+11.
+CREDITORS: AMOUNTS FALLING DUE WITHIN ONE YEAR 
+2025
+2024
+£   
+£   
+Finance leases  (see note 13) 
+407,279
+541,059
+Trade creditors
+162,034
+100,854
+Social security and other taxes 
+192,836
+215,026
+VAT
+182,112
+263,676
+Accruals and deferred income
+526,051
+343,846
+1,470,312
+1,464,461
+12.
+CREDITORS: AMOUNTS FALLING DUE AFTER MORE THAN ONE 
+YEAR 
+2025
+2024
+£   
+£   
+Finance leases  (see note 13) 
+101,820
+509,099
+13.
+LEASING AGREEMENTS
+Minimum lease payments fall due as follows: 
+Finance leases  
+2025
+2024
+£   
+£   
+=== page 24 ===
+Net obligations repayable:
+Within one year
+407,279
+541,059
+Between one and five years
+101,820
+509,099
+509,099
+1,050,158
+Finance leases relate to the refuse collection vehicles capitalised, as disclosed in note 6.
+Non-cancellable 
+operating leases 
+2025
+2024
+£   
+£   
+Within one year
+192,250
+192,250
+Between one and five years
+624,813
+769,000
+In more than five years
+-
+48,063
+817,063
+1,009,313
+Operating leases relate to the business trading premises.
+Page 23
+continued...
+BLACKPOOL WASTE SERVICES LIMITED (REGISTERED NUMBER: 11645026)
+TRADING AS ENVECO NW ENVIRONMENTAL SERVICES
+NOTES TO THE FINANCIAL STATEMENTS - continued
+FOR THE YEAR ENDED 31 MARCH 2025
+14.
+PROVISIONS FOR LIABILITIES
+2025
+2024
+£   
+£   
+Deferred tax
+Accelerated capital allowances
+(
+87,718
+)
+(
+22,246
+)
+Deferred tax
+181,553
+254,731
+93,835
+232,485
+Deferred
+tax
+£   
+Balance at 1 April 2024
+232,485
+Credit to Income Statement during year 
+(
+81,944
+)
+On revaluation
+(56,706
+)
+Balance at 31 March 2025
+93,835
+15.
+CALLED UP SHARE CAPITAL
+Allotted, issued and fully paid:
+=== page 25 ===
+Number:
+Class:
+Nominal
+2025
+2024
+value:
+£   
+£   
+1
+Ordinary
+£1
+1
+1
+16.
+RESERVES
+Retained
+Revaluation
+earnings
+reserve
+Totals
+£   
+£   
+£   
+At 1 April 2024
+662,277
+764,191
+1,426,468
+Deficit for the year
+(
+164,027
+)
+(
+164,027
+)
+Dividends
+(
+500,000
+)
+(
+500,000
+)
+Reserves transfer
+219,529
+(219,529
+)
+-
+At 31 March 2025
+217,779
+544,662
+762,441
+Excess depreciation totalling £292,707 and deferred tax  movements totalling £73,178 on revalued motor fleet 
+are transferred from the retained earnings to the revaluation reserve to reflect the diminution of the revalued 
+amount and distributable retained earnings.
+17.
+CAPITAL COMMITMENTS
+2025
+2024
+£   
+£   
+Contracted but not provided for in the
+financial statements
+-
+75,000
+Page 24
+continued...
+BLACKPOOL WASTE SERVICES LIMITED (REGISTERED NUMBER: 11645026)
+TRADING AS ENVECO NW ENVIRONMENTAL SERVICES
+NOTES TO THE FINANCIAL STATEMENTS - continued
+FOR THE YEAR ENDED 31 MARCH 2025
+18.
+=== page 26 ===
+ULTIMATE CONTROLLING PARTY
+The immediate and ultimate parent undertaking is Blackpool Borough Council.
+The consolidated accounts of Blackpool Borough Council, the smallest and largest accounts in which the 
+Company is included, are available to the public and may be obtained from Number One Bickerstaffe Square, 
+Talbot Road, Blackpool, Lancashire, FY1 3AH.
+Page 25

@@ -4,15 +4,23 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'top10 = last 3 tagged accounts of the top 10; history = last 3 accounts (tagged and scanned) of every company going forward; universe = add companies under the extra industry codes; fetch_filings = fetch the latest accounts of the companies in input numbers for a check by hand; register_check = rescore with the corrections, then check every ranked company against the live register'
+        description: 'top10 = last 3 tagged accounts of the top 10; history = last 3 accounts (tagged and scanned) of every company going forward; universe = add companies under the extra industry codes; fetch_filings = fetch the latest accounts of the companies in input numbers for a check by hand; register_check = rescore with the corrections, then check every ranked company against the live register; first_pass = company list, latest accounts and provisional ranking for the new sectors; first_pass_score = rescore the new sectors from the files already on the branch; first_pass_ocr = read the scanned accounts of the new sectors, then rescore; first_pass_groups = read the UK holding companies and rank groups, then rescore; first_pass_deal_codes = look up where the sector deal targets are registered; first_pass_history = read three years of accounts for the ranked companies of the new sectors, then rescore; first_pass_register = live register check (incl. accounting period length) of every ranked company in the new sectors'
         required: false
         default: 'top10'
       shards:
         description: 'Parallel jobs for history mode (1-20)'
         required: false
         default: '16'
+      sectors:
+        description: 'first_pass mode only: comma-separated sectors (config/thesis/<name>.json)'
+        required: false
+        default: 'grid_heat,water_waste,transport,social'
+      years:
+        description: 'first_pass_history only: filings per company (3 = every ranked company, used in the score; more = top 20 per sector only, shown not scored)'
+        required: false
+        default: '3'
       numbers:
-        description: 'History mode only: comma-separated company numbers for a top-up run (blank = every company going forward)'
+        description: 'History mode only: comma-separated company numbers for a top-up run (blank = every company going forward). first_pass mode: new = read only companies not read before'
         required: false
         default: ''
   schedule:
@@ -280,5 +288,383 @@ jobs:
           git config user.email "screener-bot@users.noreply.github.com"
           git add data/verify/filings
           git commit -m "Filings fetched for a check by hand $(date -u +%Y-%m-%dT%H:%MZ)" || echo "Nothing to commit"
+          git pull --rebase -X theirs origin ${{ github.ref_name }}
+          git push origin HEAD:${{ github.ref_name }}
+
+  # ---------- first pass for the new sectors (scripts/first_pass.py); results go to data/sectors/<sector>/ on the branch it runs on
+  fp-list:
+    if: ${{ inputs.mode == 'first_pass' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas requests beautifulsoup4 lxml odfpy
+      - name: List the companies under each sector's industry codes
+        env:
+          STAGE: list
+          SECTORS: ${{ inputs.sectors }}
+        run: python scripts/first_pass.py
+      - id: m
+        name: Plan the reading jobs (about 8,000 companies per job, one job at a time for the API limit)
+        run: |
+          python - <<'EOF' >> $GITHUB_OUTPUT
+          import json, math, os, pandas as pd
+          inc = []
+          for s in [x.strip() for x in os.environ['SECTORS'].split(',') if x.strip()]:
+              n = len(pd.read_csv(f'data/sectors/{s}/universe.csv'))
+              k = max(1, math.ceil(n / 8000))
+              inc += [{'sector': s, 'shard': i, 'shards': k} for i in range(k)] if n else []
+          print('matrix=' + json.dumps(inc))
+          EOF
+        env:
+          SECTORS: ${{ inputs.sectors }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fp-universe
+          path: data/sectors
+          retention-days: 7
+
+  fp-read:
+    needs: fp-list
+    if: ${{ inputs.mode == 'first_pass' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        include: ${{ fromJSON(needs.fp-list.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas requests beautifulsoup4 lxml
+      - uses: actions/download-artifact@v4
+        with:
+          name: fp-universe
+          path: data/sectors
+      - name: Read the latest accounts of each company in this job
+        env:
+          CH_API_KEY: ${{ secrets.CH_API_KEY }}
+          STAGE: read
+          SECTOR: ${{ matrix.sector }}
+          SHARD: ${{ matrix.shard }}
+          SHARDS: ${{ matrix.shards }}
+          READ_ONLY_NEW: ${{ inputs.numbers == 'new' && '1' || '' }}
+        run: python scripts/first_pass.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fp-read-${{ matrix.sector }}-${{ matrix.shard }}
+          path: data/sectors/${{ matrix.sector }}/financials_*.csv
+          retention-days: 7
+
+  fp-score:
+    needs: [fp-list, fp-read]
+    if: ${{ always() && (needs.fp-list.result == 'success' || inputs.mode == 'first_pass_score') && inputs.mode != 'first_pass_ocr' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas requests beautifulsoup4 lxml odfpy
+      - uses: actions/download-artifact@v4
+        if: ${{ inputs.mode == 'first_pass' }}
+        with:
+          name: fp-universe
+          path: data/sectors
+      - uses: actions/download-artifact@v4
+        if: ${{ inputs.mode == 'first_pass' }}
+        with:
+          pattern: fp-read-*
+          path: data/sectors-read
+      - name: Put each job's file in its sector's folder
+        if: ${{ inputs.mode == 'first_pass' }}
+        run: |
+          for d in data/sectors-read/fp-read-*; do
+            s=$(basename "$d" | sed -E 's/^fp-read-(.*)-[0-9]+$/\1/')
+            cp "$d"/financials_*.csv "data/sectors/$s/" || true
+          done
+          rm -rf data/sectors-read
+      - name: Sector calls, ownership and the provisional ranking
+        env:
+          CH_API_KEY: ${{ secrets.CH_API_KEY }}
+          STAGE: score
+          SECTORS: ${{ inputs.sectors }}
+        run: |
+          set -o pipefail
+          python scripts/first_pass.py 2>&1 | tee data/sectors/score_log.txt
+      - name: Save the results to this branch
+        run: |
+          git config user.name "screener-bot"
+          git config user.email "screener-bot@users.noreply.github.com"
+          git add data/sectors
+          git commit -m "First pass for new sectors $(date -u +%Y-%m-%dT%H:%MZ)" || echo "Nothing to commit"
+          git pull --rebase -X theirs origin ${{ github.ref_name }}
+          git push origin HEAD:${{ github.ref_name }}
+
+  # ---------- scanned accounts of the new sectors: OCR in parallel jobs, then parse and rescore
+  fp-ocr-read:
+    if: ${{ inputs.mode == 'first_pass_ocr' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq tesseract-ocr poppler-utils
+          pip install pandas requests beautifulsoup4 lxml odfpy
+      - name: Download and read this job's scanned filings
+        env:
+          CH_API_KEY: ${{ secrets.CH_API_KEY }}
+          STAGE: ocr_fetch
+          SECTORS: ${{ inputs.sectors }}
+          SHARD: ${{ matrix.shard }}
+          SHARDS: '12'
+        run: python scripts/first_pass.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fp-ocr-${{ matrix.shard }}
+          path: data/sectors/ocr/text
+          retention-days: 7
+
+  fp-ocr-score:
+    needs: fp-ocr-read
+    if: ${{ always() && inputs.mode == 'first_pass_ocr' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas requests beautifulsoup4 lxml odfpy
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: fp-ocr-*
+          path: data/sectors/ocr/text
+          merge-multiple: true
+      - name: Read the figures from the text, then rescore every sector
+        env:
+          CH_API_KEY: ${{ secrets.CH_API_KEY }}
+          SECTORS: ${{ inputs.sectors }}
+        run: |
+          set -o pipefail
+          STAGE=ocr_parse python scripts/first_pass.py 2>&1 | tee data/sectors/ocr_log.txt
+          STAGE=score python scripts/first_pass.py 2>&1 | tee data/sectors/score_log.txt
+      - name: Save the results to this branch
+        run: |
+          git config user.name "screener-bot"
+          git config user.email "screener-bot@users.noreply.github.com"
+          git add data/sectors
+          git commit -m "First pass: scanned accounts read, sectors rescored $(date -u +%Y-%m-%dT%H:%MZ)" || echo "Nothing to commit"
+          git pull --rebase -X theirs origin ${{ github.ref_name }}
+          git push origin HEAD:${{ github.ref_name }}
+
+  # ---------- three years of accounts for the ranked companies of the new sectors (digital history scripts, unchanged)
+  fp-hist-read:
+    if: ${{ inputs.mode == 'first_pass_history' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq tesseract-ocr poppler-utils
+          pip install pandas requests beautifulsoup4 lxml odfpy
+      - name: Read the last accounts of each company in this job
+        env:
+          CH_API_KEY: ${{ secrets.CH_API_KEY }}
+          SECTORS: ${{ inputs.sectors }}
+          SHARD: ${{ matrix.shard }}
+          SHARDS: '4'
+          YEARS: ${{ inputs.years || '3' }}
+          TOP_N: ${{ (inputs.years || '3') == '3' && '0' || '20' }}
+          FP_HIST: ${{ (inputs.years || '3') == '3' && 'data/sectors/history_root' || 'data/sectors/history_long' }}
+        run: |
+          STAGE=history_prep python scripts/first_pass.py
+          STAGE=history_fetch python scripts/first_pass.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fp-hist-${{ matrix.shard }}
+          path: ${{ (inputs.years || '3') == '3' && 'data/sectors/history_root' || 'data/sectors/history_long' }}/data/history
+          retention-days: 7
+
+  fp-hist-score:
+    needs: fp-hist-read
+    if: ${{ always() && inputs.mode == 'first_pass_history' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas requests beautifulsoup4 lxml odfpy
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: fp-hist-*
+          path: ${{ (inputs.years || '3') == '3' && 'data/sectors/history_root' || 'data/sectors/history_long' }}/data/history
+          merge-multiple: true
+      - name: Combine the years, then rescore every sector (the longer read of the top 20 is shown, not scored)
+        env:
+          CH_API_KEY: ${{ secrets.CH_API_KEY }}
+          SECTORS: ${{ inputs.sectors }}
+          TOP_N: ${{ (inputs.years || '3') == '3' && '0' || '20' }}
+          FP_HIST: ${{ (inputs.years || '3') == '3' && 'data/sectors/history_root' || 'data/sectors/history_long' }}
+        run: |
+          set -o pipefail
+          STAGE=history_prep python scripts/first_pass.py
+          STAGE=history_build python scripts/first_pass.py 2>&1 | tee data/sectors/history_log.txt
+          if [ "$TOP_N" = "0" ]; then FP_HIST= STAGE=score python scripts/first_pass.py 2>&1 | tee data/sectors/score_log.txt; fi
+      - name: Save the results to this branch
+        run: |
+          git config user.name "screener-bot"
+          git config user.email "screener-bot@users.noreply.github.com"
+          git add data/sectors
+          git commit -m "First pass: three years of accounts read, sectors rescored $(date -u +%Y-%m-%dT%H:%MZ)" || echo "Nothing to commit"
+          git pull --rebase -X theirs origin ${{ github.ref_name }}
+          git push origin HEAD:${{ github.ref_name }}
+
+  # ---------- where the bought companies are registered (config/deals), ~2 lookups per deal
+  fp-deal-codes:
+    if: ${{ inputs.mode == 'first_pass_deal_codes' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas requests beautifulsoup4 lxml odfpy
+      - name: Look up each deal target on the register
+        env:
+          CH_API_KEY: ${{ secrets.CH_API_KEY }}
+          SECTORS: ${{ inputs.sectors }}
+          STAGE: deal_codes
+        run: python scripts/first_pass.py 2>&1 | tee data/sectors/deal_codes_log.txt
+      - name: Save to this branch
+        run: |
+          git config user.name "screener-bot"
+          git config user.email "screener-bot@users.noreply.github.com"
+          git add data/sectors/deal_codes.csv data/sectors/deal_codes_log.txt
+          git commit -m "Deal targets looked up on the register $(date -u +%Y-%m-%dT%H:%MZ)" || echo "Nothing to commit"
+          git pull --rebase -X theirs origin ${{ github.ref_name }}
+          git push origin HEAD:${{ github.ref_name }}
+
+  # ---------- groups: UK holding companies above the companies going forward (group accounts), then rescore
+  fp-groups:
+    if: ${{ inputs.mode == 'first_pass_groups' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        sector: [grid_heat, water_waste, transport, social]
+        shard: [0, 1, 2]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq tesseract-ocr poppler-utils
+          pip install pandas requests beautifulsoup4 lxml odfpy
+      - name: Read the holding companies of one sector
+        env:
+          CH_API_KEY: ${{ secrets.CH_API_KEY }}
+          SECTORS: ${{ matrix.sector }}
+          SHARD: ${{ matrix.shard }}
+          SHARDS: '3'
+        run: |
+          set -o pipefail
+          STAGE=groups python scripts/first_pass.py 2>&1 | tee data/sectors/groups_log_${{ matrix.sector }}_${{ matrix.shard }}.txt
+      - name: Save to this branch (also after a timeout)
+        if: always()
+        run: |
+          git config user.name "screener-bot"
+          git config user.email "screener-bot@users.noreply.github.com"
+          git add data/sectors
+          git commit -m "First pass: holding companies read for ${{ matrix.sector }} part ${{ matrix.shard }} $(date -u +%Y-%m-%dT%H:%MZ)" || echo "Nothing to commit"
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }} && break; sleep $((i*7)); done
+
+  fp-groups-score:
+    needs: fp-groups
+    if: ${{ always() && inputs.mode == 'first_pass_groups' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas requests beautifulsoup4 lxml odfpy
+      - name: Rescore every sector with the groups
+        env:
+          CH_API_KEY: ${{ secrets.CH_API_KEY }}
+        run: |
+          set -o pipefail
+          git pull -q origin ${{ github.ref_name }}
+          STAGE=score python scripts/first_pass.py 2>&1 | tee data/sectors/score_log.txt
+      - name: Save to this branch
+        run: |
+          git config user.name "screener-bot"
+          git config user.email "screener-bot@users.noreply.github.com"
+          git add data/sectors
+          git commit -m "First pass: groups ranked, sectors rescored $(date -u +%Y-%m-%dT%H:%MZ)" || echo "Nothing to commit"
+          git pull --rebase -X theirs origin ${{ github.ref_name }}
+          git push origin HEAD:${{ github.ref_name }}
+
+  # ---------- live register check of every ranked company in the new sectors (status, insolvency, period length, controllers, charges)
+  fp-register:
+    if: ${{ inputs.mode == 'first_pass_register' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas requests beautifulsoup4 lxml
+      - name: Check each sector's ranked companies against the live register
+        env:
+          CH_API_KEY: ${{ secrets.CH_API_KEY }}
+        run: |
+          for s in grid_heat water_waste transport social; do
+            python scripts/register_check.py data/sectors/$s/ranking_provisional.csv 1000 data/sectors/$s/register_check || true
+          done
+      - name: Save to this branch
+        run: |
+          git config user.name "screener-bot"
+          git config user.email "screener-bot@users.noreply.github.com"
+          git add data/sectors
+          git commit -m "First pass: live register check $(date -u +%Y-%m-%dT%H:%MZ)" || echo "Nothing to commit"
           git pull --rebase -X theirs origin ${{ github.ref_name }}
           git push origin HEAD:${{ github.ref_name }}
