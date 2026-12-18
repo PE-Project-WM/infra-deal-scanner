@@ -18,17 +18,18 @@
  "profitable_ranked": 344,
  "needs_sector_check": 0,
  "loss_making": 45,
- "realistic_targets": 225,
- "realistic_in_thesis": 126,
+ "realistic_targets": 223,
+ "realistic_in_thesis": 125,
  "by_ownership": {
-  "UK group, owner-managed": 112,
-  "Founder or family-owned": 72,
-  "Foreign-owned subsidiary": 62,
-  "Likely sponsor-owned (check)": 40,
-  "Part of a larger group": 33,
-  "Unknown": 20,
+  "UK group, owner-managed": 108,
+  "Founder or family-owned": 78,
+  "Foreign-owned subsidiary": 67,
+  "Likely sponsor-owned (check)": 36,
+  "Part of a larger group": 32,
+  "Unknown": 17,
   "Employee-owned (EOT)": 3,
   "Fund-owned project company": 1,
+  "Recently sold": 1,
   "Sponsor-owned, recent entry": 1
  },
  "by_type": {
@@ -49,9 +50,9 @@
   "Hazardous waste collection": 3
  },
  "confidence": {
-  "Low": 237,
-  "High": 57,
-  "Medium": 50
+  "Low": 238,
+  "High": 53,
+  "Medium": 53
  },
- "built": "2026-12-17"
+ "built": "2026-12-18"
 }

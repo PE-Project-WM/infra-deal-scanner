@@ -1,0 +1,345 @@
+rank,CompanyName,CompanyNumber,flags,status,period_start,period_end,period_months,latest_accounts_filed,controllers
+1,PH HULL & SONS LIMITED,03979110,,active,2024-05-01,2025-04-30,12.0,2026-01-13,Blah Investments Limited; Parcs Investments Limited; 2 individual(s)
+2,WASTENOTTS (RECLAMATION) LIMITED,02674169,,active,2025-01-01,2025-12-31,12.0,2026-09-20,Kent Energy Limited
+3,CLARET CIVIL ENGINEERING LIMITED,02988261,1 charge(s) created since 2026-06-21,active,2024-06-01,2025-05-31,12.0,2026-02-27,Network Plus Services Ltd
+4,P A WRIGHT & SONS LIMITED,01886862,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-04-01,2025-03-31,12.0,2025-12-19,3 individual(s)
+5,SHARP GROUP LTD,SC683607,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-05-01,2025-04-30,12.0,2025-12-22,1 individual(s)
+6,MCALLISTER BROS LIMITED,NI020460,"latest accounts cover 16 months (2024-09-01 to 2025-12-31): turnover and profit are not a 12-month year, so growth and size need scaling",active,2024-09-01,2025-12-31,16.0,2026-08-12,no-individual-or-entity-with-signficant-control
+7,VALLEY WATER SERVICES LIMITED,07973937,,active,2024-04-01,2025-03-31,12.0,2025-12-19,2 individual(s)
+8,PETER DUFFY LIMITED,01051852,2 charge(s) created since 2026-06-21,active,2024-06-01,2025-05-31,12.0,2025-11-28,Peter Duffy Holdings Limited
+9,ASH GROUP (UK) LIMITED,10090444,newer accounts filed 2026-12-17 than the ones ranked (2025-12-16),active,2025-04-01,2026-03-31,12.0,2026-12-17,Laf Holdings Ltd
+10,FCC BUCKINGHAMSHIRE LIMITED,07776674,,active,2025-01-01,2025-12-31,12.0,2026-09-20,Fcc Buckinghamnshire Holdings Limited
+11,KENT ENVIROPOWER LIMITED,02894377,,active,2025-01-01,2025-12-31,12.0,2026-09-20,Kent Energy Limited
+12,JOHN DOHERTY HOLDINGS LIMITED,06279909,,active,2024-08-01,2025-07-31,12.0,2026-04-27,1 individual(s)
+13,MCFADDEN UTILITIES LIMITED,07712899,,active,2024-08-01,2025-07-31,12.0,2026-01-19,1 individual(s)
+14,AMBIPAR RESPONSE LIMITED,05723743,,active,2024-01-01,2024-12-31,12.0,2026-02-23,Ambipar Holdings (Uk) Limited
+15,ANYJUNK LIMITED,05166059,,active,2024-10-01,2025-09-30,12.0,2026-06-22,1 individual(s)
+16,CATCHMENT TAY LIMITED,SC186492,,active,2025-01-01,2025-12-31,12.0,2026-09-21,Catchment Tay Holdings Limited; Prudential Trustee Company Limited
+17,BSG HOLDCO LTD,NI665864,,active,2025-01-01,2025-12-31,12.0,2026-09-28,2 individual(s)
+18,FCC ENVIRONMENT (BERKSHIRE) LIMITED,05663735,,active,2025-01-01,2025-12-31,12.0,2026-09-30,Fcc Environment (Uk) Limited
+19,GO GREEN LIMITED,04073354,,active,2025-01-01,2025-12-31,12.0,2026-08-25,4 individual(s)
+20,AUGER SITE INVESTIGATIONS LIMITED,03088958,,active,2025-01-01,2025-12-31,12.0,2026-09-29,Ingleby (2030) Limited
+21,DRILLWAVE LIMITED,06387391,,active,2024-08-01,2025-07-31,12.0,2026-02-11,Chc (Eot) Limited
+22,W & S WASTE MANAGEMENT LIMITED,03864068,,active,2024-04-01,2025-03-31,12.0,2025-12-23,2 individual(s)
+23,N&P CRAYFORD MRF LIMITED,13270472,,active,2024-10-01,2025-09-30,12.0,2026-02-09,N&P Crayford Holding Ltd
+24,FCC (E&M) LIMITED,10327359,,active,2025-01-01,2025-12-31,12.0,2026-09-20,Fcc (E&M) Holdings Limited
+25,S & B INDUSTRIAL INVESTMENTS LIMITED,04906215,"we say ""Likely sponsor-owned (check)"", but the register shows only individuals in control (check the chain above them)",active,2024-04-01,2025-03-31,12.0,2025-12-29,2 individual(s)
+26,D A MACDONALD (CONTRACTORS) LIMITED,SC247496,,active,2024-05-01,2025-04-30,12.0,2026-01-28,Kilmory Holdings Limited
+27,THE BROWNFIELD HOLDING CO LTD,06769498,,active,2025-01-01,2025-12-31,12.0,2026-09-30,Provectus Trustee Ltd
+28,ALLINGTON WASTE COMPANY LIMITED,04792815,,active,2025-01-01,2025-12-31,12.0,2026-09-20,Fcc Environment (Uk) Limited
+29,CLEARABEE LIMITED,07938514,,active,2025-01-01,2025-12-31,12.0,2026-09-24,1 individual(s)
+30,NSI INDUSTRIAL O&M SOLUTIONS LTD,02528695,,active,2024-01-01,2024-12-31,12.0,2026-05-10,Nijhuis Saur Industries Uk & Ireland Limited
+31,LANCASHIRE WASTE RECYCLING (HOLDINGS) LIMITED,12207525,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2025-03-01,2026-02-28,12.0,2026-11-30,2 individual(s)
+32,POWERDAY PLC,01509382,,active,2024-08-01,2025-07-31,12.0,2026-03-27,1 individual(s)
+33,SWEEEP KUUSAKOSKI LIMITED,05956680,,active,2025-01-01,2025-12-31,12.0,2026-04-17,no-individual-or-entity-with-signficant-control
+34,REGEN WASTE HOLDINGS LIMITED,NI664032,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2025-01-01,2025-12-31,12.0,2026-09-30,3 individual(s)
+35,J. ANDERSON & SON LIMITED,05177049,,active,2024-11-01,2025-10-31,12.0,2026-07-29,Jjr Holdings Limited
+36,JONES BROS RUTHIN CO LIMITED,00983339,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2025-04-01,2026-03-31,12.0,2026-10-23,1 individual(s)
+37,RHODAR INDUSTRIAL SERVICES LIMITED,06426331,,active,2025-01-01,2025-12-31,12.0,2026-06-22,Lexia Solutions Trustees Limited
+38,BILLY BOWIE SPECIAL PROJECTS LIMITED,SC194894,,active,2024-06-01,2025-05-31,12.0,2026-02-27,1 individual(s)
+39,X-BERT HAULAGE LIMITED,04287429,,active,2024-10-01,2025-09-30,12.0,2026-07-02,1 individual(s)
+40,HAZELL AND JEFFERIES (TARMAC) LIMITED,04480588,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-11-01,2025-10-31,12.0,2026-07-10,1 individual(s)
+41,SILVERWOODS WASTE MANAGEMENT LTD,07412151,,active,2024-11-01,2025-10-31,12.0,2026-07-24,2 individual(s)
+42,GRUNDON WASTE MANAGEMENT LIMITED,04245965,,active,2024-10-01,2025-09-30,12.0,2026-05-21,4 individual(s)
+43,JJC HIRE LIMITED,06368224,,active,2025-02-01,2026-01-31,12.0,2026-10-30,2 individual(s)
+44,DARTMOUTH GLOBAL TRADING CO. LIMITED,03470689,"we say ""Foreign-owned subsidiary"", but the register shows only individuals in control (check the chain above them)",active,2025-01-01,2025-12-31,12.0,2026-12-14,2 individual(s)
+45,ANCALA WATER SERVICES MIDCO2 LIMITED,11057102,,active,2025-04-01,2026-03-31,12.0,2026-09-21,Ancala Water Services Midco1 Limited
+46,PHOENIX ADVANCE LIMITED,09073239,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2025-01-01,2025-12-31,12.0,2026-12-15,2 individual(s)
+47,FCC ENVIRONMENT (LINCOLNSHIRE) LIMITED,07418620,,active,2025-01-01,2025-12-31,12.0,2026-09-20,Green Recovery Projects Ltd
+48,MTS CLEANSING GROUP LIMITED,13687157,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them); 1 charge(s) created since 2026-06-21",active,2024-05-01,2025-04-30,12.0,2026-05-13,3 individual(s)
+49,SIMPSON ENVIRONMENTAL SERVICES LIMITED,04261412,,active,2024-04-01,2025-03-31,12.0,2025-12-23,2 individual(s)
+50,CLARITY ENVIRONMENTAL LIMITED,04559478,,active,2025-01-01,2025-12-31,12.0,2026-09-22,2 individual(s)
+51,PENNYS GROUP LTD,01195918,,active,2025-02-01,2026-01-31,12.0,2026-10-30,Pennys Holdings Ltd
+52,AIS UTILITIES LIMITED,12362426,,active,2025-04-01,2026-03-31,12.0,2026-09-22,Distinction Consultancy Limited; Tmeg Management Limited
+53,THE BIG WHITE SHED LIMITED,15317342,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-08-01,2025-07-31,12.0,2026-03-27,2 individual(s)
+54,BRIDGES TOPCO LIMITED,13698536,"we say ""Likely sponsor-owned (check)"", but the register shows only individuals in control (check the chain above them)",active,2024-10-01,2025-09-30,12.0,2026-02-04,3 individual(s)
+55,PRO ENVIRONMENTAL LTD,10754591,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2025-01-01,2025-12-31,12.0,2026-04-23,1 individual(s)
+56,TARDIS ENVIRONMENTAL HOLDINGS LTD,16012153,"latest accounts cover 17 months (2024-10-11 to 2026-02-28): turnover and profit are not a 12-month year, so growth and size need scaling; we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-10-11,2026-02-28,16.6,2026-10-12,2 individual(s)
+57,NWH HOLDINGS LIMITED,SC303441,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-10-01,2025-09-30,12.0,2026-05-29,2 individual(s)
+58,EAST MIDLANDS WASTE MANAGEMENT LIMITED,09029846,,active,2024-05-31,2025-05-30,12.0,2026-04-09,2 individual(s)
+59,INFRASTRUCTURE GATEWAY LIMITED,04546642,,active,2024-04-01,2025-03-31,12.0,2026-08-24,The Gateway Group Of Companies Limited
+60,HICKLING HOLDINGS LIMITED,14772284,"latest accounts cover 17 months (2024-04-01 to 2025-08-31): turnover and profit are not a 12-month year, so growth and size need scaling; we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-04-01,2025-08-31,17.0,2026-06-29,2 individual(s)
+61,CELTIC UTILITIES GROUP LIMITED,08586462,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-11-01,2025-10-31,12.0,2026-10-30,2 individual(s)
+62,FCC RECYCLING (UK) LIMITED,02674166,,active,2025-01-01,2025-12-31,12.0,2026-09-28,Fcc Environment (Uk) Limited
+63,RONALD HULL JNR. LIMITED,01278500,,active,2025-02-01,2026-01-31,12.0,2026-07-21,1 individual(s)
+64,EVB HOLDINGS LTD,12933196,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-07-01,2025-06-30,12.0,2026-03-31,1 individual(s)
+65,LAR GROUP LIMITED,10812646,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2025-01-01,2025-12-31,12.0,2026-08-21,1 individual(s)
+66,DRAINFORCE HOLDINGS LIMITED,08282973,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2025-04-01,2026-03-31,12.0,2026-10-09,2 individual(s)
+67,KENNY WASTE MANAGEMENT (HOLDINGS) LIMITED,16032057,"latest accounts cover 5 months (2024-10-21 to 2025-03-31): turnover and profit are not a 12-month year, so growth and size need scaling; we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-10-21,2025-03-31,5.3,2026-01-19,3 individual(s)
+68,ROCK SOLID PROCESSING LIMITED,10499394,,active,2025-01-01,2025-12-31,12.0,2026-09-16,Rock Solid Bv; 1 individual(s)
+69,GLASS RECYCLING (UK) LIMITED,01169515,,active,2024-10-01,2025-09-30,12.0,2026-06-29,1 individual(s)
+70,VIRTUE HOLDINGS (SW) LTD,13175678,,active,2024-04-01,2025-03-31,12.0,2025-12-19,Virtue Holdings (Sw) Trustees Limited
+71,MONKS CONTRACTORS LIMITED,04555131,2 charge(s) created since 2026-06-21,active,2024-08-01,2025-07-31,12.0,2026-04-30,2 individual(s)
+72,HEATHCOTE HOLDINGS LIMITED,13368037,1 charge(s) created since 2026-06-21,active,2024-05-01,2025-04-30,12.0,2026-01-30,Thh 2019 Limited; 2 individual(s)
+73,WESTERN ROCK HOLDINGS LTD,15761977,"latest accounts cover 18 months (2024-06-05 to 2025-11-30): turnover and profit are not a 12-month year, so growth and size need scaling; we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-06-05,2025-11-30,17.9,2026-11-09,3 individual(s)
+74,WASTECARE GROUP LIMITED,03280384,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2025-04-01,2026-03-31,12.0,2026-09-18,1 individual(s)
+75,CUMBRIA WASTE MANAGEMENT LTD.,02665973,"latest accounts cover 9 months (2025-04-01 to 2025-12-31): turnover and profit are not a 12-month year, so growth and size need scaling",active,2025-04-01,2025-12-31,9.0,2026-09-30,Project Chicago Bidco Limited
+76,DRAIN LINE SOUTHERN LIMITED,04933418,,active,2025-04-01,2026-03-31,12.0,2026-11-26,3 individual(s)
+77,FRESH START HOLDINGS (NW) LIMITED,07135162,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-04-01,2025-03-31,12.0,2025-12-07,2 individual(s)
+78,REGENERATIVE GROUP HOLDINGS LIMITED,15863002,"latest accounts cover 11 months (2024-07-29 to 2025-06-30): turnover and profit are not a 12-month year, so growth and size need scaling; we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-07-29,2025-06-30,11.1,2026-03-31,2 individual(s)
+79,JBMI GROUP LIMITED,07176945,,active,2024-11-01,2025-10-31,12.0,2026-06-19,Brough Enterprises Limited; 1 individual(s)
+80,BALDWIN ASSET MANAGEMENT GROUP LIMITED,15670650,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2025-04-01,2026-03-31,12.0,2026-11-19,2 individual(s)
+81,PLASTIC TECHNOLOGY SERVICES LIMITED,SC133850,,active,2024-11-01,2025-10-31,12.0,2026-07-31,Pts (Scotland) Ltd
+82,MALARY LIMITED,05700984,1 charge(s) created since 2026-06-21,active,2024-07-01,2025-06-30,12.0,2026-03-31,2 individual(s)
+83,ENVIRONMENTAL WASTE CONTROLS LIMITED,04944994,insolvency history on the register,active,2024-10-01,2025-09-30,12.0,2026-06-29,2 individual(s)
+84,RON SMITH (RECYCLING) LIMITED,04213892,,active,2024-06-01,2025-05-31,12.0,2026-02-27,1 individual(s)
+85,BULK TRANSFER LTD,05811459,,active,2024-06-01,2025-05-31,12.0,2026-05-21,2 individual(s)
+86,TUDOR GRIFFITHS LIMITED,06557373,,active,2025-04-01,2026-03-31,12.0,2026-12-14,1 individual(s)
+87,MAC RECYCLING LIMITED,07064098,,active,2024-07-01,2025-06-30,12.0,2026-03-25,Mac Consortium Limited
+88,MJ CHURCH HOLDINGS LIMITED,16018433,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-10-15,2025-09-30,11.5,2025-12-24,3 individual(s)
+89,RECORRA LTD,03961507,,active,2024-04-01,2025-03-31,12.0,2025-12-16,Recorra Holdco Limited
+90,BRYAN HIRST LIMITED,05995607,,active,2024-12-01,2025-11-30,12.0,2026-11-26,1 individual(s)
+91,BEECH GROUP HOLDINGS LIMITED,14616596,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-04-01,2025-03-31,12.0,2025-12-07,1 individual(s)
+92,DARRINGTON QUARRIES LIMITED,00579409,,active,2025-01-01,2025-12-31,12.0,2026-10-22,Finstop Limited
+93,N.R.S. WASTE MANAGEMENT SERVICES LIMITED,06730643,,active,2025-04-01,2026-03-31,12.0,2026-12-15,Nrs Waste Care Limited
+94,GLL (HOLDINGS) LTD,SC636916,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2025-04-01,2026-03-31,12.0,2026-07-17,2 individual(s)
+95,LANCASHIRE RENEWABLES LIMITED,05881147,,active,2025-04-01,2026-03-31,12.0,2026-12-08,Lancashire County Council
+96,ALDAMAR (NO.1) LIMITED,NI709816,"latest accounts cover 14 months (2024-02-07 to 2025-03-31): turnover and profit are not a 12-month year, so growth and size need scaling; we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-02-07,2025-03-31,13.8,2025-12-23,1 individual(s)
+97,BIO SCOPE 3 LTD,13216336,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2025-01-01,2025-12-31,12.0,2026-05-22,2 individual(s)
+98,CRAPPER & SONS LANDFILL LIMITED,03707005,,active,2024-11-01,2025-10-31,12.0,2026-11-30,Crapper & Sons Holdings Limited
+99,GRIST GROUP LIMITED,02347267,confirmation statement overdue,active,2024-05-01,2025-04-30,12.0,2026-01-29,Grist Holdings Limited
+100,FCC WASTE MANAGEMENT LIMITED,03588422,,active,2025-01-01,2025-12-31,12.0,2026-09-28,Fcc Environment (Uk) Limited
+101,ENISCA BROWNE LIMITED,NI630526,,active,2024-10-01,2025-09-30,12.0,2025-12-22,J Browne Construction Co Ltd
+102,R.A. DALTON LIMITED,04880888,,active,2024-10-01,2025-09-30,12.0,2026-07-02,2 individual(s)
+103,SIRIUS REMEDIATION LIMITED,04860112,,active,2025-01-01,2025-12-31,12.0,2026-08-07,Sirius Engineering Group Ltd
+104,M.D.J. LIGHT BROTHERS (SCRAP PROCESSERS) LIMITED,01028890,,active,2025-05-01,2026-04-30,12.0,2026-10-06,2 individual(s)
+105,WARRENS EMERALD BIOGAS LTD,06887312,,active,2025-01-01,2025-12-31,12.0,2026-09-14,Emerald Holdco Limited
+106,P & A (SWM) HOLDINGS LIMITED,15661667,"latest accounts cover 11 months (2024-04-19 to 2025-03-31): turnover and profit are not a 12-month year, so growth and size need scaling; we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-04-19,2025-03-31,11.4,2025-12-10,2 individual(s)
+107,COUNTRYWIDE METALS LTD,12867916,,active,2024-10-01,2025-09-30,12.0,2026-09-29,Bird Group Limited
+108,POZITIVE WATER LIMITED,10797006,,active,2024-04-01,2025-03-31,12.0,2025-12-18,Pozitive Holdings Ltd; 3 individual(s)
+109,3 C'S GROUP LIVERPOOL LIMITED,09339457,1 charge(s) created since 2026-06-21,active,2024-04-01,2025-03-31,12.0,2026-01-22,1 individual(s)
+110,TUM GROUP LIMITED,15762635,"latest accounts cover 13 months (2024-06-05 to 2025-06-30): turnover and profit are not a 12-month year, so growth and size need scaling; we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-06-05,2025-06-30,12.8,2026-04-01,1 individual(s)
+111,ROBERT HOPKINS AND SON LIMITED,00278885,,active,2024-11-01,2025-10-31,12.0,2026-08-09,2 individual(s)
+112,TRANSWASTE RECYCLING AND AGGREGATES LIMITED,03863280,,active,2024-07-01,2025-06-30,12.0,2026-03-31,Pmh (2022) Limited
+113,MORRIS & CO. (HANDLERS) LIMITED,01240380,,active,2024-10-02,2025-10-01,12.0,2026-07-01,2 individual(s)
+114,INDEPENDENT WATER NETWORKS LIMITED,05776438,,active,2025-01-01,2025-12-31,12.0,2026-09-21,Inexus Group (Holdings) Limited
+115,MVV ENVIRONMENT BALDOVIE LIMITED,SC148254,,active,2024-10-01,2025-09-30,12.0,2026-03-17,Mvv Environment Limited
+116,CREST HOLDINGS TOPCO LIMITED,16012594,"latest accounts cover 15 months (2024-10-11 to 2025-12-31): turnover and profit are not a 12-month year, so growth and size need scaling",active,2024-10-11,2025-12-31,14.7,2026-10-07,Rubicon Partners V Nominee Limited
+117,VEOLIA WATER TECHNOLOGIES & SOLUTIONS SERVICES UK LIMITED,05043804,,active,2024-01-01,2024-12-31,12.0,2026-01-02,Ionics Ventures Limited
+118,NATIONWIDE METAL RECYCLING LIMITED,06382551,,active,2024-04-01,2025-03-31,12.0,2025-12-17,1 individual(s)
+119,AW JENKINSON (WOODWASTE) LIMITED,SC166685,3 charge(s) created since 2026-06-21,active,2024-04-01,2025-03-31,12.0,2025-12-18,A.W. Jenkinson Holdings Limited; 1 individual(s)
+120,DARLOW LLOYD HOLDINGS LIMITED,08536843,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-07-01,2025-06-30,12.0,2026-06-30,1 individual(s)
+121,H W MARTIN WASTE LIMITED,03843329,,active,2024-08-01,2025-07-31,12.0,2026-03-06,H W Martin Holdings Limited
+122,LOWMAC ALLOYS HOLDINGS LIMITED,SC761828,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-06-01,2025-05-31,12.0,2026-02-25,1 individual(s)
+123,WESTMINSTER WASTE LIMITED,07465506,,active,2025-01-01,2025-12-31,12.0,2026-09-25,Wwl Limited
+124,G.D. ENVIRONMENTAL SERVICES LIMITED,04704681,,active,2024-09-01,2025-08-31,12.0,2026-05-27,Mdw Holdings Limited
+125,SHARPSMART LIMITED,04261387,,active,2024-07-01,2025-06-30,12.0,2026-03-31,1 individual(s)
+126,S.A.R. METALS LIMITED,07453211,,active,2024-12-01,2025-11-30,12.0,2026-08-27,S.A.R. Corporate Limited
+127,SAPPHIRE UTILITY SOLUTIONS LIMITED,08368213,,active,2023-08-01,2024-07-31,12.0,2025-07-02,Lanes Group Limited
+128,COPPICE ALUPACK LIMITED,01075225,,active,2025-01-01,2025-12-31,12.0,2026-09-30,Euro Packaging Jersey Limited
+129,WHITEMOSS LANDFILL LIMITED,05630318,,active,2025-01-01,2025-12-31,12.0,2026-08-20,Whitemoss Landfill Holdings Limited
+130,RECYCLED ROADWAYS HOLDINGS LTD,15092844,"latest accounts cover 18 months (2024-08-01 to 2026-01-31): turnover and profit are not a 12-month year, so growth and size need scaling; we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-08-01,2026-01-31,18.0,2026-08-13,1 individual(s)
+131,ENVA NORTHERN IRELAND LIMITED,NI017996,,active,2024-04-01,2025-03-31,12.0,2026-01-02,Enva Uk Bidco Limited
+132,VEOLIA WATER OUTSOURCING LIMITED,02518607,,active,2025-01-01,2025-12-31,12.0,2026-06-28,Veolia Water Enterprise Limited
+133,CWM ENVIRONMENTAL LTD.,02640102,,active,2024-04-01,2025-03-31,12.0,2026-01-04,Carmarthenshire County Council
+134,E T M CONSTRUCTION & RECYCLING HOLDINGS LIMITED,07527398,,active,2024-11-01,2025-10-31,12.0,2026-07-30,4 individual(s)
+135,CSH ENVIRONMENTAL LIMITED,03519413,,active,2024-08-01,2025-07-31,12.0,2026-09-20,2 individual(s)
+136,ROYDON RESOURCE RECOVERY LTD,03852634,,active,2024-11-01,2025-10-31,12.0,2026-07-27,Roydon Group Plc
+137,DALRIADA WATER LIMITED,NI050161,,active,2024-04-01,2025-03-31,12.0,2026-01-08,Ni Water Clear Limited
+138,ENVA ENGLAND SPECIALIST WASTE LIMITED,03328035,,active,2024-04-01,2025-03-31,12.0,2026-01-06,Enva Uk Bidco Limited
+139,ANCALA FORNIA HOLDCO LIMITED,10461654,,active,2025-04-01,2026-03-31,12.0,2026-09-23,Ancala Fornia Topco Pte Ltd
+140,EVCS HOLDINGS LIMITED,SC783147,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2025-01-01,2025-12-31,12.0,2026-09-30,1 individual(s)
+141,COVENTRY MUNICIPAL HOLDINGS LIMITED,13705254,,active,2024-04-01,2025-03-31,12.0,2025-11-26,The Council Of The City Of Coventry
+142,ALLSTONE HOLDINGS LIMITED,13555318,"latest accounts cover 16 months (2024-09-01 to 2025-12-31): turnover and profit are not a 12-month year, so growth and size need scaling; we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-09-01,2025-12-31,16.0,2026-09-21,1 individual(s)
+143,SOUTH EAST LONDON COMBINED HEAT AND POWER LIMITED,02489384,,active,2025-01-01,2025-12-31,12.0,2026-07-03,Onyx Selchp Investments Limited; Mes Selchp Limited
+144,NORTH WEST RECYCLING LIMITED,06145068,,active,2025-01-01,2025-12-31,12.0,2026-09-25,1 individual(s)
+145,ERIC WRIGHT WATER LIMITED,01835168,,active,2025-01-01,2025-12-31,12.0,2026-09-14,Eric Wright Civil Engineering Limited
+146,CIRQLR GROUP LIMITED,14607026,,active,2025-01-01,2025-12-31,12.0,2026-10-16,Icon Sterling Infra Holdings Limited
+147,S L RECYCLING LIMITED,08864255,"latest accounts cover 17 months (2024-02-01 to 2025-06-30): turnover and profit are not a 12-month year, so growth and size need scaling",active,2024-02-01,2025-06-30,17.0,2026-02-18,S L Group Investments Limited
+148,B.F.A. RECYCLING LIMITED,05243221,,active,2024-04-01,2025-03-31,12.0,2025-12-24,1 individual(s)
+149,DERWEN RECYCLING LIMITED,08737258,,active,2024-11-01,2025-10-31,12.0,2026-07-20,2 individual(s)
+150,AVALON METALS LIMITED,03232713,,active,2024-09-01,2025-08-31,12.0,2026-02-02,Artorius Limited
+151,SENECA ENVIRONMENTAL SOLUTIONS LTD,06773750,,active,2024-10-01,2025-09-30,12.0,2026-03-21,Carey Group Limited
+152,VITAL ENERGI (DRAKELOW) LIMITED,09780052,,active,2025-07-01,2026-06-30,12.0,2026-11-04,Vital Energi Generation Ltd
+153,ELEIA LIMITED,13512747,,active,2025-01-01,2025-12-31,12.0,2026-07-12,Eleia Holdco Limited
+154,SHERBOURNE RECYCLING LIMITED,13227088,,active,2025-04-01,2026-03-31,12.0,2026-11-10,no-individual-or-entity-with-signficant-control
+155,BAGNALL & MORRIS (WASTE SERVICES) LTD,03473370,,active,2024-12-31,2025-12-30,12.0,2026-10-05,Dm Topco Limited
+156,4R GROUP LIMITED,07735282,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2025-04-01,2026-03-31,12.0,2026-11-24,2 individual(s)
+157,ACUMEN WASTE SERVICES LIMITED,02916087,,active,2024-12-31,2025-12-30,12.0,2026-06-08,Acumen Group Holdings Limited
+158,ADVANCED DEMAND SIDE MANAGEMENT LIMITED,02688973,,active,2024-04-01,2025-03-31,12.0,2025-12-10,Water Forensics Ltd; 1 individual(s)
+159,H BROWN & SON GROUP LIMITED,09340597,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them); 1 charge(s) created since 2026-06-21",active,2025-02-01,2026-01-31,12.0,2026-10-23,1 individual(s)
+160,DUNMOW SKIPS LTD,04300744,,active,2024-02-01,2025-01-31,12.0,2026-01-30,1 individual(s)
+161,LIDDELL HOLDINGS (WESSEX) LIMITED,07819305,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-11-01,2025-10-31,12.0,2026-07-30,2 individual(s)
+162,GWE BIOGAS LTD,06600650,,active,2024-07-01,2025-06-30,12.0,2025-12-18,Gwe Biogas Holdings Limited
+163,GAP GROUP NORTH EAST LIMITED,09903046,3 charge(s) created since 2026-06-21,active,2025-01-01,2025-12-31,12.0,2026-09-30,Reil Recycling Ltd; 1 individual(s)
+164,MCQUILLAN COMPANIES LIMITED,NI710899,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2025-04-01,2026-03-31,12.0,2026-11-06,2 individual(s)
+165,MONOWORLD GROUP PLC,08268641,,active,2024-10-01,2025-09-30,12.0,2026-06-30,2 individual(s)
+166,WHEELDON BROTHERS WASTE LIMITED,00843156,,active,2024-08-01,2025-07-31,12.0,2026-04-18,Wheeldon Ltd; 2 individual(s)
+167,QUATRA UK LTD,12608794,,active,2025-01-01,2025-12-31,12.0,2026-05-13,3 individual(s)
+168,CLEANSING SERVICE GROUP LIMITED,00530446,,active,2025-01-01,2025-12-31,12.0,2026-08-28,The Hart Family Settlement 1999
+169,HILLS UK LIMITED,00530623,,active,2024-05-01,2025-04-30,12.0,2026-01-22,no-individual-or-entity-with-signficant-control
+170,ENOVERT MANAGEMENT LIMITED,03291394,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2025-01-01,2025-12-31,12.0,2026-09-10,1 individual(s)
+171,ANDIDRAIN LIMITED,06741796,,active,2025-01-01,2025-12-31,12.0,2026-09-25,Denholm Environmental Holdings Limited
+172,PURE ENGINEERING HOLDINGS LIMITED,14995336,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-10-01,2025-09-30,12.0,2026-06-24,1 individual(s)
+173,MOBIUS ENVIRONMENTAL LIMITED,07066307,,active,2024-05-01,2025-04-30,12.0,2026-01-23,Sugarich Ltd
+174,COLLOIDE ENGINEERING SYSTEMS LTD,NI042693,,active,2024-04-01,2025-03-31,12.0,2025-12-30,2 individual(s)
+175,ADRIA GROUP LIMITED,SC348803,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-11-01,2025-10-31,12.0,2026-06-24,1 individual(s)
+176,DANAHER & WALSH GROUP LIMITED,03957969,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-04-01,2025-03-31,12.0,2025-12-17,1 individual(s)
+177,PAPILO LIMITED,05589284,1 charge(s) created since 2026-06-21,active,2024-11-01,2025-10-31,12.0,2026-05-15,Papilo Holdings Limited
+178,BARHALE HOLDINGS PLC,10829369,,active,2025-07-01,2026-06-30,12.0,2026-10-26,4 individual(s)
+179,CAPPAGH CONTRACTORS CONSTRUCTION (LONDON) LIMITED,01145372,,active,2024-04-01,2025-03-31,12.0,2025-12-31,Cappagh Group Holdings Limited
+180,DARKE ENGINEERING HOLDINGS LIMITED,10982600,,active,2024-07-01,2025-06-30,12.0,2026-04-10,Dtpf Holdings Limited
+181,BOLTONS RECYCLING LIMITED,07484685,"latest accounts cover 14 months (2024-02-01 to 2025-03-31): turnover and profit are not a 12-month year, so growth and size need scaling",active,2024-02-01,2025-03-31,14.0,2025-12-18,2 individual(s)
+182,BLUEWATER BIO HOLDINGS LIMITED,09219078,,active,2025-01-01,2025-12-31,12.0,2026-09-15,Aquavest Limited
+183,COFFEY CONSTRUCTION LIMITED,02267214,,active,2025-01-01,2025-12-31,12.0,2026-06-20,Luimnagh Capital Unlimited Company
+184,CATCHMENT MORAY LIMITED,SC206595,,active,2025-01-01,2025-12-31,12.0,2026-09-21,Catchment Moray Holdings Limited
+185,SUEZ RECYCLING AND RECOVERY KIRKLEES LTD,03497105,,active,2025-01-01,2025-12-31,12.0,2026-10-12,Shukco 327 Ltd; Kirklees Council
+186,ONE GROUP CONSTRUCTION LIMITED,08522964,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2025-01-01,2025-12-31,12.0,2026-09-14,1 individual(s)
+187,PEARCE HOLDINGS ST ALBANS LIMITED,03001378,,active,2025-05-01,2026-04-30,12.0,2026-09-01,Timberpak Limited; 1 individual(s)
+188,SHORTS GROUP (HOLDINGS) LIMITED,11913610,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-06-01,2025-05-31,12.0,2026-02-26,1 individual(s)
+189,THE COVENTRY AND SOLIHULL WASTE DISPOSAL COMPANY LIMITED,02690488,,active,2025-04-01,2026-03-31,12.0,2026-07-25,The Council Of The City Of Coventry
+190,VEOLIA WATER NEVIS LIMITED,05025648,,active,2025-01-01,2025-12-31,12.0,2026-07-09,Veolia Water Enterprise Limited
+191,SWANCOTE ENERGY LIMITED,07322505,,active,2025-01-01,2025-12-31,12.0,2026-09-17,Swancote Energy Holdings Limited
+192,J.DICKINSON & SONS (HOLDINGS) LIMITED,07348253,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2025-01-01,2025-12-31,12.0,2026-09-22,1 individual(s)
+193,ASPECT CONTRACTS LIMITED,06459279,,active,2024-04-01,2025-03-31,12.0,2025-12-10,1 individual(s)
+194,RENECO LTD,01760831,,active,2024-05-01,2025-04-30,12.0,2026-05-04,2 individual(s)
+195,WEST LONDON ENERGY RECOVERY HOLDINGS LTD,08586824,,active,2025-04-01,2026-03-31,12.0,2026-08-25,Pip Infrastructure Investments (No 5) Limited; Suez Recycling And Recovery Uk Ltd; I-Environment Investments Limited
+196,ECO-POWER ENVIRONMENTAL HOLDINGS LIMITED,10886821,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-11-01,2025-10-31,12.0,2026-07-31,1 individual(s)
+197,RECYCLING UK LIMITED,03562710,,active,2025-07-01,2026-06-30,12.0,2026-11-27,2 individual(s)
+198,GRG WASTE UK LTD,12011038,,active,2025-01-01,2025-12-31,12.0,2026-09-21,Green Rock Uk Holdings Limited
+199,SILTBUSTER LIMITED,04737424,,active,2025-01-01,2025-12-31,12.0,2026-09-11,Workdry International Limited
+200,VWS (UK) LTD,00327847,,active,2025-01-01,2025-12-31,12.0,2026-12-14,Otv Birwelco Ltd
+201,INNOVATIVE ENVIRONMENTAL SOLUTIONS UK LTD,06583508,,active,2025-01-01,2025-12-31,12.0,2026-09-17,Invenens Limited
+202,VEOLIA ES NOTTINGHAMSHIRE LIMITED,05584380,,active,2025-01-01,2025-12-31,12.0,2026-06-28,Veolia Es Aurora Limited
+203,J.BROWNE CONSTRUCTION COMPANY LIMITED,01000440,,active,2024-10-01,2025-09-30,12.0,2025-12-22,J. Browne Group Holdings Limited
+204,ENFINIUM SKELTON GRANGE LIMITED,11922924,,active,2025-01-01,2025-12-31,12.0,2026-06-24,Enfinium Skelton Grange Holdings Limited
+205,GSMT HOLDINGS LIMITED,11884270,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-04-01,2025-03-31,12.0,2026-01-26,2 individual(s)
+206,NATURAL WORLD PRODUCTS LIMITED,NI023268,,active,2024-01-01,2024-12-31,12.0,2026-01-02,Nwp Holdco Limited
+207,ENVOLVE INFRASTRUCTURE LIMITED,01835363,,active,2024-10-01,2025-09-30,12.0,2025-12-24,Renew Holdings Plc; Renew Holdings Plc
+208,CAMBI UK LIMITED,03679626,,active,2025-01-01,2025-12-31,12.0,2026-07-23,1 individual(s)
+209,P B DONOGHUE CONSTRUCTION (WATFORD) LIMITED,09780621,,active,2025-01-01,2025-12-31,12.0,2026-09-16,3 individual(s)
+210,INTEGRATED WATER SERVICES LIMITED,05283349,,active,2024-04-01,2025-03-31,12.0,2026-01-05,Ssi Services (Uk) Limited
+211,JOHN F HUNT REGENERATION LIMITED,07850119,,active,2024-04-01,2025-03-31,12.0,2026-01-08,John F Hunt Group Ltd
+212,WSR RECYCLING LIMITED,02551069,,active,2024-12-31,2025-12-30,12.0,2026-09-25,Dm Topco Limited
+213,WOODS BUILDING SERVICES LIMITED,02951763,,active,2025-01-01,2025-12-31,12.0,2026-07-09,Aa Woods Holdings Limited
+214,FORTIS IBA (SOUTH EAST) LIMITED,11965869,1 charge(s) created since 2026-06-21,active,2024-04-01,2025-03-31,12.0,2026-04-12,Fortis Iba Holdco Limited 
+215,GLOBAL COMMERCIAL SERVICES GROUP LTD,11735631,,active,2025-04-01,2026-03-31,12.0,2026-12-11,Kent County Council
+216,BRYSON RECYCLING LIMITED,NI611592,,active,2025-04-01,2026-03-31,12.0,2026-11-11,Bryson Charitable Group
+217,LAKESIDE ENERGY FROM WASTE HOLDINGS LIMITED,05607326,,active,2024-10-01,2025-09-30,12.0,2026-02-19,Viridor Energy Limited; Grundon Waste Management Ltd
+218,TES-AMM (EUROPE) LTD.,SC288611,,active,2025-01-01,2025-12-31,12.0,2026-09-01,Tes-Amm Europe Holdings Ltd
+219,DUNTON ENVIRONMENTAL LIMITED,05839536,,active,2025-01-01,2025-12-31,12.0,2026-09-29,no-individual-or-entity-with-signficant-control
+220,VEOLIA ES SOUTH DOWNS LTD,03765422,,active,2025-01-01,2025-12-31,12.0,2026-06-28,Veolia Es Aurora Limited
+221,GASKELL HOLDINGS LIMITED,13589501,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-04-01,2025-03-31,12.0,2025-12-23,1 individual(s)
+222,VEOLIA ES WEST BERKSHIRE LIMITED,06256562,,active,2025-01-01,2025-12-31,12.0,2026-06-28,Veolia Es Aurora Limited
+223,RMS GROUP LIMITED,10983732,,active,2024-08-01,2025-07-31,12.0,2026-02-25,Rms Management Group Ltd
+224,VEOLIA ES SHROPSHIRE LIMITED,06256563,,active,2025-01-01,2025-12-31,12.0,2026-06-28,Veolia Es Aurora Limited
+225,VEOLIA ES LEEDS LIMITED,07876913,,active,2025-01-01,2025-12-31,12.0,2026-06-28,Veolia Es Aurora Limited
+226,SHEFFIELD ENVIRONMENTAL SERVICES LIMITED,03727031,,active,2025-01-01,2025-12-31,12.0,2026-07-04,Veolia Es Aurora Limited
+227,SUEZ RECYCLING AND RECOVERY SUFFOLK LTD,07346155,,active,2025-04-01,2026-03-31,12.0,2026-10-28,Suez Recycling And Recovery Uk Ltd
+228,BW SKIP HIRE LIMITED,03289609,,active,2024-04-01,2025-03-31,12.0,2025-12-29,1 individual(s)
+229,VEOLIA ES MERSEYSIDE & HALTON LIMITED,06889679,,active,2025-01-01,2025-12-31,12.0,2026-06-28,Veolia Es Aurora Limited
+230,ENFINIUM PARC ADFER LIMITED,09100505,,active,2025-01-01,2025-12-31,12.0,2026-07-20,Enfinium Parc Adfer Holdings Limited
+231,PLAN B MANAGEMENT SOLUTIONS LIMITED,05873377,,active,2024-08-01,2025-07-31,12.0,2026-05-09,2 individual(s)
+232,STIRLING WATER SEAFIELD LIMITED,SC182250,,active,2025-01-01,2025-12-31,12.0,2026-05-07,Stirling Water Seafield Holdings Limited
+233,ESS GROUP HOLDINGS LIMITED,11281088,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2025-01-01,2025-12-31,12.0,2026-05-01,1 individual(s)
+234,TOTAL UTILITY CONNECTIONS LTD,07655073,,active,2024-01-01,2024-12-31,12.0,2025-09-18,2 individual(s)
+235,FIRST MILE LIMITED,04928476,,active,2025-01-01,2025-12-31,12.0,2026-08-24,First Mile Group Limited
+236,PARRY AND EVANS HOLDING LTD,11343726,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-06-01,2025-05-31,12.0,2026-02-27,1 individual(s)
+237,SUEZ RECYCLING AND RECOVERY LANCASHIRE LTD,02640956,,active,2024-01-01,2024-12-31,12.0,2025-11-03,Group Fabricom Limited
+238,ROYDON BOTTLE RECYCLING LIMITED,08635446,accounts overdue,active,2022-11-01,2023-10-31,12.0,2024-07-30,2 individual(s)
+239,VEOLIA ES SHEFFIELD LIMITED,03709317,,active,2025-01-01,2025-12-31,12.0,2026-06-28,Veolia Es Aurora Limited
+240,VEOLIA ES HAMPSHIRE LTD,02817856,,active,2025-01-01,2025-12-31,12.0,2026-06-28,Veolia Es Aurora Limited
+241,VEOLIA ES SOUTHWARK LIMITED,06256521,,active,2025-01-01,2025-12-31,12.0,2026-08-24,Veolia Es Aurora Limited
+242,LINCS WASTE LTD,15251966,"latest accounts cover 15 months (2023-11-01 to 2025-01-31): turnover and profit are not a 12-month year, so growth and size need scaling",active,2023-11-01,2025-01-31,15.0,2025-10-09,Ashcourt (Lincolnshire) Limited
+243,WASTECYCLE LIMITED,03450311,,active,2024-04-01,2025-03-31,12.0,2026-01-06,Biffa Waste Services Limited
+244,COLLARD GROUP LIMITED,06777461,1 charge(s) created since 2026-06-21,active,2025-01-01,2025-12-31,12.0,2026-09-02,1 individual(s)
+245,MITIE WASTE & ENVIRONMENTAL SERVICES LIMITED,08457483,,active,2025-04-01,2026-03-31,12.0,2026-09-21,Mitie Treasury Management Limited; Mitie Group Plc
+246,J. AND A. YOUNG (LEICESTER) LIMITED,01222186,,active,2024-10-01,2025-09-30,12.0,2026-06-30,J & A Young (Holdings) Limited
+247,12 BORE INVESTMENTS LIMITED,09327179,"we say ""Likely sponsor-owned (check)"", but the register shows only individuals in control (check the chain above them)",active,2024-10-01,2025-09-30,12.0,2026-05-25,2 individual(s)
+248,UNIVERSAL TANKER GROUP LIMITED,08451894,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-06-01,2025-05-31,12.0,2026-02-26,2 individual(s)
+249,BIOGENIE REMEDIATION UK LIMITED,02695341,,active,2025-01-01,2025-12-31,12.0,2026-07-25,1 individual(s)
+250,ANSA ENVIRONMENTAL SERVICES LIMITED,08714767,,active,2024-04-01,2025-03-31,12.0,2025-11-24,Cheshire East Council
+251,1951 GROUP HOLDINGS LIMITED,SC689545,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-12-01,2025-11-30,12.0,2026-08-31,2 individual(s)
+252,THRIFT DEVELOPMENTS LIMITED,01974131,,active,2024-04-01,2025-03-31,12.0,2026-03-31,no-individual-or-entity-with-signficant-control
+253,BRIAN EASEY HOLDINGS LTD,10738104,,active,2024-02-01,2025-01-31,12.0,2025-10-31,1 individual(s)
+254,ETIHAD ACQUISITIONS LIMITED,07479199,1 charge(s) created since 2026-06-21,active,2024-05-01,2025-04-30,12.0,2026-02-03,Etihad Topco Limited
+255,FULL CIRCLE GENERATION LTD,NI624790,,active,2024-04-01,2025-03-31,12.0,2025-12-23,Full Circle Generation Holding Company Limited
+256,SSSI LIMITED,08915332,,active,2024-04-01,2025-03-31,12.0,2026-08-07,1 individual(s)
+257,N&P FEEDSTOCK HOOTON LTD,10693490,,active,2024-10-01,2025-09-30,12.0,2026-02-09,N&P Uk Holding Ltd
+258,MARSFORTH LIMITED,12723910,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-04-01,2025-03-31,12.0,2025-12-10,1 individual(s)
+259,LAMPTON RECYCLE 360 LIMITED,10347934,,active,2024-04-01,2025-03-31,12.0,2026-04-13,Lampton 360 Limited
+260,MVV ENVIRONMENT SERVICES LIMITED,08500792,,active,2024-10-01,2025-09-30,12.0,2026-03-17,Mvv Environment Limited
+261,QUALITECH ENVIRONMENTAL SERVICES LIMITED,07576627,,active,2025-01-01,2025-12-31,12.0,2026-10-06,Qes Holdings Limited
+262,CORY RIVERSIDE (HOLDINGS) LTD,06505376,,active,2025-01-01,2025-12-31,12.0,2026-09-24,Cory Riverside Energy Holdings Limited; Cory Riverside (Holdings) Limited
+263,CAPPER (HOLDINGS) LIMITED,SC465817,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-04-05,2025-04-04,12.0,2026-01-06,1 individual(s)
+264,SEWELLS CONSTRUCTION GROUP LIMITED,12113933,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2025-01-01,2025-12-31,12.0,2026-10-09,1 individual(s)
+265,SOUTH TYNE & WEAR ENERGY RECOVERY LTD,07417700,,active,2025-04-01,2026-03-31,12.0,2026-09-14,South Tyne & Wear Energy Recovery Holdings Ltd
+266,ROBA METALS LIMITED,02090606,,active,2025-01-01,2025-12-31,12.0,2026-06-06,Roba Holding Bv
+267,NSG ENVIRONMENTAL LIMITED,02769182,,active,2025-04-01,2026-03-31,12.0,2026-10-13,N.I.S. Holdings Limited
+268,CHOICE HOLDINGS (UK) LIMITED,08006746,,active,2024-07-01,2025-06-30,12.0,2026-02-23,1 individual(s)
+269,CLEARWATER D C 2001 LIMITED,SC228149,,active,2024-02-27,2025-02-26,12.0,2026-01-26,Clearwater Dc Holdings Limited
+270,DAWSON WAM HOLDINGS LIMITED,NI667329,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2025-01-01,2025-12-31,12.0,2026-09-24,1 individual(s)
+271,CENTRAL CONSTRUCTION SERVICES LIMITED,03376474,,active,2025-01-01,2025-12-31,12.0,2026-05-27,Central Aggregates Ltd
+272,TOWENS GROUP LTD,11790041,,active,2024-10-01,2025-09-30,12.0,2026-07-04,2 individual(s)
+273,PATERSONS QUARRIES LIMITED,SC117448,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-12-01,2025-11-30,12.0,2026-08-03,2 individual(s)
+274,ENFINIUM K3 CHP LIMITED,09240062,,active,2025-01-01,2025-12-31,12.0,2026-07-20,Enfinium Limited
+275,HAMPSHIRE WASTE SERVICES LIMITED,02537089,,active,2025-01-01,2025-12-31,12.0,2026-07-04,Veolia Es Aurora Limited
+276,F M ENVIRONMENTAL LIMITED,NI021657,,active,2025-04-01,2026-03-31,12.0,2026-11-23,Fitzpatrick Systems Ltd
+277,EUROKEY RECYCLING LIMITED,03089592,,active,2024-01-01,2024-12-31,12.0,2025-12-15,Eurokey Holdings Limited
+278,CONSTRUCTION MARINE LIMITED,02034695,,active,2024-10-01,2025-09-30,12.0,2026-04-29,Cml Group Ltd
+279,MIDLAND OIL GROUP LIMITED,14649450,,active,2024-08-01,2025-07-31,12.0,2026-04-30,2 individual(s)
+280,MULHOLLAND HOLDINGS LIMITED,SC079540,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-08-01,2025-07-31,12.0,2026-07-10,2 individual(s)
+281,COASTAL RECYCLING HOLDINGS LIMITED,12504821,,active,2024-04-01,2025-03-31,12.0,2025-12-03,Coastal Recycling Trustees Limited
+282,TRANT HOLDING COMPANY LIMITED,08821400,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2025-01-01,2025-12-31,12.0,2026-07-29,1 individual(s)
+283,MAJESTIC CORPORATION P.L.C.,13795187,,active,2025-01-01,2025-12-31,12.0,2026-07-11,1 individual(s)
+284,K K B REMEDIATION LIMITED,07313315,,active,2024-08-01,2025-07-31,12.0,2025-12-18,Krr Basico Ltd
+285,A.W. JENKINSON HOLDINGS LIMITED,09707662,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them); 2 charge(s) created since 2026-06-21",active,2024-04-01,2025-03-31,12.0,2025-12-31,1 individual(s)
+286,LINCOLN PROTEIN HOLDINGS LTD,09734954,2 charge(s) created since 2026-06-21,active,2025-01-01,2025-12-31,12.0,2026-08-19,Dawn Holdings; 1 individual(s)
+287,JOHNSONS AGGREGATES AND RECYCLING LIMITED,04366658,,active,2025-03-01,2026-02-28,12.0,2026-12-02,Bgf Nominees Limited; 1 individual(s)
+288,DAUSON ENVIRONMENTAL GROUP LIMITED,07040124,"latest accounts cover 18 months (2024-07-01 to 2025-12-31): turnover and profit are not a 12-month year, so growth and size need scaling; we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them); 1 charge(s) created since 2026-06-21",active,2024-07-01,2025-12-31,18.0,2026-09-30,1 individual(s)
+289,MERSEYSIDE ENERGY RECOVERY HOLDINGS LTD,07983197,,active,2024-04-01,2025-03-31,12.0,2025-10-01,Semperian Ppp Investment Partners No.2 Limited; Suez Recycling And Recovery Uk  Ltd
+290,COLLARD ENVIRONMENTAL LIMITED,11248144,,active,2025-01-01,2025-12-31,12.0,2026-09-02,Collard Group Limited
+291,SUTTON AND EAST SURREY WATER SERVICES LIMITED,02446416,,active,2025-04-01,2026-03-31,12.0,2026-08-18,The Cheam Group Plc
+292,VEOLIA DECOMMISSIONING AND REMEDIATION UK LIMITED,02533043,,active,2025-01-01,2025-12-31,12.0,2026-08-24,Kdc Holdings Limited
+293,RSK ENVIRONMENT LIMITED,SC115530,2 charge(s) created since 2026-06-21,active,2025-04-07,2026-04-05,12.0,2026-11-05,Ares Management Limited; Rsk Group Limited
+294,MILLS CONTRACTS LTD,NI039058,,active,2024-10-01,2025-09-30,12.0,2026-07-03,2 individual(s)
+295,AYR ENVIRONMENTAL SERVICES OPERATIONS LIMITED,SC201810,,active,2025-04-01,2026-03-31,12.0,2026-12-08,Nwg Commercial Solutions Limited
+296,DAY GROUP LIMITED,00432417,,active,2025-04-01,2026-03-31,12.0,2026-10-12,no-individual-or-entity-with-signficant-control
+297,ANCALA BIOENERGY HOLDCO LIMITED,10697237,,active,2025-04-01,2026-03-31,12.0,2026-11-23,Ancala Essential Growth Infrastructure Gp Llp As General Partner Of Ancala Essential Growth Infrastructure Fund Lp
+298,OXFORD DIRECT SERVICES TRADING LIMITED,10719214,,active,2025-04-01,2026-03-31,12.0,2026-11-27,Oxford City Council
+299,SOAR FUTURE HOLDINGS LIMITED,16041449,"latest accounts cover 8 months (2024-10-25 to 2025-06-30): turnover and profit are not a 12-month year, so growth and size need scaling; we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-10-25,2025-06-30,8.2,2026-04-03,4 individual(s)
+300,BYWATERS (LEYTON) LIMITED,00505212,,active,2024-04-01,2025-03-31,12.0,2025-12-31,1 individual(s)
+301,ENVA E-WASTE ENGLAND LIMITED,04980148,,active,2024-04-01,2025-03-31,12.0,2026-04-12,Environcom Limited
+302,S M S ENVIRONMENTAL LIMITED,04243379,,active,2024-08-01,2025-07-31,12.0,2026-04-18,"Sandford, Hearn, Harris & Associates Ltd"
+303,A.R. RICHARDS LIMITED,04717390,,active,2025-01-01,2025-12-31,12.0,2026-05-18,A.R. Richards (Holdings) Limited
+304,MVV ENVIRONMENT RIDHAM LIMITED,07908193,,active,2024-10-01,2025-09-30,12.0,2026-03-17,Mvv Environment Limited
+305,INTELLIGENT LIFECYCLE SOLUTIONS LIMITED,08582222,,active,2024-04-01,2025-03-31,12.0,2025-12-22,1 individual(s)
+306,PALM PAPER LIMITED,00813701,,active,2025-01-01,2025-12-31,12.0,2026-10-15,Hera Gmbh
+307,ERP UK LIMITED,05859725,,active,2025-01-01,2025-12-31,12.0,2026-09-23,2 individual(s)
+308,1948 GROUP LIMITED,03713113,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2025-01-01,2025-12-31,12.0,2026-11-02,1 individual(s)
+309,VEKA PLC,01626563,,active,2025-01-01,2025-12-31,12.0,2026-07-02,Veka Ag
+310,TOTAL RECLAIMS HOLDINGS LIMITED,16110282,"latest accounts cover 17 months (2024-11-29 to 2026-04-30): turnover and profit are not a 12-month year, so growth and size need scaling; we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-11-29,2026-04-30,17.0,2026-11-26,2 individual(s)
+311,GHBP HOLDINGS LTD,11211952,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-10-01,2025-09-30,12.0,2026-07-11,1 individual(s)
+312,RECYCLING MANAGEMENT LIMITED,05572758,,active,2024-05-01,2025-04-30,12.0,2026-02-05,Hawkeswood Holding Group Limited
+313,QUATTRO (UK) LIMITED,02744918,,active,2025-01-01,2025-12-31,12.0,2026-09-28,2 individual(s)
+314,REGROUP (RECLAIM) LIMITED,03206019,,active,2025-01-01,2025-12-31,12.0,2026-09-30,Regroup (Uk) Limited
+315,COGNITION LAND AND WATER LIMITED,05487694,,active,2024-04-01,2025-03-31,12.0,2025-12-10,Cognition Land And Water Trustee Limited
+316,JOHN LAWRIE METALS LIMITED,SC036725,,active,2025-01-01,2025-12-31,12.0,2026-06-30,Arcelormittal S.A.
+317,RECRESCO LIMITED,04066165,,active,2025-01-01,2025-12-31,12.0,2026-09-25,no-individual-or-entity-with-signficant-control
+318,REUSE GLASS UK LIMITED,03578299,,active,2024-10-01,2025-09-30,12.0,2026-07-09,1 individual(s)
+319,SUEZ RECYCLING AND RECOVERY SURREY LTD,03184332,,active,2025-01-01,2025-12-31,12.0,2026-10-12,Suez Recycling And Recovery Uk Ltd
+320,HSL COMPLIANCE GROUP LIMITED,11738872,,active,2024-01-01,2024-12-31,12.0,2025-10-03,Mariner Bidco Limited
+321,NUVIA LIMITED,02063786,,active,2025-01-01,2025-12-31,12.0,2026-08-07,Vinci Sa
+322,SMITH'S (GLOUCESTER) LIMITED,04004654,1 charge(s) created since 2026-06-21,active,2024-10-01,2025-09-30,12.0,2026-05-30,1 individual(s)
+323,SERAS ENERGY MANCHESTER LIMITED,07462747,,active,2024-04-01,2025-03-31,12.0,2026-01-06,Seras Energy Colorado Limited
+324,MURFITTS INDUSTRIES LIMITED,04012599,,active,2025-04-01,2026-03-31,12.0,2026-08-21,European Tyre Enterprise Limited
+325,VERTASE LIMITED,03944198,,active,2025-01-01,2025-12-31,12.0,2026-12-09,Adler & Allan Limited
+326,SOUTH WEST WOOD PRODUCTS LIMITED,06880439,newer accounts filed 2026-12-17 than the ones ranked (2025-12-22),active,2025-04-01,2026-03-31,12.0,2026-12-17,2 individual(s)
+327,DAMM ENVIRONMENTAL HOLDINGS LIMITED,SC506679,,active,2024-10-01,2025-09-30,12.0,2026-01-09,Uim Services Uk Ltd
+328,METEOR UK TOPCO LIMITED,16321229,,active,2025-03-17,2026-03-31,12.5,2026-11-27,Mprc Europe Limited
+329,ENVA BATTERY RECYCLING LIMITED,06431208,,active,2024-04-01,2025-03-31,12.0,2026-01-06,Enva Uk Bidco Limited
+330,ROY HATFIELD (HOLDINGS) LIMITED,10455878,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-11-01,2025-10-31,12.0,2026-05-08,2 individual(s)
+331,WESSEX WATER ENTERPRISES LIMITED,02279151,,active,2025-07-01,2026-06-30,12.0,2026-11-12,Wessex Water Limited
+332,EUROVIA INFRASTRUCTURE LIMITED,07388667,,active,2025-01-01,2025-12-31,12.0,2026-10-07,Vinci Construction Holding Limited
+333,SHIELD ENVIRONMENTAL HOLDINGS LIMITED,05938654,,active,2024-08-01,2025-07-31,12.0,2026-05-10,1 individual(s)
+334,H. SIVYER TRANSPORT LIMITED,01360909,,active,2025-01-01,2025-12-31,12.0,2026-07-17,Sivyer Logistics Limited
+335,CAPPAGH GROUP HOLDINGS LIMITED,15021220,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-04-01,2025-03-31,12.0,2026-01-23,3 individual(s)
+336,FLI PRECAST SOLUTIONS UK LIMITED,10952523,,active,2024-01-01,2024-12-31,12.0,2026-01-28,Fli Precast Solutions Holdings Limited; 1 individual(s)
+337,SAFETY-KLEEN U.K. LIMITED,01190039,,active,2025-01-01,2025-12-31,12.0,2026-07-31,Wp Sk Ltd
+338,BABCOCK & WILCOX VØLUND LIMITED,09679187,,active,2024-01-01,2024-12-31,12.0,2026-01-07,Babcock & Wilcox Volund A/S
+339,OCU NORTHAVON GROUP LIMITED,02516226,,active,2024-05-01,2025-04-30,12.0,2026-02-02,Ocu Utility Services Limited
+340,WARD GROUP HOLDINGS LIMITED,12336828,confirmation statement overdue,active,2024-04-01,2025-03-31,12.0,2025-12-22,no-individual-or-entity-with-signficant-control
+341,V.H.E. CONSTRUCTION PLC,01457182,,active,2024-10-01,2025-09-30,12.0,2025-12-22,Renew Holdings Plc
+342,CPW RECYCLING LIMITED,13549826,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-11-01,2025-10-31,12.0,2026-07-27,4 individual(s)
+343,DS SMITH RECYCLING UK LIMITED,00214967,"latest accounts cover 8 months (2025-05-01 to 2025-12-31): turnover and profit are not a 12-month year, so growth and size need scaling; newer accounts filed 2026-12-17 than the ones ranked (2026-02-07)",active,2025-05-01,2025-12-31,8.0,2026-12-17,Ds Smith International Limited
+344,CALEDONIAN ALLOYS LIMITED,SC162625,,active,2024-12-30,2025-12-28,12.0,2026-09-25,Pcc Uk Global Holdings Limited

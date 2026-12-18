@@ -14,7 +14,7 @@
   "No accounts found": 1
  },
  "in_size_band": 624,
- "groups_added": 93,
+ "groups_added": 92,
  "after_sector_call_and_cleaning": 346,
  "profitable_ranked": 281,
  "needs_sector_check": 0,
@@ -58,5 +58,5 @@
   "Medium": 33,
   "High": 31
  },
- "built": "2026-12-17"
+ "built": "2026-12-18"
 }

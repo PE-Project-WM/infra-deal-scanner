@@ -23,3 +23,8 @@ NI020460,MCALLISTER BROS LIMITED,2026-08-12,ebitda_basis,"Operating profit + D&A
 01886862,P A WRIGHT & SONS LIMITED,2025-12-19,ebitda_basis,Operating profit + D&A (read by hand from the group accounts),
 SC683607,SHARP GROUP LTD,2025-12-22,ebitda,5430784,"Group operating profit 4,161,533 + depreciation 1,269,251 (year to 30 Apr 2025)"
 SC683607,SHARP GROUP LTD,2025-12-22,ebitda_basis,Operating profit + D&A (read by hand from the group accounts),
+10090444,ASH GROUP (UK) LIMITED,2026-12-17,turnover,63289933,Year to 31 Mar 2026 (strategic report KPIs)
+10090444,ASH GROUP (UK) LIMITED,2026-12-17,turnover_prior,55778795,Year to 31 Mar 2025
+10090444,ASH GROUP (UK) LIMITED,2026-12-17,operating_profit,8558659,Year to 31 Mar 2026
+10090444,ASH GROUP (UK) LIMITED,2026-12-17,ebitda,13172474,EBITDA as reported in the strategic report (operating profit plus depreciation charges in the cash flow gives £13.33m)
+10090444,ASH GROUP (UK) LIMITED,2026-12-17,cash,8345328,At 31 Mar 2026
