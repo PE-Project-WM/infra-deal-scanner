@@ -26,10 +26,10 @@
   "Part of a larger group": 9,
   "Likely sponsor-owned (check)": 8,
   "Foreign-owned subsidiary": 7,
+  "Recently sold": 3,
   "UK group, owner-managed": 2,
-  "Recently sold": 2,
-  "Sponsor-owned, recent entry": 2,
   "Founder-led, minority investor": 1,
+  "Sponsor-owned, recent entry": 1,
   "Fund-owned project company": 1
  },
  "by_type": {
@@ -51,5 +51,5 @@
   "Medium": 5,
   "High": 4
  },
- "built": "2026-12-17"
+ "built": "2026-12-18"
 }

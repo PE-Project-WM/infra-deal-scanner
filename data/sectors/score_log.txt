@@ -2,6 +2,7 @@ OCR: figures filled for 387 scanned filings; 195 could not be read
 Hand corrections applied to 4 filings
 grid_heat: figures read by hand for 3 rows
 grid_heat: 46 sector calls made by hand
+grid_heat: figures read by hand for 1 rows
 grid_heat: 15 groups ranked in place of their trading companies
 History: 264 companies with years read
 grid_heat: 38 owners checked by hand
@@ -33,10 +34,10 @@ grid_heat: 38 owners checked by hand
   "Part of a larger group": 9,
   "Likely sponsor-owned (check)": 8,
   "Foreign-owned subsidiary": 7,
+  "Recently sold": 3,
   "UK group, owner-managed": 2,
-  "Recently sold": 2,
-  "Sponsor-owned, recent entry": 2,
   "Founder-led, minority investor": 1,
+  "Sponsor-owned, recent entry": 1,
   "Fund-owned project company": 1
  },
  "by_type": {
@@ -58,7 +59,7 @@ grid_heat: 38 owners checked by hand
   "Medium": 5,
   "High": 4
  },
- "built": "2026-12-17"
+ "built": "2026-12-18"
 }
  rank                                      CompanyName  score      business_type relevance confidence                                                                      accessibility
     1              GLOBAL SUBSTATION SOLUTIONS LIMITED   95.0         contractor        IN     Medium                     High: privately owned by individuals, direct approach possible
@@ -70,7 +71,7 @@ grid_heat: 38 owners checked by hand
     7                              FERNS GROUP LIMITED   57.6         contractor  ADJACENT        Low                     High: privately owned by individuals, direct approach possible
     8                  AMEON UTILITIES (GROUP) LIMITED   55.5         contractor        IN     Medium                     High: privately owned by individuals, direct approach possible
     9             C. & P. ENGINEERING SERVICES LIMITED   55.3         contractor  ADJACENT     Medium                     High: privately owned by individuals, direct approach possible
-   10           LAST MILE INFRASTRUCTURE GROUP LIMITED   54.8      network_owner        IN        Low                     Low: sponsor bought in the last 2 years, unlikely to sell soon
+   10           LAST MILE INFRASTRUCTURE GROUP LIMITED   54.7      network_owner        IN        Low                      Low: changed hands in the last 2 years, unlikely to sell soon
    11           FIELD SYSTEMS DESIGNS HOLDINGS LIMITED   53.8         contractor        IN        Low                                             Medium: owned via a UK holding company
    12                           AES SMART METERING LTD   52.8         contractor  ADJACENT     Medium                     High: privately owned by individuals, direct approach possible
    13                      ESP UTILITIES GROUP LIMITED   52.5      network_owner        IN        Low                            Medium: sponsor-owned, sale timing depends on hold year
@@ -78,12 +79,14 @@ grid_heat: 38 owners checked by hand
    15                INDIGO PIPELINES HOLDCO 1 LIMITED   52.1      network_owner        IN        Low                            Medium: sponsor-owned, sale timing depends on hold year
 OCR: figures filled for 353 scanned filings; 91 could not be read
 Hand corrections applied to 0 filings
-water_waste: figures read by hand for 3 rows
+water_waste: figures read by hand for 4 rows
+water_waste: 3 accounts scaled to 12 months
 water_waste: 355 sector calls made by hand
 water_waste: figures read by hand for 3 rows
+water_waste: 13 accounts scaled to 12 months
 water_waste: 123 groups ranked in place of their trading companies
 History: 527 companies with years read
-water_waste: 24 owners checked by hand
+water_waste: 55 owners checked by hand
 {
  "sector": "water_waste",
  "universe": 858,
@@ -104,17 +107,18 @@ water_waste: 24 owners checked by hand
  "profitable_ranked": 344,
  "needs_sector_check": 0,
  "loss_making": 45,
- "realistic_targets": 225,
- "realistic_in_thesis": 126,
+ "realistic_targets": 223,
+ "realistic_in_thesis": 125,
  "by_ownership": {
-  "UK group, owner-managed": 112,
-  "Founder or family-owned": 72,
-  "Foreign-owned subsidiary": 62,
-  "Likely sponsor-owned (check)": 40,
-  "Part of a larger group": 33,
-  "Unknown": 20,
+  "UK group, owner-managed": 108,
+  "Founder or family-owned": 78,
+  "Foreign-owned subsidiary": 67,
+  "Likely sponsor-owned (check)": 36,
+  "Part of a larger group": 32,
+  "Unknown": 17,
   "Employee-owned (EOT)": 3,
   "Fund-owned project company": 1,
+  "Recently sold": 1,
   "Sponsor-owned, recent entry": 1
  },
  "by_type": {
@@ -135,11 +139,11 @@ water_waste: 24 owners checked by hand
   "Hazardous waste collection": 3
  },
  "confidence": {
-  "Low": 237,
-  "High": 57,
-  "Medium": 50
+  "Low": 238,
+  "High": 53,
+  "Medium": 53
  },
- "built": "2026-12-17"
+ "built": "2026-12-18"
 }
  rank                      CompanyName  score      business_type relevance confidence                                                  accessibility
     1           PH HULL & SONS LIMITED   89.5 recurring_services        IN       High High: privately owned by individuals, direct approach possible
@@ -147,20 +151,22 @@ water_waste: 24 owners checked by hand
     3 CLARET CIVIL ENGINEERING LIMITED   85.6         contractor        IN       High    Low: part of a larger UK group, buyable only as a carve-out
     4        P A WRIGHT & SONS LIMITED   85.5 recurring_services        IN       High                         Medium: owned via a UK holding company
     5                  SHARP GROUP LTD   85.1 recurring_services        IN       High                         Medium: owned via a UK holding company
-    6          MCALLISTER BROS LIMITED   84.6         contractor        IN       High    Low: UK arm of a foreign group, buyable only as a carve-out
-    7    VALLEY WATER SERVICES LIMITED   81.5         contractor        IN       High High: privately owned by individuals, direct approach possible
-    8              PETER DUFFY LIMITED   80.5         contractor        IN     Medium    Low: part of a larger UK group, buyable only as a carve-out
-    9           ASH GROUP (UK) LIMITED   80.3 recurring_services        IN     Medium                         Medium: owned via a UK holding company
+    6           ASH GROUP (UK) LIMITED   84.8 recurring_services        IN     Medium                         Medium: owned via a UK holding company
+    7          MCALLISTER BROS LIMITED   84.6         contractor        IN       High    Low: UK arm of a foreign group, buyable only as a carve-out
+    8    VALLEY WATER SERVICES LIMITED   81.5         contractor        IN       High High: privately owned by individuals, direct approach possible
+    9              PETER DUFFY LIMITED   80.5         contractor        IN        Low    Low: part of a larger UK group, buyable only as a carve-out
    10      FCC BUCKINGHAMSHIRE LIMITED   80.3      network_owner        IN       High    Low: UK arm of a foreign group, buyable only as a carve-out
    11         KENT ENVIROPOWER LIMITED   79.7      network_owner        IN       High    Low: UK arm of a foreign group, buyable only as a carve-out
    12    JOHN DOHERTY HOLDINGS LIMITED   79.4         contractor        IN     Medium High: privately owned by individuals, direct approach possible
    13       MCFADDEN UTILITIES LIMITED   79.1         contractor        IN       High High: privately owned by individuals, direct approach possible
-   14         AMBIPAR RESPONSE LIMITED   76.8 recurring_services  ADJACENT     Medium    Low: UK arm of a foreign group, buyable only as a carve-out
-   15                  ANYJUNK LIMITED   75.9 recurring_services  ADJACENT       High High: privately owned by individuals, direct approach possible
+   14         AMBIPAR RESPONSE LIMITED   76.8 recurring_services  ADJACENT        Low    Low: UK arm of a foreign group, buyable only as a carve-out
+   15                  ANYJUNK LIMITED   75.9 recurring_services  ADJACENT     Medium High: privately owned by individuals, direct approach possible
 OCR: figures filled for 465 scanned filings; 121 could not be read
 Hand corrections applied to 1 filings
-transport: 93 groups ranked in place of their trading companies
-History: 507 companies with years read
+transport: 3 accounts scaled to 12 months
+transport: 6 accounts scaled to 12 months
+transport: 92 groups ranked in place of their trading companies
+History: 506 companies with years read
 {
  "sector": "transport",
  "universe": 989,
@@ -177,7 +183,7 @@ History: 507 companies with years read
   "No accounts found": 1
  },
  "in_size_band": 624,
- "groups_added": 93,
+ "groups_added": 92,
  "after_sector_call_and_cleaning": 346,
  "profitable_ranked": 281,
  "needs_sector_check": 0,
@@ -221,7 +227,7 @@ History: 507 companies with years read
   "Medium": 33,
   "High": 31
  },
- "built": "2026-12-17"
+ "built": "2026-12-18"
 }
  rank                              CompanyName  score      business_type relevance confidence                                                  accessibility
     1      SWIETELSKY CONSTRUCTION COMPANY LTD   86.7         contractor        IN     Medium High: privately owned by individuals, direct approach possible
@@ -244,6 +250,7 @@ PFI list: 654 projects with an SPV name
 PFI list: 970 -> 618 companies after exact name or number matching
 OCR: figures filled for 400 scanned filings; 61 could not be read
 Hand corrections applied to 1 filings
+social: 1 accounts scaled to 12 months
 social: 68 groups ranked in place of their trading companies
 History: 200 companies with years read
 {
@@ -302,7 +309,7 @@ History: 200 companies with years read
   "Medium": 10,
   "High": 5
  },
- "built": "2026-12-17"
+ "built": "2026-12-18"
 }
  rank                                      CompanyName  score   business_type relevance confidence                                               accessibility
     1  HEALTHCARE SUPPORT (NEWCASTLE) HOLDINGS LIMITED   85.5 project_company        IN        Low                      Medium: owned via a UK holding company
@@ -322,11 +329,11 @@ History: 200 companies with years read
    15                 SUMMIT HOLDINGS (WISHAW) LIMITED   69.7 project_company        IN     Medium     Medium: sponsor-owned, sale timing depends on hold year
 # First pass: new sectors (provisional)
 
-Built 2026-12-17. Same scoring as digital (method v4) with each sector's settings in config/thesis/. Nothing checked by hand: one year of accounts, automatic sector calls, ownership from the register. Realistic targets = ranked companies whose ownership reads privately owned by individuals, sponsor-owned or owned through a UK holding company.
+Built 2026-12-18. Same scoring as digital (method v4) with each sector's settings in config/thesis/. Nothing checked by hand: one year of accounts, automatic sector calls, ownership from the register. Realistic targets = ranked companies whose ownership reads privately owned by individuals, sponsor-owned or owned through a UK holding company.
 
 | Sector | Companies under the codes | Accounts read (of which by OCR) | In the £10-250m band | Ranked (profitable, in sector) | Realistic targets | of which IN the thesis | Loss-making | Needs a sector check |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | grid_heat | 2208 | 898 (386) | 547 | 41 | 21 | 11 | 9 | 3 |
-| water_waste | 858 | 744 (352) | 592 | 344 | 225 | 126 | 45 | 0 |
+| water_waste | 858 | 744 (352) | 592 | 344 | 223 | 125 | 45 | 0 |
 | transport | 989 | 848 (465) | 624 | 281 | 190 | 34 | 28 | 0 |
 | social | 618 | 534 (400) | 152 | 111 | 82 | 82 | 11 | 0 |
