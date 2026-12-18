@@ -15,7 +15,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import accounts as A
 
 ROOT = A.ROOT
-INDIVIDUAL_LABELS = ('Founder or family-owned', 'Founder-led, minority investor')
+INDIVIDUAL_LABELS = ('Founder or family-owned', 'Founder-led, minority investor', 'UK group, owner-managed')
 
 
 def check(num, r):

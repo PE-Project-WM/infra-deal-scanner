@@ -265,6 +265,7 @@ def score_sector(sector):
         miss = F['activity_text'].isna()
         F.loc[miss, 'activity_text'] = F.loc[miss, 'CompanyNumber'].map(act)
     F = hand_figures(F, sector)
+    F = scale_periods(F, sector)
     funnel = {'sector': sector, 'universe': len(U), 'accounts_read': int(F['turnover'].notna().sum()),
               'read_by_ocr': int(F['figures_source'].fillna('').str.startswith('OCR').sum()),
               'status': F['status'].value_counts().to_dict()}
@@ -866,6 +867,42 @@ def hand_figures(F, sector, classify=True):
     return F
 
 
+def scale_periods(F, sector):
+    """Accounts that do not cover 12 months (from the live register check) are scaled to a 12-month year, unless the
+    figures were already set by hand. Only applied where the register's period end matches the accounts we ranked."""
+    RC = f'{BASE}/{sector}/register_check.csv'
+    if not os.path.exists(RC) or not len(F) or 'period_end' not in F.columns:
+        return F
+    R = pd.read_csv(RC, dtype={'CompanyNumber': str})
+    R = R[R['period_months'].notna() & ((R['period_months'] - 12).abs() > 0.6)]
+    FX = f'{ROOT}/config/sectors/{sector}_figures.csv'
+    hand = set(pd.read_csv(FX, dtype={'CompanyNumber': str})['CompanyNumber']) if os.path.exists(FX) else set()
+    import accounts as A
+    F = F.copy(); done = 0
+    for _, r in R.iterrows():
+        if r['CompanyNumber'] in hand:
+            continue
+        pe = F['period_end'] if 'made_up_to' not in F.columns else F['period_end'].fillna(F['made_up_to'])
+        same = pe.astype(str).str[:10] == str(r['period_end'])[:10]
+        if 'accounts_filed' in F.columns and pd.notna(r.get('latest_accounts_filed')):   # period unknown: same filing
+            same |= pe.isna() & (F['accounts_filed'].astype(str).str[:10] == str(r['latest_accounts_filed'])[:10])
+        m = F.index[(F['CompanyNumber'] == r['CompanyNumber']) & same]
+        if not len(m):
+            continue
+        i, k = m[0], 12.0 / float(r['period_months'])
+        for c in ('turnover', 'operating_profit', 'ebitda', 'gross_profit', 'profit_before_tax', 'staff_costs', 'da_total', 'depreciation', 'amortisation'):
+            if c in F.columns and pd.notna(F.at[i, c]):
+                F.at[i, c] = float(F.at[i, c]) * k
+        F.at[i, 'figures_source'] = f"{F.at[i, 'figures_source']}; scaled to 12 months from a {r['period_months']:.0f}-month period"
+        row = A.classify({c: (None if (not isinstance(v, str) and pd.isna(v)) else v) for c, v in F.loc[i].to_dict().items()})
+        for c in ('in_size_band', 'ebitda_margin', 'turnover_growth', 'status'):
+            F.at[i, c] = row[c]
+        done += 1
+    if done:
+        print(f'{sector}: {done} accounts scaled to 12 months', flush=True)
+    return F
+
+
 def read_groups(sector):
     """Holding companies read so far for a sector: groups.csv plus the files of parallel jobs (groups_part<N>.csv)."""
     import glob
@@ -873,7 +910,7 @@ def read_groups(sector):
     if not fs:
         return pd.DataFrame(columns=['CompanyNumber'])
     G = pd.concat([pd.read_csv(f, dtype={'CompanyNumber': str}) for f in fs], ignore_index=True).drop_duplicates('CompanyNumber', keep='last')
-    return hand_figures(G, sector, classify=False) if STAGE != 'groups' else G
+    return scale_periods(hand_figures(G, sector, classify=False), sector) if STAGE != 'groups' else G
 
 
 def groups():
