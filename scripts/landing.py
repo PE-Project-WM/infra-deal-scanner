@@ -148,6 +148,10 @@ def build(data):
             return None
         import pandas as pd
         R_ = pd.read_csv(p_, dtype={'CompanyNumber': str})
+        if sec in SITE.get('ranked_sectors', []):   # fully ranked: shown like digital, sub-sectors and counts
+            subs_ = R_['segment'].fillna('Other').value_counts()
+            return (f'<p class="sx-sum">{len(subs_)} sub-sectors ranked, {len(R_)} companies in all.</p><ul class="sx-list">'
+                    + ''.join(f'<li><a>{e(sn)}</a><span>{n} ranked</span></li>' for sn, n in subs_.items()) + '</ul>')
         TH_ = json.load(open(f'{ROOT}/config/thesis/{sec}.json'))
         mid = {v['label']: v['price_range']['mid'] for v in TH_['business_types'].values()
                if isinstance(v, dict) and v.get('price_range')}
@@ -198,12 +202,14 @@ def build(data):
     ranked_set = set(SITE.get('ranked_sectors', []))
     for i, (k, nm, short, st, subs) in enumerate(SECTORS5):
         live = subs is None
+        ranked_ = live
         if not live and provisional(k) is not None:
-            st = 'Ranked' if PROV.get(k) in SITE.get('ranked_sectors', []) else 'Ranked, provisional'
-        tiles.append(f'<button type="button" role="tab" class="sx-t{" sx-live" if live or PROV.get(k) in ranked_set else ""}" id="sx-t-{k}" aria-controls="sx-p-{k}" '
+            st = 'Ranked now' if PROV.get(k) in ranked_set else 'Ranked, provisional'
+        ranked_ = live or PROV.get(k) in ranked_set
+        tiles.append(f'<button type="button" role="tab" class="sx-t{" sx-live" if ranked_ else ""}" id="sx-t-{k}" aria-controls="sx-p-{k}" '
                      f'aria-selected="{"true" if i == 0 else "false"}" tabindex="{0 if i == 0 else -1}">'
                      f'<span class="sx-i">{svg(k, 30)}</span><span class="sx-n"><span class="sx-long">{e(nm)}</span><span class="sx-short">{e(short)}</span></span>'
-                     f'<span class="sx-pill">{e("Ranked" if live else st)}</span></button>')
+                     f'<span class="sx-pill">{e("Ranked" if ranked_ else st)}</span></button>')
         prov = None if live else provisional(k)
         if live:
             body = sector_groups()
@@ -213,7 +219,7 @@ def build(data):
             when = 'The next sector to be ranked.' if st == 'Next' else 'Planned, after the sectors ahead of it in the build order.'
             body = (f'<p class="sx-sum">Mapped, not yet ranked. {when} It will be ranked with the same method once its companies are read.</p>'
                     '<p class="sx-lbl">Sub-sectors to be covered</p><ul class="sx-list sx-plain">' + ''.join(f'<li>{e(x)}</li>' for x in subs) + '</ul>')
-        panels.append(f'<div class="sx-p{" sx-live" if live else ""}" role="tabpanel" id="sx-p-{k}" aria-labelledby="sx-t-{k}"{"" if i == 0 else " hidden"}>'
+        panels.append(f'<div class="sx-p{" sx-live" if ranked_ else ""}" role="tabpanel" id="sx-p-{k}" aria-labelledby="sx-t-{k}"{"" if i == 0 else " hidden"}>'
                       f'<div class="sx-ph"><span class="sx-pi">{svg(k, 40)}</span><div><h3>{e(nm)}</h3><span class="sx-pill">{e(st)}</span></div>'
                       f'<button type="button" class="sx-x" aria-label="Close {e(nm)}"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l5-5 5 5"/></svg></button></div>'
                       f'{body}</div>')
