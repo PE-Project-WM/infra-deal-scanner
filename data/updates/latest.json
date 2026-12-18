@@ -1,11 +1,11 @@
 {
- "date": "2026-12-17",
- "checked_since": "2026-09-18",
+ "date": "2026-12-18",
+ "checked_since": "2026-09-19",
  "previous_scored_on": "2026-12-17",
  "headline": "0 new in the top 10, 0 dropped out, 0 moved within it",
  "method_changed": false,
  "method_version": "v4",
- "events_count": 61,
+ "events_count": 56,
  "companies_checked": 144,
  "top10": [
   {
@@ -339,9 +339,7 @@
    "reasons": [
     "moved because companies around it entered or left the ranking"
    ],
-   "events": [
-    "New accounts (2026-09-18): New accounts filed (made up to 2025-12-31): turnover \u00a311.8m (-3%), EBITDA margin 11%"
-   ]
+   "events": []
   },
   {
    "company": "Cameo Computer Services (UK)",
@@ -602,9 +600,7 @@
     "balance sheet -2.7",
     "margin quality -1.8"
    ],
-   "events": [
-    "New accounts (2026-12-16): New accounts filed (made up to 2025-12-31): turnover \u00a311.3m (-9%), EBITDA margin 8%"
-   ]
+   "events": []
   },
   {
    "company": "Onecom",
@@ -886,9 +882,7 @@
    ],
    "events": [
     "New charge (2026-10-23): Security registered in favour of Alter Domus Trustees (UK) Limited, as Security Agent (possible new borrowing)",
-    "Charge satisfied (2026-09-23): Security for Alter Domus Trustees (UK) Limited as Security Agent released (debt repaid or refinanced)",
-    "New charge (2026-09-18): Security registered in favour of Alter Domus Trustees (UK) Limited as Security Agent (possible new borrowing)",
-    "New charge (2026-09-18): Security registered in favour of Palatine Private Equity LLP (The Security Trustee) (possible new borrowing)"
+    "Charge satisfied (2026-09-23): Security for Alter Domus Trustees (UK) Limited as Security Agent released (debt repaid or refinanced)"
    ]
   },
   {
@@ -995,11 +989,11 @@
    "score_to": 67.0,
    "reasons": [],
    "events": [
-    "Director appointed (2026-10-07): Morten, Stuart Norman appointed",
     "Director appointed (2026-10-07): Smith, Nigel Paul appointed",
-    "Director appointed (2026-10-07): Ullah, Karen appointed",
     "Director resigned (2026-10-07): Scutt, Gary resigned",
-    "Director appointed (2026-10-07): Milton, Paul Stephen appointed"
+    "Director appointed (2026-10-07): Morten, Stuart Norman appointed",
+    "Director appointed (2026-10-07): Milton, Paul Stephen appointed",
+    "Director appointed (2026-10-07): Ullah, Karen appointed"
    ]
   },
   {
@@ -1120,8 +1114,8 @@
    "reasons": [],
    "events": [
     "Charge satisfied (2026-11-27): Security for Glas Trust Corporation Limited (As Security Agent) released (debt repaid or refinanced)",
-    "Charge satisfied (2026-11-27): Security for Glas Trust Corporation Limited (As Security Agent) released (debt repaid or refinanced)",
     "Charge satisfied (2026-11-27): Security for Glas Trust Corporation Limited as Pledgee released (debt repaid or refinanced)",
+    "Charge satisfied (2026-11-27): Security for Glas Trust Corporation Limited (As Security Agent) released (debt repaid or refinanced)",
     "Director resigned (2026-11-25): Workman, Michael Lee resigned",
     "Director resigned (2026-11-25): Jones Iii, Walter Alpheus resigned",
     "Director appointed (2026-11-25): Jodicke, Ralf Holger appointed",
@@ -1167,8 +1161,8 @@
     "moved because companies around it entered or left the ranking"
    ],
    "events": [
-    "Director resigned (2026-10-26): Heneghan, Patrick William resigned",
-    "Director resigned (2026-10-26): Heneghan, Michael Edward resigned"
+    "Director resigned (2026-10-26): Heneghan, Michael Edward resigned",
+    "Director resigned (2026-10-26): Heneghan, Patrick William resigned"
    ]
   },
   {
@@ -1185,9 +1179,7 @@
     "margin quality -4.3",
     "balance sheet +0.5"
    ],
-   "events": [
-    "New accounts (2026-12-17): New accounts filed (made up to 2026-03-31): turnover \u00a338.4m (+55%), EBITDA margin 10%"
-   ]
+   "events": []
   },
   {
    "company": "Nano Fibre UK",
@@ -1334,8 +1326,8 @@
     "moved because companies around it entered or left the ranking"
    ],
    "events": [
-    "Director appointed (2026-10-05): Pile, Daryl James appointed",
-    "Director appointed (2026-10-05): Overd, Matthew John appointed"
+    "Director appointed (2026-10-05): Overd, Matthew John appointed",
+    "Director appointed (2026-10-05): Pile, Daryl James appointed"
    ]
   },
   {
@@ -1449,20 +1441,6 @@
  ],
  "events": [
   {
-   "CompanyNumber": "10021562",
-   "CompanyName": "GLENELLY INFRASTRUCTURE SOLUTIONS LIMITED",
-   "event": "New accounts",
-   "date": "2026-12-17",
-   "detail": "New accounts filed (made up to 2026-03-31): turnover \u00a338.4m (+55%), EBITDA margin 10%"
-  },
-  {
-   "CompanyNumber": "04021816",
-   "CompanyName": "ENCONVO UK LIMITED",
-   "event": "New accounts",
-   "date": "2026-12-16",
-   "detail": "New accounts filed (made up to 2025-12-31): turnover \u00a311.3m (-9%), EBITDA margin 8%"
-  },
-  {
    "CompanyNumber": "04841830",
    "CompanyName": "DIGITAL SPACE GROUP LIMITED",
    "event": "New accounts",
@@ -1502,14 +1480,14 @@
    "CompanyName": "DAMOCO BIDCO LIMITED",
    "event": "Charge satisfied",
    "date": "2026-11-27",
-   "detail": "Security for Glas Trust Corporation Limited (As Security Agent) released (debt repaid or refinanced)"
+   "detail": "Security for Glas Trust Corporation Limited as Pledgee released (debt repaid or refinanced)"
   },
   {
    "CompanyNumber": "09317188",
    "CompanyName": "DAMOCO BIDCO LIMITED",
    "event": "Charge satisfied",
    "date": "2026-11-27",
-   "detail": "Security for Glas Trust Corporation Limited as Pledgee released (debt repaid or refinanced)"
+   "detail": "Security for Glas Trust Corporation Limited (As Security Agent) released (debt repaid or refinanced)"
   },
   {
    "CompanyNumber": "09585068",
@@ -1673,6 +1651,13 @@
    "detail": "Crawford, David William resigned"
   },
   {
+   "CompanyNumber": "06089258",
+   "CompanyName": "ICOMERA UK LIMITED",
+   "event": "Director appointed",
+   "date": "2026-10-26",
+   "detail": "Noble, Jeremy appointed"
+  },
+  {
    "CompanyNumber": "03591105",
    "CompanyName": "JSM GROUP SERVICES LIMITED",
    "event": "Director appointed",
@@ -1684,21 +1669,14 @@
    "CompanyName": "HENEGHAN HOLDINGS LIMITED",
    "event": "Director resigned",
    "date": "2026-10-26",
-   "detail": "Heneghan, Patrick William resigned"
+   "detail": "Heneghan, Michael Edward resigned"
   },
   {
    "CompanyNumber": "09956206",
    "CompanyName": "HENEGHAN HOLDINGS LIMITED",
    "event": "Director resigned",
    "date": "2026-10-26",
-   "detail": "Heneghan, Michael Edward resigned"
-  },
-  {
-   "CompanyNumber": "06089258",
-   "CompanyName": "ICOMERA UK LIMITED",
-   "event": "Director appointed",
-   "date": "2026-10-26",
-   "detail": "Noble, Jeremy appointed"
+   "detail": "Heneghan, Patrick William resigned"
   },
   {
    "CompanyNumber": "05448638",
@@ -1727,6 +1705,20 @@
    "event": "Director resigned",
    "date": "2026-10-13",
    "detail": "Kingsland, Peter John resigned"
+  },
+  {
+   "CompanyNumber": "06472696",
+   "CompanyName": "4COM NETWORK SERVICES LIMITED",
+   "event": "Director appointed",
+   "date": "2026-10-07",
+   "detail": "Smith, Nigel Paul appointed"
+  },
+  {
+   "CompanyNumber": "06472696",
+   "CompanyName": "4COM NETWORK SERVICES LIMITED",
+   "event": "Director resigned",
+   "date": "2026-10-07",
+   "detail": "Scutt, Gary resigned"
   }
  ],
  "ranked": 144

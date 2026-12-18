@@ -562,7 +562,7 @@
    }
   ],
   "ebitda": 3797763.0,
-  "interest_cover": null,
+  "interest_cover": 62.32431439202536,
   "revenue_mix": null,
   "revenue_mix_source": null,
   "capex_share": null,

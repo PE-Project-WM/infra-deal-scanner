@@ -1,13 +1,11 @@
 CompanyNumber,CompanyName,event,date,detail
-10021562,GLENELLY INFRASTRUCTURE SOLUTIONS LIMITED,New accounts,2026-12-17,"New accounts filed (made up to 2026-03-31): turnover £38.4m (+55%), EBITDA margin 10%"
-04021816,ENCONVO UK LIMITED,New accounts,2026-12-16,"New accounts filed (made up to 2025-12-31): turnover £11.3m (-9%), EBITDA margin 8%"
 04841830,DIGITAL SPACE GROUP LIMITED,New accounts,2026-12-15,"New accounts filed, but figures could not be read (PDF or untagged)"
 04579191,CENTRAL TECHNOLOGY LIMITED,New accounts,2026-12-08,"New accounts filed (made up to 2025-12-31): turnover £14.1m (+22%), EBITDA margin 6%"
 03930001,I.T. PROFESSIONAL SERVICES LIMITED,New charge,2026-12-04,Security registered in favour of Glas Trust Corporation Limited (As Security Agent) (possible new borrowing)
 14354114,TALK STRAIGHT HOLDINGS LIMITED,Director appointed,2026-12-01,"Grove, Shayne appointed"
 09317188,DAMOCO BIDCO LIMITED,Charge satisfied,2026-11-27,Security for Glas Trust Corporation Limited (As Security Agent) released (debt repaid or refinanced)
-09317188,DAMOCO BIDCO LIMITED,Charge satisfied,2026-11-27,Security for Glas Trust Corporation Limited (As Security Agent) released (debt repaid or refinanced)
 09317188,DAMOCO BIDCO LIMITED,Charge satisfied,2026-11-27,Security for Glas Trust Corporation Limited as Pledgee released (debt repaid or refinanced)
+09317188,DAMOCO BIDCO LIMITED,Charge satisfied,2026-11-27,Security for Glas Trust Corporation Limited (As Security Agent) released (debt repaid or refinanced)
 09585068,CROFT COMMUNICATIONS LIMITED,Director appointed,2026-11-26,"Storey, James appointed"
 09317188,DAMOCO BIDCO LIMITED,Director resigned,2026-11-25,"Workman, Michael Lee resigned"
 09317188,DAMOCO BIDCO LIMITED,Director resigned,2026-11-25,"Jones Iii, Walter Alpheus resigned"
@@ -31,32 +29,29 @@ CompanyNumber,CompanyName,event,date,detail
 04840874,EUNETWORKS FIBER UK LIMITED,Director resigned,2026-10-30,"Taylor, Richard Henry resigned"
 05217343,NORTH PB LIMITED,Director appointed,2026-10-28,"Mauguy, Philippe Robert Francis appointed"
 05217343,NORTH PB LIMITED,Director resigned,2026-10-28,"Crawford, David William resigned"
-03591105,JSM GROUP SERVICES LIMITED,Director appointed,2026-10-26,"Howat, Noreen Bridget appointed"
-09956206,HENEGHAN HOLDINGS LIMITED,Director resigned,2026-10-26,"Heneghan, Patrick William resigned"
-09956206,HENEGHAN HOLDINGS LIMITED,Director resigned,2026-10-26,"Heneghan, Michael Edward resigned"
 06089258,ICOMERA UK LIMITED,Director appointed,2026-10-26,"Noble, Jeremy appointed"
+03591105,JSM GROUP SERVICES LIMITED,Director appointed,2026-10-26,"Howat, Noreen Bridget appointed"
+09956206,HENEGHAN HOLDINGS LIMITED,Director resigned,2026-10-26,"Heneghan, Michael Edward resigned"
+09956206,HENEGHAN HOLDINGS LIMITED,Director resigned,2026-10-26,"Heneghan, Patrick William resigned"
 05448638,4NET TECHNOLOGIES LTD,New charge,2026-10-23,"Security registered in favour of Alter Domus Trustees (UK) Limited, as Security Agent (possible new borrowing)"
 02657917,MLL TELECOM LTD.,New owner,2026-10-21,Arva Limited registered as a person with significant control
 11480193,RAPID RESPONSE TELECOMS LTD,New charge,2026-10-16,Security registered in favour of Barclays Bank PLC (possible new borrowing)
 06089258,ICOMERA UK LIMITED,Director resigned,2026-10-13,"Kingsland, Peter John resigned"
-06472696,4COM NETWORK SERVICES LIMITED,Director appointed,2026-10-07,"Morten, Stuart Norman appointed"
 06472696,4COM NETWORK SERVICES LIMITED,Director appointed,2026-10-07,"Smith, Nigel Paul appointed"
-06472696,4COM NETWORK SERVICES LIMITED,Director appointed,2026-10-07,"Ullah, Karen appointed"
 06472696,4COM NETWORK SERVICES LIMITED,Director resigned,2026-10-07,"Scutt, Gary resigned"
+06472696,4COM NETWORK SERVICES LIMITED,Director appointed,2026-10-07,"Morten, Stuart Norman appointed"
 06472696,4COM NETWORK SERVICES LIMITED,Director appointed,2026-10-07,"Milton, Paul Stephen appointed"
-13567332,SAINT TOPCO LIMITED,Director appointed,2026-10-05,"Pile, Daryl James appointed"
+06472696,4COM NETWORK SERVICES LIMITED,Director appointed,2026-10-07,"Ullah, Karen appointed"
 13567332,SAINT TOPCO LIMITED,Director appointed,2026-10-05,"Overd, Matthew John appointed"
+13567332,SAINT TOPCO LIMITED,Director appointed,2026-10-05,"Pile, Daryl James appointed"
 08682562,ARQIVA SMART METERING LIMITED,Director resigned,2026-10-02,"Longhurst, Scott Robert  James resigned"
 08682562,ARQIVA SMART METERING LIMITED,Director appointed,2026-10-01,"Duffy, Simon Patrick appointed"
 02386327,NATIONAL GRID TELECOMS LIMITED,Director resigned,2026-10-01,"Sharma, Tanya Joy resigned"
 04546642,INFRASTRUCTURE GATEWAY LIMITED,Director resigned,2026-10-01,"Maher, Charlotte Tamsyn resigned"
-04729738,GLOBAL SWITCH ESTATES 2 LIMITED,Director resigned,2026-09-30,"Arnold, Jonathan Christopher resigned"
-SC345442,SYSTAL TECHNOLOGY SOLUTIONS LIMITED,New accounts,2026-09-30,"New accounts filed (made up to 2025-12-31): turnover £61.9m (+41%), EBITDA margin 6%"
-07306352,COLT DATA CENTRE SERVICES UK LIMITED,Director resigned,2026-09-30,"Crowther, David resigned"
 04729732,GLOBAL SWITCH ESTATES 1 LIMITED,Director resigned,2026-09-30,"Arnold, Jonathan Christopher resigned"
+SC345442,SYSTAL TECHNOLOGY SOLUTIONS LIMITED,New accounts,2026-09-30,"New accounts filed (made up to 2025-12-31): turnover £61.9m (+41%), EBITDA margin 6%"
+04729738,GLOBAL SWITCH ESTATES 2 LIMITED,Director resigned,2026-09-30,"Arnold, Jonathan Christopher resigned"
+07306352,COLT DATA CENTRE SERVICES UK LIMITED,Director resigned,2026-09-30,"Crowther, David resigned"
 02328219,WESTBASE TECHNOLOGY LIMITED,New accounts,2026-09-28,"New accounts filed (made up to 2025-12-31): turnover £26.4m (+32%), EBITDA margin 2%"
 06366153,11:11 SYSTEMS UK LIMITED,New charge,2026-09-25,"Security registered in favour of Clarus Capital Funding I, Llc (possible new borrowing)"
 05448638,4NET TECHNOLOGIES LTD,Charge satisfied,2026-09-23,Security for Alter Domus Trustees (UK) Limited as Security Agent released (debt repaid or refinanced)
-05448638,4NET TECHNOLOGIES LTD,New charge,2026-09-18,Security registered in favour of Alter Domus Trustees (UK) Limited as Security Agent (possible new borrowing)
-05448638,4NET TECHNOLOGIES LTD,New charge,2026-09-18,Security registered in favour of Palatine Private Equity LLP (The Security Trustee) (possible new borrowing)
-02622534,SPLICEGROUP EUROPE LIMITED,New accounts,2026-09-18,"New accounts filed (made up to 2025-12-31): turnover £11.8m (-3%), EBITDA margin 11%"
