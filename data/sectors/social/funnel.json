@@ -1,22 +1,21 @@
 {
  "sector": "social",
  "universe": 618,
- "accounts_read": 534,
- "read_by_ocr": 400,
+ "accounts_read": 536,
+ "read_by_ocr": 402,
  "status": {
   "Outside size band": 382,
-  "Shortlist": 113,
-  "PDF scan, OCR could not read the figures": 61,
+  "Shortlist": 115,
+  "PDF scan, OCR could not read the figures": 62,
   "In band, EBITDA unknown": 28,
   "Digital accounts, turnover not found": 16,
   "Watchlist (loss-making)": 11,
-  "No accounts found": 4,
-  "PDF scan (check by hand or OCR later)": 3
+  "No accounts found": 4
  },
- "in_size_band": 152,
+ "in_size_band": 154,
  "groups_added": 68,
- "after_sector_call_and_cleaning": 143,
- "profitable_ranked": 111,
+ "after_sector_call_and_cleaning": 144,
+ "profitable_ranked": 112,
  "needs_sector_check": 0,
  "loss_making": 11,
  "realistic_targets": 82,
@@ -26,18 +25,18 @@
   "Foreign-owned subsidiary": 20,
   "UK group, owner-managed": 16,
   "Part of a larger group": 8,
-  "Founder or family-owned": 1,
-  "Unknown": 1
+  "Unknown": 2,
+  "Founder or family-owned": 1
  },
  "by_type": {
-  "project_company": 111
+  "project_company": 112
  },
  "by_segment": {
   "PFI/PF2: Department of Health and Social Care (DHSC)": 28,
   "PFI/PF2: Scottish Government": 20,
   "PFI/PF2: Department for Environment, Food and Rural Affairs (DEFRA)": 13,
   "PFI/PF2: Department for Education (DfE)": 10,
-  "PFI/PF2: Department for Transport (DfT)": 9,
+  "PFI/PF2: Department for Transport (DfT)": 10,
   "PFI/PF2: Ministry of Defence (MOD)": 8,
   "PFI/PF2: Ministry of Justice (MOJ)": 5,
   "PFI/PF2: Northern Ireland Executive (NI Executive)": 4,
@@ -50,9 +49,9 @@
   "PFI/PF2: Home Office (HO)": 1
  },
  "confidence": {
-  "Low": 96,
+  "Low": 97,
   "Medium": 10,
   "High": 5
  },
- "built": "2026-12-18"
+ "built": "2026-12-20"
 }

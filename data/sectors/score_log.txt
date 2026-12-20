@@ -1,27 +1,27 @@
-OCR: figures filled for 387 scanned filings; 195 could not be read
+OCR: figures filled for 407 scanned filings; 198 could not be read
 Hand corrections applied to 4 filings
 grid_heat: figures read by hand for 3 rows
 grid_heat: 46 sector calls made by hand
 grid_heat: figures read by hand for 1 rows
 grid_heat: 15 groups ranked in place of their trading companies
-History: 264 companies with years read
+History: 266 companies with years read
 grid_heat: 38 owners checked by hand
 {
  "sector": "grid_heat",
  "universe": 2208,
- "accounts_read": 898,
- "read_by_ocr": 386,
+ "accounts_read": 919,
+ "read_by_ocr": 406,
  "status": {
-  "PDF scan (check by hand or OCR later)": 957,
-  "Shortlist": 461,
-  "Outside size band": 351,
-  "PDF scan, OCR could not read the figures": 194,
+  "PDF scan (check by hand or OCR later)": 933,
+  "Shortlist": 468,
+  "Outside size band": 367,
+  "PDF scan, OCR could not read the figures": 197,
   "Digital accounts, turnover not found": 158,
-  "In band, EBITDA unknown": 53,
+  "In band, EBITDA unknown": 51,
   "Watchlist (loss-making)": 33,
   "No accounts found": 1
  },
- "in_size_band": 547,
+ "in_size_band": 552,
  "groups_added": 15,
  "after_sector_call_and_cleaning": 57,
  "profitable_ranked": 41,
@@ -59,7 +59,7 @@ grid_heat: 38 owners checked by hand
   "Medium": 5,
   "High": 4
  },
- "built": "2026-12-18"
+ "built": "2026-12-20"
 }
  rank                                      CompanyName  score      business_type relevance confidence                                                                      accessibility
     1              GLOBAL SUBSTATION SOLUTIONS LIMITED   95.0         contractor        IN     Medium                     High: privately owned by individuals, direct approach possible
@@ -77,43 +77,42 @@ grid_heat: 38 owners checked by hand
    13                      ESP UTILITIES GROUP LIMITED   52.5      network_owner        IN        Low                            Medium: sponsor-owned, sale timing depends on hold year
    14 UK POWER NETWORKS SERVICES (CONTRACTING) LIMITED   52.5 recurring_services        IN        Low                        Low: UK arm of a foreign group, buyable only as a carve-out
    15                INDIGO PIPELINES HOLDCO 1 LIMITED   52.1      network_owner        IN        Low                            Medium: sponsor-owned, sale timing depends on hold year
-OCR: figures filled for 353 scanned filings; 91 could not be read
+OCR: figures filled for 353 scanned filings; 93 could not be read
 Hand corrections applied to 0 filings
 water_waste: figures read by hand for 4 rows
 water_waste: 3 accounts scaled to 12 months
 water_waste: 355 sector calls made by hand
 water_waste: figures read by hand for 3 rows
 water_waste: 13 accounts scaled to 12 months
-water_waste: 123 groups ranked in place of their trading companies
-History: 527 companies with years read
+water_waste: 122 groups ranked in place of their trading companies
+History: 526 companies with years read
 water_waste: 55 owners checked by hand
 {
  "sector": "water_waste",
  "universe": 858,
- "accounts_read": 744,
+ "accounts_read": 745,
  "read_by_ocr": 352,
  "status": {
-  "Shortlist": 467,
-  "Outside size band": 152,
-  "PDF scan, OCR could not read the figures": 90,
-  "In band, EBITDA unknown": 66,
-  "Watchlist (loss-making)": 59,
-  "Digital accounts, turnover not found": 21,
-  "PDF scan (check by hand or OCR later)": 3
+  "Shortlist": 469,
+  "Outside size band": 153,
+  "PDF scan, OCR could not read the figures": 92,
+  "In band, EBITDA unknown": 65,
+  "Watchlist (loss-making)": 58,
+  "Digital accounts, turnover not found": 21
  },
  "in_size_band": 592,
- "groups_added": 123,
- "after_sector_call_and_cleaning": 446,
- "profitable_ranked": 344,
+ "groups_added": 122,
+ "after_sector_call_and_cleaning": 445,
+ "profitable_ranked": 345,
  "needs_sector_check": 0,
  "loss_making": 45,
- "realistic_targets": 223,
- "realistic_in_thesis": 125,
+ "realistic_targets": 224,
+ "realistic_in_thesis": 126,
  "by_ownership": {
   "UK group, owner-managed": 108,
   "Founder or family-owned": 78,
   "Foreign-owned subsidiary": 67,
-  "Likely sponsor-owned (check)": 36,
+  "Likely sponsor-owned (check)": 37,
   "Part of a larger group": 32,
   "Unknown": 17,
   "Employee-owned (EOT)": 3,
@@ -123,12 +122,12 @@ water_waste: 55 owners checked by hand
  },
  "by_type": {
   "recurring_services": 158,
-  "network_owner": 111,
+  "network_owner": 112,
   "contractor": 75
  },
  "by_segment": {
   "Waste collection": 97,
-  "Waste treatment and disposal": 63,
+  "Waste treatment and disposal": 64,
   "Recycling (recovery of sorted materials)": 58,
   "Remediation": 42,
   "Water supply networks": 24,
@@ -140,10 +139,10 @@ water_waste: 55 owners checked by hand
  },
  "confidence": {
   "Low": 238,
-  "High": 53,
-  "Medium": 53
+  "Medium": 54,
+  "High": 53
  },
- "built": "2026-12-18"
+ "built": "2026-12-20"
 }
  rank                      CompanyName  score      business_type relevance confidence                                                  accessibility
     1           PH HULL & SONS LIMITED   89.5 recurring_services        IN       High High: privately owned by individuals, direct approach possible
@@ -161,7 +160,7 @@ water_waste: 55 owners checked by hand
    13       MCFADDEN UTILITIES LIMITED   79.1         contractor        IN       High High: privately owned by individuals, direct approach possible
    14         AMBIPAR RESPONSE LIMITED   76.8 recurring_services  ADJACENT        Low    Low: UK arm of a foreign group, buyable only as a carve-out
    15                  ANYJUNK LIMITED   75.9 recurring_services  ADJACENT     Medium High: privately owned by individuals, direct approach possible
-OCR: figures filled for 465 scanned filings; 121 could not be read
+OCR: figures filled for 466 scanned filings; 121 could not be read
 Hand corrections applied to 1 filings
 transport: 3 accounts scaled to 12 months
 transport: 6 accounts scaled to 12 months
@@ -170,29 +169,28 @@ History: 506 companies with years read
 {
  "sector": "transport",
  "universe": 989,
- "accounts_read": 848,
- "read_by_ocr": 465,
+ "accounts_read": 849,
+ "read_by_ocr": 466,
  "status": {
-  "Shortlist": 506,
+  "Shortlist": 509,
   "Outside size band": 224,
   "PDF scan, OCR could not read the figures": 121,
   "In band, EBITDA unknown": 74,
-  "Watchlist (loss-making)": 44,
+  "Watchlist (loss-making)": 42,
   "Digital accounts, turnover not found": 18,
-  "PDF scan (check by hand or OCR later)": 1,
   "No accounts found": 1
  },
- "in_size_band": 624,
+ "in_size_band": 625,
  "groups_added": 92,
  "after_sector_call_and_cleaning": 346,
- "profitable_ranked": 281,
+ "profitable_ranked": 283,
  "needs_sector_check": 0,
- "loss_making": 28,
- "realistic_targets": 190,
- "realistic_in_thesis": 34,
+ "loss_making": 26,
+ "realistic_targets": 192,
+ "realistic_in_thesis": 35,
  "by_ownership": {
-  "UK group, owner-managed": 88,
-  "Founder or family-owned": 69,
+  "UK group, owner-managed": 89,
+  "Founder or family-owned": 70,
   "Foreign-owned subsidiary": 54,
   "Likely sponsor-owned (check)": 33,
   "Unknown": 27,
@@ -201,12 +199,12 @@ History: 506 companies with years read
  },
  "by_type": {
   "contractor": 150,
-  "recurring_services": 79,
-  "network_owner": 52
+  "recurring_services": 80,
+  "network_owner": 53
  },
  "by_segment": {
   "Building roads": 121,
-  "Warehousing and cold storage": 35,
+  "Warehousing and cold storage": 36,
   "Port storage": 16,
   "Building railways": 15,
   "Building bridges and tunnels": 14,
@@ -214,7 +212,7 @@ History: 506 companies with years read
   "Airport storage": 12,
   "Rail freight": 12,
   "Cargo handling at ports": 11,
-  "Airports and air transport services": 9,
+  "Airports and air transport services": 10,
   "Pipelines": 6,
   "Ports and harbours": 5,
   "Car parks, toll roads and other land transport services": 5,
@@ -223,16 +221,16 @@ History: 506 companies with years read
   "Railway stations": 1
  },
  "confidence": {
-  "Low": 217,
-  "Medium": 33,
-  "High": 31
+  "Low": 219,
+  "Medium": 34,
+  "High": 30
  },
- "built": "2026-12-18"
+ "built": "2026-12-20"
 }
  rank                              CompanyName  score      business_type relevance confidence                                                  accessibility
     1      SWIETELSKY CONSTRUCTION COMPANY LTD   86.7         contractor        IN     Medium High: privately owned by individuals, direct approach possible
     2             STOP START TRANSPORT LIMITED   81.6 recurring_services  ADJACENT     Medium    Low: UK arm of a foreign group, buyable only as a carve-out
-    3 CONNOR CONSTRUCTION (SOUTH WEST) LIMITED   81.6         contractor  ADJACENT       High High: privately owned by individuals, direct approach possible
+    3 CONNOR CONSTRUCTION (SOUTH WEST) LIMITED   81.3         contractor  ADJACENT       High High: privately owned by individuals, direct approach possible
     4                               RORCON LTD   81.3         contractor        IN       High                         Medium: owned via a UK holding company
     5            JOHN DOHERTY HOLDINGS LIMITED   79.4         contractor        IN     Medium                         Medium: owned via a UK holding company
     6                      NY HIGHWAYS LIMITED   78.9         contractor  ADJACENT     Medium    Low: UK arm of a foreign group, buyable only as a carve-out
@@ -241,37 +239,36 @@ History: 506 companies with years read
     9         S&JD ROBERTSON NORTH AIR LIMITED   76.3      network_owner        IN       High                                     Check: ownership not found
    10                    C.R. REYNOLDS LIMITED   75.6         contractor  ADJACENT       High High: privately owned by individuals, direct approach possible
    11              T. H. MOORE (CONTRACTS) LTD   75.4         contractor  ADJACENT       High    Low: UK arm of a foreign group, buyable only as a carve-out
-   12    HAZELL AND JEFFERIES (TARMAC) LIMITED   74.1         contractor  ADJACENT        Low                         Medium: owned via a UK holding company
-   13                       GILL GROUP LIMITED   73.0         contractor  ADJACENT        Low High: privately owned by individuals, direct approach possible
-   14                     CENTAR SURFACING LTD   71.7         contractor  ADJACENT       High High: privately owned by individuals, direct approach possible
-   15          UK STORAGE COMPANY (SW) LIMITED   71.2 recurring_services  ADJACENT       High High: privately owned by individuals, direct approach possible
+   12                          DOWHIGH LIMITED   74.3         contractor  ADJACENT        Low High: privately owned by individuals, direct approach possible
+   13    HAZELL AND JEFFERIES (TARMAC) LIMITED   74.1         contractor  ADJACENT        Low                         Medium: owned via a UK holding company
+   14                       GILL GROUP LIMITED   73.0         contractor  ADJACENT        Low High: privately owned by individuals, direct approach possible
+   15                     CENTAR SURFACING LTD   71.7         contractor  ADJACENT       High High: privately owned by individuals, direct approach possible
 PFI list columns used: {'name': 'SPV Name', 'number': 'SPV Company Number', 'project': 'Project Name', 'department': 'Department', 'end': 'Contract expiry date'}
 PFI list: 654 projects with an SPV name
 PFI list: 970 -> 618 companies after exact name or number matching
-OCR: figures filled for 400 scanned filings; 61 could not be read
+OCR: figures filled for 402 scanned filings; 62 could not be read
 Hand corrections applied to 1 filings
 social: 1 accounts scaled to 12 months
 social: 68 groups ranked in place of their trading companies
-History: 200 companies with years read
+History: 202 companies with years read
 {
  "sector": "social",
  "universe": 618,
- "accounts_read": 534,
- "read_by_ocr": 400,
+ "accounts_read": 536,
+ "read_by_ocr": 402,
  "status": {
   "Outside size band": 382,
-  "Shortlist": 113,
-  "PDF scan, OCR could not read the figures": 61,
+  "Shortlist": 115,
+  "PDF scan, OCR could not read the figures": 62,
   "In band, EBITDA unknown": 28,
   "Digital accounts, turnover not found": 16,
   "Watchlist (loss-making)": 11,
-  "No accounts found": 4,
-  "PDF scan (check by hand or OCR later)": 3
+  "No accounts found": 4
  },
- "in_size_band": 152,
+ "in_size_band": 154,
  "groups_added": 68,
- "after_sector_call_and_cleaning": 143,
- "profitable_ranked": 111,
+ "after_sector_call_and_cleaning": 144,
+ "profitable_ranked": 112,
  "needs_sector_check": 0,
  "loss_making": 11,
  "realistic_targets": 82,
@@ -281,18 +278,18 @@ History: 200 companies with years read
   "Foreign-owned subsidiary": 20,
   "UK group, owner-managed": 16,
   "Part of a larger group": 8,
-  "Founder or family-owned": 1,
-  "Unknown": 1
+  "Unknown": 2,
+  "Founder or family-owned": 1
  },
  "by_type": {
-  "project_company": 111
+  "project_company": 112
  },
  "by_segment": {
   "PFI/PF2: Department of Health and Social Care (DHSC)": 28,
   "PFI/PF2: Scottish Government": 20,
   "PFI/PF2: Department for Environment, Food and Rural Affairs (DEFRA)": 13,
   "PFI/PF2: Department for Education (DfE)": 10,
-  "PFI/PF2: Department for Transport (DfT)": 9,
+  "PFI/PF2: Department for Transport (DfT)": 10,
   "PFI/PF2: Ministry of Defence (MOD)": 8,
   "PFI/PF2: Ministry of Justice (MOJ)": 5,
   "PFI/PF2: Northern Ireland Executive (NI Executive)": 4,
@@ -305,11 +302,11 @@ History: 200 companies with years read
   "PFI/PF2: Home Office (HO)": 1
  },
  "confidence": {
-  "Low": 96,
+  "Low": 97,
   "Medium": 10,
   "High": 5
  },
- "built": "2026-12-18"
+ "built": "2026-12-20"
 }
  rank                                      CompanyName  score   business_type relevance confidence                                               accessibility
     1  HEALTHCARE SUPPORT (NEWCASTLE) HOLDINGS LIMITED   85.5 project_company        IN        Low                      Medium: owned via a UK holding company
@@ -329,11 +326,11 @@ History: 200 companies with years read
    15                 SUMMIT HOLDINGS (WISHAW) LIMITED   69.7 project_company        IN     Medium     Medium: sponsor-owned, sale timing depends on hold year
 # First pass: new sectors (provisional)
 
-Built 2026-12-18. Same scoring as digital (method v4) with each sector's settings in config/thesis/. Nothing checked by hand: one year of accounts, automatic sector calls, ownership from the register. Realistic targets = ranked companies whose ownership reads privately owned by individuals, sponsor-owned or owned through a UK holding company.
+Built 2026-12-20. Same scoring as digital (method v4) with each sector's settings in config/thesis/. Nothing checked by hand: one year of accounts, automatic sector calls, ownership from the register. Realistic targets = ranked companies whose ownership reads privately owned by individuals, sponsor-owned or owned through a UK holding company.
 
 | Sector | Companies under the codes | Accounts read (of which by OCR) | In the £10-250m band | Ranked (profitable, in sector) | Realistic targets | of which IN the thesis | Loss-making | Needs a sector check |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| grid_heat | 2208 | 898 (386) | 547 | 41 | 21 | 11 | 9 | 3 |
-| water_waste | 858 | 744 (352) | 592 | 344 | 223 | 125 | 45 | 0 |
-| transport | 989 | 848 (465) | 624 | 281 | 190 | 34 | 28 | 0 |
-| social | 618 | 534 (400) | 152 | 111 | 82 | 82 | 11 | 0 |
+| grid_heat | 2208 | 919 (406) | 552 | 41 | 21 | 11 | 9 | 3 |
+| water_waste | 858 | 745 (352) | 592 | 345 | 224 | 126 | 45 | 0 |
+| transport | 989 | 849 (466) | 625 | 283 | 192 | 35 | 26 | 0 |
+| social | 618 | 536 (402) | 154 | 112 | 82 | 82 | 11 | 0 |

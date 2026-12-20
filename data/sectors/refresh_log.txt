@@ -1,0 +1,9 @@
+grid_heat: 53 companies filed new accounts
+water_waste: 29 companies filed new accounts
+transport: 25 companies filed new accounts
+PFI list columns used: {'name': 'SPV Name', 'number': 'SPV Company Number', 'project': 'Project Name', 'department': 'Department', 'end': 'Contract expiry date'}
+PFI list: 654 projects with an SPV name
+PFI list: 970 -> 618 companies after exact name or number matching
+social: 12 companies filed new accounts
+Read 2790 scanned filings: turnover for 1832, operating profit for 1478, activity for 2213
+198 exit signals

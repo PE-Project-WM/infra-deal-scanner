@@ -1,19 +1,19 @@
 {
  "sector": "grid_heat",
  "universe": 2208,
- "accounts_read": 898,
- "read_by_ocr": 386,
+ "accounts_read": 919,
+ "read_by_ocr": 406,
  "status": {
-  "PDF scan (check by hand or OCR later)": 957,
-  "Shortlist": 461,
-  "Outside size band": 351,
-  "PDF scan, OCR could not read the figures": 194,
+  "PDF scan (check by hand or OCR later)": 933,
+  "Shortlist": 468,
+  "Outside size band": 367,
+  "PDF scan, OCR could not read the figures": 197,
   "Digital accounts, turnover not found": 158,
-  "In band, EBITDA unknown": 53,
+  "In band, EBITDA unknown": 51,
   "Watchlist (loss-making)": 33,
   "No accounts found": 1
  },
- "in_size_band": 547,
+ "in_size_band": 552,
  "groups_added": 15,
  "after_sector_call_and_cleaning": 57,
  "profitable_ranked": 41,
@@ -51,5 +51,5 @@
   "Medium": 5,
   "High": 4
  },
- "built": "2026-12-18"
+ "built": "2026-12-20"
 }

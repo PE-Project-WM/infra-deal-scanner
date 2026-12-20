@@ -1,29 +1,28 @@
 {
  "sector": "transport",
  "universe": 989,
- "accounts_read": 848,
- "read_by_ocr": 465,
+ "accounts_read": 849,
+ "read_by_ocr": 466,
  "status": {
-  "Shortlist": 506,
+  "Shortlist": 509,
   "Outside size band": 224,
   "PDF scan, OCR could not read the figures": 121,
   "In band, EBITDA unknown": 74,
-  "Watchlist (loss-making)": 44,
+  "Watchlist (loss-making)": 42,
   "Digital accounts, turnover not found": 18,
-  "PDF scan (check by hand or OCR later)": 1,
   "No accounts found": 1
  },
- "in_size_band": 624,
+ "in_size_band": 625,
  "groups_added": 92,
  "after_sector_call_and_cleaning": 346,
- "profitable_ranked": 281,
+ "profitable_ranked": 283,
  "needs_sector_check": 0,
- "loss_making": 28,
- "realistic_targets": 190,
- "realistic_in_thesis": 34,
+ "loss_making": 26,
+ "realistic_targets": 192,
+ "realistic_in_thesis": 35,
  "by_ownership": {
-  "UK group, owner-managed": 88,
-  "Founder or family-owned": 69,
+  "UK group, owner-managed": 89,
+  "Founder or family-owned": 70,
   "Foreign-owned subsidiary": 54,
   "Likely sponsor-owned (check)": 33,
   "Unknown": 27,
@@ -32,12 +31,12 @@
  },
  "by_type": {
   "contractor": 150,
-  "recurring_services": 79,
-  "network_owner": 52
+  "recurring_services": 80,
+  "network_owner": 53
  },
  "by_segment": {
   "Building roads": 121,
-  "Warehousing and cold storage": 35,
+  "Warehousing and cold storage": 36,
   "Port storage": 16,
   "Building railways": 15,
   "Building bridges and tunnels": 14,
@@ -45,7 +44,7 @@
   "Airport storage": 12,
   "Rail freight": 12,
   "Cargo handling at ports": 11,
-  "Airports and air transport services": 9,
+  "Airports and air transport services": 10,
   "Pipelines": 6,
   "Ports and harbours": 5,
   "Car parks, toll roads and other land transport services": 5,
@@ -54,9 +53,9 @@
   "Railway stations": 1
  },
  "confidence": {
-  "Low": 217,
-  "Medium": 33,
-  "High": 31
+  "Low": 219,
+  "Medium": 34,
+  "High": 30
  },
- "built": "2026-12-18"
+ "built": "2026-12-20"
 }
