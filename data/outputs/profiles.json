@@ -4947,7 +4947,7 @@
  "08682562": {
   "rank": 90,
   "confidence": "Low",
-  "confidence_reasons": "figures checked against the filing; EBITDA estimated (no D&A found); only one year read; recurring revenue estimated",
+  "confidence_reasons": "figures checked against the filing; EBITDA estimated (no D&A found); only one year read; recurring revenue estimated; newer accounts filed 2026-12-20, not yet read: figures are from the previous accounts",
   "why": [
    "Squarely inside the investment case",
    "EBITDA of \u00a34.1m, inside the \u00a32\u201315m range buyers target for recurring-services businesses"

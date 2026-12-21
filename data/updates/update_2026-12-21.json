@@ -1,0 +1,284 @@
+{
+ "date": "2026-12-21",
+ "checked_since": "2026-12-18",
+ "previous_scored_on": "2026-12-18",
+ "headline": "No changes to the top 10 this week",
+ "method_changed": false,
+ "method_version": "v4",
+ "events_count": 4,
+ "companies_checked": 144,
+ "top10": [
+  {
+   "rank": 1,
+   "company": "The Wireless Infrastructure Company",
+   "score": 92.9,
+   "fit": "IN",
+   "segment": "Wireless networks, towers and fixed wireless",
+   "turnover": 38943912.0,
+   "margin": 0.587225905810387,
+   "access": "Medium",
+   "access_note": "sponsor-owned, sale timing depends on hold year",
+   "town": "London",
+   "confidence": "High",
+   "pts": {
+    "revenue_visibility": 16.0,
+    "growth": 12.8,
+    "strategy_fit": 15.0,
+    "size_fit": 14.1,
+    "margin_quality": 20.0,
+    "balance_sheet": 15.0
+   }
+  },
+  {
+   "rank": 2,
+   "company": "Wifinity",
+   "score": 89.7,
+   "fit": "IN",
+   "segment": "Fibre and wired telecoms networks",
+   "turnover": 39805588.0,
+   "margin": 0.41600382840720757,
+   "access": "Low",
+   "access_note": "sponsor bought in the last 2 years, unlikely to sell soon",
+   "town": "London",
+   "confidence": "High",
+   "pts": {
+    "revenue_visibility": 15.0,
+    "growth": 13.9,
+    "strategy_fit": 15.0,
+    "size_fit": 15.0,
+    "margin_quality": 15.8,
+    "balance_sheet": 15.0
+   }
+  },
+  {
+   "rank": 3,
+   "company": "VEA Group",
+   "score": 87.4,
+   "fit": "IN",
+   "segment": "Building and maintaining telecoms and utility networks",
+   "turnover": 32560948.0,
+   "margin": 0.2334146244024491,
+   "access": "Low-Medium",
+   "access_note": "UK arm of an overseas founder group, carve-out needed",
+   "town": "Bracknell",
+   "confidence": "High",
+   "pts": {
+    "revenue_visibility": 12.0,
+    "growth": 15.0,
+    "strategy_fit": 15.0,
+    "size_fit": 15.0,
+    "margin_quality": 15.4,
+    "balance_sheet": 15.0
+   }
+  },
+  {
+   "rank": 4,
+   "company": "Eunetworks Fiber UK",
+   "score": 86.4,
+   "fit": "IN",
+   "segment": "Other telecoms networks",
+   "turnover": 76586936.4,
+   "margin": 0.2580950567961353,
+   "access": "Low",
+   "access_note": "UK arm of a foreign group, buyable only as a carve-out",
+   "town": "London",
+   "confidence": "High",
+   "pts": {
+    "revenue_visibility": 18.0,
+    "growth": 11.0,
+    "strategy_fit": 15.0,
+    "size_fit": 13.1,
+    "margin_quality": 15.0,
+    "balance_sheet": 14.3
+   }
+  },
+  {
+   "rank": 5,
+   "company": "Vysiion",
+   "score": 85.1,
+   "fit": "IN",
+   "segment": "Other telecoms networks",
+   "turnover": 33098000.0,
+   "margin": 0.14886095836606442,
+   "access": "Low",
+   "access_note": "part of a larger UK group, buyable only as a carve-out",
+   "town": "London",
+   "confidence": "High",
+   "pts": {
+    "revenue_visibility": 18.0,
+    "growth": 9.2,
+    "strategy_fit": 15.0,
+    "size_fit": 15.0,
+    "margin_quality": 12.9,
+    "balance_sheet": 15.0
+   }
+  },
+  {
+   "rank": 6,
+   "company": "The Networking People (TNP)",
+   "score": 82.1,
+   "fit": "IN",
+   "segment": "Other telecoms networks",
+   "turnover": 18099102.0,
+   "margin": 0.12734206371122722,
+   "access": "Low",
+   "access_note": "sponsor bought in the last 2 years, unlikely to sell soon",
+   "town": "Lancaster",
+   "confidence": "High",
+   "pts": {
+    "revenue_visibility": 14.0,
+    "growth": 15.0,
+    "strategy_fit": 15.0,
+    "size_fit": 15.0,
+    "margin_quality": 9.6,
+    "balance_sheet": 13.5
+   }
+  },
+  {
+   "rank": 7,
+   "company": "Redwood Technologies Group",
+   "score": 81.8,
+   "fit": "ADJACENT",
+   "segment": "Other telecoms networks",
+   "turnover": 80319834.0,
+   "margin": 0.161082915086702,
+   "access": "Medium-High",
+   "access_note": "founder-led with a long-held minority investor, so an exit may be due",
+   "town": "Bracknell",
+   "confidence": "High",
+   "pts": {
+    "revenue_visibility": 18.0,
+    "growth": 13.4,
+    "strategy_fit": 9.0,
+    "size_fit": 15.0,
+    "margin_quality": 11.4,
+    "balance_sheet": 15.0
+   }
+  },
+  {
+   "rank": 8,
+   "company": "Open Fibre Networks",
+   "score": 81.5,
+   "fit": "IN",
+   "segment": "Fibre and wired telecoms networks",
+   "turnover": 27759695.0,
+   "margin": 0.5089354548023672,
+   "access": "Low",
+   "access_note": "part of a larger UK group, buyable only as a carve-out",
+   "town": "Bury St. Edmunds",
+   "confidence": "Medium",
+   "pts": {
+    "revenue_visibility": 18.0,
+    "growth": 15.0,
+    "strategy_fit": 15.0,
+    "size_fit": 15.0,
+    "margin_quality": 14.0,
+    "balance_sheet": 4.5
+   }
+  },
+  {
+   "rank": 9,
+   "company": "Clarus Networks",
+   "score": 81.4,
+   "fit": "IN",
+   "segment": "Wireless networks, towers and fixed wireless",
+   "turnover": 26680567.0,
+   "margin": 0.11508904589621352,
+   "access": "High",
+   "access_note": "privately owned by individuals, direct approach possible",
+   "town": "Bathgate",
+   "confidence": "High",
+   "pts": {
+    "revenue_visibility": 14.0,
+    "growth": 15.0,
+    "strategy_fit": 15.0,
+    "size_fit": 15.0,
+    "margin_quality": 8.4,
+    "balance_sheet": 14.0
+   }
+  },
+  {
+   "rank": 10,
+   "company": "11:11 Systems UK",
+   "score": 80.3,
+   "fit": "IN",
+   "segment": "Data centres, data processing and hosting",
+   "turnover": 22612309.0,
+   "margin": 0.1679511367016964,
+   "access": "Low",
+   "access_note": "UK arm of a foreign group, buyable only as a carve-out",
+   "town": "Berkshire",
+   "confidence": "High",
+   "pts": {
+    "revenue_visibility": 18.0,
+    "growth": 12.6,
+    "strategy_fit": 15.0,
+    "size_fit": 15.0,
+    "margin_quality": 7.7,
+    "balance_sheet": 12.0
+   }
+  }
+ ],
+ "top10_moves": [],
+ "all_moves": [
+  {
+   "company": "Arelion UK",
+   "number": "02796345",
+   "kind": "same",
+   "from": 126,
+   "to": 126,
+   "score_from": 48.2,
+   "score_to": 48.2,
+   "reasons": [],
+   "events": [
+    "Charge satisfied (2026-12-18): Security for Nordea Bank Abp, Filial I Sverige released (debt repaid or refinanced)",
+    "Charge satisfied (2026-12-18): Security for Nordea Bank Abp, Filial I Sverige (As Security Agent) released (debt repaid or refinanced)",
+    "Charge satisfied (2026-12-18): Security for Nordea Bank Abp, Filial I Sverige (As Security Agent) released (debt repaid or refinanced)"
+   ]
+  },
+  {
+   "company": "Arqiva Smart Metering",
+   "number": "08682562",
+   "kind": "same",
+   "from": 90,
+   "to": 90,
+   "score_from": 60.3,
+   "score_to": 60.3,
+   "reasons": [],
+   "events": [
+    "New accounts (2026-12-20): New accounts filed, but figures could not be read (PDF or untagged)"
+   ]
+  }
+ ],
+ "events": [
+  {
+   "CompanyNumber": "08682562",
+   "CompanyName": "ARQIVA SMART METERING LIMITED",
+   "event": "New accounts",
+   "date": "2026-12-20",
+   "detail": "New accounts filed, but figures could not be read (PDF or untagged)"
+  },
+  {
+   "CompanyNumber": "02796345",
+   "CompanyName": "ARELION UK LTD",
+   "event": "Charge satisfied",
+   "date": "2026-12-18",
+   "detail": "Security for Nordea Bank Abp, Filial I Sverige released (debt repaid or refinanced)"
+  },
+  {
+   "CompanyNumber": "02796345",
+   "CompanyName": "ARELION UK LTD",
+   "event": "Charge satisfied",
+   "date": "2026-12-18",
+   "detail": "Security for Nordea Bank Abp, Filial I Sverige (As Security Agent) released (debt repaid or refinanced)"
+  },
+  {
+   "CompanyNumber": "02796345",
+   "CompanyName": "ARELION UK LTD",
+   "event": "Charge satisfied",
+   "date": "2026-12-18",
+   "detail": "Security for Nordea Bank Abp, Filial I Sverige (As Security Agent) released (debt repaid or refinanced)"
+  }
+ ],
+ "ranked": 144
+}

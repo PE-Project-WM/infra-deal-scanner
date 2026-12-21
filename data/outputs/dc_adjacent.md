@@ -9,10 +9,10 @@ Checked by hand: 16 companies, 9 of them ranked. A further 66 mention data centr
 | Jsm Group Services Limited | power, connectivity | Ranked (rank 21) | High-voltage power for data centres, plus grid reinforcement and digital network installation; ranked once its figures were read by hand |
 | North Pb Limited | fit-out, connectivity | Ranked (rank 81) | Multi-site safety, security and networking for a major UK data-centre operator; data-centre project services across Europe since 2025 |
 | Vysiion Limited | connectivity, operator (resold) | Ranked (rank 5) | Connectivity, cloud and colocation for critical national infrastructure customers; EBITDA £6.8m, but a subsidiary of Exponential-e (about 8x its size), so not buyable on its own |
+| John Henry Group Limited | power, connectivity | Ranked (rank 83) | Pursuing data-centre projects into FY27; grid upgrade work it ties to data-centre demand |
+| Maintel Europe Limited | uses data centres | Ranked (rank 86) | Resells co-location as part of its connectivity contracts; a user, not a supplier |
 | Glide Student & Residential Limited | uses data centres | Ranked (rank 69) | Runs its own core network, data centres and points of presence for its broadband service; a user, not a supplier |
 | Saint Topco Limited | uses data centres | Ranked (rank 96) | Hosts its telephony platforms across three or four UK data centres; a user, not a supplier |
-| Maintel Europe Limited | uses data centres | Ranked (rank 86) | Resells co-location as part of its connectivity contracts; a user, not a supplier |
-| John Henry Group Limited | power, connectivity | Ranked (rank 83) | Pursuing data-centre projects into FY27; grid upgrade work it ties to data-centre demand |
 | Intercity Technology Limited | uses data centres | Ranked (rank 117) | Runs data-centre and server facilities for its managed services; a user, not a supplier |
 | Community Fibre Limited | uses data centres | Ranked (rank 72) | Rents data-centre space for its network; a user, not a supplier |
 | Redcentric Solutions Limited | operator (moved out) | In the universe, not ranked: Not separable from its group (merged, sold whole, run as one business, or a joint venture): Redcentric plc (AIM-listed): the main trading company of a listed group — not separable | Its data-centre unit moved to Redcentric Data Centres Limited on 1 Feb 2025 and the eight data centres were sold to Stellanor in May 2026 (company note); the ranked company is now managed services |
