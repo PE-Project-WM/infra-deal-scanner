@@ -172,7 +172,7 @@ transport: figures read by hand for 4 rows
 transport: 5 accounts scaled to 12 months
 transport: 92 groups ranked in place of their trading companies
 History: 506 companies with years read
-transport: 30 owners checked by hand
+transport: 31 owners checked by hand
 {
  "sector": "transport",
  "universe": 989,
@@ -189,17 +189,17 @@ transport: 30 owners checked by hand
  },
  "in_size_band": 625,
  "groups_added": 92,
- "after_sector_call_and_cleaning": 259,
- "profitable_ranked": 183,
+ "after_sector_call_and_cleaning": 257,
+ "profitable_ranked": 181,
  "needs_sector_check": 12,
  "loss_making": 27,
- "realistic_targets": 116,
+ "realistic_targets": 115,
  "realistic_in_thesis": 16,
  "by_ownership": {
   "UK group, owner-managed": 58,
-  "Founder or family-owned": 44,
+  "Founder or family-owned": 43,
   "Foreign-owned subsidiary": 39,
-  "Unknown": 13,
+  "Unknown": 12,
   "Likely sponsor-owned (check)": 11,
   "Part of a larger group": 6,
   "Council-owned": 4,
@@ -209,13 +209,13 @@ transport: 30 owners checked by hand
   "Public-sector owned": 1
  },
  "by_type": {
-  "contractor": 123,
+  "contractor": 121,
   "network_owner": 29,
   "recurring_services": 27,
   "project_company": 4
  },
  "by_segment": {
-  "Building roads": 107,
+  "Building roads": 105,
   "Warehousing and cold storage": 15,
   "Building railways": 12,
   "Building bridges and tunnels": 9,
@@ -232,8 +232,8 @@ transport: 30 owners checked by hand
   "Railway stations": 1
  },
  "confidence": {
-  "Medium": 86,
-  "Low": 63,
+  "Medium": 85,
+  "Low": 62,
   "High": 34
  },
  "built": "2026-12-22"
@@ -245,15 +245,15 @@ transport: 30 owners checked by hand
     4                        CULLEN GROUP LIMITED   84.7 recurring_services        IN       High                             Medium: owned via a UK holding company
     5          HARWICH INTERNATIONAL PORT LIMITED   83.3      network_owner        IN       High        Low: part of a larger UK group, buyable only as a carve-out
     6     SOUTHAMPTON CONTAINER TERMINALS LIMITED   83.1      network_owner        IN       High        Low: UK arm of a foreign group, buyable only as a carve-out
-    7                BRIDGEWAY CONSULTING LIMITED   82.1         contractor        IN       High                             Medium: owned via a UK holding company
-    8                 STOLTHAVEN DAGENHAM LIMITED   82.1      network_owner        IN       High        Low: UK arm of a foreign group, buyable only as a carve-out
-    9 EAST MIDLANDS INTERNATIONAL AIRPORT LIMITED   81.7      network_owner        IN     Medium Low: owned by local councils, sold only through a council-run sale
-   10         SWIETELSKY CONSTRUCTION COMPANY LTD   80.6         contractor        IN     Medium        Low: UK arm of a foreign group, buyable only as a carve-out
-   11      NAVIGATOR TERMINALS SEAL SANDS LIMITED   80.4      network_owner        IN       High            Medium: sponsor-owned, sale timing depends on hold year
-   12                          NIAL GROUP LIMITED   79.7      network_owner        IN       High Low: owned by local councils, sold only through a council-run sale
-   13                        PEGGY HOLDCO LIMITED   79.2 recurring_services        IN       High      Low: changed hands in the last 2 years, unlikely to sell soon
-   14                               DNATA LIMITED   79.1 recurring_services        IN       High        Low: UK arm of a foreign group, buyable only as a carve-out
-   15    BELFAST CONTAINER TERMINAL (BCT) LIMITED   78.7      network_owner        IN       High        Low: UK arm of a foreign group, buyable only as a carve-out
+    7                 STOLTHAVEN DAGENHAM LIMITED   82.1      network_owner        IN       High        Low: UK arm of a foreign group, buyable only as a carve-out
+    8                BRIDGEWAY CONSULTING LIMITED   82.1         contractor        IN       High                             Medium: owned via a UK holding company
+    9                        MORROW GROUP LIMITED   81.8         contractor  ADJACENT     Medium     High: privately owned by individuals, direct approach possible
+   10 EAST MIDLANDS INTERNATIONAL AIRPORT LIMITED   81.7      network_owner        IN     Medium Low: owned by local councils, sold only through a council-run sale
+   11         SWIETELSKY CONSTRUCTION COMPANY LTD   80.6         contractor        IN     Medium        Low: UK arm of a foreign group, buyable only as a carve-out
+   12      NAVIGATOR TERMINALS SEAL SANDS LIMITED   80.4      network_owner        IN       High            Medium: sponsor-owned, sale timing depends on hold year
+   13                          NIAL GROUP LIMITED   79.7      network_owner        IN       High Low: owned by local councils, sold only through a council-run sale
+   14                        PEGGY HOLDCO LIMITED   79.2 recurring_services        IN       High      Low: changed hands in the last 2 years, unlikely to sell soon
+   15                               DNATA LIMITED   79.1 recurring_services        IN       High        Low: UK arm of a foreign group, buyable only as a carve-out
 PFI list columns used: {'name': 'SPV Name', 'number': 'SPV Company Number', 'project': 'Project Name', 'department': 'Department', 'end': 'Contract expiry date'}
 PFI list: 654 projects with an SPV name
 PFI list: 970 -> 618 companies after exact name or number matching
@@ -347,5 +347,5 @@ Built 2026-12-22. Same scoring as digital (method v4) with each sector's setting
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | grid_heat | 2208 | 919 (402) | 551 | 39 | 19 | 10 | 9 | 3 |
 | water_waste | 858 | 745 (349) | 592 | 344 | 215 | 118 | 46 | 0 |
-| transport | 989 | 849 (461) | 625 | 183 | 116 | 16 | 27 | 12 |
+| transport | 989 | 849 (461) | 625 | 181 | 115 | 16 | 27 | 12 |
 | social | 618 | 536 (397) | 154 | 109 | 74 | 74 | 11 | 0 |

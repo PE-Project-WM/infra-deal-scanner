@@ -14,17 +14,17 @@
  },
  "in_size_band": 625,
  "groups_added": 92,
- "after_sector_call_and_cleaning": 259,
- "profitable_ranked": 183,
+ "after_sector_call_and_cleaning": 257,
+ "profitable_ranked": 181,
  "needs_sector_check": 12,
  "loss_making": 27,
- "realistic_targets": 116,
+ "realistic_targets": 115,
  "realistic_in_thesis": 16,
  "by_ownership": {
   "UK group, owner-managed": 58,
-  "Founder or family-owned": 44,
+  "Founder or family-owned": 43,
   "Foreign-owned subsidiary": 39,
-  "Unknown": 13,
+  "Unknown": 12,
   "Likely sponsor-owned (check)": 11,
   "Part of a larger group": 6,
   "Council-owned": 4,
@@ -34,13 +34,13 @@
   "Public-sector owned": 1
  },
  "by_type": {
-  "contractor": 123,
+  "contractor": 121,
   "network_owner": 29,
   "recurring_services": 27,
   "project_company": 4
  },
  "by_segment": {
-  "Building roads": 107,
+  "Building roads": 105,
   "Warehousing and cold storage": 15,
   "Building railways": 12,
   "Building bridges and tunnels": 9,
@@ -57,8 +57,8 @@
   "Railway stations": 1
  },
  "confidence": {
-  "Medium": 86,
-  "Low": 63,
+  "Medium": 85,
+  "Low": 62,
   "High": 34
  },
  "built": "2026-12-22"
