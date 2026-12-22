@@ -33,7 +33,7 @@
   "project_company": 109
  },
  "by_segment": {
-  "PFI/PF2: Department of Health and Social Care (DHSC)": 28,
+  "PFI/PF2: Department of Health and Social Care (DHSC)": 29,
   "PFI/PF2: Scottish Government": 19,
   "PFI/PF2: Department for Environment, Food and Rural Affairs (DEFRA)": 13,
   "PFI/PF2: Department for Education (DfE)": 10,
@@ -45,7 +45,6 @@
   "PFI/PF2: Cabinet Office (CO)": 3,
   "PFI/PF2: Welsh Government": 3,
   "PFI/PF2: Department for Work and Pensions (DWP)": 1,
-  "PFI/PF2 project company": 1,
   "PFI/PF2: Home Office (HO)": 1
  },
  "confidence": {

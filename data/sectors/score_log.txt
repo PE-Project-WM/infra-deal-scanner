@@ -151,8 +151,8 @@ water_waste: 75 owners checked by hand
     1                            PH HULL & SONS LIMITED   89.5 recurring_services        IN       High High: privately owned by individuals, direct approach possible
     2                  WASTENOTTS (RECLAMATION) LIMITED   88.4      network_owner        IN       High    Low: UK arm of a foreign group, buyable only as a carve-out
     3                  CLARET CIVIL ENGINEERING LIMITED   85.6         contractor        IN       High    Low: part of a larger UK group, buyable only as a carve-out
-    4                        WHITEMOSS LANDFILL LIMITED   85.5      network_owner        IN       High    Low: part of a larger UK group, buyable only as a carve-out
-    5                         P A WRIGHT & SONS LIMITED   85.5 recurring_services        IN       High                         Medium: owned via a UK holding company
+    4                         P A WRIGHT & SONS LIMITED   85.5 recurring_services        IN       High                         Medium: owned via a UK holding company
+    5                        WHITEMOSS LANDFILL LIMITED   85.5      network_owner        IN       High    Low: part of a larger UK group, buyable only as a carve-out
     6                               R.A. DALTON LIMITED   85.1 recurring_services        IN       High High: privately owned by individuals, direct approach possible
     7                                   SHARP GROUP LTD   85.1 recurring_services        IN       High                         Medium: owned via a UK holding company
     8                            ASH GROUP (UK) LIMITED   84.8 recurring_services        IN     Medium                         Medium: owned via a UK holding company
@@ -301,7 +301,7 @@ social: 92 owners checked by hand
   "project_company": 109
  },
  "by_segment": {
-  "PFI/PF2: Department of Health and Social Care (DHSC)": 28,
+  "PFI/PF2: Department of Health and Social Care (DHSC)": 29,
   "PFI/PF2: Scottish Government": 19,
   "PFI/PF2: Department for Environment, Food and Rural Affairs (DEFRA)": 13,
   "PFI/PF2: Department for Education (DfE)": 10,
@@ -313,7 +313,6 @@ social: 92 owners checked by hand
   "PFI/PF2: Cabinet Office (CO)": 3,
   "PFI/PF2: Welsh Government": 3,
   "PFI/PF2: Department for Work and Pensions (DWP)": 1,
-  "PFI/PF2 project company": 1,
   "PFI/PF2: Home Office (HO)": 1
  },
  "confidence": {
