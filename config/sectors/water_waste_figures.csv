@@ -28,3 +28,13 @@ SC683607,SHARP GROUP LTD,2025-12-22,ebitda_basis,Operating profit + D&A (read by
 10090444,ASH GROUP (UK) LIMITED,2026-12-17,operating_profit,8558659,Year to 31 Mar 2026
 10090444,ASH GROUP (UK) LIMITED,2026-12-17,ebitda,13172474,EBITDA as reported in the strategic report (operating profit plus depreciation charges in the cash flow gives £13.33m)
 10090444,ASH GROUP (UK) LIMITED,2026-12-17,cash,8345328,At 31 Mar 2026
+13555318,ALLSTONE HOLDINGS LIMITED,2026-09-21,turnover,14753066,"16-month period to 31 Dec 2025 (£19,670,754) scaled to 12 months"
+13555318,ALLSTONE HOLDINGS LIMITED,2026-09-21,operating_profit,1072945,"16-month operating profit £1,430,593 scaled to 12 months"
+13555318,ALLSTONE HOLDINGS LIMITED,2026-09-21,ebitda,2842885,"Operating profit £1,430,593 + depreciation £2,155,540 + amortisation £204,380 for 16 months, scaled to 12"
+13227088,SHERBOURNE RECYCLING LIMITED,2026-11-10,ebitda,5454632,"Operating profit £2,571,249 + depreciation £2,883,383 (company KPI EBITDA £5.5m)"
+13227088,SHERBOURNE RECYCLING LIMITED,2026-11-10,turnover,23090434,Year to 31 Mar 2026 (KPI revenue £23.1m)
+13227088,SHERBOURNE RECYCLING LIMITED,2026-11-10,operating_profit,2571249,Year to 31 Mar 2026
+01835363,ENVOLVE INFRASTRUCTURE LIMITED,2026-12-21,turnover,100720000,Year to 30 Sep 2026 (accounts filed 21 Dec 2026)
+01835363,ENVOLVE INFRASTRUCTURE LIMITED,2026-12-21,turnover_prior,79893000,Year to 30 Sep 2025
+01835363,ENVOLVE INFRASTRUCTURE LIMITED,2026-12-21,operating_profit,6280000,Year to 30 Sep 2026
+01835363,ENVOLVE INFRASTRUCTURE LIMITED,2026-12-21,ebitda,7274000,"Operating profit £6,280k + depreciation of owned (£489k) and leased (£505k) assets"
