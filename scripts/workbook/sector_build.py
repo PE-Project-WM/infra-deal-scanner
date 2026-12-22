@@ -35,13 +35,14 @@ PICKS = {
              note='Group of a farming parent and Wrights of Twycross (wastewater tankering, drainage and biosolids for water companies; '
                   'United Utilities biosolids contract to Dec 2027). The accounts give no split by activity; Wrights of Twycross alone had '
                   'turnover of £34.9m, so farming is roughly £3m. Customer concentration is mentioned but not quantified.'),
-        dict(num='SC683607', name='Sharp Group (EIS Waste Services)', fy='FY Apr 2025', kind='recurring_services',
-             rev=17.102, rev_prior=16.910, ebitda=5.431, qoe=0.0, cash=15.026, debt=1.459, da=1.269, capex=1.437,
-             src='Sharp Group Ltd group accounts, year to 30 Apr 2025 (filed 22 Dec 2025): turnover £17,102,159 (2024: £16,909,981); '
-                 'operating profit £4,161,533 + depreciation £1,269,251; cash £12,870,005 plus £2,156,454 on fixed-term deposit; '
-                 'finance leases and hire purchase £1,458,761; purchase of fixed assets £1,437,161.',
-             note='Aberdeen skips, commercial waste and a transfer station. About £2.0m of sales (12%) were to a company with a common '
-                  'director: confirm they are at arm\'s length. Large cash pile (£15m) sits outside a cash-free, debt-free price.'),
+        dict(num='04880888', name='R.A. Dalton', fy='FY Sep 2025', kind='recurring_services',
+             rev=19.012, rev_prior=15.075, ebitda=3.424, qoe=0.0, cash=3.479, debt=0.0, da=0.334, capex=0.385,
+             src='R.A. Dalton Ltd group accounts, year to 30 Sep 2025 (filed 2 Jul 2026): turnover £19,011,582 (2024: £15,074,734); '
+                 'operating profit £3,090,174 + depreciation £249,078 and amortisation £85,009; cash £3,478,552; no borrowings shown; '
+                 'purchase of tangible fixed assets £385,174; dividends £86,000.',
+             note='Owned by its directors. Waste water services nationally: installation, maintenance and sales of treatment systems, with '
+                  'repeat business; the accounts give no split between them. Part of the 26% growth came with the purchase of S and S '
+                  'Site Services (its share is not disclosed), so organic growth is lower.'),
     ],
     'grid_heat': [
         dict(num='05727574', name='Global Substation Solutions', fy='FY Mar 2025', kind='contractor',

@@ -68,6 +68,11 @@ Water and waste has had the deep pass and is no longer provisional:
   three realistic targets.
 - Refreshed every week.
 
+**Correction, 22 December 2026.** A fault treated accounts with no currency recorded as foreign, which marked their
+figures as doubtful and scored them zero for size and margin. It hit about half of the water and waste companies. Fixing
+it moved 36 companies into the top 50; their figures, owners and business types were then checked against their filings
+like the rest. A flag on figures already checked by hand (such as a 50% margin that is real) no longer lowers confidence.
+
 **One limit stays.** Digital's weights were back-tested against 15 real deals. For water and waste only 3 of 17 logged
 deals could be matched to companies in the list (most buyers bought companies registered under codes outside the list,
 or too small to file full accounts). Three is too few to show that the scoring picks what buyers actually buy, so the
