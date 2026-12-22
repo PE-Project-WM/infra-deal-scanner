@@ -1,21 +1,17 @@
 CompanyNumber,ownership,owner_chain,note,source,checked_on
 04240493,Part of a larger group,BAE Systems plc (listed),PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
 07876913,Foreign-owned subsidiary,Veolia (France),PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
-05502166,Fund-owned project company,Semperian,PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
+05502166,Fund-owned project company,InspirED Education (South Lanarkshire) Holdings > Semperian PPP and two Innisfree PFI secondary funds (joint control),Schools PFI,"Filing (controlling party note), checked 22 Dec 2026",2026-12-22
 NI056489,Fund-owned project company,British Columbia Investment Management Corporation (BCI),PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
 05368807,Fund-owned project company,Innisfree funds,PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
 03078732,Fund-owned project company,Innisfree funds,PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
-03672920,Fund-owned project company,InfraRed Capital Partners (HICL),PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
 07346155,Foreign-owned subsidiary,SUEZ (France),PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
 05309721,Fund-owned project company,Innisfree funds,PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
 SC300217,Part of a larger group,Lloyds Banking Group plc (listed),PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
-05133561,Foreign-owned subsidiary,Colas (France),PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
 04528405,Fund-owned project company,Civis PFI/PPP Infrastructure Fund,PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
 06256563,Foreign-owned subsidiary,Veolia (France),PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
 06025789,Fund-owned project company,InfraRed Capital Partners (HICL),PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
-05150835,Public-sector owned,Community Health Partnerships (owned by the Department of Health and Social Care),PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
 05440243,Foreign-owned subsidiary,Marubeni (Japan),PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
-04710791,Fund-owned project company,Innisfree funds,PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
 04076709,Fund-owned project company,International Public Partnerships (Amber),PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
 04287524,Fund-owned project company,Dalmore Capital funds,PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
 07582396,Fund-owned project company,InfraRed Capital Partners (HICL),PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
@@ -26,11 +22,8 @@ SC300217,Part of a larger group,Lloyds Banking Group plc (listed),PFI/PF2 projec
 06767434,Fund-owned project company,Equitix funds,PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
 06256562,Foreign-owned subsidiary,Veolia (France),PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
 05590097,Fund-owned project company,Civis PFI/PPP Infrastructure Fund,PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
-05537895,Fund-owned project company,InfraRed Capital Partners (HICL),PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
-NI063344,Part of a larger group,Amey group,PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
 03125840,Part of a larger group,Henry Boot plc (listed),PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
 04826487,Fund-owned project company,M&G infrastructure funds,PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
-07595316,Fund-owned project company,Meridiam,PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
 SC186492,Fund-owned project company,Catchment Tay Holdings > BIIF L.P. (infrastructure fund),Tay wastewater PFI project company for Scottish Water,"Filing (controlling party note), checked 22 Dec 2026",2026-12-22
 04152477,Fund-owned project company,International Public Partnerships (Amber),PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
 03693524,Fund-owned project company,Semperian,PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
@@ -92,6 +85,11 @@ NI063344,Fund-owned project company,DIF Infrastructure (AGP Asset Management),Ro
 03488706,Fund-owned project company,BIIF and a co-investor in equal shares,Hospital PFI,"Filing (controlling party note), checked 22 Dec 2026",2026-12-22
 03600969,Fund-owned project company,JLIF via Fenton Holdco (infrastructure funds),Roads PFI,"Filing (parent note), checked 22 Dec 2026",2026-12-22
 05372427,Fund-owned project company,BIIF via BIIF Bidco,Roads PFI operator,"Filing (controlling party note), checked 22 Dec 2026",2026-12-22
-07595316,Unknown,Consortium with no controlling party (Transport UK holds 12.5%),Nottingham tram PFI,"Filing (shareholders note), checked 22 Dec 2026",2026-12-22
+07595316,Fund-owned project company,Consortium with no controlling party (Meridiam named on the register; Transport UK 12.5%),Nottingham tram PFI,"Filing (shareholders note) and register, checked 22 Dec 2026",2026-12-22
 06054499,Foreign-owned subsidiary,Ferrovial (the accounts note a change of ultimate parent after the year end),Waste PFI,"Filing (post balance sheet note), checked 22 Dec 2026",2026-12-22
 SC182250,Foreign-owned subsidiary,Veolia Environnement (France) via Stirling Water Seafield Holdings,,"Filing (group note), checked 22 Dec 2026",2026-12-22
+04420880,Fund-owned project company,"Joint venture: Equion Health (Newcastle) 80%, Newcastle (Healthcare Support) 20%; no ultimate controlling party",Newcastle hospitals PFI; events of default under its loans,"Filing (controlling party note), checked 22 Dec 2026",2026-12-22
+04943863,Fund-owned project company,"RMPA Holdings > Corn Investment 56%, Colne TopCo 42%, Sodexo 2%",Colchester garrison PFI (Ministry of Defence),"Filing (controlling party note), checked 22 Dec 2026",2026-12-22
+03847393,Fund-owned project company,BIIF L.P. (infrastructure fund),King's College Hospital PFI,"Filing (controlling party note), checked 22 Dec 2026",2026-12-22
+03912906,Fund-owned project company,Alert Communications (Holdings) > BIIF Holdco > BIIF L.P. (infrastructure fund),Ministry of Defence communications PFI,"Filing (controlling party note), checked 22 Dec 2026",2026-12-22
+06140776,Unknown,Owner not named in the accounts,"Miles Platting housing PFI, Manchester","Filing, checked 22 Dec 2026",2026-12-22

@@ -392,6 +392,11 @@ def score_sector(sector):
             N = pd.DataFrame(list(new.values()))
             N = mark(N)
             D = pd.concat([D[~D['CompanyNumber'].isin(N['CompanyNumber'])], N], ignore_index=True)
+            if os.path.exists(FC):   # figures checked by hand on a holding company count for its group row too
+                for _, k in K.iterrows():
+                    m = ((D['CompanyNumber'] == k['CompanyNumber']) & (D['accounts_filed'].astype(str) == k['filed'])
+                         & ~D['figures_source'].astype(str).str.contains('corrected by hand', regex=False))
+                    D.loc[m, 'figures_source'] = D.loc[m, 'figures_source'].astype(str) + f" (corrected by hand: checked against the filing, {k['checked_on']})"
         funnel['groups_added'] = len(new)
         print(f'{sector}: {len(new)} groups ranked in place of their trading companies', flush=True)
     if os.path.exists(MC):   # a call made by hand on a holding company applies to its group row too

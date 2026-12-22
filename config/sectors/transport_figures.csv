@@ -8,3 +8,4 @@ CompanyNumber,CompanyName,filed,field,value,note
 04480588,HAZELL AND JEFFERIES (TARMAC) LIMITED,2026-07-10,ebitda,5993656,"Operating profit £4,198,031 + depreciation £1,795,625"
 03104926,VICTORIA WHARVES LIMITED,2026-03-11,ebitda,2029000,"Operating profit £1,807k + depreciation £222k"
 03887506,WORLDWIDE FLIGHT SERVICES LIMITED,2025-12-21,ebitda,8258258,"Operating profit £6,512,058 + depreciation £1,746,200 (owned and financed assets)"
+03104926,VICTORIA WHARVES LIMITED,2026-03-11,turnover_prior,14216000,"Prior period was 9 months to 30 Jun 2024 (£10,662k); scaled to 12 months"
