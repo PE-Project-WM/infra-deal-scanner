@@ -15,8 +15,8 @@ e = lambda s: html.escape(str(s), quote=True)
 LATER_SECTORS = [   # mapped but not yet ranked; order follows the build plan (William, 17 Dec 2026: water and waste, then grid and heat)
     ('Grid and heat', 'Next', ['Electricity network contractors and connections', 'Independent distribution networks', 'Heat networks', 'Offshore transmission and interconnectors', 'Contracted battery storage', 'Smart metering services']),
     ('Water and waste', 'Planned', ['Water and wastewater services', 'Waste collection and recycling', 'Energy from waste', 'Environmental services']),
-    ('Transport and logistics', 'Planned', ['Ports', 'Airport and aviation services', 'Rail: rolling stock, maintenance, freight', 'Roads, motorway services and parking', 'Cold storage and freight terminals']),
-    ('Social infrastructure', 'Planned', ['Healthcare buildings', 'Education: PFI schools, student housing', 'Justice and defence buildings', 'Public-sector facilities services']),
+    ('Transport and logistics', 'Next', ['Ports', 'Airport and aviation services', 'Rail: rolling stock, maintenance, freight', 'Roads, motorway services and parking', 'Cold storage and freight terminals']),
+    ('Social infrastructure', 'Next', ['Healthcare buildings', 'Education: PFI schools, student housing', 'Justice and defence buildings', 'Public-sector facilities services']),
 ]
 CRITERIA = [   # weights come from the thesis file; one-line summaries of method/METHOD.md section 7
     ('revenue_visibility', 'Revenue visibility', 'Share of sales that repeats'),
@@ -140,7 +140,7 @@ def build(data):
     # sectors ranked after a deep pass but shown as provisional (config/site.json provisional_sectors): the storefront
     # shows names, business type, owner type and a value band, never exact figures
     SITE = json.load(open(f'{ROOT}/config/site.json'))
-    PROV = {'water': 'water_waste', 'energy': 'grid_heat'}
+    PROV = {'water': 'water_waste', 'energy': 'grid_heat', 'transport': 'transport', 'social': 'social'}
     def provisional(k):
         sec = PROV.get(k)
         p_ = f'{ROOT}/data/sectors/{sec}/ranking_provisional.csv' if sec else ''
@@ -235,7 +235,7 @@ def build(data):
         sectors_lead = (f'Our analysis across five UK infrastructure sectors. {words} are ranked now ('
                         + ', '.join([ranked_names[0].lower()] + ranked_names[1:]) + ')'
                         + (f', and {" and ".join(n.lower() for n in prov_names)} provisionally' if prov_names else '')
-                        + (f'; {nxt.lower()} is next.' if nxt else f'; {" and ".join(rest)} follow.' if rest else '.'))
+                        + (f'; {nxt.lower()} is next.' if nxt else f'; {" and ".join(rest)} follow{"s" if len(rest) == 1 else ""}.' if rest else '.'))
     else:   # 'Digital, and water and waste, are ranked now'
         sectors_lead = ('Our analysis across five UK infrastructure sectors. '
                         + (ranked_names[0] + ' is' if len(ranked_names) == 1 else ', '.join(ranked_names[:-1]) + ', and ' + ranked_names[-1] + ', are')

@@ -1,0 +1,13 @@
+CompanyNumber,CompanyName,filed,field,value,note
+04057595,ROEHAMPTON HOSPITAL LIMITED,2026-04-17,turnover,17865000,"Turnover £17,865k (OCR read 12,865)"
+04057595,ROEHAMPTON HOSPITAL LIMITED,2026-04-17,turnover_prior,17088000,Prior year
+04057595,ROEHAMPTON HOSPITAL LIMITED,2026-04-17,operating_profit,4183000,Year to 2025
+04152477,AGP HOLDINGS (1) LIMITED,2026-05-19,turnover,49748000,"Turnover £49,748k (OCR read 79,748)"
+04152477,AGP HOLDINGS (1) LIMITED,2026-05-19,turnover_prior,50516000,Prior year
+04152477,AGP HOLDINGS (1) LIMITED,2026-05-19,operating_profit,15836000,Year to 2025
+04793636,CATALYST HEALTHCARE (ROMFORD) LIMITED,2026-02-26,operating_profit,12576000,"Operating profit £12,576k (EBITDA had been read as £0.2m)"
+04793636,CATALYST HEALTHCARE (ROMFORD) LIMITED,2026-02-26,ebitda,12576000,"Operating profit used; PFI assets are held as financial assets, so there is little depreciation"
+06054499,THALIA WB SPV LIMITED,2026-09-15,turnover,42358000,"Turnover £42,358k (OCR read 43,358)"
+06054499,THALIA WB SPV LIMITED,2026-09-15,turnover_prior,42322000,Prior year
+06054499,THALIA WB SPV LIMITED,2026-09-15,operating_profit,4076000,Year to 2025
+06054499,THALIA WB SPV LIMITED,2026-09-15,ebitda,4076000,Operating profit used (EBITDA had been read as £0.05m)

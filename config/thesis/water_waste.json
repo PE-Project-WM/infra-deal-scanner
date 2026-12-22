@@ -69,7 +69,8 @@
     "Unknown": "Check: ownership not found",
     "Fund-owned project company": "Medium: project company held by infrastructure investors; stakes trade between funds",
     "Recently sold": "Low: changed hands in the last 2 years, unlikely to sell soon",
-    "Council-owned": "Low: owned by local councils, sold only through a council-run sale"
+    "Council-owned": "Low: owned by local councils, sold only through a council-run sale",
+    "Public-sector owned": "Low: owned by a public body, sold only through a government sale"
   },
   "confidence": {
     "_rule": "How far the inputs can be trusted. Shown beside the score, never added to it. Points start from where the figures came from, then move for history, gaps and fit. High at 0.85 or more, Medium at 0.6 or more, otherwise Low.",

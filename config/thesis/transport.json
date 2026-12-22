@@ -69,7 +69,8 @@
     "Unknown": "Check: ownership not found",
     "Fund-owned project company": "Medium: project company held by infrastructure investors; stakes trade between funds",
     "Recently sold": "Low: changed hands in the last 2 years, unlikely to sell soon",
-    "Council-owned": "Low: owned by local councils, sold only through a council-run sale"
+    "Council-owned": "Low: owned by local councils, sold only through a council-run sale",
+    "Public-sector owned": "Low: owned by a public body, sold only through a government sale"
   },
   "confidence": {
     "_rule": "How far the inputs can be trusted. Shown beside the score, never added to it. Points start from where the figures came from, then move for history, gaps and fit. High at 0.85 or more, Medium at 0.6 or more, otherwise Low.",
@@ -110,13 +111,13 @@
       "net_debt_comfort_x": 5.0,
       "visibility_default": 0.8,
       "price_range": {
-        "low": 12.0,
-        "mid": 15.0,
-        "high": 18.0,
-        "why": "Digital price ranges carried over for the first pass; to be set from deals in this sector in the deep pass.",
+        "low": 10.0,
+        "mid": 13.0,
+        "high": 16.0,
+        "why": "Owners of ports, airports, pipelines and terminals. The large UK core assets trade well above the mid-market: IFM's purchase of 63.9% of ABP (Oct 2026) implies about 21x 2025 EBITDA if the reported £10bn is enterprise value; Bristol and Birmingham airport stakes at about 16x (Infralogic, Jun 2025). Smaller regional ports and airports, with more volume risk, sit below: no multiple was disclosed for the ICG purchase of three regional airports (£200m, Aug 2025) or Carlyle's Southend recapitalisation (2024). Transport deep pass, 22 Dec 2026.",
         "sources": [
-          "https://mobileworldlive.com/network-tech/liberty-global-dumps-vodafoneziggo-tower-assets",
-          "https://www.sorainen.com/?p=116246"
+          "https://www.shipuniverse.com/63-9-of-britains-biggest-port-operator-just-changed-hands-follow-the-money/",
+          "https://www.icgam.com/2025/08/04/regional-city-airports-forms-strategic-partnership-with-icg-following-12-years-of-growth-with-rigby-group/"
         ]
       },
       "debt_turns": 5.0,
@@ -136,9 +137,13 @@
       "visibility_default": 0.6,
       "price_range": {
         "low": 6.0,
-        "mid": 7.0,
-        "high": 8.0,
-        "why": "Digital price ranges carried over for the first pass; to be set from deals in this sector in the deep pass."
+        "mid": 7.5,
+        "high": 9.0,
+        "why": "Cargo handling, car parks, terminal and rail maintenance under repeat contracts. No UK multiple was disclosed for the recent deals (Intelli-Park to Palladian £120m, 2023; Britannia Parking to Q-Park, 2024); the range sits between contractors (about 5-7x) and asset owners, as for services platforms in the other sectors. Transport deep pass, 22 Dec 2026.",
+        "sources": [
+          "https://osborneclarke.com/news/osborne-clarke-advises-palladian-ps120m-mbo-intelli-park",
+          "https://www.q-park.co.uk/en-gb/uk-news/britannia-parking-acquisition"
+        ]
       },
       "debt_turns": 3.0,
       "hurdle_irr": 0.2
@@ -156,12 +161,17 @@
       "net_debt_comfort_x": 1.0,
       "visibility_default": 0.35,
       "price_range": {
-        "low": 5.0,
-        "mid": 6.0,
+        "low": 4.5,
+        "mid": 5.5,
         "high": 7.0,
-        "why": "Digital price ranges carried over for the first pass; to be set from deals in this sector in the deep pass."
+        "why": "Rail, road and bridge contractors: listed UK peers at about 5-7x (Kier about 5.7x trailing EBITDA; Balfour Beatty about 6.9x forward); Babcock's loss-making rail business sold for about 0.24x sales (Balfour Beatty, Dec 2026); Octavius' EBITDA margin under 3% (FY24). Transport deep pass, 22 Dec 2026.",
+        "sources": [
+          "https://www.alphaspread.com/security/lse/kie/relative-valuation/ratio/enterprise-value-to-ebitda",
+          "https://www.alphaspread.com/security/lse/bby/relative-valuation/ratio/enterprise-value-to-ebitda",
+          "https://www.constructionenquirer.com/2026/12/09/balfour-beatty-buys-babcocks-rail-business/"
+        ]
       },
-      "debt_turns": 2.5,
+      "debt_turns": 2.0,
       "hurdle_irr": 0.2
     },
     "project_company": {
@@ -309,5 +319,6 @@
       "parking spaces",
       "contract years left"
     ]
-  }
+  },
+  "_price_ranges_set": "Price ranges set from transport deals and listed peers (22 Dec 2026); gaps: no UK mid-market port, airport or car park deal published an EBITDA multiple. Road concessions (DBFO) are project companies, valued by DCF."
 }
