@@ -2,7 +2,7 @@
  "sector": "transport",
  "universe": 989,
  "accounts_read": 849,
- "read_by_ocr": 466,
+ "read_by_ocr": 465,
  "status": {
   "Shortlist": 509,
   "Outside size band": 224,
@@ -14,33 +14,33 @@
  },
  "in_size_band": 625,
  "groups_added": 92,
- "after_sector_call_and_cleaning": 263,
- "profitable_ranked": 188,
+ "after_sector_call_and_cleaning": 261,
+ "profitable_ranked": 186,
  "needs_sector_check": 12,
  "loss_making": 26,
- "realistic_targets": 118,
- "realistic_in_thesis": 18,
+ "realistic_targets": 116,
+ "realistic_in_thesis": 16,
  "by_ownership": {
-  "UK group, owner-managed": 60,
-  "Founder or family-owned": 42,
-  "Foreign-owned subsidiary": 35,
-  "Unknown": 17,
-  "Likely sponsor-owned (check)": 14,
-  "Part of a larger group": 7,
+  "UK group, owner-managed": 58,
+  "Founder or family-owned": 44,
+  "Foreign-owned subsidiary": 38,
+  "Unknown": 14,
+  "Likely sponsor-owned (check)": 12,
   "Council-owned": 6,
+  "Part of a larger group": 6,
   "Employee-owned (EOT)": 3,
+  "Public-sector owned": 2,
   "Sponsor-owned": 2,
-  "Public-sector owned": 1,
   "Recently sold": 1
  },
  "by_type": {
   "contractor": 123,
-  "recurring_services": 30,
   "network_owner": 30,
-  "project_company": 5
+  "recurring_services": 29,
+  "project_company": 4
  },
  "by_segment": {
-  "Building roads": 108,
+  "Building roads": 107,
   "Warehousing and cold storage": 15,
   "Building railways": 12,
   "Airports and air transport services": 10,
@@ -50,15 +50,15 @@
   "Car parks, toll roads and other land transport services": 4,
   "Airport storage": 4,
   "Ports and harbours": 4,
-  "Cargo handling at airports": 3,
   "Pipelines": 3,
+  "Cargo handling at airports": 2,
   "Rail freight": 2,
   "Railway stations": 1
  },
  "confidence": {
-  "Medium": 90,
+  "Medium": 87,
   "Low": 64,
-  "High": 34
+  "High": 35
  },
  "built": "2026-12-22"
 }
