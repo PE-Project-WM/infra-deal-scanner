@@ -55,8 +55,8 @@ grid_heat: 39 owners checked by hand
   "Heat networks and cooling": 2
  },
  "confidence": {
-  "Medium": 19,
-  "High": 19,
+  "High": 20,
+  "Medium": 18,
   "Low": 1
  },
  "built": "2026-12-22"
@@ -68,7 +68,7 @@ grid_heat: 39 owners checked by hand
     4                LEEP ELECTRICITY NETWORKS LIMITED   85.0      network_owner        IN       High                            Medium: sponsor-owned, sale timing depends on hold year
     5            TRANSMISSION CAPITAL SERVICES LIMITED   84.1 recurring_services  ADJACENT     Medium                            Medium: sponsor-owned, sale timing depends on hold year
     6                       PRESTIGE PIPELAYING JV LTD   83.6         contractor  ADJACENT     Medium                                             Medium: owned via a UK holding company
-    7                      ESP UTILITIES GROUP LIMITED   83.2      network_owner        IN     Medium                            Medium: sponsor-owned, sale timing depends on hold year
+    7                      ESP UTILITIES GROUP LIMITED   83.2      network_owner        IN       High                            Medium: sponsor-owned, sale timing depends on hold year
     8 UK POWER NETWORKS SERVICES (CONTRACTING) LIMITED   83.0 recurring_services        IN       High                        Low: UK arm of a foreign group, buyable only as a carve-out
     9           LAST MILE INFRASTRUCTURE GROUP LIMITED   82.2      network_owner        IN       High                      Low: changed hands in the last 2 years, unlikely to sell soon
    10                SINEWAVE ENERGY SOLUTIONS LIMITED   80.4         contractor        IN       High Medium-High: founder-led with a long-held minority investor, so an exit may be due
@@ -141,9 +141,9 @@ water_waste: 75 owners checked by hand
   "Hazardous waste collection": 3
  },
  "confidence": {
-  "Medium": 120,
-  "High": 117,
-  "Low": 108
+  "Medium": 124,
+  "High": 118,
+  "Low": 103
  },
  "built": "2026-12-22"
 }
@@ -151,10 +151,10 @@ water_waste: 75 owners checked by hand
     1                            PH HULL & SONS LIMITED   89.5 recurring_services        IN       High High: privately owned by individuals, direct approach possible
     2                  WASTENOTTS (RECLAMATION) LIMITED   88.4      network_owner        IN       High    Low: UK arm of a foreign group, buyable only as a carve-out
     3                  CLARET CIVIL ENGINEERING LIMITED   85.6         contractor        IN       High    Low: part of a larger UK group, buyable only as a carve-out
-    4                         P A WRIGHT & SONS LIMITED   85.5 recurring_services        IN       High                         Medium: owned via a UK holding company
-    5                        WHITEMOSS LANDFILL LIMITED   85.5      network_owner        IN       High    Low: part of a larger UK group, buyable only as a carve-out
-    6                               R.A. DALTON LIMITED   85.1 recurring_services        IN       High High: privately owned by individuals, direct approach possible
-    7                                   SHARP GROUP LTD   85.1 recurring_services        IN       High                         Medium: owned via a UK holding company
+    4                        WHITEMOSS LANDFILL LIMITED   85.5      network_owner        IN       High    Low: part of a larger UK group, buyable only as a carve-out
+    5                         P A WRIGHT & SONS LIMITED   85.5 recurring_services        IN       High                         Medium: owned via a UK holding company
+    6                                   SHARP GROUP LTD   85.1 recurring_services        IN       High                         Medium: owned via a UK holding company
+    7                               R.A. DALTON LIMITED   85.1 recurring_services        IN       High High: privately owned by individuals, direct approach possible
     8                            ASH GROUP (UK) LIMITED   84.8 recurring_services        IN     Medium                         Medium: owned via a UK holding company
     9                           MCALLISTER BROS LIMITED   84.6         contractor        IN       High    Low: UK arm of a foreign group, buyable only as a carve-out
    10 SOUTH EAST LONDON COMBINED HEAT AND POWER LIMITED   84.2      network_owner        IN       High    Low: part of a larger UK group, buyable only as a carve-out
@@ -172,7 +172,7 @@ transport: figures read by hand for 3 rows
 transport: 5 accounts scaled to 12 months
 transport: 92 groups ranked in place of their trading companies
 History: 506 companies with years read
-transport: 32 owners checked by hand
+transport: 33 owners checked by hand
 {
  "sector": "transport",
  "universe": 989,
@@ -200,12 +200,12 @@ transport: 32 owners checked by hand
   "Founder or family-owned": 44,
   "Foreign-owned subsidiary": 38,
   "Unknown": 14,
-  "Likely sponsor-owned (check)": 12,
+  "Likely sponsor-owned (check)": 11,
   "Council-owned": 6,
   "Part of a larger group": 6,
+  "Sponsor-owned": 3,
   "Employee-owned (EOT)": 3,
   "Public-sector owned": 2,
-  "Sponsor-owned": 2,
   "Recently sold": 1
  },
  "by_type": {
@@ -231,9 +231,9 @@ transport: 32 owners checked by hand
   "Railway stations": 1
  },
  "confidence": {
-  "Medium": 87,
+  "Medium": 85,
   "Low": 64,
-  "High": 35
+  "High": 37
  },
  "built": "2026-12-22"
 }
@@ -264,7 +264,7 @@ social: figures read by hand for 1 rows
 social: 1 accounts scaled to 12 months
 social: 68 groups ranked in place of their trading companies
 History: 202 companies with years read
-social: 87 owners checked by hand
+social: 92 owners checked by hand
 {
  "sector": "social",
  "universe": 618,
@@ -288,12 +288,12 @@ social: 87 owners checked by hand
  "realistic_targets": 71,
  "realistic_in_thesis": 71,
  "by_ownership": {
-  "Fund-owned project company": 57,
+  "Fund-owned project company": 62,
   "Foreign-owned subsidiary": 30,
-  "Likely sponsor-owned (check)": 10,
+  "Likely sponsor-owned (check)": 6,
   "Unknown": 4,
-  "UK group, owner-managed": 4,
   "Part of a larger group": 3,
+  "UK group, owner-managed": 3,
   "Public-sector owned": 1
  },
  "by_type": {
@@ -316,26 +316,26 @@ social: 87 owners checked by hand
   "PFI/PF2: Home Office (HO)": 1
  },
  "confidence": {
-  "Medium": 56,
-  "High": 29,
-  "Low": 24
+  "Medium": 62,
+  "High": 31,
+  "Low": 16
  },
  "built": "2026-12-22"
 }
  rank                                      CompanyName  score   business_type relevance confidence                                                                        accessibility
     1                            FAST HOLDINGS LIMITED   90.6 project_company        IN       High                          Low: part of a larger UK group, buyable only as a carve-out
-    2                                RMPA SERVICES PLC   89.7 project_company        IN       High                              Medium: sponsor-owned, sale timing depends on hold year
+    2                                RMPA SERVICES PLC   89.7 project_company        IN       High Medium: project company held by infrastructure investors; stakes trade between funds
     3                          VEOLIA ES LEEDS LIMITED   88.9 project_company        IN       High                          Low: UK arm of a foreign group, buyable only as a carve-out
-    4       INSPIRED EDUCATION (SOUTH LANARKSHIRE) PLC   88.5 project_company        IN        Low Medium: project company held by infrastructure investors; stakes trade between funds
-    5   HPC KING'S COLLEGE HOSPITAL (HOLDINGS) LIMITED   88.0 project_company        IN     Medium                              Medium: sponsor-owned, sale timing depends on hold year
+    4       INSPIRED EDUCATION (SOUTH LANARKSHIRE) PLC   88.5 project_company        IN     Medium Medium: project company held by infrastructure investors; stakes trade between funds
+    5   HPC KING'S COLLEGE HOSPITAL (HOLDINGS) LIMITED   88.0 project_company        IN     Medium Medium: project company held by infrastructure investors; stakes trade between funds
     6 INSPIRED EDUCATION (EAST DUNBARTONSHIRE) LIMITED   87.8 project_company        IN     Medium Medium: project company held by infrastructure investors; stakes trade between funds
     7        HIGHWAY MANAGEMENT (CITY) HOLDING LIMITED   87.8 project_company        IN     Medium Medium: project company held by infrastructure investors; stakes trade between funds
     8     THE RENFREWSHIRE SCHOOLS PARTNERSHIP LIMITED   86.6 project_company        IN     Medium                                                           Check: ownership not found
-    9  HEALTHCARE SUPPORT (NEWCASTLE) HOLDINGS LIMITED   85.5 project_company        IN        Low                                               Medium: owned via a UK holding company
+    9  HEALTHCARE SUPPORT (NEWCASTLE) HOLDINGS LIMITED   85.5 project_company        IN        Low Medium: project company held by infrastructure investors; stakes trade between funds
    10            CRITERION HEALTHCARE HOLDINGS LIMITED   85.3 project_company        IN     Medium Medium: project company held by infrastructure investors; stakes trade between funds
    11                 EXCHEQUER PARTNERSHIP (NO.2) PLC   85.2 project_company        IN     Medium                                                           Check: ownership not found
    12          SUEZ RECYCLING AND RECOVERY SUFFOLK LTD   85.0 project_company        IN       High                          Low: UK arm of a foreign group, buyable only as a carve-out
-   13                         HEALTH (PEMBURY) LIMITED   84.9 project_company        IN        Low Medium: project company held by infrastructure investors; stakes trade between funds
+   13                         HEALTH (PEMBURY) LIMITED   84.9 project_company        IN     Medium Medium: project company held by infrastructure investors; stakes trade between funds
    14                     EDUCATION 4 AYRSHIRE LIMITED   84.3 project_company        IN     Medium                          Low: part of a larger UK group, buyable only as a carve-out
    15                          ENSIGN HIGHWAYS LIMITED   84.0 project_company        IN       High                          Low: UK arm of a foreign group, buyable only as a carve-out
 # First pass: new sectors (provisional)
