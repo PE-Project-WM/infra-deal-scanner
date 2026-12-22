@@ -2,7 +2,7 @@
  "sector": "social",
  "universe": 618,
  "accounts_read": 536,
- "read_by_ocr": 399,
+ "read_by_ocr": 397,
  "status": {
   "Outside size band": 382,
   "Shortlist": 115,
@@ -18,15 +18,15 @@
  "profitable_ranked": 109,
  "needs_sector_check": 0,
  "loss_making": 11,
- "realistic_targets": 71,
- "realistic_in_thesis": 71,
+ "realistic_targets": 74,
+ "realistic_in_thesis": 74,
  "by_ownership": {
-  "Fund-owned project company": 62,
-  "Foreign-owned subsidiary": 30,
+  "Fund-owned project company": 65,
+  "Foreign-owned subsidiary": 29,
   "Likely sponsor-owned (check)": 6,
-  "Unknown": 4,
-  "Part of a larger group": 3,
+  "Unknown": 3,
   "UK group, owner-managed": 3,
+  "Part of a larger group": 2,
   "Public-sector owned": 1
  },
  "by_type": {
