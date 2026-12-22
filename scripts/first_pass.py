@@ -793,10 +793,16 @@ def exit_signals(since):
         if not os.path.exists(p):
             continue
         R = pd.read_csv(p, dtype={'CompanyNumber': str})
+        # the owner chain is compared with the register chain seen LAST week (register_owners.csv), not with our own
+        # owner text, which is written by hand; a company seen for the first time sets its baseline and gives no signal
+        RO = f'{BASE}/{s}/register_owners.csv'
+        seen = dict(pd.read_csv(RO, dtype=str).fillna('').values) if os.path.exists(RO) else {}
+        now = {}
         for _, r in R.iterrows():
             num = r['CompanyNumber']
             kind, chain, _, _ = own(num)
-            if chain and ' > '.join(chain) != str(r.get('owner_chain') or ''):
+            now[num] = ' > '.join(chain) if chain else ''
+            if num in seen and now[num] and seen[num] and now[num] != seen[num]:
                 out.append({'sector': s, 'CompanyNumber': num, 'CompanyName': r['CompanyName'], 'event': f'owner changed on the register: now {chain[0]}'})
             c = A.get(f'{A.API}/company/{num}/charges', params={'items_per_page': 10})
             for ch in (c.json().get('items', []) if c is not None and c.status_code == 200 else []):
@@ -805,6 +811,8 @@ def exit_signals(since):
                              if re.search(r'\b(LIMITED|LTD|PLC|LLP|L\.?P\.?|BANK|TRUSTEES?|CAPITAL|FUND|S\.?A\.?|N\.?V\.?|AG|GMBH|INC)\b', x.get('name', '').upper())]
                     who = ', '.join(firms) or 'a lender (name not shown)'   # individuals are never named
                     out.append({'sector': s, 'CompanyNumber': num, 'CompanyName': r['CompanyName'], 'event': f'new charge registered in favour of {who}'})
+        seen.update(now)
+        pd.DataFrame(sorted(seen.items()), columns=['CompanyNumber', 'register_chain']).to_csv(RO, index=False)
     print(f'{len(out)} exit signals', flush=True)
     return out
 
@@ -825,9 +833,37 @@ def weekly_note():
         top, ptop = set(R.head(10)['CompanyName']), set(prev.head(10)['CompanyName'])
         lines += [f'## {thesis(s)["sub_sector"]}', '',
                   f'Top 10 entries: {", ".join(sorted(top - ptop)) or "none"}. Exits: {", ".join(sorted(ptop - top)) or "none"}.', '']
+        # only what matters to a buyer: ranked companies that filed or show a signal, newcomers, leavers; the rest is a
+        # count (every event stays in weekly_events.csv)
         ev = E[E['sector'] == s]
-        lines += [f'- {r.CompanyName}: {r.event}' for r in ev.itertuples()] or ['- No new filings or signals.']
-        lines.append('')
+        rank_now = dict(zip(R['CompanyNumber'], R['rank']))
+        rank_was = dict(zip(prev['CompanyNumber'], prev['rank']))
+        def move(n):
+            now, was = int(rank_now[n]), rank_was.get(n)
+            if was is None or pd.isna(was):
+                return f'#{now}, new to the ranking'
+            was = int(was)
+            return f'#{now}, ' + ('unchanged' if now == was else f'up from #{was}' if now < was else f'down from #{was}')
+        mine = ev[ev['CompanyNumber'].isin(rank_now)]
+        filed = mine[mine['event'].str.startswith('new accounts')]
+        signals = mine[~mine['event'].str.startswith('new accounts')]
+        new_in = R[~R['CompanyNumber'].isin(rank_was)] if prev_p else R.iloc[0:0]
+        left = prev[~prev['CompanyNumber'].isin(rank_now)] if prev_p else prev.iloc[0:0]
+        if len(signals):
+            lines += ['**Exit signals (ranked companies)**', ''] + [f'- {r.CompanyName} ({move(r.CompanyNumber)}): {r.event}' for r in signals.itertuples()] + ['']
+        if len(filed):
+            lines += ['**New accounts filed (ranked companies)**', ''] + [f'- {r.CompanyName}: {move(r.CompanyNumber)}' for r in filed.drop_duplicates('CompanyNumber').itertuples()] + ['']
+        if len(new_in):
+            lines += ['**New to the ranking**', ''] + [f'- {r.CompanyName}: #{int(r["rank"])}' for _, r in new_in.iterrows()] + ['']
+        if len(left):
+            lines += ['**Left the ranking**', ''] + [f'- {r.CompanyName} (was #{int(r["rank"])})' for _, r in left.iterrows()] + ['']
+        rest = ev[~ev['CompanyNumber'].isin(rank_now)]
+        if len(rest):
+            nf = int(rest['event'].str.startswith('new accounts').sum())
+            lines += [f'{rest["CompanyNumber"].nunique()} other companies in the list had news ({nf} filings, {len(rest) - nf} register changes); '
+                      'none of them is ranked. Full list: data/sectors/weekly_events.csv.', '']
+        if not (len(mine) or len(new_in) or len(left)):
+            lines += ['No change for ranked companies this week.', '']
         os.makedirs(f'{BASE}/{s}/rankings', exist_ok=True)
         R.to_csv(f'{BASE}/{s}/rankings/ranking_{today}.csv', index=False)
     lines.append('*Signals are reasons to look, not proof. Names of individuals are left out.*')
