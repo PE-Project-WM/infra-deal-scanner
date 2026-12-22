@@ -2,7 +2,7 @@
  "sector": "water_waste",
  "universe": 858,
  "accounts_read": 745,
- "read_by_ocr": 352,
+ "read_by_ocr": 350,
  "status": {
   "Shortlist": 469,
   "Outside size band": 153,
@@ -17,25 +17,27 @@
  "profitable_ranked": 345,
  "needs_sector_check": 0,
  "loss_making": 45,
- "realistic_targets": 224,
- "realistic_in_thesis": 126,
+ "realistic_targets": 221,
+ "realistic_in_thesis": 123,
  "by_ownership": {
-  "UK group, owner-managed": 108,
+  "UK group, owner-managed": 105,
   "Founder or family-owned": 78,
-  "Foreign-owned subsidiary": 67,
-  "Likely sponsor-owned (check)": 36,
-  "Part of a larger group": 32,
-  "Unknown": 17,
+  "Foreign-owned subsidiary": 68,
+  "Part of a larger group": 35,
+  "Likely sponsor-owned (check)": 35,
+  "Unknown": 13,
+  "Council-owned": 3,
   "Employee-owned (EOT)": 3,
-  "Fund-owned project company": 1,
+  "Fund-owned project company": 2,
   "Recently sold": 1,
   "Sponsor-owned": 1,
   "Sponsor-owned, recent entry": 1
  },
  "by_type": {
-  "recurring_services": 158,
-  "network_owner": 112,
-  "contractor": 75
+  "recurring_services": 161,
+  "network_owner": 107,
+  "contractor": 75,
+  "project_company": 2
  },
  "by_segment": {
   "Waste collection": 97,
@@ -50,9 +52,9 @@
   "Hazardous waste collection": 3
  },
  "confidence": {
-  "Medium": 129,
-  "Low": 110,
-  "High": 106
+  "Medium": 121,
+  "High": 116,
+  "Low": 108
  },
  "built": "2026-12-22"
 }

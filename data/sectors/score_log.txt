@@ -79,19 +79,19 @@ grid_heat: 39 owners checked by hand
    15                            HV ENERGY SYSTEMS LTD   76.0         contractor        IN       High                      Low: changed hands in the last 2 years, unlikely to sell soon
 OCR: figures filled for 353 scanned filings; 93 could not be read
 Hand corrections applied to 0 filings
-water_waste: figures read by hand for 4 rows
+water_waste: figures read by hand for 6 rows
 water_waste: 3 accounts scaled to 12 months
 water_waste: 355 sector calls made by hand
-water_waste: figures read by hand for 3 rows
-water_waste: 13 accounts scaled to 12 months
+water_waste: figures read by hand for 4 rows
+water_waste: 12 accounts scaled to 12 months
 water_waste: 122 groups ranked in place of their trading companies
 History: 526 companies with years read
-water_waste: 55 owners checked by hand
+water_waste: 68 owners checked by hand
 {
  "sector": "water_waste",
  "universe": 858,
  "accounts_read": 745,
- "read_by_ocr": 352,
+ "read_by_ocr": 350,
  "status": {
   "Shortlist": 469,
   "Outside size band": 153,
@@ -106,25 +106,27 @@ water_waste: 55 owners checked by hand
  "profitable_ranked": 345,
  "needs_sector_check": 0,
  "loss_making": 45,
- "realistic_targets": 224,
- "realistic_in_thesis": 126,
+ "realistic_targets": 221,
+ "realistic_in_thesis": 123,
  "by_ownership": {
-  "UK group, owner-managed": 108,
+  "UK group, owner-managed": 105,
   "Founder or family-owned": 78,
-  "Foreign-owned subsidiary": 67,
-  "Likely sponsor-owned (check)": 36,
-  "Part of a larger group": 32,
-  "Unknown": 17,
+  "Foreign-owned subsidiary": 68,
+  "Part of a larger group": 35,
+  "Likely sponsor-owned (check)": 35,
+  "Unknown": 13,
+  "Council-owned": 3,
   "Employee-owned (EOT)": 3,
-  "Fund-owned project company": 1,
+  "Fund-owned project company": 2,
   "Recently sold": 1,
   "Sponsor-owned": 1,
   "Sponsor-owned, recent entry": 1
  },
  "by_type": {
-  "recurring_services": 158,
-  "network_owner": 112,
-  "contractor": 75
+  "recurring_services": 161,
+  "network_owner": 107,
+  "contractor": 75,
+  "project_company": 2
  },
  "by_segment": {
   "Waste collection": 97,
@@ -139,28 +141,28 @@ water_waste: 55 owners checked by hand
   "Hazardous waste collection": 3
  },
  "confidence": {
-  "Medium": 129,
-  "Low": 110,
-  "High": 106
+  "Medium": 121,
+  "High": 116,
+  "Low": 108
  },
  "built": "2026-12-22"
 }
  rank                                       CompanyName  score      business_type relevance confidence                                                  accessibility
     1                            PH HULL & SONS LIMITED   89.5 recurring_services        IN       High High: privately owned by individuals, direct approach possible
-    2                        WHITEMOSS LANDFILL LIMITED   89.0 recurring_services        IN       High    Low: part of a larger UK group, buyable only as a carve-out
-    3                  WASTENOTTS (RECLAMATION) LIMITED   88.4      network_owner        IN       High    Low: UK arm of a foreign group, buyable only as a carve-out
-    4                               R.A. DALTON LIMITED   85.8      network_owner        IN       High High: privately owned by individuals, direct approach possible
-    5                  CLARET CIVIL ENGINEERING LIMITED   85.6         contractor        IN       High    Low: part of a larger UK group, buyable only as a carve-out
-    6                         P A WRIGHT & SONS LIMITED   85.5 recurring_services        IN       High                         Medium: owned via a UK holding company
+    2                  WASTENOTTS (RECLAMATION) LIMITED   88.4      network_owner        IN       High    Low: UK arm of a foreign group, buyable only as a carve-out
+    3                  CLARET CIVIL ENGINEERING LIMITED   85.6         contractor        IN       High    Low: part of a larger UK group, buyable only as a carve-out
+    4                         P A WRIGHT & SONS LIMITED   85.5 recurring_services        IN       High                         Medium: owned via a UK holding company
+    5                        WHITEMOSS LANDFILL LIMITED   85.5      network_owner        IN       High    Low: part of a larger UK group, buyable only as a carve-out
+    6                               R.A. DALTON LIMITED   85.1 recurring_services        IN       High High: privately owned by individuals, direct approach possible
     7                                   SHARP GROUP LTD   85.1 recurring_services        IN       High                         Medium: owned via a UK holding company
     8                            ASH GROUP (UK) LIMITED   84.8 recurring_services        IN     Medium                         Medium: owned via a UK holding company
     9                           MCALLISTER BROS LIMITED   84.6         contractor        IN       High    Low: UK arm of a foreign group, buyable only as a carve-out
-   10 SOUTH EAST LONDON COMBINED HEAT AND POWER LIMITED   84.2      network_owner        IN     Medium    Low: part of a larger UK group, buyable only as a carve-out
-   11                DARKE ENGINEERING HOLDINGS LIMITED   84.0         contractor        IN        Low                         Medium: owned via a UK holding company
-   12                               ADRIA GROUP LIMITED   82.6      network_owner  ADJACENT     Medium                         Medium: owned via a UK holding company
-   13                     VALLEY WATER SERVICES LIMITED   81.5         contractor        IN       High High: privately owned by individuals, direct approach possible
-   14                         ALLSTONE HOLDINGS LIMITED   81.5 recurring_services        IN        Low                         Medium: owned via a UK holding company
-   15             ENVA ENGLAND SPECIALIST WASTE LIMITED   81.4      network_owner        IN       High    Low: part of a larger UK group, buyable only as a carve-out
+   10 SOUTH EAST LONDON COMBINED HEAT AND POWER LIMITED   84.2      network_owner        IN       High    Low: part of a larger UK group, buyable only as a carve-out
+   11                DARKE ENGINEERING HOLDINGS LIMITED   84.0         contractor        IN       High                         Medium: owned via a UK holding company
+   12                          H W MARTIN WASTE LIMITED   82.5 recurring_services        IN       High    Low: part of a larger UK group, buyable only as a carve-out
+   13                               ADRIA GROUP LIMITED   82.3 recurring_services  ADJACENT     Medium                         Medium: owned via a UK holding company
+   14                         ALLSTONE HOLDINGS LIMITED   82.0 recurring_services        IN       High                         Medium: owned via a UK holding company
+   15                    ROBERT HOPKINS AND SON LIMITED   81.9 recurring_services        IN       High High: privately owned by individuals, direct approach possible
 OCR: figures filled for 466 scanned filings; 121 could not be read
 Hand corrections applied to 1 filings
 transport: 3 accounts scaled to 12 months
@@ -332,6 +334,6 @@ Built 2026-12-22. Same scoring as digital (method v4) with each sector's setting
 | Sector | Companies under the codes | Accounts read (of which by OCR) | In the £10-250m band | Ranked (profitable, in sector) | Realistic targets | of which IN the thesis | Loss-making | Needs a sector check |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | grid_heat | 2208 | 919 (402) | 551 | 39 | 19 | 10 | 9 | 3 |
-| water_waste | 858 | 745 (352) | 592 | 345 | 224 | 126 | 45 | 0 |
+| water_waste | 858 | 745 (350) | 592 | 345 | 221 | 123 | 45 | 0 |
 | transport | 989 | 849 (466) | 625 | 283 | 192 | 35 | 26 | 0 |
 | social | 618 | 536 (402) | 154 | 112 | 82 | 82 | 11 | 0 |
