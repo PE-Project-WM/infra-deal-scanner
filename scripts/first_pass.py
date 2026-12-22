@@ -307,11 +307,25 @@ def score_sector(sector):
             f.append('turnover growth above 300%')
         if pd.notna(m) and 0 < m < 0.005:
             f.append('EBITDA margin under 0.5% (check scale)')
-        if str(r.get('currency') or 'GBP') != 'GBP':
-            f.append(f"accounts in {r['currency']}")
+        cur = r.get('currency')
+        if isinstance(cur, str) and cur.strip() and cur.strip().upper() not in ('GBP', 'NAN'):   # a blank currency is pounds
+            f.append(f"accounts in {cur}")
         return '; '.join(f)
-    D['data_flags'] = D.apply(flags, axis=1)
-    D['numbers_ok'] = D['data_flags'] == ''
+    # figures checked against the filing by hand: a flag on them (a 70% margin at an interconnector) is real, so it no
+    # longer counts against confidence (same rule as config/flag_checks.csv for digital)
+    hand_checked = set()
+    for f_ in ('checked', 'figures'):
+        pth = f'{ROOT}/config/sectors/{sector}_{f_}.csv'
+        if os.path.exists(pth):
+            hand_checked |= set(pd.read_csv(pth, dtype={'CompanyNumber': str})['CompanyNumber'])
+    def mark(X):
+        X['data_flags'] = X.apply(flags, axis=1)
+        X['numbers_ok'] = X['data_flags'] == ''
+        real = ~X['numbers_ok'] & X['CompanyNumber'].isin(hand_checked)
+        X.loc[real, 'data_flags'] = 'checked, real: ' + X.loc[real, 'data_flags']
+        X.loc[real, 'numbers_ok'] = True
+        return X
+    D = mark(D)
     # ownership on the register, for in-band companies that pass the sector call
     look = D['relevance'].isin(['IN', 'ADJACENT', 'UNSURE'])
     D['ownership'], D['owner_chain'], D['parent_numbers'], D['owner_since'] = 'Unknown', '', '', None
@@ -376,8 +390,7 @@ def score_sector(sector):
                 break
         if new:
             N = pd.DataFrame(list(new.values()))
-            N['data_flags'] = N.apply(flags, axis=1)
-            N['numbers_ok'] = N['data_flags'] == ''
+            N = mark(N)
             D = pd.concat([D[~D['CompanyNumber'].isin(N['CompanyNumber'])], N], ignore_index=True)
         funnel['groups_added'] = len(new)
         print(f'{sector}: {len(new)} groups ranked in place of their trading companies', flush=True)
