@@ -2,54 +2,54 @@
  "sector": "grid_heat",
  "universe": 2208,
  "accounts_read": 919,
- "read_by_ocr": 406,
+ "read_by_ocr": 402,
  "status": {
   "PDF scan (check by hand or OCR later)": 933,
-  "Shortlist": 468,
-  "Outside size band": 367,
+  "Shortlist": 467,
+  "Outside size band": 368,
   "PDF scan, OCR could not read the figures": 197,
   "Digital accounts, turnover not found": 158,
   "In band, EBITDA unknown": 51,
   "Watchlist (loss-making)": 33,
   "No accounts found": 1
  },
- "in_size_band": 552,
+ "in_size_band": 551,
  "groups_added": 15,
- "after_sector_call_and_cleaning": 57,
- "profitable_ranked": 41,
+ "after_sector_call_and_cleaning": 55,
+ "profitable_ranked": 39,
  "needs_sector_check": 3,
  "loss_making": 9,
- "realistic_targets": 21,
- "realistic_in_thesis": 11,
+ "realistic_targets": 19,
+ "realistic_in_thesis": 10,
  "by_ownership": {
   "Founder or family-owned": 9,
   "Part of a larger group": 9,
-  "Likely sponsor-owned (check)": 8,
-  "Foreign-owned subsidiary": 7,
-  "Recently sold": 3,
-  "UK group, owner-managed": 2,
+  "Sponsor-owned": 7,
+  "Foreign-owned subsidiary": 6,
+  "Recently sold": 4,
+  "UK group, owner-managed": 1,
   "Founder-led, minority investor": 1,
   "Sponsor-owned, recent entry": 1,
   "Fund-owned project company": 1
  },
  "by_type": {
-  "contractor": 24,
-  "network_owner": 12,
+  "contractor": 23,
+  "network_owner": 11,
   "project_company": 3,
   "recurring_services": 2
  },
  "by_segment": {
-  "Electrical installation for networks": 12,
   "Building electricity networks": 12,
+  "Electrical installation for networks": 11,
   "Electricity transmission (incl. offshore transmission owners)": 7,
   "Electricity distribution networks": 5,
-  "Gas distribution networks": 3,
+  "Gas distribution networks": 2,
   "Heat networks and cooling": 2
  },
  "confidence": {
-  "Low": 32,
-  "Medium": 5,
-  "High": 4
+  "Medium": 19,
+  "High": 19,
+  "Low": 1
  },
- "built": "2026-12-20"
+ "built": "2026-12-22"
 }
