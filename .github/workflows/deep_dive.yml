@@ -657,7 +657,7 @@ jobs:
         env:
           CH_API_KEY: ${{ secrets.CH_API_KEY }}
         run: |
-          for s in grid_heat water_waste transport social; do
+          for s in $(echo "${{ inputs.sectors || 'grid_heat,water_waste,transport,social' }}" | tr ',' ' '); do
             python scripts/register_check.py data/sectors/$s/ranking_provisional.csv 1000 data/sectors/$s/register_check || true
           done
       - name: Save to this branch
