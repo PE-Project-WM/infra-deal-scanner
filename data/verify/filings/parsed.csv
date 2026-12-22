@@ -1,2 +1,2 @@
-CompanyNumber,filed,made_up_to,format
-04943863,2026-07-02,2026-03-31,pdf
+CompanyNumber,filed,made_up_to,turnover,turnover_prior,period_end,gross_profit,gross_profit_prior,operating_profit,operating_profit_prior,profit_before_tax,profit_before_tax_prior,cash,cash_prior,net_assets,net_assets_prior,depreciation,depreciation_prior,staff_costs,staff_costs_prior,employees,employees_prior,currency,format
+00278815,2026-06-23,2025-12-31,47110418.0,56481159.0,2025-12-31,15385462.0,10678878.0,5000001.0,40057729.0,6818381.0,42610001.0,296715.0,8399.0,55756430.0,50477140.0,4589673.0,10180451.0,13989463.0,12856714.0,310.0,302.0,GBP,ixbrl
