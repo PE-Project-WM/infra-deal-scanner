@@ -99,6 +99,16 @@ contractors 4.5-5.5-7x; road concessions are project companies, valued by DCF). 
 are owned by councils or a government (Manchester Airports Group, Newcastle, Cardiff), so they carry the
 "Council-owned" or "Public-sector owned" label and cannot be bought in an ordinary sale.
 
+Checking the filings changed several leaders' figures, now corrected by hand: a road concession whose operating loss the
+scan had read as a profit; an airport whose EBITDA came from a government rescue grant (ranked before the grant); a port
+whose operating profit included a property revaluation and a land-sale gain (both taken out); an airport ranked on
+operating profit alone (depreciation added back); and two companies whose prior period was 9 months (growth now on a
+12-month basis). Two companies whose results sit inside another group (an airport's car-park company and a group
+service company) are listed as duplicates (`config/sectors/<sector>_duplicates.csv`), and two businesses that are
+winding down (a road concession that ends in 2026 and a ground handler sold to Swissport) are called out. The valuation
+workbook covers the three best realistic targets: Cullen Group (Solent Stevedores), Bridgeway Consulting and Victoria
+Wharves.
+
 ## Social infrastructure: ranked (December 2026)
 
 Social infrastructure is the PFI and PF2 project companies on the HM Treasury list. The deep pass named the owner of
@@ -112,6 +122,12 @@ Project companies are not priced on a multiple of EBITDA. Their equity is valued
 distributions to the end of each contract; listed PFI funds used discount rates of 7.6-9.1% in 2024-26. That needs each
 project's financial model, which the filed accounts do not give, so no per-company valuation is shown. One company,
 Healthcare Support (Newcastle), reports events of default under its loans.
+
+The checks also found: a plc whose latest filing was a half-year interim report (interim accounts are no longer read as
+a year's results, and are held out of the ranking until the annual accounts are read); a prior-year turnover the scan
+misread; and owners that had changed since the register entry used (for example KKR, through John Laing, and InfraRed,
+owned by Sun Life). Each leader has an infrastructure label (contract, inflation linkage, remaining term) and the flags an
+investor should know, such as concessions ending within about three years, qualified audits and lender waivers.
 
 ## Deal history and price benchmarks
 
@@ -145,5 +161,7 @@ when it is a firm.
 - Water and waste, and grid and heat, weights are untested against their own deals (3 matched in each); see above.
 - The code net misses companies registered under other codes, and companies younger than three years or filing small
   accounts.
-- Scanned accounts that OCR cannot read stay unscored.
+- Scanned accounts that OCR cannot read stay unscored. A scan can drop the brackets that mark a loss; the leaders were
+  checked for this, the rest were not.
+- A figure checked by hand counts as checked for the whole row, so a check should cover every figure that was flagged.
 - Information only, never investment advice.

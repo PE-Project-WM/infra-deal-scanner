@@ -4,6 +4,8 @@
     "provisional_sectors": [],
     "ranked_sectors": [
         "water_waste",
-        "grid_heat"
+        "grid_heat",
+        "transport",
+        "social"
     ]
 }
