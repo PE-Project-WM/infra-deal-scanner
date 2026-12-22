@@ -33,7 +33,7 @@ PICKS = {
                  'operating profit £9,795,006 + depreciation £1,583,636 (owned) and £1,463,430 (finance leases); cash £4,821,230; '
                  'bank loans £520,444; finance leases £8,118,157; purchase of fixed assets £3,221,458.',
              note='Group of a farming parent and Wrights of Twycross (wastewater tankering, drainage and biosolids for water companies; '
-                  'United Utilities biosolids contract to Dec 2027). The accounts give no split by activity; Wrights of Twycross alone had '
+                  'Severn Trent biosolids frameworks to April 2031, extendable to 2036, and a United Utilities biosolids transport framework from September 2025). The accounts give no split by activity; Wrights of Twycross alone had '
                   'turnover of £34.9m, so farming is roughly £3m. Customer concentration is mentioned but not quantified.'),
         dict(num='04880888', name='R.A. Dalton', fy='FY Sep 2025', kind='recurring_services',
              rev=19.012, rev_prior=15.075, ebitda=3.424, qoe=0.0, cash=3.479, debt=0.0, da=0.334, capex=0.385,
