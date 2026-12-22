@@ -73,6 +73,17 @@ deals could be matched to companies in the list (most buyers bought companies re
 or too small to file full accounts). Three is too few to show that the scoring picks what buyers actually buy, so the
 water and waste weights are digital's, unchanged and untested for this sector. The test will be rerun as deals are logged.
 
+## Grid and heat: ranked (December 2026)
+
+Grid and heat has had the same deep pass as water and waste: sector calls by hand for every ranked company, figures
+and owners of the ranked companies checked against the filed accounts, the live register check, 12-month scaling, price
+ranges from sector deals, and valuations of the three best realistic targets (all contractors). The deep pass removed
+Uniper UK Gas (sales £4.5m, misread as £44.8m) and moved Field Systems Designs to water and waste (98% of its work is
+for the water industry).
+
+The same limit applies as for water and waste: only 3 of 18 logged grid and heat deals match a ranked company
+(Excalon, HVSS and the Avove group), so its weights are digital's, untested for this sector.
+
 ## Deal history and price benchmarks
 
 `config/deals/<sector>.csv` lists 65 sourced UK deals from 2023 to 2026. Most bought companies are registered under
@@ -100,9 +111,9 @@ when it is a firm.
 
 ## Limits
 
-- Provisional scores (grid and heat, transport, social): automatic figures and sector calls; one wrong figure can move
+- Provisional scores (transport, social): automatic figures and sector calls; one wrong figure can move
   a company far. Below the top 50, water and waste figures are also read automatically.
-- Water and waste weights are untested against its own deals (3 matched); see above.
+- Water and waste, and grid and heat, weights are untested against their own deals (3 matched in each); see above.
 - The code net misses companies registered under other codes, and companies younger than three years or filing small
   accounts.
 - Scanned accounts that OCR cannot read stay unscored.

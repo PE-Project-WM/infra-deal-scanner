@@ -43,7 +43,36 @@ PICKS = {
              note='Aberdeen skips, commercial waste and a transfer station. About £2.0m of sales (12%) were to a company with a common '
                   'director: confirm they are at arm\'s length. Large cash pile (£15m) sits outside a cash-free, debt-free price.'),
     ],
+    'grid_heat': [
+        dict(num='05727574', name='Global Substation Solutions', fy='FY Mar 2025', kind='contractor',
+             rev=17.029, rev_prior=13.094, ebitda=4.774, qoe=0.0, cash=3.296, debt=0.0, da=0.164, capex=0.385,
+             src='Global Substation Solutions Ltd accounts, year to 30 Mar 2025 (filed 30 Apr 2026): turnover £17,028,549 (2024: £13,094,351); '
+                 'operating profit £4,610,437 + depreciation £163,772; cash £3,295,786; no bank debt ("operates without any external funding"), '
+                 'finance leases repaid; tangible additions £384,707; dividends £2,328,000.',
+             note='Founder-owned substation and power-systems engineering contractor for transmission, distribution and generation. '
+                  'The strategic report quotes turnover of £16.3m (+21%), which does not match the income statement (£17.0m, +30%); the '
+                  'prior year was restated. About £316k of subcontracting went to an overseas company owned by the directors.'),
+        dict(num='09112352', name='Avidety', fy='FY Jul 2025', kind='contractor',
+             rev=18.408, rev_prior=16.659, ebitda=3.071, qoe=0.0, cash=2.546, debt=0.575, da=0.365, capex=0.782,
+             src='Avidety Ltd accounts, year to 31 Jul 2025 (filed 30 Apr 2026): turnover £18,407,967 (2024: £16,659,145); '
+                 'operating profit £2,706,889 + depreciation £364,543; cash £2,546,447; finance leases £19,096 plus about £556k owed to the '
+                 'director and family shareholders (treated as debt); purchase of tangible fixed assets £781,863.',
+             note='Founder-owned contractor refurbishing and building overhead and underground electricity distribution networks. The register '
+                  'shows two new controllers from March 2026: confirm the ownership. Trade debtors rose from £2.2m to £3.7m.'),
+        dict(num='12334803', name='Prestige Pipelaying JV', fy='FY Nov 2025', kind='contractor',
+             rev=22.788, rev_prior=20.686, ebitda=4.296, qoe=0.0, cash=1.541, debt=0.986, da=0.327, capex=0.510,
+             src='Prestige Pipelaying JV Ltd accounts, year to 30 Nov 2025 (filed 24 Aug 2026): turnover £22,787,775 (2024: £20,686,212); '
+                 'operating profit £3,968,139 + depreciation £327,484; cash £1,541,111; hire purchase and finance leases £985,553; '
+                 'purchase of tangible fixed assets £509,723; dividends £3,107,201.',
+             note='Joint venture of two founder-owned contractors: gas, water, electricity and heat network installation and reinstatement in '
+                  'the East of England. Revenue comes from a few framework clients (stated, not quantified) and follows Ofgem and Ofwat '
+                  'spending cycles. Dividends (£3.1m) exceeded profit after tax.'),
+    ],
 }[SECTOR]
+LIMITS = {
+    'water_waste': 'Group accounts are used where a UK holding company files them; P A Wright & Sons includes a small farming business that the accounts do not separate.',
+    'grid_heat': 'All three are contractors: their work follows network operators\' regulated spending cycles (Ofgem RIIO, Ofwat AMP), and none discloses its framework terms or order book.',
+}
 
 
 def company(p):
@@ -147,7 +176,7 @@ def build_notes(wb):
         ('Known limits', [
             'Three companies are valued: the best realistic targets in the provisional ranking (in the sector, owned by individuals or a UK holding company, figures confidence High or Medium). Carve-outs and recent buyouts rank higher but are not approachable today.',
             'Forecasts are simple percentage assumptions, not management numbers. No company in the sector publishes a contract book; most contract lengths and inflation terms are not in the accounts.',
-            'Group accounts are used where a UK holding company files them; P A Wright & Sons includes a small farming business that the accounts do not separate.',
+            LIMITS.get(SECTOR, 'Group accounts are used where a UK holding company files them.'),
             'Illustrative analysis from public information only. Not investment advice.']),
         ('Sources', [
             'Companies House: bulk company data, filing history and document APIs, PSC register; each company\'s filed accounts as cited on the Models sheet.',
@@ -168,12 +197,13 @@ if __name__ == '__main__':
     out_path = sys.argv[1] if len(sys.argv) > 1 else f'{REPO}/data/sectors/{SECTOR}/Northing_{SECTOR}_valuation.xlsx'
     wb = Workbook(); wb.remove(wb.active)
     build_shortlist(wb)
-    rs = T['business_types']['recurring_services']['price_range']
+    k0 = PICKS[0]['kind']; rs = T['business_types'][k0]['price_range']; kl = T['business_types'][k0]['label'].lower()
     build_assumptions(wb, overrides={
-        'Default price range: low': (rs['low'], f"Recurring services in {LABEL}: {rs['why']}"),
-        'Default price range: middle': (rs['mid'], 'Middle of the recurring-services range; each company has its own range on the Models sheet.'),
-        'Default price range: high': (rs['high'], 'Top of the recurring-services range.'),
-        'Beta': (1.0, 'Assumption: waste and utility services, less cyclical than general contracting.'),
+        'Default price range: low': (rs['low'], f"{T['business_types'][k0]['label']} in {LABEL}: {rs['why']}"),
+        'Default price range: middle': (rs['mid'], f'Middle of the {kl} range; each company has its own range on the Models sheet.'),
+        'Default price range: high': (rs['high'], f'Top of the {kl} range.'),
+        'Beta': ({'grid_heat': 1.1}.get(SECTOR, 1.0), {'grid_heat': 'Assumption: network contractors, more cyclical than utility services because work follows regulated spending cycles.'}.get(
+            SECTOR, 'Assumption: waste and utility services, less cyclical than general contracting.')),
     })
     out = build_models(wb)
     names = ', '.join(c['name'] for c in part2.COS)

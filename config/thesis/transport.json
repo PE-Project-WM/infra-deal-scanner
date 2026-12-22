@@ -59,6 +59,7 @@
     "Founder or family-owned": "High: privately owned by individuals, direct approach possible",
     "Founder-led, minority investor": "Medium-High: founder-led with a long-held minority investor, so an exit may be due",
     "Likely sponsor-owned (check)": "Medium: sponsor-owned, sale timing depends on hold year",
+    "Sponsor-owned": "Medium: sponsor-owned, sale timing depends on hold year",
     "UK group, owner-managed": "Medium: owned via a UK holding company",
     "Employee-owned (EOT)": "Low: employee-owned, rarely for sale",
     "Foreign parent, founder group": "Low-Medium: UK arm of an overseas founder group, carve-out needed",

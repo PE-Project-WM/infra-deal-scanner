@@ -3,6 +3,7 @@
     "contact_email": null,
     "provisional_sectors": [],
     "ranked_sectors": [
-        "water_waste"
+        "water_waste",
+        "grid_heat"
     ]
 }

@@ -227,12 +227,21 @@ def build(data):
     ranked_names = ['Digital'] + [nm.lower() for k, nm, short, st, subs in SECTORS5[1:] if PROV.get(k) in SITE.get('ranked_sectors', []) and provisional(k) is not None]
     prov_names = [nm for k, nm, short, st, subs in SECTORS5[1:] if PROV.get(k) in SITE.get('provisional_sectors', []) and provisional(k) is not None]
     nxt = next((nm for k, nm, short, st, subs in SECTORS5[1:] if provisional(k) is None and st == 'Next'), None)
-    # 'Digital, and water and waste, are ranked now' (sector names themselves contain 'and')
-    sectors_lead = ('Our analysis across five UK infrastructure sectors. '
-                    + (ranked_names[0] + ' is' if len(ranked_names) == 1 else ', '.join(ranked_names[:-1]) + ', and ' + ranked_names[-1] + ', are')
-                    + ' ranked now'
-                    + (f', and {" and ".join(n.lower() for n in prov_names)} provisionally' if prov_names else '')
-                    + (f'; {nxt.lower()} is next.' if nxt else '.'))
+    plain = {'energy': 'grid and heat', 'water': 'water and waste', 'transport': 'transport', 'social': 'social infrastructure'}
+    rest = [plain.get(k, nm.lower()) for k, nm, short, st, subs in SECTORS5[1:] if provisional(k) is None]
+    # sector names themselves contain 'and', so three or more ranked sectors are listed in brackets
+    if len(ranked_names) >= 3:
+        words = {3: 'Three', 4: 'Four', 5: 'All five'}[len(ranked_names)]
+        sectors_lead = (f'Our analysis across five UK infrastructure sectors. {words} are ranked now ('
+                        + ', '.join([ranked_names[0].lower()] + ranked_names[1:]) + ')'
+                        + (f', and {" and ".join(n.lower() for n in prov_names)} provisionally' if prov_names else '')
+                        + (f'; {nxt.lower()} is next.' if nxt else f'; {" and ".join(rest)} follow.' if rest else '.'))
+    else:   # 'Digital, and water and waste, are ranked now'
+        sectors_lead = ('Our analysis across five UK infrastructure sectors. '
+                        + (ranked_names[0] + ' is' if len(ranked_names) == 1 else ', '.join(ranked_names[:-1]) + ', and ' + ranked_names[-1] + ', are')
+                        + ' ranked now'
+                        + (f', and {" and ".join(n.lower() for n in prov_names)} provisionally' if prov_names else '')
+                        + (f'; {nxt.lower()} is next.' if nxt else '.'))
     later = ''.join(panels)
 
     # ---- method
