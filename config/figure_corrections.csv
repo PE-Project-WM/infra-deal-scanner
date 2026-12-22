@@ -95,3 +95,24 @@ NI620995,GCU (UK) LIMITED,2026-11-11,ebitda_basis,Operating profit + D&A (checke
 02796345,ARELION UK LTD,2026-12-15,operating_profit,315823,P&L
 02796345,ARELION UK LTD,2026-12-15,ebitda,1102336,"Operating profit + depreciation 786,513 (operating profit note)"
 02796345,ARELION UK LTD,2026-12-15,ebitda_basis,Operating profit + D&A (checked against the filing),
+NI612801,OCU NETTWORX LIMITED,2026-01-28,turnover,23907493,"14-month period to 30 Apr 2025 (£27,892,075) scaled to 12 months"
+NI612801,OCU NETTWORX LIMITED,2026-01-28,turnover_prior,16911049,"9-month period to 4 Mar 2024 (£12,683,287) scaled to 12 months"
+NI612801,OCU NETTWORX LIMITED,2026-01-28,operating_profit,2966117,"14-month operating profit £3,460,470 scaled to 12 months"
+NI612801,OCU NETTWORX LIMITED,2026-01-28,ebitda,3091821,"14-month EBITDA £3,607,125 scaled to 12 months (company adjusted EBITDA £3.79m for 14 months)"
+08709631,NETWORK PLANNING SOLUTIONS LTD.,2026-10-29,turnover,14979283,"15-month period to 31 Dec 2025 (£18,724,104) scaled to 12 months; the accounts give annualised turnover of £15.0m"
+08709631,NETWORK PLANNING SOLUTIONS LTD.,2026-10-29,operating_profit,653261,"Operating profit £4,043,193 less the £3,226,617 non-cash bargain purchase gain on buying Complete Technology Group = £816,576 for 15 months, scaled to 12"
+08709631,NETWORK PLANNING SOLUTIONS LTD.,2026-10-29,ebitda,1346332,"EBITDA before purchase gain £1.68m for 15 months (accounts KPI; operating profit before the gain plus depreciation £865,482 and amortisation £857), scaled to 12 months. Includes about £0.6m of gains on asset disposals"
+08709631,NETWORK PLANNING SOLUTIONS LTD.,2026-10-29,ebitda_basis,"EBITDA before the bargain purchase gain, scaled to 12 months (checked against the filing)",
+06472696,4COM NETWORK SERVICES LIMITED,2026-04-12,turnover,61316000,"9-month period to 31 Mar 2025 (£45,987,000) scaled to 12 months"
+06472696,4COM NETWORK SERVICES LIMITED,2026-04-12,turnover_prior,56366000,"Year to 30 Jun 2024 (restated), 12 months"
+06472696,4COM NETWORK SERVICES LIMITED,2026-04-12,operating_profit,6742667,"9-month operating profit £5,057,000 (after £761,000 exceptional items) scaled to 12 months"
+06472696,4COM NETWORK SERVICES LIMITED,2026-04-12,ebitda,6742667,"No depreciation shown in the accounts text: operating profit used, scaled to 12 months"
+05240202,GROUND CONTROL TECHNOLOGIES UK LTD,2026-06-25,turnover,27287077,"13-month period to 31 Dec 2025 (£29,561,000) scaled to 12 months"
+05240202,GROUND CONTROL TECHNOLOGIES UK LTD,2026-06-25,turnover_prior,26514000,"Year to 30 Nov 2024, 12 months"
+05240202,GROUND CONTROL TECHNOLOGIES UK LTD,2026-06-25,operating_profit,1420615,"13-month operating profit £1,539,000 (after £1,033,000 exceptional costs) scaled to 12 months"
+05240202,GROUND CONTROL TECHNOLOGIES UK LTD,2026-06-25,ebitda,1571077,"13-month EBITDA £1,702,000 scaled to 12 months"
+04841830,DIGITAL SPACE GROUP LIMITED,2026-12-15,turnover,32207000,Year to 31 Dec 2025 (accounts filed 15 Dec 2026)
+04841830,DIGITAL SPACE GROUP LIMITED,2026-12-15,turnover_prior,45221000,Year to 31 Dec 2024
+04841830,DIGITAL SPACE GROUP LIMITED,2026-12-15,operating_profit,-28760000,Operating loss after £22.9m of exceptional impairments
+04841830,DIGITAL SPACE GROUP LIMITED,2026-12-15,ebitda,1229000,"Company adjusted EBITDA (before depreciation, amortisation, share-based payments and exceptional items)"
+04841830,DIGITAL SPACE GROUP LIMITED,2026-12-15,ebitda_basis,Company adjusted EBITDA before exceptional items (checked against the filing),

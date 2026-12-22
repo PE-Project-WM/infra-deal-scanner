@@ -153,6 +153,19 @@ for c in ['sales', 'operating_profit', 'profit_before_tax', 'interest', 'capex',
     if c not in H:
         H[c] = pd.NA
     H[c] = pd.to_numeric(H[c], errors='coerce') * H['CompanyNumber'].map(to_gbp)   # accounts in another currency
+# Years corrected by hand (config/history_corrections.csv, in pounds): accounting periods that do not cover 12 months
+# scaled to a 12-month year, and one-off gains taken out, so growth and margins compare like with like
+HC = f'{ROOT}/config/history_corrections.csv'
+if os.path.exists(HC):
+    X = pd.read_csv(HC, dtype={'CompanyNumber': str})
+    n = 0
+    for _, x in X.iterrows():
+        m = (H['CompanyNumber'] == x['CompanyNumber']) & (H['fy'].astype(int) == int(x['fy']))
+        if m.any() and x['field'] in H.columns:
+            H.loc[m, x['field']] = float(x['value'])
+            H.loc[m, 'source'] = H.loc[m, 'source'].astype(str).str.replace(', corrected by hand', '', regex=False) + ', corrected by hand'
+            n += 1
+    print(f'History: {n} figures corrected by hand')
 H['profit'] = H['operating_profit'].fillna(H['profit_before_tax'])
 H['profit_basis'] = H['operating_profit'].notna().map({True: 'Operating profit', False: 'Profit before tax'})
 H['margin'] = H['profit'] / H['sales']
