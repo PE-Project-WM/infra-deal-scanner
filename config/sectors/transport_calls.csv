@@ -18,7 +18,7 @@ CompanyNumber,CompanyName,call,reason,checked_on
 03104203,GTC PIPELINES LIMITED,OUT,"Licensed local gas network operator, not a transport pipeline; candidate for the grid and heat sector (principal activity in the filed accounts)",2026-12-22
 12220433,NY HIGHWAYS LIMITED,ADJACENT,Highway maintenance for North Yorkshire Council (principal activity in the filed accounts),2026-12-22
 03483672,CULLEN GROUP LIMITED,IN,"Stevedoring at the Port of Southampton, including the Western Docks rail terminal (principal activity in the filed accounts)",2026-12-22
-06594223,AVIATION SERVICING COMPANY LTD,ADJACENT,Aviation servicing company coded to air cargo handling; activity not stated (name and SIC code),2026-12-22
+06594223,AVIATION SERVICING COMPANY LTD,OUT,"Bought by Swissport GB in October 2025; accounts prepared on a basis other than going concern (filing, Sep 2026)",2026-12-22
 04984927,DENVERN LIMITED,OUT,"Property rental and self-storage, a property business (principal activity in the filed accounts)",2026-12-22
 08014176,WAVENEY COMMERCIAL PROPERTIES LIMITED,ADJACENT,"Surfacing contractor in East Anglia, with some farming (principal activity in the filed accounts)",2026-12-22
 11441202,PEGGY HOLDCO LIMITED,IN,Parking management (ParkingEye group) (principal activity in the filed accounts),2026-12-22
@@ -82,7 +82,7 @@ NI710899,MCQUILLAN COMPANIES LIMITED,ADJACENT,Civil engineering contractor (indu
 03383212,SYSTRA LIMITED,OUT,Transport engineering consultancy: designs rather than builds or runs infrastructure (principal activity in the filed accounts),2026-12-22
 08036648,PRO RAIL SERVICES LIMITED,IN,Specialist rail contractor (principal activity in the filed accounts),2026-12-22
 SC425653,TECOZAM UNITED KINGDOM LIMITED,ADJACENT,Civil engineering contractor with tunnelling code; transport share not stated (principal activity and SIC code),2026-12-22
-07577183,CONNECT A30/A35 HOLDINGS LIMITED,IN,"Holding company of the A30/A35 road concession (DBFO), treated like a toll road (name and public knowledge)",2026-12-22
+07577183,CONNECT A30/A35 HOLDINGS LIMITED,OUT,"Road concession ending: accounts prepared on a non-going-concern basis as the group will cease trading when the contract ends (filing, Dec 2025)",2026-12-22
 08078973,RINGWAY HOUNSLOW HIGHWAYS LIMITED,ADJACENT,Runs the Hounslow highways maintenance PFI contract (principal activity in the filed accounts),2026-12-22
 04434562,NETWORK RAIL (HIGH SPEED) LIMITED,IN,"Operates, maintains and renews High Speed 1 (principal activity in the filed accounts)",2026-12-22
 03104926,VICTORIA WHARVES LIMITED,IN,Wharf operator handling port cargo (name and SIC code),2026-12-22
