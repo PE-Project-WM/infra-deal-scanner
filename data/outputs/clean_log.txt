@@ -1,6 +1,6 @@
 Universe widened by 2858 companies under the extra industry codes
 OCR: figures filled for 602 scanned filings; 234 could not be read
-Hand corrections applied to 32 filings
+Hand corrections applied to 36 filings
 Candidates to clean: 1308
 status
 Shortlist                  1014
@@ -102,18 +102,18 @@ Companies with a number to check: 41
 1275/1308 | 21.0 min
 1300/1308 | 21.3 min
 1308/1308 | 21.4 min
-Ownership overrides applied: 52
+Ownership overrides applied: 53
 
 ownership
 UK group, owner-managed           286
 Founder or family-owned           278
-Foreign-owned subsidiary          265
+Foreign-owned subsidiary          264
 Likely sponsor-owned (check)      218
 Unknown                           213
 Employee-owned (EOT)               25
 Part of a larger group             10
 Not separable                       7
-Sponsor-owned, recent entry         3
+Sponsor-owned, recent entry         4
 Founder-led, minority investor      2
 Foreign parent, founder group       1
 Duplicates found: 96
@@ -230,10 +230,10 @@ In band, EBITDA unknown     43
 Shortlist going forward, by relevance and ownership:
 ownership  Employee-owned (EOT)  Foreign parent, founder group  Foreign-owned subsidiary  Founder or family-owned  Founder-led, minority investor  Likely sponsor-owned (check)  Part of a larger group  Sponsor-owned, recent entry  UK group, owner-managed  Unknown  All
 relevance                                                                                                                                                                                                                                                                  
-ADJACENT                      1                              0                        27                       21                               1                            16                       5                            1                       15        5   92
+ADJACENT                      1                              0                        26                       21                               1                            16                       5                            2                       15        5   92
 IN                            2                              1                        20                        7                               1                             7                       4                            2                        3        1   48
 UNSURE                        0                              0                         1                        0                               0                             0                       0                            0                        1        0    2
-All                           3                              1                        48                       28                               2                            23                       9                            3                       19        6  142
+All                           3                              1                        47                       28                               2                            23                       9                            4                       19        6  142
 
 PLCs to check are not listed: ['BISTECH GROUP PLC', 'NEW TECHNOLOGY GROUP HOLDINGS PLC']
 Saved candidates_clean.csv and excluded_log.csv to data/outputs

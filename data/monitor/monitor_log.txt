@@ -1,6 +1,11 @@
-Checking for changes since 2026-12-18
-Companies checked: 144 | events: 4 | accounts re-read: 0
+Checking for changes since 2026-09-23
+Companies checked: 144 | events: 60 | accounts re-read: 4
 event
-Charge satisfied    3
-New accounts        1
-1 new filings could not be read: listed in unread_accounts.csv
+Charge satisfied       7
+Director appointed    21
+Director resigned     19
+New accounts           6
+New charge             4
+New owner              2
+Owner left             1
+2 new filings could not be read: listed in unread_accounts.csv

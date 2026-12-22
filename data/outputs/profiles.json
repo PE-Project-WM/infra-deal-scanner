@@ -877,7 +877,7 @@
   ],
   "checks": [
    "Figures were read by OCR and checked against the filing: D&A was misread (revaluation line); corrected to $33.0m from the operating profit note",
-   "The register shows a past insolvency case; the 2025 accounts mention none, so it looks historic: confirm the date on the register before a memo",
+   "Past insolvency is historic and closed: administration from 28 Sep to 12 Nov 2004, then a company voluntary arrangement (CVA) with creditors approved 8 Nov 2004 and completed in Aug 2006 (Companies House insolvency record, checked 22 Dec 2026)",
    "Repeat revenue is estimated from the type of business: get the contract mix, customer concentration and renewal rates"
   ],
   "history": [
@@ -1268,8 +1268,59 @@
    "infra_confidence": "Low"
   }
  },
- "05556360": {
+ "NI612801": {
   "rank": 24,
+  "confidence": "Medium",
+  "confidence_reasons": "figures checked against the filing; two years read; only adjacent to the thesis",
+  "why": [
+   "High margin (13% EBITDA)",
+   "EBITDA of \u00a33.1m, inside the \u00a32\u201315m range buyers target for contractors",
+   "Sales up 41% last year",
+   "Cash of \u00a32.9m and net assets of \u00a35.9m"
+  ],
+  "checks": [
+   "Figures were read by OCR and checked against the filing: Turnover and operating profit match the filing; profit before tax ties to operating profit",
+   "Only adjacent to the investment case: confirm it owns or runs infrastructure",
+   "OCU Group is being sold to TDR Capital (agreed 6 Oct 2026): check completion; OCU Nettworx is a subsidiary of a group well above the size band, so it is excluded as part of a larger group. Its latest accounts cover 14 months to April 2025 and the ones before 9 months: both are scaled to 12 months",
+   "Repeat revenue is read from the accounts, which rarely give renewal rates: get the contract list and renewal history"
+  ],
+  "history": [
+   {
+    "year": 2024,
+    "sales": 16911049.0,
+    "margin": 0.1876961624320289,
+    "basis": "Operating profit"
+   },
+   {
+    "year": 2025,
+    "sales": 23907493.0,
+    "margin": 0.12406641716887672,
+    "basis": "Operating profit"
+   }
+  ],
+  "ebitda": 3091821.0,
+  "interest_cover": null,
+  "revenue_mix": "Turnover note: provision of services; strategic report describes project-by-project work with price risk on projects",
+  "revenue_mix_source": "Ocu Nettworx Limited accounts, latest filing (read 26 Nov 2026)",
+  "capex_share": 0.008403086053384388,
+  "infra_test": {
+   "revenue_type": "merchant",
+   "revenue_type_basis": "described",
+   "contract_length": "under 1 year",
+   "contract_length_basis": "described",
+   "inflation_linkage": "no",
+   "inflation_basis": "described",
+   "infra_tier": "hybrid",
+   "tier_reason": null,
+   "barriers_to_entry": null,
+   "essential_service": null,
+   "evidence": "Project-by-project work with price risk on projects.",
+   "source": "OCU Nettworx accounts (filed Dec 2024), strategic report",
+   "infra_confidence": "Medium"
+  }
+ },
+ "05556360": {
+  "rank": 25,
   "confidence": "High",
   "confidence_reasons": "only adjacent to the thesis",
   "why": [
@@ -1325,7 +1376,7 @@
   }
  },
  "04186486": {
-  "rank": 25,
+  "rank": 26,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing; recurring revenue estimated",
   "why": [
@@ -1385,57 +1436,6 @@
    "evidence": "Not read yet: business-type default",
    "source": "Business type (config/business_type.csv or sector default)",
    "infra_confidence": "Low"
-  }
- },
- "NI612801": {
-  "rank": 26,
-  "confidence": "Medium",
-  "confidence_reasons": "figures checked against the filing; two years read; only adjacent to the thesis",
-  "why": [
-   "High margin (13% EBITDA)",
-   "EBITDA of \u00a33.6m, inside the \u00a32\u201315m range buyers target for contractors",
-   "Sales up 120% last year",
-   "Cash of \u00a32.9m and net assets of \u00a35.9m"
-  ],
-  "checks": [
-   "Figures were read by OCR and checked against the filing: Turnover and operating profit match the filing; profit before tax ties to operating profit",
-   "Only adjacent to the investment case: confirm it owns or runs infrastructure",
-   "OCU Group is being sold to TDR Capital (agreed 6 Oct 2026): check completion; OCU Nettworx is a subsidiary of a group well above the size band, so it is excluded as part of a larger group",
-   "Repeat revenue is read from the accounts, which rarely give renewal rates: get the contract list and renewal history"
-  ],
-  "history": [
-   {
-    "year": 2024,
-    "sales": 12683287.0,
-    "margin": 0.18769613902137514,
-    "basis": "Operating profit"
-   },
-   {
-    "year": 2025,
-    "sales": 27892075.0,
-    "margin": 0.12406642388563777,
-    "basis": "Operating profit"
-   }
-  ],
-  "ebitda": 3607125.0,
-  "interest_cover": null,
-  "revenue_mix": "Turnover note: provision of services; strategic report describes project-by-project work with price risk on projects",
-  "revenue_mix_source": "Ocu Nettworx Limited accounts, latest filing (read 26 Nov 2026)",
-  "capex_share": 0.011204114517001783,
-  "infra_test": {
-   "revenue_type": "merchant",
-   "revenue_type_basis": "described",
-   "contract_length": "under 1 year",
-   "contract_length_basis": "described",
-   "inflation_linkage": "no",
-   "inflation_basis": "described",
-   "infra_tier": "hybrid",
-   "tier_reason": null,
-   "barriers_to_entry": null,
-   "essential_service": null,
-   "evidence": "Project-by-project work with price risk on projects.",
-   "source": "OCU Nettworx accounts (filed Dec 2024), strategic report",
-   "infra_confidence": "Medium"
   }
  },
  "03752620": {
@@ -1563,57 +1563,8 @@
    "infra_confidence": "Low"
   }
  },
- "03271981": {
-  "rank": 29,
-  "confidence": "Low",
-  "confidence_reasons": "figures read by OCR, not yet checked; two years read; only adjacent to the thesis; recurring revenue estimated",
-  "why": [
-   "EBITDA of \u00a33.7m, inside the \u00a33\u201320m range buyers target for network owners",
-   "Sales up 22% last year",
-   "Cash of \u00a312.6m and net assets of \u00a3411.4m"
-  ],
-  "checks": [
-   "Figures were read by OCR from scanned accounts: check every number against the filing",
-   "Only adjacent to the investment case: confirm it owns or runs infrastructure",
-   "Repeat revenue is estimated from the type of business: get the contract mix, customer concentration and renewal rates"
-  ],
-  "history": [
-   {
-    "year": 2024,
-    "sales": 19811000.0,
-    "margin": 0.08404421785876533,
-    "basis": "Operating profit"
-   },
-   {
-    "year": 2025,
-    "sales": 24274000.0,
-    "margin": 0.05178380159841806,
-    "basis": "Operating profit"
-   }
-  ],
-  "ebitda": 3713000.0,
-  "interest_cover": null,
-  "revenue_mix": null,
-  "revenue_mix_source": null,
-  "capex_share": null,
-  "infra_test": {
-   "revenue_type": "mixed",
-   "revenue_type_basis": "inferred",
-   "contract_length": "unknown",
-   "contract_length_basis": "inferred",
-   "inflation_linkage": "unknown",
-   "inflation_basis": "inferred",
-   "infra_tier": "core-plus",
-   "tier_reason": null,
-   "barriers_to_entry": null,
-   "essential_service": null,
-   "evidence": "New to the ranking: business-type default until read",
-   "source": "Business type",
-   "infra_confidence": "Low"
-  }
- },
  "09317188": {
-  "rank": 30,
+  "rank": 29,
   "confidence": "High",
   "confidence_reasons": "only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -1666,6 +1617,55 @@
    "inflation_linkage": "unknown",
    "inflation_basis": "inferred",
    "infra_tier": "hybrid",
+   "tier_reason": null,
+   "barriers_to_entry": null,
+   "essential_service": null,
+   "evidence": "New to the ranking: business-type default until read",
+   "source": "Business type",
+   "infra_confidence": "Low"
+  }
+ },
+ "03271981": {
+  "rank": 30,
+  "confidence": "Low",
+  "confidence_reasons": "figures read by OCR, not yet checked; two years read; only adjacent to the thesis; recurring revenue estimated",
+  "why": [
+   "EBITDA of \u00a33.7m, inside the \u00a33\u201320m range buyers target for network owners",
+   "Sales up 22% last year",
+   "Cash of \u00a312.6m and net assets of \u00a3411.4m"
+  ],
+  "checks": [
+   "Figures were read by OCR from scanned accounts: check every number against the filing",
+   "Only adjacent to the investment case: confirm it owns or runs infrastructure",
+   "Repeat revenue is estimated from the type of business: get the contract mix, customer concentration and renewal rates"
+  ],
+  "history": [
+   {
+    "year": 2024,
+    "sales": 19811000.0,
+    "margin": 0.08404421785876533,
+    "basis": "Operating profit"
+   },
+   {
+    "year": 2025,
+    "sales": 24274000.0,
+    "margin": 0.05178380159841806,
+    "basis": "Operating profit"
+   }
+  ],
+  "ebitda": 3713000.0,
+  "interest_cover": null,
+  "revenue_mix": null,
+  "revenue_mix_source": null,
+  "capex_share": null,
+  "infra_test": {
+   "revenue_type": "mixed",
+   "revenue_type_basis": "inferred",
+   "contract_length": "unknown",
+   "contract_length_basis": "inferred",
+   "inflation_linkage": "unknown",
+   "inflation_basis": "inferred",
+   "infra_tier": "core-plus",
    "tier_reason": null,
    "barriers_to_entry": null,
    "essential_service": null,
@@ -2831,65 +2831,8 @@
    "infra_confidence": "Low"
   }
  },
- "08709631": {
-  "rank": 52,
-  "confidence": "High",
-  "confidence_reasons": "figures checked against the filing",
-  "why": [
-   "Squarely inside the investment case",
-   "EBITDA of \u00a34.9m, inside the \u00a32\u201315m range buyers target for contractors",
-   "Sales up 71% last year"
-  ],
-  "checks": [
-   "Owner not yet confirmed",
-   "Margin moved between -1% and 31% over the years read: find out what drives it",
-   "Figures were read by OCR and checked against the filing: Figures match, but they cover a 15-month period",
-   "Latest accounts cover 15 months (Oct 2024 to Dec 2025), so sales of \u00a318.7m are about \u00a315m a year and the growth figure is overstated; it also bought Complete Technology Group, so results include an acquisition",
-   "Repeat revenue is read from the accounts, which rarely give renewal rates: get the contract list and renewal history"
-  ],
-  "history": [
-   {
-    "year": 2023,
-    "sales": 18563415.0,
-    "margin": 0.30584485667103817,
-    "basis": "Profit before tax"
-   },
-   {
-    "year": 2024,
-    "sales": 10936516.0,
-    "margin": -0.013661114746231799,
-    "basis": "Operating profit"
-   },
-   {
-    "year": 2025,
-    "sales": 18724104.0,
-    "margin": 0.21593519241294537,
-    "basis": "Operating profit"
-   }
-  ],
-  "ebitda": 4908675.0,
-  "interest_cover": null,
-  "revenue_mix": "Strategic report: larger projects for Tier 1 customers under long-term framework agreements; growing owned fibre assets",
-  "revenue_mix_source": "Network Planning Solutions Ltd. accounts, latest filing (read 26 Nov 2026)",
-  "capex_share": 0.0756195990877756,
-  "infra_test": {
-   "revenue_type": "merchant",
-   "revenue_type_basis": "described",
-   "contract_length": "1\u20133 years",
-   "contract_length_basis": "described",
-   "inflation_linkage": "unknown",
-   "inflation_basis": "inferred",
-   "infra_tier": "hybrid",
-   "tier_reason": null,
-   "barriers_to_entry": null,
-   "essential_service": null,
-   "evidence": "Larger projects for Tier 1 customers under long-term framework agreements; growing owned fibre assets.",
-   "source": "NPS accounts (filed Oct 2025), strategic report",
-   "infra_confidence": "Low"
-  }
- },
  "12311887": {
-  "rank": 53,
+  "rank": 52,
   "confidence": "Low",
   "confidence_reasons": "figures read from the accounts text, not yet checked; EBITDA estimated (no D&A found); two years read; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -2939,7 +2882,7 @@
   }
  },
  "06797181": {
-  "rank": 54,
+  "rank": 53,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing; only adjacent to the thesis",
   "why": [
@@ -2995,6 +2938,69 @@
    "essential_service": null,
    "evidence": "Most revenue contractual and recurring.",
    "source": "Bistech accounts (filed Jan 2025), strategic report",
+   "infra_confidence": "Low"
+  }
+ },
+ "06391276": {
+  "rank": 54,
+  "confidence": "High",
+  "confidence_reasons": "figures checked against the filing",
+  "why": [
+   "Squarely inside the investment case",
+   "EBITDA of \u00a33.4m, inside the \u00a32\u201315m range buyers target for contractors",
+   "Cash of \u00a34.9m and net assets of \u00a327.4m",
+   "Owned by individuals, so a direct approach is possible"
+  ],
+  "checks": [
+   "Margin moved between 16% and 35% over the years read: find out what drives it",
+   "Sales fell 15% last year: find out why",
+   "Figures were read by OCR and checked against the filing: Turnover and operating profit match",
+   "Repeat revenue is read from the accounts, which rarely give renewal rates: get the contract list and renewal history"
+  ],
+  "history": [
+   {
+    "year": 2022,
+    "sales": 24409959.0,
+    "margin": 0.33194668618656836,
+    "basis": "Operating profit"
+   },
+   {
+    "year": 2023,
+    "sales": 31510900.0,
+    "margin": 0.34501743841020094,
+    "basis": "Operating profit"
+   },
+   {
+    "year": 2024,
+    "sales": 24452598.0,
+    "margin": 0.31765262734045685,
+    "basis": "Operating profit"
+   },
+   {
+    "year": 2025,
+    "sales": 20831918.0,
+    "margin": 0.15518057434749888,
+    "basis": "Operating profit"
+   }
+  ],
+  "ebitda": 3421827.0,
+  "interest_cover": null,
+  "revenue_mix": "Turnover note: one class, installation and maintenance of fibre-optic cables",
+  "revenue_mix_source": "Centercomms Limited accounts, latest filing (read 26 Nov 2026)",
+  "capex_share": null,
+  "infra_test": {
+   "revenue_type": "merchant",
+   "revenue_type_basis": "described",
+   "contract_length": "under 1 year",
+   "contract_length_basis": "inferred",
+   "inflation_linkage": "unknown",
+   "inflation_basis": "inferred",
+   "infra_tier": "hybrid",
+   "tier_reason": null,
+   "barriers_to_entry": null,
+   "essential_service": null,
+   "evidence": "One class of business: installation and maintenance of fibre-optic cables.",
+   "source": "Centercomms accounts (filed Mar 2025), turnover note",
    "infra_confidence": "Low"
   }
  },
@@ -3061,71 +3067,8 @@
    "infra_confidence": "Low"
   }
  },
- "06391276": {
-  "rank": 56,
-  "confidence": "High",
-  "confidence_reasons": "figures checked against the filing",
-  "why": [
-   "Squarely inside the investment case",
-   "EBITDA of \u00a33.4m, inside the \u00a32\u201315m range buyers target for contractors",
-   "Cash of \u00a34.9m and net assets of \u00a327.4m",
-   "Owned by individuals, so a direct approach is possible"
-  ],
-  "checks": [
-   "Margin moved between 16% and 35% over the years read: find out what drives it",
-   "Sales fell 15% last year: find out why",
-   "Figures were read by OCR and checked against the filing: Turnover and operating profit match",
-   "Repeat revenue is read from the accounts, which rarely give renewal rates: get the contract list and renewal history"
-  ],
-  "history": [
-   {
-    "year": 2022,
-    "sales": 24409959.0,
-    "margin": 0.33194668618656836,
-    "basis": "Operating profit"
-   },
-   {
-    "year": 2023,
-    "sales": 31510900.0,
-    "margin": 0.34501743841020094,
-    "basis": "Operating profit"
-   },
-   {
-    "year": 2024,
-    "sales": 24452598.0,
-    "margin": 0.31765262734045685,
-    "basis": "Operating profit"
-   },
-   {
-    "year": 2025,
-    "sales": 20831918.0,
-    "margin": 0.15518057434749888,
-    "basis": "Operating profit"
-   }
-  ],
-  "ebitda": 3421827.0,
-  "interest_cover": null,
-  "revenue_mix": "Turnover note: one class, installation and maintenance of fibre-optic cables",
-  "revenue_mix_source": "Centercomms Limited accounts, latest filing (read 26 Nov 2026)",
-  "capex_share": null,
-  "infra_test": {
-   "revenue_type": "merchant",
-   "revenue_type_basis": "described",
-   "contract_length": "under 1 year",
-   "contract_length_basis": "inferred",
-   "inflation_linkage": "unknown",
-   "inflation_basis": "inferred",
-   "infra_tier": "hybrid",
-   "tier_reason": null,
-   "barriers_to_entry": null,
-   "essential_service": null,
-   "evidence": "One class of business: installation and maintenance of fibre-optic cables.",
-   "source": "Centercomms accounts (filed Mar 2025), turnover note",
-   "infra_confidence": "Low"
-  }
- },
  "12421328": {
-  "rank": 57,
+  "rank": 56,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing",
   "why": [
@@ -3179,7 +3122,7 @@
   }
  },
  "05954905": {
-  "rank": 58,
+  "rank": 57,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing; only adjacent to the thesis",
   "why": [
@@ -3239,7 +3182,7 @@
   }
  },
  "03368473": {
-  "rank": 59,
+  "rank": 58,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing; two years read; recurring revenue estimated",
   "why": [
@@ -3288,7 +3231,7 @@
   }
  },
  "04544886": {
-  "rank": 60,
+  "rank": 59,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing; only adjacent to the thesis",
   "why": [
@@ -3299,8 +3242,7 @@
    "Probably owned by a private equity fund: check when it bought in",
    "Figures were read from the text of the accounts and checked against the filing: Turnover, operating profit and D&A match the filing text",
    "Only adjacent to the investment case: confirm it owns or runs infrastructure",
-   "A company voluntary arrangement (CVA) with creditors ran from 2005 and was completed in January 2007 (Companies House insolvency record): historic and closed, but ask what caused it",
-   "The register shows a past insolvency case; the latest accounts mention none, so it looks historic: confirm the date on the register before a memo",
+   "Past insolvency is historic and closed: a company voluntary arrangement (CVA) with creditors ran from 2005 and was completed in January 2007 (Companies House insolvency record); ask what caused it",
    "Repeat revenue is read from the accounts, which rarely give renewal rates: get the contract list and renewal history"
   ],
   "history": [
@@ -3344,8 +3286,105 @@
    "infra_confidence": "Low"
   }
  },
- "10174559": {
+ "04170863": {
+  "rank": 60,
+  "confidence": "Low",
+  "confidence_reasons": "figures read by OCR, not yet checked; two years read; only adjacent to the thesis; recurring revenue estimated",
+  "why": [
+   "EBITDA of \u00a33.8m, inside the \u00a32\u201315m range buyers target for recurring-services businesses"
+  ],
+  "checks": [
+   "Figures were read by OCR from scanned accounts: check every number against the filing",
+   "Only adjacent to the investment case: confirm it owns or runs infrastructure",
+   "Repeat revenue is estimated from the type of business: get the contract mix, customer concentration and renewal rates"
+  ],
+  "history": [
+   {
+    "year": 2024,
+    "sales": 40040779.0,
+    "margin": 0.07131060062542739,
+    "basis": "Operating profit"
+   },
+   {
+    "year": 2025,
+    "sales": 45818633.0,
+    "margin": 0.07241047545002052,
+    "basis": "Operating profit"
+   }
+  ],
+  "ebitda": 3792329.0,
+  "interest_cover": null,
+  "revenue_mix": null,
+  "revenue_mix_source": null,
+  "capex_share": null,
+  "infra_test": {
+   "revenue_type": "merchant",
+   "revenue_type_basis": "inferred",
+   "contract_length": "1\u20133 years",
+   "contract_length_basis": "inferred",
+   "inflation_linkage": "unknown",
+   "inflation_basis": "inferred",
+   "infra_tier": "hybrid",
+   "tier_reason": null,
+   "barriers_to_entry": null,
+   "essential_service": null,
+   "evidence": "New to the ranking: business-type default until read",
+   "source": "Business type",
+   "infra_confidence": "Low"
+  }
+ },
+ "09585068": {
   "rank": 61,
+  "confidence": "Medium",
+  "confidence_reasons": "figures checked against the filing; two years read; only adjacent to the thesis",
+  "why": [
+   "EBITDA of \u00a32.2m, inside the \u00a32\u201315m range buyers target for recurring-services businesses",
+   "Sales up 53% last year"
+  ],
+  "checks": [
+   "Owner not yet confirmed",
+   "Sales up 53% in one year: check how much came from acquisitions or one-off contracts",
+   "Figures were read from the text of the accounts and checked against the filing: Turnover and operating profit match; D&A added from the operating profit note",
+   "Only adjacent to the investment case: confirm it owns or runs infrastructure",
+   "Repeat revenue is read from the accounts, which rarely give renewal rates: get the contract list and renewal history"
+  ],
+  "history": [
+   {
+    "year": 2024,
+    "sales": 20880594.0,
+    "margin": 0.13821043596748253,
+    "basis": "Operating profit"
+   },
+   {
+    "year": 2025,
+    "sales": 32022932.0,
+    "margin": 0.06624933656918111,
+    "basis": "Operating profit"
+   }
+  ],
+  "ebitda": 2220943.0,
+  "interest_cover": 282.5273671594087,
+  "revenue_mix": "Strategic report: mission-critical services that generate recurring revenue; mix shifting towards hardware and cloud resale after acquisitions",
+  "revenue_mix_source": "Croft Communications Limited accounts, latest filing (read 26 Nov 2026)",
+  "capex_share": 0.004513546768232957,
+  "infra_test": {
+   "revenue_type": "merchant",
+   "revenue_type_basis": "described",
+   "contract_length": "1\u20133 years",
+   "contract_length_basis": "inferred",
+   "inflation_linkage": "unknown",
+   "inflation_basis": "inferred",
+   "infra_tier": "hybrid",
+   "tier_reason": null,
+   "barriers_to_entry": null,
+   "essential_service": null,
+   "evidence": "Mission-critical services with recurring revenue; mix moving towards hardware and cloud resale.",
+   "source": "Croft accounts (filed Mar 2026), strategic report",
+   "infra_confidence": "Low"
+  }
+ },
+ "10174559": {
+  "rank": 62,
   "confidence": "High",
   "confidence_reasons": "",
   "why": [
@@ -3399,153 +3438,8 @@
    "infra_confidence": "Medium"
   }
  },
- "04170863": {
-  "rank": 62,
-  "confidence": "Low",
-  "confidence_reasons": "figures read by OCR, not yet checked; two years read; only adjacent to the thesis; recurring revenue estimated",
-  "why": [
-   "EBITDA of \u00a33.8m, inside the \u00a32\u201315m range buyers target for recurring-services businesses"
-  ],
-  "checks": [
-   "Figures were read by OCR from scanned accounts: check every number against the filing",
-   "Only adjacent to the investment case: confirm it owns or runs infrastructure",
-   "Repeat revenue is estimated from the type of business: get the contract mix, customer concentration and renewal rates"
-  ],
-  "history": [
-   {
-    "year": 2024,
-    "sales": 40040779.0,
-    "margin": 0.07131060062542739,
-    "basis": "Operating profit"
-   },
-   {
-    "year": 2025,
-    "sales": 45818633.0,
-    "margin": 0.07241047545002052,
-    "basis": "Operating profit"
-   }
-  ],
-  "ebitda": 3792329.0,
-  "interest_cover": null,
-  "revenue_mix": null,
-  "revenue_mix_source": null,
-  "capex_share": null,
-  "infra_test": {
-   "revenue_type": "merchant",
-   "revenue_type_basis": "inferred",
-   "contract_length": "1\u20133 years",
-   "contract_length_basis": "inferred",
-   "inflation_linkage": "unknown",
-   "inflation_basis": "inferred",
-   "infra_tier": "hybrid",
-   "tier_reason": null,
-   "barriers_to_entry": null,
-   "essential_service": null,
-   "evidence": "New to the ranking: business-type default until read",
-   "source": "Business type",
-   "infra_confidence": "Low"
-  }
- },
- "09585068": {
-  "rank": 63,
-  "confidence": "Medium",
-  "confidence_reasons": "figures checked against the filing; two years read; only adjacent to the thesis",
-  "why": [
-   "EBITDA of \u00a32.2m, inside the \u00a32\u201315m range buyers target for recurring-services businesses",
-   "Sales up 53% last year"
-  ],
-  "checks": [
-   "Owner not yet confirmed",
-   "Sales up 53% in one year: check how much came from acquisitions or one-off contracts",
-   "Figures were read from the text of the accounts and checked against the filing: Turnover and operating profit match; D&A added from the operating profit note",
-   "Only adjacent to the investment case: confirm it owns or runs infrastructure",
-   "Repeat revenue is read from the accounts, which rarely give renewal rates: get the contract list and renewal history"
-  ],
-  "history": [
-   {
-    "year": 2024,
-    "sales": 20880594.0,
-    "margin": 0.13821043596748253,
-    "basis": "Operating profit"
-   },
-   {
-    "year": 2025,
-    "sales": 32022932.0,
-    "margin": 0.06624933656918111,
-    "basis": "Operating profit"
-   }
-  ],
-  "ebitda": 2220943.0,
-  "interest_cover": 282.5273671594087,
-  "revenue_mix": "Strategic report: mission-critical services that generate recurring revenue; mix shifting towards hardware and cloud resale after acquisitions",
-  "revenue_mix_source": "Croft Communications Limited accounts, latest filing (read 26 Nov 2026)",
-  "capex_share": 0.004513546768232957,
-  "infra_test": {
-   "revenue_type": "merchant",
-   "revenue_type_basis": "described",
-   "contract_length": "1\u20133 years",
-   "contract_length_basis": "inferred",
-   "inflation_linkage": "unknown",
-   "inflation_basis": "inferred",
-   "infra_tier": "hybrid",
-   "tier_reason": null,
-   "barriers_to_entry": null,
-   "essential_service": null,
-   "evidence": "Mission-critical services with recurring revenue; mix moving towards hardware and cloud resale.",
-   "source": "Croft accounts (filed Mar 2026), strategic report",
-   "infra_confidence": "Low"
-  }
- },
- "03879526": {
-  "rank": 64,
-  "confidence": "Low",
-  "confidence_reasons": "figures read by OCR, not yet checked; two years read; only adjacent to the thesis; recurring revenue estimated",
-  "why": [
-   "Cash of \u00a342.6m and net assets of \u00a340.1m",
-   "A type of business that usually earns repeat revenue (estimated)"
-  ],
-  "checks": [
-   "Figures were read by OCR from scanned accounts: check every number against the filing",
-   "Only adjacent to the investment case: confirm it owns or runs infrastructure",
-   "Repeat revenue is estimated from the type of business: get the contract mix, customer concentration and renewal rates"
-  ],
-  "history": [
-   {
-    "year": 2024,
-    "sales": 101647000.0,
-    "margin": 0.18188436451641465,
-    "basis": "Operating profit"
-   },
-   {
-    "year": 2025,
-    "sales": 94338000.0,
-    "margin": 0.1634336110581102,
-    "basis": "Operating profit"
-   }
-  ],
-  "ebitda": 17015000.0,
-  "interest_cover": null,
-  "revenue_mix": null,
-  "revenue_mix_source": null,
-  "capex_share": null,
-  "infra_test": {
-   "revenue_type": "merchant",
-   "revenue_type_basis": "inferred",
-   "contract_length": "1\u20133 years",
-   "contract_length_basis": "inferred",
-   "inflation_linkage": "unknown",
-   "inflation_basis": "inferred",
-   "infra_tier": "hybrid",
-   "tier_reason": null,
-   "barriers_to_entry": null,
-   "essential_service": null,
-   "evidence": "New to the ranking: business-type default until read",
-   "source": "Business type",
-   "infra_confidence": "Low"
-  }
- },
  "06968249": {
-  "rank": 65,
+  "rank": 63,
   "confidence": "Medium",
   "confidence_reasons": "figures checked against the filing; EBITDA estimated (no D&A found); missing net assets; only adjacent to the thesis",
   "why": [
@@ -3606,8 +3500,56 @@
    "infra_confidence": "Low"
   }
  },
+ "03879526": {
+  "rank": 64,
+  "confidence": "Low",
+  "confidence_reasons": "figures read by OCR, not yet checked; two years read; only adjacent to the thesis; recurring revenue estimated",
+  "why": [
+   "Cash of \u00a342.6m and net assets of \u00a340.1m",
+   "A type of business that usually earns repeat revenue (estimated)"
+  ],
+  "checks": [
+   "Figures were read by OCR from scanned accounts: check every number against the filing",
+   "Only adjacent to the investment case: confirm it owns or runs infrastructure",
+   "Repeat revenue is estimated from the type of business: get the contract mix, customer concentration and renewal rates"
+  ],
+  "history": [
+   {
+    "year": 2024,
+    "sales": 101647000.0,
+    "margin": 0.18188436451641465,
+    "basis": "Operating profit"
+   },
+   {
+    "year": 2025,
+    "sales": 94338000.0,
+    "margin": 0.1634336110581102,
+    "basis": "Operating profit"
+   }
+  ],
+  "ebitda": 17015000.0,
+  "interest_cover": null,
+  "revenue_mix": null,
+  "revenue_mix_source": null,
+  "capex_share": null,
+  "infra_test": {
+   "revenue_type": "merchant",
+   "revenue_type_basis": "inferred",
+   "contract_length": "1\u20133 years",
+   "contract_length_basis": "inferred",
+   "inflation_linkage": "unknown",
+   "inflation_basis": "inferred",
+   "infra_tier": "hybrid",
+   "tier_reason": null,
+   "barriers_to_entry": null,
+   "essential_service": null,
+   "evidence": "New to the ranking: business-type default until read",
+   "source": "Business type",
+   "infra_confidence": "Low"
+  }
+ },
  "10021562": {
-  "rank": 66,
+  "rank": 65,
   "confidence": "Low",
   "confidence_reasons": "figures confirmed by the next filing; EBITDA estimated (no D&A found); two years read; only adjacent to the thesis",
   "why": [
@@ -3653,6 +3595,69 @@
    "essential_service": null,
    "evidence": "Power distribution, civils, fibre connections and EV charging delivered as projects.",
    "source": "Glenelly accounts (filed Dec 2025), strategic report",
+   "infra_confidence": "Low"
+  }
+ },
+ "04213760": {
+  "rank": 66,
+  "confidence": "High",
+  "confidence_reasons": "figures checked against the filing; only adjacent to the thesis",
+  "why": [
+   "EBITDA of \u00a37.7m, inside the \u00a32\u201315m range buyers target for recurring-services businesses",
+   "Sales up 30% a year over 4 years"
+  ],
+  "checks": [
+   "Probably owned by a private equity fund: check when it bought in",
+   "Margin moved between -8% and 9% over the years read: find out what drives it",
+   "Sales up 30% a year: check how much came from acquisitions or one-off contracts",
+   "Figures were read from the text of the accounts: check them against the filing",
+   "Only adjacent to the investment case: confirm it owns or runs infrastructure",
+   "Repeat revenue is read from the accounts, which rarely give renewal rates: get the contract list and renewal history"
+  ],
+  "history": [
+   {
+    "year": 2022,
+    "sales": 38690000.0,
+    "margin": -0.0828896355647454,
+    "basis": "Operating profit"
+   },
+   {
+    "year": 2023,
+    "sales": 58000000.0,
+    "margin": -0.06774137931034482,
+    "basis": "Operating profit"
+   },
+   {
+    "year": 2024,
+    "sales": 92375000.0,
+    "margin": 0.09215696887686062,
+    "basis": "Operating profit"
+   },
+   {
+    "year": 2025,
+    "sales": 85284000.0,
+    "margin": 0.08340368650626143,
+    "basis": "Operating profit"
+   }
+  ],
+  "ebitda": 7653000.0,
+  "interest_cover": 11.148902821316614,
+  "revenue_mix": "Strategic report: contracted and usage-based recurring revenue; after the year end O2 Business said it would end its contracted volumes",
+  "revenue_mix_source": "Babble Cloud Limited accounts, latest filing (read 26 Nov 2026)",
+  "capex_share": 0.007832653252661696,
+  "infra_test": {
+   "revenue_type": "merchant",
+   "revenue_type_basis": "described",
+   "contract_length": "1\u20133 years",
+   "contract_length_basis": "inferred",
+   "inflation_linkage": "partial",
+   "inflation_basis": "public",
+   "infra_tier": "hybrid",
+   "tier_reason": null,
+   "barriers_to_entry": null,
+   "essential_service": null,
+   "evidence": "Contracted and usage-based recurring revenue; O2 Business said it would end its contracted volumes.",
+   "source": "Babble accounts (filed Jun 2026); Ofcom statement on inflation-linked price rises (Jul 2024, in force 17 Jan 2025)",
    "infra_confidence": "Low"
   }
  },
@@ -3715,71 +3720,8 @@
    "infra_confidence": "Low"
   }
  },
- "04213760": {
-  "rank": 68,
-  "confidence": "High",
-  "confidence_reasons": "figures checked against the filing; only adjacent to the thesis",
-  "why": [
-   "EBITDA of \u00a37.7m, inside the \u00a32\u201315m range buyers target for recurring-services businesses",
-   "Sales up 30% a year over 4 years"
-  ],
-  "checks": [
-   "Probably owned by a private equity fund: check when it bought in",
-   "Margin moved between -8% and 9% over the years read: find out what drives it",
-   "Sales up 30% a year: check how much came from acquisitions or one-off contracts",
-   "Figures were read from the text of the accounts: check them against the filing",
-   "Only adjacent to the investment case: confirm it owns or runs infrastructure",
-   "Repeat revenue is read from the accounts, which rarely give renewal rates: get the contract list and renewal history"
-  ],
-  "history": [
-   {
-    "year": 2022,
-    "sales": 38690000.0,
-    "margin": -0.0828896355647454,
-    "basis": "Operating profit"
-   },
-   {
-    "year": 2023,
-    "sales": 58000000.0,
-    "margin": -0.06774137931034482,
-    "basis": "Operating profit"
-   },
-   {
-    "year": 2024,
-    "sales": 92375000.0,
-    "margin": 0.09215696887686062,
-    "basis": "Operating profit"
-   },
-   {
-    "year": 2025,
-    "sales": 85284000.0,
-    "margin": 0.08340368650626143,
-    "basis": "Operating profit"
-   }
-  ],
-  "ebitda": 7653000.0,
-  "interest_cover": 11.148902821316614,
-  "revenue_mix": "Strategic report: contracted and usage-based recurring revenue; after the year end O2 Business said it would end its contracted volumes",
-  "revenue_mix_source": "Babble Cloud Limited accounts, latest filing (read 26 Nov 2026)",
-  "capex_share": 0.007832653252661696,
-  "infra_test": {
-   "revenue_type": "merchant",
-   "revenue_type_basis": "described",
-   "contract_length": "1\u20133 years",
-   "contract_length_basis": "inferred",
-   "inflation_linkage": "partial",
-   "inflation_basis": "public",
-   "infra_tier": "hybrid",
-   "tier_reason": null,
-   "barriers_to_entry": null,
-   "essential_service": null,
-   "evidence": "Contracted and usage-based recurring revenue; O2 Business said it would end its contracted volumes.",
-   "source": "Babble accounts (filed Jun 2026); Ofcom statement on inflation-linked price rises (Jul 2024, in force 17 Jan 2025)",
-   "infra_confidence": "Low"
-  }
- },
  "03188615": {
-  "rank": 69,
+  "rank": 68,
   "confidence": "Medium",
   "confidence_reasons": "figures confirmed by the next filing; missing net assets; recurring revenue estimated",
   "why": [
@@ -3842,7 +3784,7 @@
   }
  },
  "02557464": {
-  "rank": 70,
+  "rank": 69,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing; only adjacent to the thesis",
   "why": [
@@ -3903,7 +3845,7 @@
   }
  },
  "08979990": {
-  "rank": 71,
+  "rank": 70,
   "confidence": "Medium",
   "confidence_reasons": "EBITDA estimated (no D&A found); two years read; recurring revenue estimated",
   "why": [
@@ -3951,7 +3893,7 @@
   }
  },
  "07413288": {
-  "rank": 72,
+  "rank": 71,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing; missing net assets; recurring revenue estimated",
   "why": [
@@ -4015,7 +3957,7 @@
   }
  },
  "06011062": {
-  "rank": 73,
+  "rank": 72,
   "confidence": "High",
   "confidence_reasons": "",
   "why": [
@@ -4069,7 +4011,7 @@
   }
  },
  "NI620995": {
-  "rank": 74,
+  "rank": 73,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing",
   "why": [
@@ -4123,20 +4065,19 @@
   }
  },
  "06472696": {
-  "rank": 75,
+  "rank": 74,
   "confidence": "Medium",
   "confidence_reasons": "figures checked against the filing; EBITDA estimated (no D&A found); only adjacent to the thesis; recurring revenue estimated",
   "why": [
-   "EBITDA of \u00a35.1m, inside the \u00a32\u201315m range buyers target for recurring-services businesses",
-   "Sales up 17% a year over 4 years"
+   "EBITDA of \u00a36.7m, inside the \u00a32\u201315m range buyers target for recurring-services businesses",
+   "Sales up 28% a year over 4 years"
   ],
   "checks": [
    "Margin moved between -1% and 16% over the years read: find out what drives it",
-   "Sales fell 18% last year: find out why",
    "EBITDA is estimated because depreciation is not tagged: confirm from the accounts",
    "Figures were read by OCR and checked against the filing: Turnover and operating profit match, but the accounts cover 9 months (year-end changed to March); D&A not found",
    "Only adjacent to the investment case: confirm it owns or runs infrastructure",
-   "Latest accounts cover 9 months to March 2025 (year-end changed), so sales and profit are understated against a full year",
+   "Latest accounts cover 9 months to March 2025 (year-end changed): sales and profit are scaled to 12 months. Now part of the Virgin Media O2 and Daisy business joint venture",
    "Repeat revenue is estimated from the type of business: get the contract mix, customer concentration and renewal rates"
   ],
   "history": [
@@ -4160,12 +4101,12 @@
    },
    {
     "year": 2025,
-    "sales": 45987000.0,
-    "margin": 0.10996585991693304,
+    "sales": 61316000.0,
+    "margin": 0.10996586535325201,
     "basis": "Operating profit"
    }
   ],
-  "ebitda": 5057000.0,
+  "ebitda": 6742667.0,
   "interest_cover": null,
   "revenue_mix": null,
   "revenue_mix_source": null,
@@ -4187,7 +4128,7 @@
   }
  },
  "02853596": {
-  "rank": 76,
+  "rank": 75,
   "confidence": "High",
   "confidence_reasons": "",
   "why": [
@@ -4242,7 +4183,7 @@
   }
  },
  "08043921": {
-  "rank": 77,
+  "rank": 76,
   "confidence": "Medium",
   "confidence_reasons": "figures checked against the filing; missing cash; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -4301,7 +4242,7 @@
   }
  },
  "02952557": {
-  "rank": 78,
+  "rank": 77,
   "confidence": "Low",
   "confidence_reasons": "figures read by OCR, not yet checked; missing cash; two years read; recurring revenue estimated",
   "why": [
@@ -4348,7 +4289,7 @@
   }
  },
  "05141256": {
-  "rank": 79,
+  "rank": 78,
   "confidence": "Low",
   "confidence_reasons": "figures read by OCR, not yet checked; missing cash; two years read; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -4397,7 +4338,7 @@
   }
  },
  "04546642": {
-  "rank": 80,
+  "rank": 79,
   "confidence": "Low",
   "confidence_reasons": "figures read from the accounts text, not yet checked; two years read; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -4445,7 +4386,7 @@
   }
  },
  "05217343": {
-  "rank": 81,
+  "rank": 80,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing; only adjacent to the thesis",
   "why": [
@@ -4508,7 +4449,7 @@
   }
  },
  "03101568": {
-  "rank": 82,
+  "rank": 81,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing; only adjacent to the thesis",
   "why": [
@@ -4570,7 +4511,7 @@
   }
  },
  "02763306": {
-  "rank": 83,
+  "rank": 82,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing",
   "why": [
@@ -4632,7 +4573,7 @@
   }
  },
  "02657917": {
-  "rank": 84,
+  "rank": 83,
   "confidence": "Low",
   "confidence_reasons": "figures read by OCR, not yet checked; missing net assets; two years read; recurring revenue estimated",
   "why": [
@@ -4679,7 +4620,7 @@
   }
  },
  "02641951": {
-  "rank": 85,
+  "rank": 84,
   "confidence": "Medium",
   "confidence_reasons": "EBITDA estimated (no D&A found); two years read; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -4728,7 +4669,7 @@
   }
  },
  "02665837": {
-  "rank": 86,
+  "rank": 85,
   "confidence": "Medium",
   "confidence_reasons": "figures checked against the filing; missing cash; only adjacent to the thesis",
   "why": [
@@ -4787,69 +4728,8 @@
    "infra_confidence": "Low"
   }
  },
- "05240202": {
-  "rank": 87,
-  "confidence": "High",
-  "confidence_reasons": "figures checked against the filing; only adjacent to the thesis",
-  "why": [
-   "Sales up 27% a year over 4 years"
-  ],
-  "checks": [
-   "Probably owned by a private equity fund: check when it bought in",
-   "Margin moved between -8% and 12% over the years read: find out what drives it",
-   "Figures were read by OCR and checked against the filing: Turnover and operating profit match the filing; profit before tax ties to operating profit",
-   "Only adjacent to the investment case: confirm it owns or runs infrastructure",
-   "Repeat revenue is read from the accounts, which rarely give renewal rates: get the contract list and renewal history"
-  ],
-  "history": [
-   {
-    "year": 2022,
-    "sales": 14302000.0,
-    "margin": -0.07866032722696126,
-    "basis": "Operating profit"
-   },
-   {
-    "year": 2023,
-    "sales": 24892000.0,
-    "margin": 0.015707857946328136,
-    "basis": "Operating profit"
-   },
-   {
-    "year": 2024,
-    "sales": 26514000.0,
-    "margin": 0.11525986271403786,
-    "basis": "Operating profit"
-   },
-   {
-    "year": 2025,
-    "sales": 29561000.0,
-    "margin": 0.05206183823280674,
-    "basis": "Operating profit"
-   }
-  ],
-  "ebitda": 1702000.0,
-  "interest_cover": null,
-  "revenue_mix": "Strategic report: connectivity subscriptions grow with installed devices; hardware sales are a large and lumpier part",
-  "revenue_mix_source": "Ground Control Technologies Uk Ltd accounts, latest filing (read 26 Nov 2026)",
-  "capex_share": null,
-  "infra_test": {
-   "revenue_type": "merchant",
-   "revenue_type_basis": "described",
-   "contract_length": "1\u20133 years",
-   "contract_length_basis": "inferred",
-   "inflation_linkage": "unknown",
-   "inflation_basis": "inferred",
-   "infra_tier": "hybrid",
-   "tier_reason": null,
-   "barriers_to_entry": null,
-   "essential_service": null,
-   "evidence": "Connectivity subscriptions grow with devices installed; hardware sales are large and lumpy.",
-   "source": "Ground Control accounts (filed Nov 2025), strategic report",
-   "infra_confidence": "Low"
-  }
- },
  "SC467509": {
-  "rank": 88,
+  "rank": 86,
   "confidence": "Medium",
   "confidence_reasons": "EBITDA estimated (no D&A found); two years read; recurring revenue estimated",
   "why": [
@@ -4899,7 +4779,7 @@
   }
  },
  "10305880": {
-  "rank": 89,
+  "rank": 87,
   "confidence": "Low",
   "confidence_reasons": "figures read by OCR, not yet checked; two years read; recurring revenue estimated",
   "why": [
@@ -4945,7 +4825,7 @@
   }
  },
  "08682562": {
-  "rank": 90,
+  "rank": 88,
   "confidence": "Low",
   "confidence_reasons": "figures checked against the filing; EBITDA estimated (no D&A found); only one year read; recurring revenue estimated; newer accounts filed 2026-12-20, not yet read: figures are from the previous accounts",
   "why": [
@@ -4987,7 +4867,7 @@
   }
  },
  "04579191": {
-  "rank": 91,
+  "rank": 89,
   "confidence": "Medium",
   "confidence_reasons": "EBITDA estimated (no D&A found); two years read; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -5034,8 +4914,69 @@
    "infra_confidence": "Low"
   }
  },
+ "05240202": {
+  "rank": 90,
+  "confidence": "High",
+  "confidence_reasons": "figures checked against the filing; only adjacent to the thesis",
+  "why": [
+   "Sales up 24% a year over 4 years"
+  ],
+  "checks": [
+   "Probably owned by a private equity fund: check when it bought in",
+   "Margin moved between -8% and 12% over the years read: find out what drives it",
+   "Figures were read by OCR and checked against the filing: Turnover and operating profit match the filing; profit before tax ties to operating profit",
+   "Only adjacent to the investment case: confirm it owns or runs infrastructure",
+   "Repeat revenue is read from the accounts, which rarely give renewal rates: get the contract list and renewal history"
+  ],
+  "history": [
+   {
+    "year": 2022,
+    "sales": 14302000.0,
+    "margin": -0.07866032722696126,
+    "basis": "Operating profit"
+   },
+   {
+    "year": 2023,
+    "sales": 24892000.0,
+    "margin": 0.015707857946328136,
+    "basis": "Operating profit"
+   },
+   {
+    "year": 2024,
+    "sales": 26514000.0,
+    "margin": 0.11525986271403786,
+    "basis": "Operating profit"
+   },
+   {
+    "year": 2025,
+    "sales": 27287077.0,
+    "margin": 0.05206182399089503,
+    "basis": "Operating profit"
+   }
+  ],
+  "ebitda": 1571077.0,
+  "interest_cover": null,
+  "revenue_mix": "Strategic report: connectivity subscriptions grow with installed devices; hardware sales are a large and lumpier part",
+  "revenue_mix_source": "Ground Control Technologies Uk Ltd accounts, latest filing (read 26 Nov 2026)",
+  "capex_share": null,
+  "infra_test": {
+   "revenue_type": "merchant",
+   "revenue_type_basis": "described",
+   "contract_length": "1\u20133 years",
+   "contract_length_basis": "inferred",
+   "inflation_linkage": "unknown",
+   "inflation_basis": "inferred",
+   "infra_tier": "hybrid",
+   "tier_reason": null,
+   "barriers_to_entry": null,
+   "essential_service": null,
+   "evidence": "Connectivity subscriptions grow with devices installed; hardware sales are large and lumpy.",
+   "source": "Ground Control accounts (filed Nov 2025), strategic report",
+   "infra_confidence": "Low"
+  }
+ },
  "01729334": {
-  "rank": 92,
+  "rank": 91,
   "confidence": "Low",
   "confidence_reasons": "figures read from the accounts text, not yet checked; two years read; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -5084,7 +5025,7 @@
   }
  },
  "05208041": {
-  "rank": 93,
+  "rank": 92,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing; converted from USD at 1.32 per \u00a3",
   "why": [
@@ -5165,7 +5106,7 @@
   }
  },
  "03930001": {
-  "rank": 94,
+  "rank": 93,
   "confidence": "Low",
   "confidence_reasons": "figures read from the accounts text, not yet checked; EBITDA estimated (no D&A found); two years read; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -5214,7 +5155,7 @@
   }
  },
  "02776038": {
-  "rank": 95,
+  "rank": 94,
   "confidence": "Low",
   "confidence_reasons": "figures read by OCR, not yet checked; two years read; only adjacent to the thesis; recurring revenue estimated",
   "why": [],
@@ -5259,7 +5200,7 @@
   }
  },
  "13567332": {
-  "rank": 96,
+  "rank": 95,
   "confidence": "Medium",
   "confidence_reasons": "figures confirmed by the next filing; missing net assets; only adjacent to the thesis",
   "why": [
@@ -5318,7 +5259,7 @@
   }
  },
  "09348602": {
-  "rank": 97,
+  "rank": 96,
   "confidence": "Medium",
   "confidence_reasons": "EBITDA estimated (no D&A found); two years read; only adjacent to the thesis; recurring revenue estimated",
   "why": [],
@@ -5363,7 +5304,7 @@
   }
  },
  "03526932": {
-  "rank": 98,
+  "rank": 97,
   "confidence": "Medium",
   "confidence_reasons": "figures checked against the filing; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -5416,7 +5357,7 @@
   }
  },
  "02328219": {
-  "rank": 99,
+  "rank": 98,
   "confidence": "Low",
   "confidence_reasons": "figures read from the accounts text, not yet checked; EBITDA estimated (no D&A found); two years read; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -5465,7 +5406,7 @@
   }
  },
  "06089258": {
-  "rank": 100,
+  "rank": 99,
   "confidence": "High",
   "confidence_reasons": "two years read; recurring revenue estimated",
   "why": [
@@ -5511,7 +5452,7 @@
   }
  },
  "02804354": {
-  "rank": 101,
+  "rank": 100,
   "confidence": "Medium",
   "confidence_reasons": "figures checked against the filing; missing net assets; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -5571,7 +5512,7 @@
   }
  },
  "04560277": {
-  "rank": 102,
+  "rank": 101,
   "confidence": "Medium",
   "confidence_reasons": "figures checked against the filing; missing cash; only adjacent to the thesis",
   "why": [],
@@ -5629,6 +5570,60 @@
    "infra_confidence": "Low"
   }
  },
+ "06521296": {
+  "rank": 102,
+  "confidence": "Medium",
+  "confidence_reasons": "figures checked against the filing; only adjacent to the thesis; recurring revenue estimated",
+  "why": [
+   "Sales up 27% a year over 3 years",
+   "Owned by individuals, so a direct approach is possible"
+  ],
+  "checks": [
+   "Figures were read from the text of the accounts and checked against the filing: Turnover and operating profit match; D&A added from the operating profit note",
+   "Only adjacent to the investment case: confirm it owns or runs infrastructure",
+   "Repeat revenue is estimated from the type of business: get the contract mix, customer concentration and renewal rates"
+  ],
+  "history": [
+   {
+    "year": 2023,
+    "sales": 40740955.0,
+    "margin": 0.0027925462228364554,
+    "basis": "Operating profit"
+   },
+   {
+    "year": 2024,
+    "sales": 57296965.0,
+    "margin": 0.020978737704518906,
+    "basis": "Operating profit"
+   },
+   {
+    "year": 2025,
+    "sales": 65233379.0,
+    "margin": 0.008982916552582688,
+    "basis": "Operating profit"
+   }
+  ],
+  "ebitda": 1131214.0,
+  "interest_cover": null,
+  "revenue_mix": null,
+  "revenue_mix_source": null,
+  "capex_share": null,
+  "infra_test": {
+   "revenue_type": "merchant",
+   "revenue_type_basis": "inferred",
+   "contract_length": "1\u20133 years",
+   "contract_length_basis": "inferred",
+   "inflation_linkage": "unknown",
+   "inflation_basis": "inferred",
+   "infra_tier": "hybrid",
+   "tier_reason": null,
+   "barriers_to_entry": null,
+   "essential_service": null,
+   "evidence": "Not read yet: business-type default",
+   "source": "Business type (config/business_type.csv or sector default)",
+   "infra_confidence": "Low"
+  }
+ },
  "11641366": {
   "rank": 103,
   "confidence": "High",
@@ -5683,62 +5678,8 @@
    "infra_confidence": "Low"
   }
  },
- "06521296": {
-  "rank": 104,
-  "confidence": "Medium",
-  "confidence_reasons": "figures checked against the filing; only adjacent to the thesis; recurring revenue estimated",
-  "why": [
-   "Sales up 27% a year over 3 years",
-   "Owned by individuals, so a direct approach is possible"
-  ],
-  "checks": [
-   "Figures were read from the text of the accounts and checked against the filing: Turnover and operating profit match; D&A added from the operating profit note",
-   "Only adjacent to the investment case: confirm it owns or runs infrastructure",
-   "Repeat revenue is estimated from the type of business: get the contract mix, customer concentration and renewal rates"
-  ],
-  "history": [
-   {
-    "year": 2023,
-    "sales": 40740955.0,
-    "margin": 0.0027925462228364554,
-    "basis": "Operating profit"
-   },
-   {
-    "year": 2024,
-    "sales": 57296965.0,
-    "margin": 0.020978737704518906,
-    "basis": "Operating profit"
-   },
-   {
-    "year": 2025,
-    "sales": 65233379.0,
-    "margin": 0.008982916552582688,
-    "basis": "Operating profit"
-   }
-  ],
-  "ebitda": 1131214.0,
-  "interest_cover": null,
-  "revenue_mix": null,
-  "revenue_mix_source": null,
-  "capex_share": null,
-  "infra_test": {
-   "revenue_type": "merchant",
-   "revenue_type_basis": "inferred",
-   "contract_length": "1\u20133 years",
-   "contract_length_basis": "inferred",
-   "inflation_linkage": "unknown",
-   "inflation_basis": "inferred",
-   "infra_tier": "hybrid",
-   "tier_reason": null,
-   "barriers_to_entry": null,
-   "essential_service": null,
-   "evidence": "Not read yet: business-type default",
-   "source": "Business type (config/business_type.csv or sector default)",
-   "infra_confidence": "Low"
-  }
- },
  "02622534": {
-  "rank": 105,
+  "rank": 104,
   "confidence": "High",
   "confidence_reasons": "two years read; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -5785,7 +5726,7 @@
   }
  },
  "02797895": {
-  "rank": 106,
+  "rank": 105,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing; only adjacent to the thesis",
   "why": [
@@ -5840,7 +5781,7 @@
   }
  },
  "07020016": {
-  "rank": 107,
+  "rank": 106,
   "confidence": "Medium",
   "confidence_reasons": "figures checked against the filing; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -5893,7 +5834,7 @@
   }
  },
  "02652955": {
-  "rank": 108,
+  "rank": 107,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing; only adjacent to the thesis",
   "why": [
@@ -5948,7 +5889,7 @@
   }
  },
  "13315180": {
-  "rank": 109,
+  "rank": 108,
   "confidence": "Medium",
   "confidence_reasons": "EBITDA estimated (no D&A found); two years read; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -5995,7 +5936,7 @@
   }
  },
  "SC646446": {
-  "rank": 110,
+  "rank": 109,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing; only adjacent to the thesis",
   "why": [
@@ -6055,7 +5996,7 @@
   }
  },
  "02338401": {
-  "rank": 111,
+  "rank": 110,
   "confidence": "Low",
   "confidence_reasons": "figures checked against the filing; EBITDA estimated (no D&A found); two years read; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -6104,7 +6045,7 @@
   }
  },
  "05024088": {
-  "rank": 112,
+  "rank": 111,
   "confidence": "High",
   "confidence_reasons": "two years read; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -6150,7 +6091,7 @@
   }
  },
  "13549340": {
-  "rank": 113,
+  "rank": 112,
   "confidence": "Low",
   "confidence_reasons": "figures read by OCR, not yet checked; two years read; recurring revenue estimated",
   "why": [
@@ -6197,7 +6138,7 @@
   }
  },
  "05272339": {
-  "rank": 114,
+  "rank": 113,
   "confidence": "Medium",
   "confidence_reasons": "figures confirmed by the next filing; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -6256,7 +6197,7 @@
   }
  },
  "SC258471": {
-  "rank": 115,
+  "rank": 114,
   "confidence": "Low",
   "confidence_reasons": "figures read by OCR, not yet checked; missing net assets; two years read; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -6304,7 +6245,7 @@
   }
  },
  "01763970": {
-  "rank": 116,
+  "rank": 115,
   "confidence": "Medium",
   "confidence_reasons": "figures checked against the filing; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -6359,6 +6300,62 @@
    "essential_service": null,
    "evidence": "Not read yet: business-type default",
    "source": "Business type (config/business_type.csv or sector default)",
+   "infra_confidence": "Low"
+  }
+ },
+ "08709631": {
+  "rank": 116,
+  "confidence": "High",
+  "confidence_reasons": "figures checked against the filing",
+  "why": [
+   "Squarely inside the investment case",
+   "Sales up 37% last year"
+  ],
+  "checks": [
+   "Owner not yet confirmed",
+   "Margin moved between -1% and 31% over the years read: find out what drives it",
+   "Figures were read by OCR and checked against the filing: Figures match, but they cover a 15-month period",
+   "Latest accounts cover 15 months (Oct 2024 to Dec 2025): sales and profit are scaled to 12 months (about \u00a315.0m of sales). Profit includes a \u00a33.2m non-cash gain on buying Complete Technology Group for a nominal sum, taken out of EBITDA, and about \u00a30.6m of gains on asset disposals. The 2023 sales figure (\u00a318.6m, read once) is unconfirmed",
+   "Repeat revenue is read from the accounts, which rarely give renewal rates: get the contract list and renewal history"
+  ],
+  "history": [
+   {
+    "year": 2023,
+    "sales": 18563415.0,
+    "margin": 0.30584485667103817,
+    "basis": "Profit before tax"
+   },
+   {
+    "year": 2024,
+    "sales": 10936516.0,
+    "margin": -0.013661114746231799,
+    "basis": "Operating profit"
+   },
+   {
+    "year": 2025,
+    "sales": 14979283.0,
+    "margin": 0.04361096589202567,
+    "basis": "Operating profit"
+   }
+  ],
+  "ebitda": 1346332.0,
+  "interest_cover": null,
+  "revenue_mix": "Strategic report: larger projects for Tier 1 customers under long-term framework agreements; growing owned fibre assets",
+  "revenue_mix_source": "Network Planning Solutions Ltd. accounts, latest filing (read 26 Nov 2026)",
+  "capex_share": 0.0756195990877756,
+  "infra_test": {
+   "revenue_type": "merchant",
+   "revenue_type_basis": "described",
+   "contract_length": "1\u20133 years",
+   "contract_length_basis": "described",
+   "inflation_linkage": "unknown",
+   "inflation_basis": "inferred",
+   "infra_tier": "hybrid",
+   "tier_reason": null,
+   "barriers_to_entry": null,
+   "essential_service": null,
+   "evidence": "Larger projects for Tier 1 customers under long-term framework agreements; growing owned fibre assets.",
+   "source": "NPS accounts (filed Oct 2025), strategic report",
    "infra_confidence": "Low"
   }
  },
@@ -7308,8 +7305,10 @@
    "A type of business that usually earns repeat revenue (estimated)"
   ],
   "checks": [
+   "Bought by a private equity fund in 2016: unlikely to be sold for a few years",
    "Figures were read by OCR from scanned accounts: check every number against the filing",
    "Only adjacent to the investment case: confirm it owns or runs infrastructure",
+   "Lender-led restructuring completed 13 Oct 2026: \u00a335.0m of senior debt swapped for shares, so Kartesia (the senior lender) now owns the group; \u00a34.6m of debt left, repayable Dec 2027 to Oct 2028. Year to Dec 2025: revenue down 29% to \u00a332.2m, adjusted EBITDA \u00a31.2m, \u00a322.9m of impairments, net liabilities \u00a344.6m",
    "Repeat revenue is estimated from the type of business: get the contract mix, customer concentration and renewal rates"
   ],
   "history": [

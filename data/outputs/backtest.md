@@ -4,10 +4,10 @@ Sample: 152 in-band companies with positive EBITDA; 13 were bought in 2023-2026,
 
 | Weighting | AUC, all deals | AUC, private equity | 90% range (private equity) |
 |---|---|---|---|
-| v3.1 (previous: no growth) | 0.45 | 0.49 | 0.28-0.69 |
-| v4 (adopted) | 0.55 | 0.59 | 0.38-0.80 |
-| growth-heavy (test) | 0.61 | 0.65 | 0.43-0.85 |
-| equal (test) | 0.56 | 0.60 | 0.38-0.80 |
+| v3.1 (previous: no growth) | 0.45 | 0.49 | 0.29-0.70 |
+| v4 (adopted) | 0.56 | 0.60 | 0.39-0.80 |
+| growth-heavy (test) | 0.61 | 0.65 | 0.44-0.85 |
+| equal (test) | 0.56 | 0.60 | 0.38-0.81 |
 
 | Criterion on its own | AUC, all deals | AUC, private equity |
 |---|---|---|
@@ -26,11 +26,11 @@ Labels from rules only (business type plus contract terms found in the accounts 
 |---|---|---|---|
 | revenue_type on its own | 0.45 | 0.48 | 0.40-0.62 |
 | contract_length on its own | 0.45 | 0.43 | 0.28-0.57 |
-| v4 + revenue type (10 pts) | 0.54 | 0.58 | 0.37-0.79 |
-| v4 + contract length (10 pts) | 0.54 | 0.58 | 0.37-0.78 |
-| v4 + both (10 pts each) | 0.53 | 0.57 | 0.36-0.77 |
+| v4 + revenue type (10 pts) | 0.54 | 0.59 | 0.38-0.79 |
+| v4 + contract length (10 pts) | 0.55 | 0.59 | 0.38-0.78 |
+| v4 + both (10 pts each) | 0.53 | 0.58 | 0.37-0.77 |
 
-Best combination: v4 + revenue type (10 pts) at 0.58 against v4 at 0.59. It does not clearly beat v4, so no weight change is proposed. With 7 private equity deals the 90% ranges overlap heavily; keep the labels as information only.
+Best combination: v4 + revenue type (10 pts) at 0.59 against v4 at 0.60. It does not clearly beat v4, so no weight change is proposed. With 7 private equity deals the 90% ranges overlap heavily; keep the labels as information only.
 
 AUC is the chance a bought company scores above one that was not: 0.5 is chance, 1.0 is perfect.
 Caveats: few deals, so the ranges are wide; some accounts are from after the deal; trade buyers buy for their own reasons.
