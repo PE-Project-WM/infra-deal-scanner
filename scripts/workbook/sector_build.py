@@ -15,7 +15,7 @@ from part2 import *   # formatting helpers (font, title, header_row, BOX, colour
 SECTOR = os.environ['SECTOR']
 T = json.load(open(f'{REPO}/config/thesis/{SECTOR}.json'))
 R = pd.read_csv(f'{REPO}/data/sectors/{SECTOR}/ranking_provisional.csv', dtype={'CompanyNumber': str})
-LABEL = {'water_waste': 'water and waste', 'grid_heat': 'grid and heat'}.get(SECTOR, SECTOR)
+LABEL = {'water_waste': 'water and waste', 'grid_heat': 'grid and heat', 'transport': 'transport', 'social': 'social infrastructure'}.get(SECTOR, SECTOR)
 
 # The three best realistic targets (IN the sector, accessibility High or Medium, confidence High or Medium), with
 # figures read by hand from each company's latest accounts. £m.
@@ -69,10 +69,41 @@ PICKS = {
                   'the East of England. Revenue comes from a few framework clients (stated, not quantified) and follows Ofgem and Ofwat '
                   'spending cycles. Dividends (£3.1m) exceeded profit after tax.'),
     ],
+    'transport': [
+        dict(num='03483672', name='Cullen Group (Solent Stevedores)', fy='FY Dec 2025', kind='recurring_services',
+             rev=61.959, rev_prior=56.364, ebitda=7.967, qoe=0.0, cash=7.545, debt=6.782, da=2.568, capex=3.213,
+             src='Cullen Group Ltd group accounts, year to 31 Dec 2025 (filed 23 Sep 2026): turnover £61,958,826 (2024: £56,364,091); '
+                 'operating profit £5,398,942 + depreciation £2,528,674 and amortisation £38,947; cash £7,544,588; creditors due after '
+                 'more than one year £5,517,700 (bank loans and finance leases) plus an estimated £1.26m due within one year (the year\'s '
+                 'finance-lease payments; the notes splitting it were not in the pages read); purchase of tangible fixed assets £3,213,176; '
+                 'dividends £1,250,000.',
+             note='Owner-managed stevedoring and port-services group trading as Solent Stevedores at the Port of Southampton (bulks, '
+                  'fresh produce, cruise vessel support and the Western Docks rail terminal). It works on land and quays it does not own: '
+                  'operating lease charges were £12.6m in the year, so a buyer would look at lease-adjusted debt. Loans of £0.58m were '
+                  'made to directors in the year.'),
+        dict(num='03478909', name='Bridgeway Consulting', fy='FY Dec 2025', kind='contractor',
+             rev=50.272, rev_prior=47.103, ebitda=11.561, qoe=0.0, cash=6.514, debt=0.0, da=0.564, capex=0.246,
+             src='Bridgeway Consulting Ltd accounts, year to 31 Dec 2025 (filed 28 Sep 2026): turnover £50,271,793 (2024: £47,102,505); '
+                 'operating profit £10,996,961 + depreciation and other fixed asset costs £563,905; cash £6,514,065; no borrowings shown; '
+                 'purchase of tangible fixed assets £246,198; dividends £8,000,000 (2024: £8,000,000).',
+             note='Owner-managed rail engineering business working track-side for Network Rail and major contractors. Operating profit '
+                  'doubled in the year (2024: £5.4m) as less profitable work was replaced with riskier, more profitable work; at the 2024 '
+                  'level EBITDA was £6.0m, so the value range is sensitive to whether this margin holds. R&D costs net of the expenditure '
+                  'credit were £280k.'),
+        dict(num='03104926', name='Victoria Wharves', fy='FY Jun 2025', kind='recurring_services',
+             rev=13.674, rev_prior=14.216, ebitda=2.029, qoe=0.0, cash=0.091, debt=0.0, da=0.222, capex=0.576,
+             src='Victoria Wharves Ltd accounts, year to 30 Jun 2025 (filed 11 Mar 2026): turnover £13,674k (prior 9-month period £10,662k, '
+                 '£14,216k scaled to 12 months); operating profit £1,807k + depreciation £222k; cash £91k; no borrowings; tangible additions '
+                 '£576k; amounts owed by group companies £23,975k (excluded: assumed settled with the seller on a sale); dividends £5.0m.',
+             note='Family-owned general cargo port operator at Cattedown, Plymouth, with shipping agency and road haulage. The board\'s own '
+                  'EBITDA after adding back group management charges is £2.43m; the statutory £2.03m is used here. Cash is swept to the group, '
+                  'so the company holds almost none; the port land may sit elsewhere in the group.'),
+    ],
 }[SECTOR]
 LIMITS = {
     'water_waste': 'Group accounts are used where a UK holding company files them; P A Wright & Sons includes a small farming business that the accounts do not separate.',
     'grid_heat': 'All three are contractors: their work follows network operators\' regulated spending cycles (Ofgem RIIO, Ofwat AMP), and none discloses its framework terms or order book.',
+    'transport': 'None of the three owns its port or rail asset: Cullen and Victoria Wharves operate on land and quays held by others, and Bridgeway\'s work follows Network Rail\'s spending periods. Cullen\'s current debt is estimated, and Victoria Wharves\' group balances are excluded.',
 }
 
 
@@ -203,7 +234,8 @@ if __name__ == '__main__':
         'Default price range: low': (rs['low'], f"{T['business_types'][k0]['label']} in {LABEL}: {rs['why']}"),
         'Default price range: middle': (rs['mid'], f'Middle of the {kl} range; each company has its own range on the Models sheet.'),
         'Default price range: high': (rs['high'], f'Top of the {kl} range.'),
-        'Beta': ({'grid_heat': 1.1}.get(SECTOR, 1.0), {'grid_heat': 'Assumption: network contractors, more cyclical than utility services because work follows regulated spending cycles.'}.get(
+        'Beta': ({'grid_heat': 1.1, 'transport': 1.1}.get(SECTOR, 1.0), {'grid_heat': 'Assumption: network contractors, more cyclical than utility services because work follows regulated spending cycles.',
+                 'transport': 'Assumption: port services and a rail contractor, tied to trade volumes and Network Rail spending periods.'}.get(
             SECTOR, 'Assumption: waste and utility services, less cyclical than general contracting.')),
     })
     out = build_models(wb)

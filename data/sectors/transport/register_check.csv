@@ -1,282 +1,284 @@
 rank,CompanyName,CompanyNumber,flags,status,period_start,period_end,period_months,latest_accounts_filed,controllers
 1,SWIETELSKY CONSTRUCTION COMPANY LTD,05279323,,active,2025-04-01,2026-03-31,12.0,2026-08-20,1 individual(s)
-2,STOP START TRANSPORT LIMITED,13763831,,active,2025-01-01,2025-12-31,12.0,2026-09-21,Storskogen Uk Limited
-3,CONNOR CONSTRUCTION (SOUTH WEST) LIMITED,06566309,newer accounts filed 2026-12-16 than the ones ranked (2026-02-12),active,2025-04-01,2026-03-31,12.0,2026-12-16,1 individual(s)
-4,RORCON LTD,03581715,,active,2024-07-01,2025-06-30,12.0,2026-03-20,Rorcon Group Ltd; 1 individual(s)
-5,JOHN DOHERTY HOLDINGS LIMITED,06279909,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-08-01,2025-07-31,12.0,2026-04-27,1 individual(s)
-6,NY HIGHWAYS LIMITED,12220433,,active,2025-04-01,2026-03-31,12.0,2026-12-02,The North Yorkshire Council
-7,DENVERN LIMITED,04984927,,active,2025-01-01,2025-12-31,12.0,2026-09-23,1 individual(s)
-8,AIRTECH ADVANCED MATERIALS UK LTD,03153600,,active,2025-01-01,2025-12-31,12.0,2026-09-28,Airtech International Inc
-9,S&JD ROBERTSON NORTH AIR LIMITED,SC051614,,active,2025-01-01,2025-12-31,12.0,2026-06-29,Bp International Limited
-10,C.R. REYNOLDS LIMITED,01772107,,active,2024-10-01,2025-09-30,12.0,2026-06-30,1 individual(s)
-11,T. H. MOORE (CONTRACTS) LTD,NI030516,,active,2025-01-01,2025-12-31,12.0,2026-09-23,Crh (Uk) Limited
-12,HAZELL AND JEFFERIES (TARMAC) LIMITED,04480588,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-11-01,2025-10-31,12.0,2026-07-10,1 individual(s)
-13,GILL GROUP LIMITED,07168669,,active,2025-04-01,2026-03-31,12.0,2026-12-10,1 individual(s)
-14,CENTAR SURFACING LTD,07884717,,active,2025-01-01,2025-12-31,12.0,2026-06-10,2 individual(s)
-15,UK STORAGE COMPANY (SW) LIMITED,05314946,,active,2025-04-01,2026-03-31,12.0,2026-10-07,1 individual(s)
-16,CLDN PORTS KILLINGHOLME LIMITED,00278815,,active,2025-01-01,2025-12-31,12.0,2026-06-23,Cldn Ports Humber Limited
-17,EDWARDS TRANSPORT (SHROPSHIRE) LIMITED,05007490,,active,2024-04-01,2025-03-31,12.0,2025-12-17,1 individual(s)
-18,BEAVER BRIDGES LIMITED,09733378,,active,2025-04-01,2026-03-31,12.0,2026-09-14,Maximum Effort Holdings Ltd
-19,HUYTON ASPHALT CIVILS LTD,09734578,,active,2024-04-01,2025-03-31,12.0,2025-12-23,2 individual(s)
-20,YABSLEY HOLDINGS LIMITED,05233380,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-04-01,2025-03-31,12.0,2025-12-31,1 individual(s)
-21,ROAD MAINTENANCE SERVICES LIMITED,02185404,,active,2025-01-01,2025-12-31,12.0,2026-06-29,Road Maintenance Services (Holdings) Ltd
-22,GEORGE COX LIMITED,09670128,,active,2024-10-01,2025-09-30,12.0,2026-03-31,1 individual(s)
-23,STEDER GROUP (UK) LIMITED,SC514277,,active,2025-01-01,2025-12-31,12.0,2026-04-08,Neele-Vat Sg Holding B.V.
-24,STOTTS GROUP LIMITED,10277125,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2025-01-01,2025-12-31,12.0,2026-09-22,1 individual(s)
-25,SACYR UK LIMITED,11031255,,active,2025-01-01,2025-12-31,12.0,2026-04-03,"Sacyr, S.A."
-26,PRO RAIL SERVICES LIMITED,08036648,,active,2024-05-01,2025-04-30,12.0,2026-01-30,Pro Rail Holdings Limited
-27,TECOZAM UNITED KINGDOM LIMITED,SC425653,,active,2025-01-01,2025-12-31,12.0,2026-07-09,no-individual-or-entity-with-signficant-control
-28,WILLIAMS SHIPPING HOLDINGS LIMITED,00376891,"confirmation statement overdue; we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2025-01-01,2025-12-31,12.0,2026-08-06,1 individual(s)
-29,VICTORIA WHARVES LIMITED,03104926,,active,2024-07-01,2025-06-30,12.0,2026-03-11,Victoria Group Holdings Limited; 2 individual(s)
-30,POLARKOLD DISTRIBUTION LIMITED,03044098,,active,2025-01-01,2025-12-31,12.0,2026-09-30,1 individual(s)
-31,PHOENIX SURFACING LIMITED,02577303,,active,2025-04-01,2026-03-31,12.0,2026-11-04,Breedon Trading Limited
-32,S & R CONSTRUCTION LIMITED,03653041,,active,2024-11-01,2025-10-31,12.0,2026-07-16,1 individual(s)
-33,CENTRUM INTERNATIONAL LIMITED,13177348,,active,2024-01-01,2024-12-31,12.0,2026-01-21,1 individual(s)
-34,HUYTON ASPHALT LIMITED,01012629,,active,2024-04-01,2025-03-31,12.0,2025-12-22,1 individual(s)
-35,ROBERTS TRAVEL GROUP LIMITED,08002100,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2025-04-01,2026-03-31,12.0,2026-12-09,1 individual(s)
-36,ENSCO 1330 LIMITED,11877576,,active,2024-04-01,2025-03-31,12.0,2025-12-31,Enstco 22 Limited
-37,BEAR SCOTLAND LIMITED,SC206139,,active,2025-01-01,2025-12-31,12.0,2026-09-28,Jacobs U.K. Limited; Vinci Construction Holding Limited; Breedon Facilities Management Limited
-38,BCD LOGISTICS LTD,08951921,,active,2024-07-01,2025-06-30,12.0,2026-03-27,Qubic Trustees Ltd
-39,GALAMAST LIMITED,02645178,,active,2024-10-01,2025-09-30,12.0,2026-06-25,1 individual(s)
-40,LAGAN SPECIALIST INFRASTRUCTURE GROUP LIMITED,NI685615,"we say ""Likely sponsor-owned (check)"", but the register shows only individuals in control (check the chain above them)",active,2024-04-01,2025-03-31,12.0,2025-12-19,1 individual(s)
-41,A. W. BAXTER LIMITED,02722423,,active,2024-07-01,2025-06-30,12.0,2026-03-31,2 individual(s)
-42,JONES BROS RUTHIN CO LIMITED,00983339,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2025-04-01,2026-03-31,12.0,2026-10-23,1 individual(s)
-43,MULTIPAVE (NW) LIMITED,06143226,"latest accounts cover 18 months (2024-04-01 to 2025-09-30): turnover and profit are not a 12-month year, so growth and size need scaling",active,2024-04-01,2025-09-30,18.0,2026-06-22,2 individual(s)
-44,JOHN G. RUSSELL (TRANSPORT) LIMITED,SC021189,,active,2024-04-01,2025-03-31,12.0,2025-12-22,1 individual(s)
-45,TECHJOINT LIMITED,08107671,,active,2024-03-01,2025-02-28,12.0,2026-03-09,1 individual(s)
-46,TRANSLINK EXPRESS LOGISTICS LTD,02144296,newer accounts filed 2026-12-17 than the ones ranked (2025-12-22),active,2025-04-01,2026-03-31,12.0,2026-12-17,3 individual(s)
-47,DOWHIGH LIMITED,01210665,newer accounts filed 2026-12-16 than the ones ranked (2025-12-29),active,2025-06-01,2026-05-31,12.0,2026-12-16,2 individual(s)
-48,CH INVESTMENT HOLDING LIMITED,12197007,"we say ""Likely sponsor-owned (check)"", but the register shows only individuals in control (check the chain above them)",active,2024-10-01,2025-09-30,12.0,2026-08-11,2 individual(s)
-49,SPEDITION SERVICES LIMITED,02569484,,active,2025-04-01,2026-03-31,12.0,2026-07-13,1 individual(s)
-50,UNIVERSAL CONTAINER SERVICES (HOLDINGS) LTD,10535033,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2025-01-01,2025-12-31,12.0,2026-09-10,1 individual(s)
-51,POD-TRAK (HOLDINGS) LIMITED,08120374,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-09-01,2025-08-31,12.0,2026-05-29,2 individual(s)
-52,AMEY RAIL LIMITED,02995531,,active,2025-01-01,2025-12-31,12.0,2026-07-08,Amey Limited
-53,NWT GROUP LIMITED,11600532,,active,2025-01-01,2025-12-31,12.0,2026-09-29,no-individual-or-entity-with-signficant-control
-54,HUTTON & CO (SHIPS CHANDLERS) LIMITED,03959614,,active,2025-01-01,2025-12-31,12.0,2026-08-25,Hutton Ship Chandlers Holdings Limited
-55,A E YATES LIMITED,00415632,,active,2024-09-01,2025-08-31,12.0,2026-04-23,A E Yates (Eot) Limited
-56,K ROUSE CIVIL ENGINEERS LIMITED,03289662,,active,2025-01-01,2025-12-31,12.0,2026-09-17,1 individual(s)
-57,SIMARCO HOLDINGS LIMITED,08675505,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2025-01-01,2025-12-31,12.0,2026-05-19,3 individual(s)
-58,MCCANN HOLDINGS LIMITED,15809090,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2025-01-01,2025-12-31,12.0,2026-08-05,1 individual(s)
-59,CUSTOMS CLEARANCE LIMITED,03719890,,active,2025-01-01,2025-12-31,12.0,2026-09-17,Linehaul Express Limited
-60,JOHNSON BROS (TOURS) LIMITED,02921086,,active,2024-09-01,2025-08-31,12.0,2026-05-28,2 individual(s)
-61,E T M CONSTRUCTION & RECYCLING HOLDINGS LIMITED,07527398,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-11-01,2025-10-31,12.0,2026-07-30,4 individual(s)
-62,ALLAERO LIMITED,02326932,,active,2025-04-01,2026-03-31,12.0,2026-08-11,2 individual(s)
-63,UNITMOVEMENTS LIMITED,03341918,,active,2024-04-01,2025-03-31,12.0,2025-12-21,Tough Limited
-64,CARDIFF INTERNATIONAL AIRPORT LIMITED,02076096,,active,2024-04-01,2025-03-31,12.0,2025-11-25,Wgc Holdco
-65,VIA EAST MIDLANDS LIMITED,09903246,,active,2025-04-01,2026-03-31,12.0,2026-08-27,Nottinghamshire County Council
-66,GLL (HOLDINGS) LTD,SC636916,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2025-04-01,2026-03-31,12.0,2026-07-17,2 individual(s)
-67,ATD CIVILS & GROUNDWORKS LTD,11672805,1 charge(s) created since 2026-06-21,active,2024-12-01,2025-11-30,12.0,2026-10-23,no-individual-or-entity-with-signficant-control
-68,NEW WILLINGTON LIMITED,11425152,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2025-01-01,2025-12-31,12.0,2026-06-29,2 individual(s)
-69,FERNS GROUP LIMITED,09415041,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-06-01,2025-05-31,12.0,2026-02-26,3 individual(s)
-70,MARLBOROUGH HIGHWAYS GROUP LIMITED,08479092,"latest accounts cover 15 months (2024-01-01 to 2025-03-31): turnover and profit are not a 12-month year, so growth and size need scaling",active,2024-01-01,2025-03-31,15.0,2025-11-25,1 individual(s)
-71,SAFEROAD UK LTD,05697518,,active,2025-01-01,2025-12-31,12.0,2026-07-29,Saferoad Holding As
-72,UTILITY SUPPORT SOLUTIONS LIMITED,07661510,,active,2024-01-01,2024-12-31,12.0,2025-09-30,1 individual(s)
-73,ADMAN GROUP LIMITED,NI644789,,active,2024-06-01,2025-05-31,12.0,2026-02-12,no-individual-or-entity-with-signficant-control
-74,DIRECTSCALE LIMITED,03727552,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2025-01-01,2025-12-31,12.0,2026-09-23,1 individual(s)
-75,CHANTACRE LIMITED,01590744,,active,2024-04-01,2025-03-31,12.0,2026-03-31,2 individual(s)
-76,KITCHEN CIVILS LIMITED,08689898,,active,2024-10-01,2025-09-30,12.0,2026-06-24,1 individual(s)
-77,ABM AVIATION UK LIMITED,04900961,,active,2024-11-01,2025-10-31,12.0,2026-06-08,Abm International (Holdings) Limited
-78,LONDON CITY BOND LIMITED,02246348,,active,2024-10-01,2025-09-30,12.0,2026-05-05,2 individual(s)
-79,PORTICO HOLDINGS LIMITED,16087414,"latest accounts cover 16 months (2024-11-18 to 2026-03-31): turnover and profit are not a 12-month year, so growth and size need scaling",active,2024-11-18,2026-03-31,16.4,2026-12-16,Portsmouth City Council
-80,CONTRACTA CONSTRUCTION UK LIMITED,10385106,,active,2025-01-01,2025-12-31,12.0,2026-09-30,2 individual(s)
-81,P C HOWARD (HOLDINGS) LIMITED,00496076,,active,2025-04-01,2026-03-31,12.0,2026-11-13,1 individual(s)
-82,STILLER HOLDINGS LTD,12465612,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2025-01-01,2025-12-31,12.0,2026-08-18,1 individual(s)
-83,SEACON GROUP LIMITED,04221248,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-10-01,2025-09-30,12.0,2026-04-24,1 individual(s)
-84,HOUNSLOW HIGHWAYS INVESTMENT LIMITED,08113663,,active,2025-01-01,2025-12-31,12.0,2026-09-02,Biif Holdco Iii Limited
-85,STS MARINE SOLUTIONS (UK) LIMITED,01815855,,active,2025-01-01,2025-12-31,12.0,2026-06-25,1 individual(s)
-86,INDEPENDENT WATER NETWORKS LIMITED,05776438,,active,2025-01-01,2025-12-31,12.0,2026-09-21,Inexus Group (Holdings) Limited
-87,GH LONDON GROUND HANDLING SERVICES LIMITED,08080734,,active,2025-01-01,2025-12-31,12.0,2026-11-10,Gh Italia Spa; Gpz Investments Ltd
-88,MOVIANTO UK LIMITED,01243938,,active,2025-01-01,2025-12-31,12.0,2026-09-22,Healthcare Services Group Limited
-89,BRITISH PIPELINE AGENCY LIMITED,01228157,,active,2025-01-01,2025-12-31,12.0,2026-08-13,Shell U.K. Limited; Bp Oil Uk Limited
-90,MIKEN HOLDINGS LIMITED,12913199,,active,2025-04-01,2026-03-31,12.0,2026-08-26,Walton Trustees Limited
-91,KILKERN LTD,07340764,,active,2024-07-01,2025-06-30,12.0,2026-03-25,1 individual(s)
-92,ESP UTILITIES GROUP LIMITED,02612105,,active,2025-01-01,2025-12-31,12.0,2026-09-16,Zoom Gas Pipelines Limited
-93,EAST MIDLANDS INTERNATIONAL AIRPORT LIMITED,02078271,,active,2025-04-01,2026-03-31,12.0,2026-10-07,East Midlands Airport Nottingham Derby Leicester Ltd
-94,THOMAS BOW LIMITED,04503934,,active,2025-04-01,2026-03-31,12.0,2026-08-18,Breedon Trading Limited
-95,FOX BROTHERS HOLDINGS LIMITED,14452190,,active,2024-09-01,2025-08-31,12.0,2026-08-31,no-individual-or-entity-with-signficant-control
-96,INTER-EURO INVESTMENT HOLDINGS LIMITED,14834799,,active,2025-01-01,2025-12-31,12.0,2026-09-28,3 individual(s)
-97,DNATA LIMITED,03091040,,active,2025-04-01,2026-03-31,12.0,2026-11-03,Dnata Aviation Services Limited
-98,ASCENDAL GROUP LIMITED,11249843,,active,2024-01-01,2024-12-31,12.0,2025-09-30,1 individual(s)
-99,CLARKSON PORT SERVICES LIMITED,04513470,,active,2025-01-01,2025-12-31,12.0,2026-10-05,Genchem Holdings Limited
-100,K C GROUP SHIPPING LIMITED,SC110547,,active,2025-01-01,2025-12-31,12.0,2026-09-24,1 individual(s)
-101,D.A. CANT LTD.,03509861,,active,2024-03-01,2025-02-28,12.0,2025-11-19,Gun Hill 1 Limited
-102,PORR UK LTD,09488478,,active,2025-01-01,2025-12-31,12.0,2026-03-17,Porr  Ag
-103,MAG AIRPORT LIMITED,11748654,,active,2025-04-01,2026-03-31,12.0,2026-10-07,Manchester Airport Group Finance Limited
-104,ROCKSTONE SURFACING GROUP HOLDINGS LIMITED,15815164,"latest accounts cover 14 months (2024-07-02 to 2025-08-31): turnover and profit are not a 12-month year, so growth and size need scaling; we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-07-02,2025-08-31,14.0,2026-08-12,2 individual(s)
-105,MURRILL HOLDINGS LIMITED,09396901,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-10-01,2025-09-30,12.0,2026-05-29,2 individual(s)
-106,GGK CONTRACTS (SCOTLAND) LIMITED,SC354801,,active,2024-07-01,2025-06-30,12.0,2026-04-24,1 individual(s)
-107,AVIATION SERVICING COMPANY LTD,06594223,,active,2025-01-01,2025-12-31,12.0,2026-09-02,Swissport Gb Limited
-108,PORT OF TILBURY LONDON LIMITED,02659118,,active,2025-01-01,2025-12-31,12.0,2026-07-05,International Transport Limited
-109,SMJ CROWN LIMITED,08191387,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-04-01,2025-03-31,12.0,2025-11-12,1 individual(s)
-110,SOUTHAMPTON CONTAINER TERMINALS LIMITED,01960484,,active,2025-01-01,2025-12-31,12.0,2026-07-22,The Peninsular And Oriental Steam Navigation Company
-111,HUMBERSIDE INTERNATIONAL AIRPORT LIMITED,02175309,,active,2025-01-01,2025-12-31,12.0,2026-08-27,Bristow Aviation Holdings Limited; Bristow Helicopters Limited
-112,MULTIMODAL LOGISTICS LIMITED,04199202,,active,2025-01-01,2025-12-31,12.0,2026-03-06,China Shipping (Europe) Holding Gmbh
-113,LORCLON LIMITED,05779626,,active,2025-04-01,2026-03-31,12.0,2026-11-18,1 individual(s)
-114,UCH HOLDINGS LIMITED,12737524,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-05-01,2025-04-30,12.0,2026-05-04,5 individual(s)
-115,LA KATTENHORN & PARTNERS (HOLDINGS) LIMITED,04067748,"we say ""Likely sponsor-owned (check)"", but the register shows only individuals in control (check the chain above them)",active,2025-05-01,2026-04-30,12.0,2026-11-19,2 individual(s)
-116,RHENUS WAREHOUSING SOLUTIONS LTD,02516107,,active,2025-01-01,2025-12-31,12.0,2026-09-23,Rhenus Beteiligungen International Gmbh
-117,NATIONWIDE ENGINEERING LTD,07613794,,active,2023-10-01,2024-09-30,12.0,2025-10-31,Nationwide Engineering Group Ltd
-118,CULLEN GROUP LIMITED,03483672,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2025-01-01,2025-12-31,12.0,2026-09-23,2 individual(s)
-119,PENTLAND AVIATION FUELLING SERVICES LIMITED,02544586,,active,2025-01-01,2025-12-31,12.0,2026-09-25,Bp P.L.C.; Kuwait Petroleum International Aviation Company (U.K.) Limited; Bp International Limited
-120,WORLDWIDE FLIGHT SERVICES LIMITED,03887506,,active,2024-04-01,2025-03-31,12.0,2025-12-21,no-individual-or-entity-with-signficant-control
-121,NIAL GROUP LIMITED,05959081,,active,2025-01-01,2025-12-31,12.0,2026-09-29,Site Uk Spv Limited; Newcastle Airport Local Authority Holding Company Limited
-122,STOLTHAVEN DAGENHAM LIMITED,08119909,,active,2024-12-01,2025-11-30,12.0,2026-10-12,Stolt-Nielsen M. S. Ltd
-123,ERNEST V. WADDINGTON LIMITED,00463959,,active,2024-04-01,2025-03-31,12.0,2025-12-22,2 individual(s)
-124,DANAHER & WALSH GROUP LIMITED,03957969,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-04-01,2025-03-31,12.0,2025-12-17,1 individual(s)
-125,EXOLUM PIPELINE SYSTEM LTD,09497223,,active,2025-01-01,2025-12-31,12.0,2026-07-26,Exolum International Uk Limited
-126,FERGUSON TRANSPORT (SPEAN BRIDGE) LIMITED,SC156545,,active,2024-05-01,2025-04-30,12.0,2026-02-03,4 individual(s)
-127,BUSINESS MOVES GROUP LIMITED,04927047,,active,2024-11-01,2025-10-31,12.0,2026-03-25,Hartley Sas Ltd; 2 individual(s)
-128,Q.K. (HOLDINGS) LIMITED,01860327,,active,2024-01-01,2024-12-31,12.0,2025-08-01,Rowanstone Limited; Alpinecove Limited
-129,MANCHESTER AIRPORT CAR PARK (1) LIMITED,11877526,,active,2025-04-01,2026-03-31,12.0,2026-10-07,Manchester Airport Plc
-130,BRIDGEWAY CONSULTING LIMITED,03478909,,active,2025-01-01,2025-12-31,12.0,2026-09-28,Bridgeway Consulting (Holdings) Limited
-131,ARMSTRONG GROUP OF COMPANIES LIMITED,12841180,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-10-01,2025-09-30,12.0,2026-07-28,2 individual(s)
-132,UK PARKING CONTROL LIMITED,05104383,,active,2025-01-01,2025-12-31,12.0,2026-08-07,Tetris Bidco Limited
-133,RGXTRA SOLUTIONS LIMITED,16707739,"latest accounts cover 10 months (2025-09-10 to 2026-06-30): turnover and profit are not a 12-month year, so growth and size need scaling; we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2025-09-10,2026-06-30,9.7,2026-12-09,1 individual(s)
-134,GTC PIPELINES LIMITED,03104203,,active,2025-01-01,2025-12-31,12.0,2026-09-21,Buuk Infrastructure No 2 Limited
-135,FRACHT UK LIMITED,03327321,,active,2025-01-01,2025-12-31,12.0,2026-09-28,3 individual(s)
-136,PEGGY HOLDCO LIMITED,11441202,,active,2025-01-01,2025-12-31,12.0,2026-09-14,Dorchester Peggy Bidco Limited
-137,PINNACLE INTERNATIONAL FREIGHT HOLDINGS LIMITED,05012885,,active,2025-01-01,2025-12-31,12.0,2026-09-30,Pinnacle International Freight Group Limited; 1 individual(s)
-138,CARMICHAEL SITE SERVICES LIMITED,03335763,,active,2025-04-06,2026-04-05,12.0,2026-11-06,2 individual(s)
-139,STRABAG UK LIMITED,12905017,,active,2025-01-01,2025-12-31,12.0,2026-05-09,Strabag Se
-140,NEWCASTLE PARK & FLY LIMITED,02881861,,active,2025-01-01,2025-12-31,12.0,2026-09-29,Nial Services Limited
-141,FB 53 LIMITED,06469426,,active,2024-07-01,2025-06-30,12.0,2026-03-31,1 individual(s)
-142,"BRINK'S GLOBAL SERVICES, LTD.",03693465,,active,2024-01-01,2024-12-31,12.0,2025-10-11,The Brink's Company
-143,INDEPENDENT PORT HANDLING LIMITED,06406763,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2025-01-01,2025-12-31,12.0,2026-08-18,1 individual(s)
-144,ROCHFORD CONSTRUCTION LIMITED,03152137,,active,2024-04-01,2025-03-31,12.0,2025-06-27,2 individual(s)
-145,RAILSCAPE GROUP HOLDINGS LIMITED,13377748,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-04-01,2025-03-31,12.0,2026-03-31,1 individual(s)
-146,INTERCONNECTOR LIMITED,02989838,,active,2025-01-01,2025-12-31,12.0,2026-04-02,Fluxys Uk Limited
-147,PORT OF DUNDEE LIMITED,SC155442,,active,2025-01-01,2025-12-31,12.0,2026-06-30,Forth Ports Limited
-148,JHC ACQUISITIONS LIMITED,12504503,,active,2024-11-01,2025-10-31,12.0,2026-07-23,1 individual(s)
-149,BRINK'S LIMITED,00959654,,active,2024-01-01,2024-12-31,12.0,2026-02-23,Brink's (Uk) Limited
-150,OCS WORLDWIDE LIMITED,06746489,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2025-01-01,2025-12-31,12.0,2026-09-28,2 individual(s)
-151,CARA HOLDINGS LIMITED,04502511,,active,2024-05-01,2025-04-30,12.0,2025-12-19,Cara Trustees Limited
-152,UNITED MINING SERVICES LIMITED,09411191,,active,2025-01-01,2025-12-31,12.0,2026-09-18,no-individual-or-entity-with-signficant-control
-153,EXOLUM STORAGE LTD,03618750,,active,2025-01-01,2025-12-31,12.0,2026-07-26,Exolum Terminals Limited
-154,JSS RAIL LIMITED,01747345,,active,2025-01-01,2025-12-31,12.0,2026-07-17,Jss Group Limited
-155,RAIL ELECTRIFICATION LIMITED,SC512016,,active,2024-10-01,2025-09-30,12.0,2025-12-18,Qts Group Ltd.
-156,R.J. DANCE (CONTRACTORS) LIMITED,01428383,,active,2024-11-01,2025-10-31,12.0,2026-07-30,Sidfr Holdings Limited
-157,TUNNELCRAFT HOLDINGS LIMITED,13539463,,active,2025-02-01,2026-01-31,12.0,2026-12-01,3 individual(s)
-158,STORY CONTRACTING LIMITED,03709861,,active,2024-04-01,2025-03-31,12.0,2025-12-31,Story Contracting Holdings Limited
-159,DAVIES TURNER LOGISTICS LIMITED,02229682,,active,2025-04-01,2026-03-31,12.0,2026-10-05,Davies Turner Plc
-160,STRATFORD CITY JV BUSINESS MANAGER LIMITED,07537018,,active,2025-01-01,2025-12-31,12.0,2026-10-02,Unibail-Rodamco-Westfield Se
-161,OLIVE STORAGE MIDCO LTD,11963946,,active,2025-01-01,2025-12-31,12.0,2026-07-24,Olive Storage Holdings Ltd
-162,OA HOLDINGS LIMITED,06311845,,active,2025-01-01,2025-12-31,12.0,2026-09-30,no-individual-or-entity-with-signficant-control
-163,BLU3 (HOLDINGS) LIMITED,05513280,,active,2024-04-01,2025-03-31,12.0,2026-01-26,Blu3 Group Holdings Limited
-164,JOSEPH GALLAGHER GROUP LIMITED,03792735,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-10-01,2025-09-30,12.0,2026-03-02,7 individual(s)
-165,O'HARA BROS. SURFACING HOLDINGS LIMITED,11577999,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-10-01,2025-09-30,12.0,2026-07-07,1 individual(s)
-166,FORESIGHT GROUP HOLDINGS (UK) LIMITED,10452886,,active,2025-04-01,2026-03-31,12.0,2026-12-14,Foresight Group Holdings Limited
-167,DIRECT RAIL SERVICES LIMITED,03020822,,active,2025-04-01,2026-03-31,12.0,2026-12-09,"The Secretary Of State For Energy, Security And Net Zero"
-168,NORTH STAR LOGISTICS HOLDINGS LTD,15462446,"latest accounts cover 14 months (2024-02-02 to 2025-03-31): turnover and profit are not a 12-month year, so growth and size need scaling; we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-02-02,2025-03-31,13.9,2026-01-05,1 individual(s)
-169,ASHWELL CONSTRUCTION LIMITED,11350802,,active,2024-06-01,2025-05-31,12.0,2026-02-25,Ashwell Projects Limited
-170,C.R. CIVIL ENGINEERING LIMITED,03950591,,active,2025-04-07,2026-04-05,12.0,2026-12-08,Rsk Environment Limited
-171,ONE GROUP CONSTRUCTION LIMITED,08522964,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2025-01-01,2025-12-31,12.0,2026-09-14,1 individual(s)
-172,BELFAST CONTAINER TERMINAL (BCT) LIMITED,NI059016,,active,2025-01-01,2025-12-31,12.0,2026-09-17,1 individual(s)
-173,WAVENEY COMMERCIAL PROPERTIES LIMITED,08014176,"newer accounts filed 2026-12-17 than the ones ranked (2025-11-26); we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2025-04-01,2026-03-31,12.0,2026-12-17,2 individual(s)
-174,SHIPCO TRANSPORT LIMITED,02298865,,active,2025-01-01,2025-12-31,12.0,2026-08-24,no-individual-or-entity-with-signficant-control
-175,HARWICH INTERNATIONAL PORT LIMITED,02486146,,active,2025-01-01,2025-12-31,12.0,2026-08-27,Harwich International (Holdings) Limited
-176,DHL AVIATION (UK) LIMITED,02096375,,active,2025-01-01,2025-12-31,12.0,2026-06-24,Dhl Distribution Holdings (Uk) Limited
-177,P.M. HARRIS LIMITED,01538942,,active,2024-07-01,2025-06-30,12.0,2026-03-31,1 individual(s)
-178,ASSOCIATED ASPHALT CONTRACTING LTD,08815372,,active,2025-01-01,2025-12-31,12.0,2026-10-27,1 individual(s)
-179,COFFEY CONSTRUCTION LIMITED,02267214,,active,2025-01-01,2025-12-31,12.0,2026-06-20,Luimnagh Capital Unlimited Company
-180,W. SAUNDERS (SHIPPING & FORWARDING) LIMITED,00274602,,active,2024-10-01,2025-09-30,12.0,2026-04-18,Kiril Mischeff Limited
-181,VOLKERRAIL GROUP LIMITED,04930080,,active,2025-01-01,2025-12-31,12.0,2026-07-25,Volkerwessels Uk Limited
-182,A J ILES HOLDINGS LIMITED,09154609,,active,2024-04-01,2025-03-31,12.0,2025-12-23,Tonic Trustees Limited
-183,RIVERLINX HOLDINGS LIMITED,12161321,,active,2025-01-01,2025-12-31,12.0,2026-07-05,no-individual-or-entity-with-signficant-control
-184,REXVILLE SOLUTIONS LIMITED,08517153,,active,2025-02-01,2026-01-31,12.0,2026-10-27,C&U Limited; 1 individual(s)
-185,COOL HOLDINGS LIMITED,05072033,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2025-01-01,2025-12-31,12.0,2026-09-29,2 individual(s)
-186,DURMAN STEARN HOLDINGS LIMITED,08980110,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-07-01,2025-06-30,12.0,2026-04-04,2 individual(s)
-187,HOLYSTONE GROUP LIMITED,11799415,1 charge(s) created since 2026-06-21,active,2024-04-01,2025-03-31,12.0,2025-12-22,Glps Holdings Ltd; Lco Capital Ltd
-188,ENKA UK CONSTRUCTION LIMITED,10527034,,active,2025-01-01,2025-12-31,12.0,2026-10-06,no-individual-or-entity-with-signficant-control
-189,MILDREN CONSTRUCTION LIMITED,02136748,,active,2025-07-01,2026-06-30,12.0,2026-10-27,Mildren Construction Eot Limited
-190,NETWORK RAIL (HIGH SPEED) LIMITED,04434562,,active,2025-04-01,2026-03-31,12.0,2026-12-07,Network Rail Infrastructure Limited
-191,1ST INRAIL LIMITED,06252002,,active,2025-04-01,2026-03-31,12.0,2026-11-27,Rsk Environment Limited
-192,WORLD CARGO LOGISTICS LTD,03955176,,active,2024-09-01,2025-08-31,12.0,2026-04-24,2 individual(s)
-193,TRINITY SURFACING LTD,11215848,,active,2025-08-01,2026-07-31,12.0,2026-12-15,Trinity Surfacing Group Limited
-194,PARKSIDE HOLDINGS LIMITED,04880583,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2025-01-01,2025-12-31,12.0,2026-07-31,2 individual(s)
-195,TOLL PERISHABLES (UK) LIMITED,06953254,accounts overdue; confirmation statement overdue,active,2014-07-01,2015-06-30,12.0,2016-02-11,Toll Global Forwrding Group (Uk) Limited
-196,CONSTRUCTION MARINE LIMITED,02034695,,active,2024-10-01,2025-09-30,12.0,2026-04-29,Cml Group Ltd
-197,TELS GLOBAL UK LIMITED,04303303,,active,2024-11-01,2025-10-31,12.0,2026-11-03,1 individual(s)
-198,"WESCO AIRCRAFT EMEA, LTD.",10131931,,active,2025-01-01,2025-12-31,12.0,2026-10-20,Incora Uk Holdco Limited
-199,CARGO MANAGEMENT & LOGISTICS LIMITED,02973993,,active,2025-04-01,2026-03-31,12.0,2026-10-08,1 individual(s)
-200,XPO GLOBAL FORWARDING UK LIMITED,01580481,,active,2025-01-01,2025-12-31,12.0,2026-08-21,"Xpo, Inc."
-201,EVERGREEN MARINE (UK) LIMITED,01458897,,active,2025-01-01,2025-12-31,12.0,2026-03-27,no-individual-or-entity-with-signficant-control
-202,KINTETSU WORLD EXPRESS (U.K.) LIMITED,01888371,,active,2025-04-01,2026-03-31,12.0,2026-08-12,Kintetsu Group Holdings Co Ltd
-203,QUICK INTERNATIONAL COURIERS (UK) LIMITED,01711225,,active,2025-01-01,2025-12-31,12.0,2026-09-28,Kuehne + Nagel International Ag
-204,SYSTRA LIMITED,03383212,,active,2025-01-01,2025-12-31,12.0,2026-08-06,1 individual(s)
-205,TGR CAPITAL LTD,15706760,"we say ""Likely sponsor-owned (check)"", but the register shows only individuals in control (check the chain above them)",active,2024-12-01,2025-11-30,12.0,2026-07-10,2 individual(s)
-206,PROGRESS RAIL SERVICES UK LIMITED,07545889,,active,2025-01-01,2025-12-31,12.0,2026-09-28,Caterpillar Inc.
-207,CHURNGOLD CONSTRUCTION LIMITED,01908306,,active,2025-06-01,2026-05-31,12.0,2026-10-23,Churngold Construction Holdings Limited
-208,MASTERMAC SURFACING LIMITED,13055575,,active,2024-04-01,2025-03-31,12.0,2025-12-23,2 individual(s)
-209,JET PLANT HIRE GROUP HOLDINGS LIMITED,15348681,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2025-02-01,2026-01-31,12.0,2026-10-27,1 individual(s)
-210,HRCC HOLDINGS LTD,09545651,"latest accounts cover 16 months (2024-09-01 to 2025-12-31): turnover and profit are not a 12-month year, so growth and size need scaling",active,2024-09-01,2025-12-31,16.0,2026-09-30,Hrcc Group Limited
-211,W M DONALD LIMITED,SC156961,,active,2025-04-01,2026-03-31,12.0,2026-11-20,2 individual(s)
-212,CENTREGREAT ENGINEERING LIMITED,08115193,,active,2024-06-01,2025-05-31,12.0,2025-12-31,1 individual(s)
-213,FLY BY NITE HOLDINGS LIMITED,11959606,,active,2025-03-01,2026-02-28,12.0,2026-12-03,1 individual(s)
-214,WILLS BROS CIVIL ENGINEERING LIMITED,07253083,,active,2025-01-01,2025-12-31,12.0,2026-09-18,Wills Bros Ltd
-215,W B M GROUNDWORKS LIMITED,05514770,,active,2025-04-01,2026-03-31,12.0,2026-11-23,1 individual(s)
-216,STEVE HOSKIN CONSTRUCTION LIMITED,03096602,,active,2025-04-01,2026-03-31,12.0,2026-12-09,1 individual(s)
-217,COMPASS MINERALS STORAGE & ARCHIVES LIMITED,01588213,,active,2024-10-01,2025-09-30,12.0,2026-03-12,Deepstore Holdings Limited
-218,ASCOTT TRANSPORT LIMITED,00633498,,active,2025-01-01,2025-12-31,12.0,2026-08-09,Dna (1959) Limited
-219,SOUTHAMPTON FREIGHT SERVICES LIMITED,03536715,,active,2024-12-01,2025-11-30,12.0,2026-09-08,1 individual(s)
-220,MCQUILLAN COMPANIES LIMITED,NI710899,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2025-04-01,2026-03-31,12.0,2026-11-06,2 individual(s)
-221,ONWARD YORKSHIRE LTD,15960354,"latest accounts cover 16 months (2024-09-17 to 2025-12-31): turnover and profit are not a 12-month year, so growth and size need scaling",active,2024-09-17,2025-12-31,15.5,2026-06-19,Wrigleys Trustees Limited
-222,COLT DEVELOPMENTS LIMITED,07292785,,active,2025-01-01,2025-12-31,12.0,2026-09-30,Colt Developments Eot Ltd
-223,CONNECT A30/A35 HOLDINGS LIMITED,07577183,,active,2024-04-01,2025-03-31,12.0,2025-12-29,Equitix Highways 2b Limited
-224,VTG RAIL UK LTD,04474641,4 charge(s) created since 2026-06-21,active,2025-01-01,2025-12-31,12.0,2026-09-15,L9 Investment Holdings Lp
-225,MENZIES DISTRIBUTION SOLUTIONS GROUP LIMITED,15914324,,active,2024-12-29,2025-12-27,12.0,2026-09-21,Inpost Uk Limited; Endless Iv (Gp) Lp; Endless Llp
-226,PREMIER ROAD SURFACING LIMITED,04127818,,active,2024-04-01,2025-03-31,12.0,2025-10-02,Premier Holdings 2021 Ltd
-227,WALKER CONSTRUCTION (U.K.) LIMITED,00818974,,active,2024-04-01,2025-03-31,12.0,2026-01-06,4 individual(s)
-228,PALL-EX INVESTMENTS LIMITED,11797199,,active,2024-08-01,2025-07-31,12.0,2026-02-20,no-individual-or-entity-with-signficant-control
-229,MAC SURFACING LIMITED,05021380,,active,2025-01-01,2025-12-31,12.0,2026-10-07,Mac Surfacing Group Limited
-230,NAVIGATOR TERMINALS SEAL SANDS LIMITED,00829104,,active,2025-01-01,2025-12-31,12.0,2026-07-18,Navigator Terminals Uk Limited
-231,SOUTH WEST HIGHWAYS LIMITED,03021985,,active,2025-01-01,2025-12-31,12.0,2026-10-07,Vinci Construction Holding Limited
-232,GATWICK AIRPORT STORAGE AND HYDRANT COMPANY LIMITED,02885038,,active,2025-01-01,2025-12-31,12.0,2026-09-18,no-individual-or-entity-with-signficant-control
-233,CHASETOWN CIVIL ENGINEERING LIMITED,01178150,,active,2025-01-01,2025-12-31,12.0,2026-08-25,Tara Developments Ltd
-234,JENNY TOPCO LIMITED,11604847,,active,2024-05-01,2025-04-30,12.0,2026-02-06,Alcuin Gp Iv Llp
-235,G. WALTERS (HOLDINGS) LIMITED,02686054,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2025-03-01,2026-02-28,12.0,2026-11-30,3 individual(s)
-236,JD.COM INTERNATIONAL UK LTD,11325511,,active,2025-01-01,2025-12-31,12.0,2026-09-25,"Jd.Com,Inc"
-237,MAGMA AVIATION LIMITED,07106976,,active,2025-01-01,2025-12-31,12.0,2026-09-24,Magma Aviation International Limited
-238,TRIPOD CREST GROUP LIMITED,04815709,,active,2025-03-01,2026-02-28,12.0,2026-12-04,Tripod Crest Holdings Limited
-239,RINGWAY HOUNSLOW HIGHWAYS LIMITED,08078973,,active,2025-01-01,2025-12-31,12.0,2026-10-07,Vinci Construction Holding Limited
-240,HOWARD TENENS LIMITED,06690158,,active,2024-09-29,2025-09-27,12.0,2026-06-05,Tenens Ptc Limited; 1 individual(s)
-241,ACROW GLOBAL LIMITED,11869826,,active,2025-04-01,2026-03-31,12.0,2026-12-02,1 individual(s)
-242,ANTRIM WAREHOUSING AND DISTRIBUTION SERVICES LIMITED,NI009305,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2025-07-01,2026-06-30,12.0,2026-11-16,2 individual(s)
-243,AUTOLINK HOLDINGS (M6) LTD,03319443,,active,2025-01-01,2025-12-31,12.0,2026-07-10,Innisfree M&G Ppp Llp
-244,DENHOLM UK LOGISTICS LIMITED,09854153,,active,2025-01-01,2025-12-31,12.0,2026-09-28,Denholm Logistics Group Limited
-245,HALL CONSTRUCTION SERVICES LIMITED,02076179,,active,2024-02-01,2025-01-31,12.0,2026-01-23,Hall Construction Holdings Limited
-246,MORROW GROUP LIMITED,NI644570,,active,2024-05-01,2025-04-30,12.0,2026-01-30,1 individual(s)
-247,HERRENKNECHT INTERNATIONAL LIMITED,01796113,,active,2025-01-01,2025-12-31,12.0,2026-05-31,2 individual(s)
-248,J.B. RINEY & CO. LIMITED,01386085,insolvency history on the register,active,2025-01-01,2025-12-31,12.0,2026-09-10,Tarmac Trading Limited
-249,MORROW CONTRACTS LIMITED,NI027386,,active,2024-05-01,2025-04-30,12.0,2026-01-30,1 individual(s)
-250,CARNELL SUPPORT SERVICES LIMITED,02843581,,active,2024-10-01,2025-09-30,12.0,2025-12-22,Carnell Group Holdings Limited
-251,TITHEGROVE HOLDINGS LIMITED,09526497,,active,2024-04-01,2025-03-31,12.0,2025-12-30,2 individual(s)
-252,NORTHSTONE MATERIALS LIMITED,NI001509,accounts overdue,active,2024-01-01,2024-12-31,12.0,2026-01-02,Crh Building Products Limited
-253,ANTOFAGASTA RAILWAY COMPANY PLC,00027767,,active,2025-01-01,2025-12-31,12.0,2026-07-12,Antofagasta Plc
-254,FITZGERALD CONTRACTORS LIMITED,01536747,,active,2025-04-01,2026-03-31,12.0,2026-09-21,Fitzgerald Eot Trustee Limited
-255,DAVIES TURNER AIR CARGO LIMITED,02513979,,active,2025-04-01,2026-03-31,12.0,2026-10-05,Davies Turner Plc
-256,ROAD MANAGEMENT SERVICES (DARRINGTON) HOLDINGS LIMITED,04612245,,active,2025-01-01,2025-12-31,12.0,2026-04-29,Semperian Ppp Investment Partners No.2 Limited
-257,E. & J. W. GLENDINNING (HOLDINGS) LIMITED,03048399,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2025-05-01,2026-04-30,12.0,2026-10-27,2 individual(s)
-258,KILNBRIDGE CONSTRUCTION SERVICES LTD.,02708682,,active,2024-07-01,2025-06-30,12.0,2026-02-23,Kilnbridge Group Limited
-259,DAVIES TURNER & CO. LIMITED,04345197,,active,2025-04-01,2026-03-31,12.0,2026-10-05,Davies Turner Plc
-260,WIRTGEN LIMITED,03026300,,active,2024-11-01,2025-10-31,12.0,2026-08-06,Deere & Company
-261,HAFELE U.K. LIMITED,01486136,,active,2025-01-01,2025-12-31,12.0,2026-09-14,Hafele Holding Gmbh
-262,CPP CIVIL ENGINEERING LIMITED,12934109,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-07-01,2025-06-30,12.0,2026-03-26,2 individual(s)
-263,RINGWAY JACOBS LIMITED,05576465,,active,2025-01-01,2025-12-31,12.0,2026-09-08,Vinci Construction Holding Limited; Jacobs Uk Limited
-264,MCGREGOR CORY LIMITED,00525750,,active,2025-01-01,2025-12-31,12.0,2026-06-28,Dhl Supply Chain Limited
-265,P.J. CAREY (CONTRACTORS) LIMITED,01460224,,active,2024-10-01,2025-09-30,12.0,2026-03-21,Carey Group Limited
-266,UK HIGHWAYS A55 (HOLDINGS) LIMITED,03600969,,active,2025-04-01,2026-03-31,12.0,2026-10-06,Jlif (Holdings) A55 Limited
-267,LEITHS (SCOTLAND) LIMITED,SC062692,,active,2025-01-01,2025-12-31,12.0,2026-09-25,1 individual(s)
-268,MULHOLLAND HOLDINGS LIMITED,SC079540,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-08-01,2025-07-31,12.0,2026-07-10,2 individual(s)
-269,V.H.E. CONSTRUCTION PLC,01457182,,active,2024-10-01,2025-09-30,12.0,2025-12-22,Renew Holdings Plc
-270,TOPPESFIELD LIMITED,05054176,"latest accounts cover 9 months (2025-04-01 to 2025-12-31): turnover and profit are not a 12-month year, so growth and size need scaling",active,2025-04-01,2025-12-31,9.0,2026-09-07,F M Conway Limited
-271,ALUN GRIFFITHS (CONTRACTORS) LIMITED,01493003,,active,2025-01-01,2025-12-31,12.0,2026-06-20,Purple Alpha Limited
-272,WOODLAND GROUP HOLDINGS LIMITED,14078193,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2025-01-01,2025-12-31,12.0,2026-08-25,2 individual(s)
-273,NEWCOLD LTD,08674581,,active,2025-01-01,2025-12-31,12.0,2026-07-09,no-individual-or-entity-with-signficant-control
-274,LANE RENTAL SERVICES LIMITED,02800789,,active,2025-04-01,2026-03-31,12.0,2026-11-03,Lrs Holdings Ltd
-275,FRIEL HOLDINGS LIMITED,13920834,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-04-01,2025-03-31,12.0,2026-01-04,1 individual(s)
-276,EUROVIA INFRASTRUCTURE LIMITED,07388667,,active,2025-01-01,2025-12-31,12.0,2026-10-07,Vinci Construction Holding Limited
-277,CHAING EQUITIES LIMITED,11178692,"we say ""Likely sponsor-owned (check)"", but the register shows only individuals in control (check the chain above them)",active,2024-01-01,2024-12-31,12.0,2025-10-02,3 individual(s)
-278,GXO LOGISTICS DRINKS LIMITED,05761433,,active,2025-01-01,2025-12-31,12.0,2026-10-09,Gxo Logistics Holdings Uk Unlimited
-279,CHEVALIER (2015) LTD,09437359,"we say ""UK group, owner-managed"", but the register shows only individuals in control (check the chain above them)",active,2024-08-01,2025-07-31,12.0,2026-05-09,2 individual(s)
-280,FOX CONTRACTS LIMITED,NI058493,,active,2024-11-01,2025-10-31,12.0,2026-08-06,2 individual(s)
-281,QG CONSTRUCTION UK LIMITED,10235447,,active,2024-01-01,2024-12-31,12.0,2025-11-25,no-individual-or-entity-with-signficant-control
+2,CARDIFF INTERNATIONAL AIRPORT LIMITED,02076096,,active,2024-04-01,2025-03-31,12.0,2025-11-25,Wgc Holdco
+3,UCH HOLDINGS LIMITED,12737524,,active,2024-05-01,2025-04-30,12.0,2026-05-04,5 individual(s)
+4,NEWCASTLE PARK & FLY LIMITED,02881861,"we say owned by individuals, but the register shows a company in control",active,2025-01-01,2025-12-31,12.0,2026-09-29,Nial Services Limited
+5,ESP UTILITIES GROUP LIMITED,02612105,,active,2025-01-01,2025-12-31,12.0,2026-09-16,Zoom Gas Pipelines Limited
+6,BRIDGEWAY CONSULTING LIMITED,03478909,"we say owned by individuals, but the register shows a company in control",active,2025-01-01,2025-12-31,12.0,2026-09-28,Bridgeway Consulting (Holdings) Limited
+7,MANCHESTER AIRPORT CAR PARK (1) LIMITED,11877526,,active,2025-04-01,2026-03-31,12.0,2026-10-07,Manchester Airport Plc
+8,STOP START TRANSPORT LIMITED,13763831,,active,2025-01-01,2025-12-31,12.0,2026-09-21,Storskogen Uk Limited
+9,RORCON LTD,03581715,,active,2024-07-01,2025-06-30,12.0,2026-03-20,Rorcon Group Ltd; 1 individual(s)
+10,CONNOR CONSTRUCTION (SOUTH WEST) LIMITED,06566309,,active,2025-04-01,2026-03-31,12.0,2026-12-16,1 individual(s)
+11,EAST MIDLANDS INTERNATIONAL AIRPORT LIMITED,02078271,,active,2025-04-01,2026-03-31,12.0,2026-10-07,East Midlands Airport Nottingham Derby Leicester Ltd
+12,HARWICH INTERNATIONAL PORT LIMITED,02486146,,active,2025-01-01,2025-12-31,12.0,2026-08-27,Harwich International (Holdings) Limited
+13,STOLTHAVEN DAGENHAM LIMITED,08119909,,active,2024-12-01,2025-11-30,12.0,2026-10-12,Stolt-Nielsen M. S. Ltd
+14,NIAL GROUP LIMITED,05959081,,active,2025-01-01,2025-12-31,12.0,2026-09-29,Site Uk Spv Limited; Newcastle Airport Local Authority Holding Company Limited
+15,SOUTHAMPTON CONTAINER TERMINALS LIMITED,01960484,"we say owned by individuals, but the register shows a company in control",active,2025-01-01,2025-12-31,12.0,2026-07-22,The Peninsular And Oriental Steam Navigation Company
+16,JOHN DOHERTY HOLDINGS LIMITED,06279909,,active,2024-08-01,2025-07-31,12.0,2026-04-27,1 individual(s)
+17,GTC PIPELINES LIMITED,03104203,,active,2025-01-01,2025-12-31,12.0,2026-09-21,Buuk Infrastructure No 2 Limited
+18,NY HIGHWAYS LIMITED,12220433,,active,2025-04-01,2026-03-31,12.0,2026-12-02,The North Yorkshire Council
+19,CULLEN GROUP LIMITED,03483672,,active,2025-01-01,2025-12-31,12.0,2026-09-23,2 individual(s)
+20,AVIATION SERVICING COMPANY LTD,06594223,,active,2025-01-01,2025-12-31,12.0,2026-09-02,Swissport Gb Limited
+21,DENVERN LIMITED,04984927,,active,2025-01-01,2025-12-31,12.0,2026-09-23,1 individual(s)
+22,WAVENEY COMMERCIAL PROPERTIES LIMITED,08014176,newer accounts filed 2026-12-17 than the ones ranked (2025-11-26),active,2025-04-01,2026-03-31,12.0,2026-12-17,2 individual(s)
+23,PEGGY HOLDCO LIMITED,11441202,,active,2025-01-01,2025-12-31,12.0,2026-09-14,Dorchester Peggy Bidco Limited
+24,MAG AIRPORT LIMITED,11748654,,active,2025-04-01,2026-03-31,12.0,2026-10-07,Manchester Airport Group Finance Limited
+25,BELFAST CONTAINER TERMINAL (BCT) LIMITED,NI059016,,active,2025-01-01,2025-12-31,12.0,2026-09-17,1 individual(s)
+26,PORT OF TILBURY LONDON LIMITED,02659118,"we say owned by individuals, but the register shows a company in control",active,2025-01-01,2025-12-31,12.0,2026-07-05,International Transport Limited
+27,AIRTECH ADVANCED MATERIALS UK LTD,03153600,,active,2025-01-01,2025-12-31,12.0,2026-09-28,Airtech International Inc
+28,EXOLUM PIPELINE SYSTEM LTD,09497223,"we say owned by individuals, but the register shows a company in control",active,2025-01-01,2025-12-31,12.0,2026-07-26,Exolum International Uk Limited
+29,S&JD ROBERTSON NORTH AIR LIMITED,SC051614,,active,2025-01-01,2025-12-31,12.0,2026-06-29,Bp International Limited
+30,ASSOCIATED ASPHALT CONTRACTING LTD,08815372,,active,2025-01-01,2025-12-31,12.0,2026-10-27,1 individual(s)
+31,ABM AVIATION UK LIMITED,04900961,,active,2024-11-01,2025-10-31,12.0,2026-06-08,Abm International (Holdings) Limited
+32,C.R. REYNOLDS LIMITED,01772107,,active,2024-10-01,2025-09-30,12.0,2026-06-30,1 individual(s)
+33,OLIVE STORAGE MIDCO LTD,11963946,,active,2025-01-01,2025-12-31,12.0,2026-07-24,Olive Storage Holdings Ltd
+34,T. H. MOORE (CONTRACTS) LTD,NI030516,,active,2025-01-01,2025-12-31,12.0,2026-09-23,Crh (Uk) Limited
+35,O'HARA BROS. SURFACING HOLDINGS LIMITED,11577999,,active,2024-10-01,2025-09-30,12.0,2026-07-07,1 individual(s)
+36,FORESIGHT GROUP HOLDINGS (UK) LIMITED,10452886,,active,2025-04-01,2026-03-31,12.0,2026-12-14,Foresight Group Holdings Limited
+37,DURMAN STEARN HOLDINGS LIMITED,08980110,,active,2024-07-01,2025-06-30,12.0,2026-04-04,2 individual(s)
+38,UK PARKING CONTROL LIMITED,05104383,,active,2025-01-01,2025-12-31,12.0,2026-08-07,Tetris Bidco Limited
+39,W B M GROUNDWORKS LIMITED,05514770,,active,2025-04-01,2026-03-31,12.0,2026-11-23,1 individual(s)
+40,BRINK'S LIMITED,00959654,,active,2024-01-01,2024-12-31,12.0,2026-02-23,Brink's (Uk) Limited
+41,PORT OF DUNDEE LIMITED,SC155442,"we say owned by individuals, but the register shows a company in control",active,2025-01-01,2025-12-31,12.0,2026-06-30,Forth Ports Limited
+42,INDEPENDENT WATER NETWORKS LIMITED,05776438,,active,2025-01-01,2025-12-31,12.0,2026-09-21,Inexus Group (Holdings) Limited
+43,INTERCONNECTOR LIMITED,02989838,,active,2025-01-01,2025-12-31,12.0,2026-04-02,Fluxys Uk Limited
+44,DOWHIGH LIMITED,01210665,,active,2025-06-01,2026-05-31,12.0,2026-12-16,2 individual(s)
+45,EXOLUM STORAGE LTD,03618750,,active,2025-01-01,2025-12-31,12.0,2026-07-26,Exolum Terminals Limited
+46,HAZELL AND JEFFERIES (TARMAC) LIMITED,04480588,,active,2024-11-01,2025-10-31,12.0,2026-07-10,1 individual(s)
+47,BRITISH PIPELINE AGENCY LIMITED,01228157,"we say owned by individuals, but the register shows a company in control",active,2025-01-01,2025-12-31,12.0,2026-08-13,Shell U.K. Limited; Bp Oil Uk Limited
+48,DNATA LIMITED,03091040,,active,2025-04-01,2026-03-31,12.0,2026-11-03,Dnata Aviation Services Limited
+49,GILL GROUP LIMITED,07168669,,active,2025-04-01,2026-03-31,12.0,2026-12-10,1 individual(s)
+50,COMPASS MINERALS STORAGE & ARCHIVES LIMITED,01588213,,active,2024-10-01,2025-09-30,12.0,2026-03-12,Deepstore Holdings Limited
+51,PROGRESS RAIL SERVICES UK LIMITED,07545889,,active,2025-01-01,2025-12-31,12.0,2026-09-28,Caterpillar Inc.
+52,MAC SURFACING LIMITED,05021380,"we say owned by individuals, but the register shows a company in control",active,2025-01-01,2025-12-31,12.0,2026-10-07,Mac Surfacing Group Limited
+53,1ST INRAIL LIMITED,06252002,,active,2025-04-01,2026-03-31,12.0,2026-11-27,Rsk Environment Limited
+54,NAVIGATOR TERMINALS SEAL SANDS LIMITED,00829104,,active,2025-01-01,2025-12-31,12.0,2026-07-18,Navigator Terminals Uk Limited
+55,STRABAG UK LIMITED,12905017,,active,2025-01-01,2025-12-31,12.0,2026-05-09,Strabag Se
+56,CENTAR SURFACING LTD,07884717,,active,2025-01-01,2025-12-31,12.0,2026-06-10,2 individual(s)
+57,ONE GROUP CONSTRUCTION LIMITED,08522964,,active,2025-01-01,2025-12-31,12.0,2026-09-14,1 individual(s)
+58,NORTH STAR LOGISTICS HOLDINGS LTD,15462446,"latest accounts cover 14 months (2024-02-02 to 2025-03-31): turnover and profit are not a 12-month year, so growth and size need scaling",active,2024-02-02,2025-03-31,13.9,2026-01-05,1 individual(s)
+59,JOSEPH GALLAGHER GROUP LIMITED,03792735,,active,2024-10-01,2025-09-30,12.0,2026-03-02,7 individual(s)
+60,VOLKERRAIL GROUP LIMITED,04930080,"we say owned by individuals, but the register shows a company in control",active,2025-01-01,2025-12-31,12.0,2026-07-25,Volkerwessels Uk Limited
+61,UK STORAGE COMPANY (SW) LIMITED,05314946,,active,2025-04-01,2026-03-31,12.0,2026-10-07,1 individual(s)
+62,A J ILES HOLDINGS LIMITED,09154609,,active,2024-04-01,2025-03-31,12.0,2025-12-23,Tonic Trustees Limited
+63,CLDN PORTS KILLINGHOLME LIMITED,00278815,,active,2025-01-01,2025-12-31,12.0,2026-06-23,Cldn Ports Humber Limited
+64,MORROW GROUP LIMITED,NI644570,,active,2024-05-01,2025-04-30,12.0,2026-01-30,1 individual(s)
+65,EDWARDS TRANSPORT (SHROPSHIRE) LIMITED,05007490,,active,2024-04-01,2025-03-31,12.0,2025-12-17,1 individual(s)
+66,JSS RAIL LIMITED,01747345,"we say owned by individuals, but the register shows a company in control",active,2025-01-01,2025-12-31,12.0,2026-07-17,Jss Group Limited
+67,MORROW CONTRACTS LIMITED,NI027386,,active,2024-05-01,2025-04-30,12.0,2026-01-30,1 individual(s)
+68,OCS WORLDWIDE LIMITED,06746489,,active,2025-01-01,2025-12-31,12.0,2026-09-28,2 individual(s)
+69,BEAVER BRIDGES LIMITED,09733378,,active,2025-04-01,2026-03-31,12.0,2026-09-14,Maximum Effort Holdings Ltd
+70,STORY CONTRACTING LIMITED,03709861,,active,2024-04-01,2025-03-31,12.0,2025-12-31,Story Contracting Holdings Limited
+71,HUYTON ASPHALT CIVILS LTD,09734578,,active,2024-04-01,2025-03-31,12.0,2025-12-23,2 individual(s)
+72,YABSLEY HOLDINGS LIMITED,05233380,,active,2024-04-01,2025-03-31,12.0,2025-12-31,1 individual(s)
+73,GEORGE COX LIMITED,09670128,,active,2024-10-01,2025-09-30,12.0,2026-03-31,1 individual(s)
+74,STEDER GROUP (UK) LIMITED,SC514277,,active,2025-01-01,2025-12-31,12.0,2026-04-08,Neele-Vat Sg Holding B.V.
+75,MCQUILLAN COMPANIES LIMITED,NI710899,,active,2025-04-01,2026-03-31,12.0,2026-11-06,2 individual(s)
+76,ROAD MAINTENANCE SERVICES LIMITED,02185404,"we say owned by individuals, but the register shows a company in control",active,2025-01-01,2025-12-31,12.0,2026-06-29,Road Maintenance Services (Holdings) Ltd
+77,SACYR UK LIMITED,11031255,,active,2025-01-01,2025-12-31,12.0,2026-04-03,"Sacyr, S.A."
+78,STOTTS GROUP LIMITED,10277125,,active,2025-01-01,2025-12-31,12.0,2026-09-22,1 individual(s)
+79,TUNNELCRAFT HOLDINGS LIMITED,13539463,,active,2025-02-01,2026-01-31,12.0,2026-12-01,3 individual(s)
+80,TRIPOD CREST GROUP LIMITED,04815709,"we say owned by individuals, but the register shows a company in control",active,2025-03-01,2026-02-28,12.0,2026-12-04,Tripod Crest Holdings Limited
+81,SYSTRA LIMITED,03383212,,active,2025-01-01,2025-12-31,12.0,2026-08-06,1 individual(s)
+82,PRO RAIL SERVICES LIMITED,08036648,"we say owned by individuals, but the register shows a company in control",active,2024-05-01,2025-04-30,12.0,2026-01-30,Pro Rail Holdings Limited
+83,TECOZAM UNITED KINGDOM LIMITED,SC425653,,active,2025-01-01,2025-12-31,12.0,2026-07-09,no-individual-or-entity-with-signficant-control
+84,CONNECT A30/A35 HOLDINGS LIMITED,07577183,,active,2024-04-01,2025-03-31,12.0,2025-12-29,Equitix Highways 2b Limited
+85,RINGWAY HOUNSLOW HIGHWAYS LIMITED,08078973,,active,2025-01-01,2025-12-31,12.0,2026-10-07,Vinci Construction Holding Limited
+86,NETWORK RAIL (HIGH SPEED) LIMITED,04434562,,active,2025-04-01,2026-03-31,12.0,2026-12-07,Network Rail Infrastructure Limited
+87,VICTORIA WHARVES LIMITED,03104926,,active,2024-07-01,2025-06-30,12.0,2026-03-11,Victoria Group Holdings Limited; 2 individual(s)
+88,WILLIAMS SHIPPING HOLDINGS LIMITED,00376891,confirmation statement overdue,active,2025-01-01,2025-12-31,12.0,2026-08-06,1 individual(s)
+89,PENTLAND AVIATION FUELLING SERVICES LIMITED,02544586,,active,2025-01-01,2025-12-31,12.0,2026-09-25,Bp P.L.C.; Kuwait Petroleum International Aviation Company (U.K.) Limited; Bp International Limited
+90,HERRENKNECHT INTERNATIONAL LIMITED,01796113,,active,2025-01-01,2025-12-31,12.0,2026-05-31,2 individual(s)
+91,W M DONALD LIMITED,SC156961,,active,2025-04-01,2026-03-31,12.0,2026-11-20,2 individual(s)
+92,C.R. CIVIL ENGINEERING LIMITED,03950591,,active,2025-04-07,2026-04-05,12.0,2026-12-08,Rsk Environment Limited
+93,POLARKOLD DISTRIBUTION LIMITED,03044098,,active,2025-01-01,2025-12-31,12.0,2026-09-30,1 individual(s)
+94,E. & J. W. GLENDINNING (HOLDINGS) LIMITED,03048399,,active,2025-05-01,2026-04-30,12.0,2026-10-27,2 individual(s)
+95,STS MARINE SOLUTIONS (UK) LIMITED,01815855,,active,2025-01-01,2025-12-31,12.0,2026-06-25,1 individual(s)
+96,CONSTRUCTION MARINE LIMITED,02034695,,active,2024-10-01,2025-09-30,12.0,2026-04-29,Cml Group Ltd
+97,PHOENIX SURFACING LIMITED,02577303,,active,2025-04-01,2026-03-31,12.0,2026-11-04,Breedon Trading Limited
+98,S & R CONSTRUCTION LIMITED,03653041,,active,2024-11-01,2025-10-31,12.0,2026-07-16,1 individual(s)
+99,CHURNGOLD CONSTRUCTION LIMITED,01908306,,active,2025-06-01,2026-05-31,12.0,2026-10-23,Churngold Construction Holdings Limited
+100,DHL AVIATION (UK) LIMITED,02096375,,active,2025-01-01,2025-12-31,12.0,2026-06-24,Dhl Distribution Holdings (Uk) Limited
+101,BLU3 (HOLDINGS) LIMITED,05513280,"we say owned by individuals, but the register shows a company in control",active,2024-04-01,2025-03-31,12.0,2026-01-26,Blu3 Group Holdings Limited
+102,CENTRUM INTERNATIONAL LIMITED,13177348,,active,2024-01-01,2024-12-31,12.0,2026-01-21,1 individual(s)
+103,COFFEY CONSTRUCTION LIMITED,02267214,,active,2025-01-01,2025-12-31,12.0,2026-06-20,Luimnagh Capital Unlimited Company
+104,HUYTON ASPHALT LIMITED,01012629,,active,2024-04-01,2025-03-31,12.0,2025-12-22,1 individual(s)
+105,WORLDWIDE FLIGHT SERVICES LIMITED,03887506,,active,2024-04-01,2025-03-31,12.0,2025-12-21,no-individual-or-entity-with-signficant-control
+106,DIRECT RAIL SERVICES LIMITED,03020822,"we say owned by individuals, but the register shows a company in control",active,2025-04-01,2026-03-31,12.0,2026-12-09,"The Secretary Of State For Energy, Security And Net Zero"
+107,ROBERTS TRAVEL GROUP LIMITED,08002100,,active,2025-04-01,2026-03-31,12.0,2026-12-09,1 individual(s)
+108,MASTERMAC SURFACING LIMITED,13055575,,active,2024-04-01,2025-03-31,12.0,2025-12-23,2 individual(s)
+109,ENSCO 1330 LIMITED,11877576,"we say owned by individuals, but the register shows a company in control",active,2024-04-01,2025-03-31,12.0,2025-12-31,Enstco 22 Limited
+110,FLY BY NITE HOLDINGS LIMITED,11959606,,active,2025-03-01,2026-02-28,12.0,2026-12-03,1 individual(s)
+111,SOUTH WEST HIGHWAYS LIMITED,03021985,,active,2025-01-01,2025-12-31,12.0,2026-10-07,Vinci Construction Holding Limited
+112,BEAR SCOTLAND LIMITED,SC206139,,active,2025-01-01,2025-12-31,12.0,2026-09-28,Jacobs U.K. Limited; Vinci Construction Holding Limited; Breedon Facilities Management Limited
+113,ONWARD HOLDINGS LIMITED,00271717,,active,2025-01-01,2025-12-31,12.0,2026-06-19,Onward Yorkshire Ltd
+114,HALL CONSTRUCTION SERVICES LIMITED,02076179,,active,2024-02-01,2025-01-31,12.0,2026-01-23,Hall Construction Holdings Limited
+115,BCD LOGISTICS LTD,08951921,"we say owned by individuals, but the register shows a company in control",active,2024-07-01,2025-06-30,12.0,2026-03-27,Qubic Trustees Ltd
+116,CHASETOWN CIVIL ENGINEERING LIMITED,01178150,,active,2025-01-01,2025-12-31,12.0,2026-08-25,Tara Developments Ltd
+117,GALAMAST LIMITED,02645178,,active,2024-10-01,2025-09-30,12.0,2026-06-25,1 individual(s)
+118,LAGAN SPECIALIST INFRASTRUCTURE GROUP LIMITED,NI685615,"newer accounts filed 2026-12-18 than the ones ranked (2025-12-19); we say ""Likely sponsor-owned (check)"", but the register shows only individuals in control (check the chain above them)",active,2025-04-01,2026-03-31,12.0,2026-12-18,1 individual(s)
+119,A. W. BAXTER LIMITED,02722423,,active,2024-07-01,2025-06-30,12.0,2026-03-31,2 individual(s)
+120,MILDREN CONSTRUCTION LIMITED,02136748,,active,2025-07-01,2026-06-30,12.0,2026-10-27,Mildren Construction Eot Limited
+121,JONES BROS RUTHIN CO LIMITED,00983339,,active,2025-04-01,2026-03-31,12.0,2026-10-23,1 individual(s)
+122,EVERGREEN MARINE (UK) LIMITED,01458897,,active,2025-01-01,2025-12-31,12.0,2026-03-27,no-individual-or-entity-with-signficant-control
+123,JOHN G. RUSSELL (TRANSPORT) LIMITED,SC021189,newer accounts filed 2026-12-21 than the ones ranked (2025-12-22),active,2025-04-01,2026-03-28,11.9,2026-12-21,1 individual(s)
+124,WORLD CARGO LOGISTICS LTD,03955176,,active,2024-09-01,2025-08-31,12.0,2026-04-24,2 individual(s)
+125,TECHJOINT LIMITED,08107671,,active,2024-03-01,2025-02-28,12.0,2026-03-09,1 individual(s)
+126,CH INVESTMENT HOLDING LIMITED,12197007,"we say ""Likely sponsor-owned (check)"", but the register shows only individuals in control (check the chain above them)",active,2024-10-01,2025-09-30,12.0,2026-08-11,2 individual(s)
+127,SPEDITION SERVICES LIMITED,02569484,,active,2025-04-01,2026-03-31,12.0,2026-07-13,1 individual(s)
+128,UNIVERSAL CONTAINER SERVICES (HOLDINGS) LTD,10535033,,active,2025-01-01,2025-12-31,12.0,2026-09-10,1 individual(s)
+129,CARNELL SUPPORT SERVICES LIMITED,02843581,newer accounts filed 2026-12-21 than the ones ranked (2025-12-22),active,2025-10-01,2026-09-30,12.0,2026-12-21,Carnell Group Holdings Limited
+130,ENKA UK CONSTRUCTION LIMITED,10527034,,active,2025-01-01,2025-12-31,12.0,2026-10-06,no-individual-or-entity-with-signficant-control
+131,WILLS BROS CIVIL ENGINEERING LIMITED,07253083,,active,2025-01-01,2025-12-31,12.0,2026-09-18,Wills Bros Ltd
+132,POD-TRAK (HOLDINGS) LIMITED,08120374,,active,2024-09-01,2025-08-31,12.0,2026-05-29,2 individual(s)
+133,QUICK INTERNATIONAL COURIERS (UK) LIMITED,01711225,,active,2025-01-01,2025-12-31,12.0,2026-09-28,Kuehne + Nagel International Ag
+134,ANTOFAGASTA RAILWAY COMPANY PLC,00027767,,active,2025-01-01,2025-12-31,12.0,2026-07-12,Antofagasta Plc
+135,ASCOTT TRANSPORT LIMITED,00633498,"we say owned by individuals, but the register shows a company in control",active,2025-01-01,2025-12-31,12.0,2026-08-09,Dna (1959) Limited
+136,AMEY RAIL LIMITED,02995531,,active,2025-01-01,2025-12-31,12.0,2026-07-08,Amey Limited
+137,TRANSLINK EXPRESS LOGISTICS LTD,02144296,,active,2025-04-01,2026-03-31,12.0,2026-12-17,3 individual(s)
+138,LEITHS (SCOTLAND) LIMITED,SC062692,,active,2025-01-01,2025-12-31,12.0,2026-09-25,1 individual(s)
+139,FOX CONTRACTS LIMITED,NI058493,,active,2024-11-01,2025-10-31,12.0,2026-08-06,2 individual(s)
+140,NWT GROUP LIMITED,11600532,,active,2025-01-01,2025-12-31,12.0,2026-09-29,no-individual-or-entity-with-signficant-control
+141,TOPPESFIELD LIMITED,05054176,"latest accounts cover 9 months (2025-04-01 to 2025-12-31): turnover and profit are not a 12-month year, so growth and size need scaling",active,2025-04-01,2025-12-31,9.0,2026-09-07,F M Conway Limited
+142,TGR CAPITAL LTD,15706760,"we say ""Likely sponsor-owned (check)"", but the register shows only individuals in control (check the chain above them)",active,2024-12-01,2025-11-30,12.0,2026-07-10,2 individual(s)
+143,FERGUSON TRANSPORT (SPEAN BRIDGE) LIMITED,SC156545,,active,2024-05-01,2025-04-30,12.0,2026-02-03,4 individual(s)
+144,LANE RENTAL SERVICES LIMITED,02800789,"we say owned by individuals, but the register shows a company in control",active,2025-04-01,2026-03-31,12.0,2026-11-03,Lrs Holdings Ltd
+145,HOWARD TENENS LIMITED,06690158,,active,2024-09-29,2025-09-27,12.0,2026-06-05,Tenens Ptc Limited; 1 individual(s)
+146,HUTTON & CO (SHIPS CHANDLERS) LIMITED,03959614,,active,2025-01-01,2025-12-31,12.0,2026-08-25,Hutton Ship Chandlers Holdings Limited
+147,A E YATES LIMITED,00415632,,active,2024-09-01,2025-08-31,12.0,2026-04-23,A E Yates (Eot) Limited
+148,K ROUSE CIVIL ENGINEERS LIMITED,03289662,,active,2025-01-01,2025-12-31,12.0,2026-09-17,1 individual(s)
+149,SIMARCO HOLDINGS LIMITED,08675505,,active,2025-01-01,2025-12-31,12.0,2026-05-19,3 individual(s)
+150,MCCANN HOLDINGS LIMITED,15809090,,active,2025-01-01,2025-12-31,12.0,2026-08-05,1 individual(s)
+151,CUSTOMS CLEARANCE LIMITED,03719890,,active,2025-01-01,2025-12-31,12.0,2026-09-17,Linehaul Express Limited
+152,JOHNSON BROS (TOURS) LIMITED,02921086,,active,2024-09-01,2025-08-31,12.0,2026-05-28,2 individual(s)
+153,FRIEL HOLDINGS LIMITED,13920834,,active,2024-04-01,2025-03-31,12.0,2026-01-04,1 individual(s)
+154,XPO GLOBAL FORWARDING UK LIMITED,01580481,,active,2025-01-01,2025-12-31,12.0,2026-08-21,"Xpo, Inc."
+155,E T M CONSTRUCTION & RECYCLING HOLDINGS LIMITED,07527398,,active,2024-11-01,2025-10-31,12.0,2026-07-30,4 individual(s)
+156,GPZ INVESTMENTS LIMITED,12541569,,active,2025-01-01,2025-12-31,12.0,2026-12-17,1 individual(s)
+157,MULTIPAVE (NW) LIMITED,06143226,"latest accounts cover 18 months (2024-04-01 to 2025-09-30): turnover and profit are not a 12-month year, so growth and size need scaling",active,2024-04-01,2025-09-30,18.0,2026-06-22,2 individual(s)
+158,ALLAERO LIMITED,02326932,,active,2025-04-01,2026-03-31,12.0,2026-08-11,2 individual(s)
+159,UNITMOVEMENTS LIMITED,03341918,"we say owned by individuals, but the register shows a company in control",active,2024-04-01,2025-03-31,12.0,2025-12-21,Tough Limited
+160,VIA EAST MIDLANDS LIMITED,09903246,"we say owned by individuals, but the register shows a company in control",active,2025-04-01,2026-03-31,12.0,2026-08-27,Nottinghamshire County Council
+161,CLARKSON PORT SERVICES LIMITED,04513470,,active,2025-01-01,2025-12-31,12.0,2026-10-05,Genchem Holdings Limited
+162,GLL (HOLDINGS) LTD,SC636916,,active,2025-04-01,2026-03-31,12.0,2026-07-17,2 individual(s)
+163,CHAING EQUITIES LIMITED,11178692,"we say ""Likely sponsor-owned (check)"", but the register shows only individuals in control (check the chain above them)",active,2024-01-01,2024-12-31,12.0,2025-10-02,3 individual(s)
+164,ATD CIVILS & GROUNDWORKS LTD,11672805,1 charge(s) created since 2026-06-25,active,2024-12-01,2025-11-30,12.0,2026-10-23,no-individual-or-entity-with-signficant-control
+165,EUROVIA INFRASTRUCTURE LIMITED,07388667,,active,2025-01-01,2025-12-31,12.0,2026-10-07,Vinci Construction Holding Limited
+166,NEW WILLINGTON LIMITED,11425152,,active,2025-01-01,2025-12-31,12.0,2026-06-29,2 individual(s)
+167,DENHOLM UK LOGISTICS LIMITED,09854153,,active,2025-01-01,2025-12-31,12.0,2026-09-28,Denholm Logistics Group Limited
+168,FERNS GROUP LIMITED,09415041,,active,2024-06-01,2025-05-31,12.0,2026-02-26,3 individual(s)
+169,MARLBOROUGH HIGHWAYS GROUP LIMITED,08479092,"latest accounts cover 15 months (2024-01-01 to 2025-03-31): turnover and profit are not a 12-month year, so growth and size need scaling",active,2024-01-01,2025-03-31,15.0,2025-11-25,1 individual(s)
+170,SAFEROAD UK LTD,05697518,,active,2025-01-01,2025-12-31,12.0,2026-07-29,Saferoad Holding As
+171,UTILITY SUPPORT SOLUTIONS LIMITED,07661510,,active,2024-01-01,2024-12-31,12.0,2025-09-30,1 individual(s)
+172,ADMAN GROUP LIMITED,NI644789,,active,2024-06-01,2025-05-31,12.0,2026-02-12,no-individual-or-entity-with-signficant-control
+173,RAIL ELECTRIFICATION LIMITED,SC512016,,active,2024-10-01,2025-09-30,12.0,2025-12-18,Qts Group Ltd.
+174,"BRINK'S GLOBAL SERVICES, LTD.",03693465,,active,2024-01-01,2024-12-31,12.0,2025-10-11,The Brink's Company
+175,DIRECTSCALE LIMITED,03727552,,active,2025-01-01,2025-12-31,12.0,2026-09-23,1 individual(s)
+176,KILNBRIDGE CONSTRUCTION SERVICES LTD.,02708682,"we say owned by individuals, but the register shows a company in control",active,2024-07-01,2025-06-30,12.0,2026-02-23,Kilnbridge Group Limited
+177,PALL-EX INVESTMENTS LIMITED,11797199,,active,2024-08-01,2025-07-31,12.0,2026-02-20,no-individual-or-entity-with-signficant-control
+178,CHANTACRE LIMITED,01590744,,active,2024-04-01,2025-03-31,12.0,2026-03-31,2 individual(s)
+179,KITCHEN CIVILS LIMITED,08689898,,active,2024-10-01,2025-09-30,12.0,2026-06-24,1 individual(s)
+180,INDEPENDENT PORT HANDLING LIMITED,06406763,,active,2025-01-01,2025-12-31,12.0,2026-08-18,1 individual(s)
+181,DAVIES TURNER LOGISTICS LIMITED,02229682,,active,2025-04-01,2026-03-31,12.0,2026-10-05,Davies Turner Plc
+182,WIRTGEN LIMITED,03026300,,active,2024-11-01,2025-10-31,12.0,2026-08-06,Deere & Company
+183,JD.COM INTERNATIONAL UK LTD,11325511,,active,2025-01-01,2025-12-31,12.0,2026-09-25,"Jd.Com,Inc"
+184,RINGWAY JACOBS LIMITED,05576465,,active,2025-01-01,2025-12-31,12.0,2026-09-08,Vinci Construction Holding Limited; Jacobs Uk Limited
+185,LONDON CITY BOND LIMITED,02246348,,active,2024-10-01,2025-09-30,12.0,2026-05-05,2 individual(s)
+186,ASCENDAL GROUP LIMITED,11249843,,active,2025-01-01,2025-12-31,12.0,2026-12-18,1 individual(s)
+187,CONTRACTA CONSTRUCTION UK LIMITED,10385106,,active,2025-01-01,2025-12-31,12.0,2026-09-30,2 individual(s)
+188,P C HOWARD (HOLDINGS) LIMITED,00496076,,active,2025-04-01,2026-03-31,12.0,2026-11-13,1 individual(s)
+189,STILLER HOLDINGS LTD,12465612,,active,2025-01-01,2025-12-31,12.0,2026-08-18,1 individual(s)
+190,NORTHSTONE MATERIALS LIMITED,NI001509,accounts overdue,active,2024-01-01,2024-12-31,12.0,2026-01-02,Crh Building Products Limited
+191,SEACON GROUP LIMITED,04221248,,active,2024-10-01,2025-09-30,12.0,2026-04-24,1 individual(s)
+192,HOUNSLOW HIGHWAYS INVESTMENT LIMITED,08113663,,active,2025-01-01,2025-12-31,12.0,2026-09-02,Biif Holdco Iii Limited
+193,ACROW GLOBAL LIMITED,11869826,,active,2025-04-01,2026-03-31,12.0,2026-12-02,1 individual(s)
+194,RIVERLINX HOLDINGS LIMITED,12161321,,active,2025-01-01,2025-12-31,12.0,2026-07-05,no-individual-or-entity-with-signficant-control
+195,GH LONDON GROUND HANDLING SERVICES LIMITED,08080734,,active,2025-01-01,2025-12-31,12.0,2026-11-10,Gh Italia Spa; Gpz Investments Ltd
+196,MOVIANTO UK LIMITED,01243938,,active,2025-01-01,2025-12-31,12.0,2026-09-22,Healthcare Services Group Limited
+197,MENZIES DISTRIBUTION SOLUTIONS GROUP LIMITED,15914324,,active,2024-12-29,2025-12-27,12.0,2026-09-21,Inpost Uk Limited; Endless Iv (Gp) Lp; Endless Llp
+198,REED BOARDALL COLD STORAGE LIMITED,00995076,"we say owned by individuals, but the register shows a company in control",active,2025-04-01,2026-03-31,12.0,2026-12-14,Reed Boardall Holdings Limited
+199,DAVIES TURNER AIR CARGO LIMITED,02513979,,active,2025-04-01,2026-03-31,12.0,2026-10-05,Davies Turner Plc
+200,MIKEN HOLDINGS LIMITED,12913199,,active,2025-04-01,2026-03-31,12.0,2026-08-26,Walton Trustees Limited
+201,P.J. CAREY (CONTRACTORS) LIMITED,01460224,"we say owned by individuals, but the register shows a company in control",active,2024-10-01,2025-09-30,12.0,2026-03-21,Carey Group Limited
+202,MAGMA AVIATION LIMITED,07106976,,active,2025-01-01,2025-12-31,12.0,2026-09-24,Magma Aviation International Limited
+203,COOL HOLDINGS LIMITED,05072033,,active,2025-01-01,2025-12-31,12.0,2026-09-29,2 individual(s)
+204,KILKERN LTD,07340764,,active,2024-07-01,2025-06-30,12.0,2026-03-25,1 individual(s)
+205,TITHEGROVE HOLDINGS LIMITED,09526497,,active,2024-04-01,2025-03-31,12.0,2025-12-30,2 individual(s)
+206,WOODLAND GROUP HOLDINGS LIMITED,14078193,,active,2025-01-01,2025-12-31,12.0,2026-08-25,2 individual(s)
+207,MCGREGOR CORY LIMITED,00525750,,active,2025-01-01,2025-12-31,12.0,2026-06-28,Dhl Supply Chain Limited
+208,THOMAS BOW LIMITED,04503934,,active,2025-04-01,2026-03-31,12.0,2026-08-18,Breedon Trading Limited
+209,FOX BROTHERS HOLDINGS LIMITED,14452190,,active,2024-09-01,2025-08-31,12.0,2026-08-31,no-individual-or-entity-with-signficant-control
+210,INTER-EURO INVESTMENT HOLDINGS LIMITED,14834799,,active,2025-01-01,2025-12-31,12.0,2026-09-28,3 individual(s)
+211,JENNY TOPCO LIMITED,11604847,,active,2024-05-01,2025-04-30,12.0,2026-02-06,Alcuin Gp Iv Llp
+212,K C GROUP SHIPPING LIMITED,SC110547,,active,2025-01-01,2025-12-31,12.0,2026-09-24,1 individual(s)
+213,COLT DEVELOPMENTS LIMITED,07292785,,active,2025-01-01,2025-12-31,12.0,2026-09-30,Colt Developments Eot Ltd
+214,ALUN GRIFFITHS (CONTRACTORS) LIMITED,01493003,,active,2025-01-01,2025-12-31,12.0,2026-06-20,Purple Alpha Limited
+215,ROCKSTONE SURFACING GROUP HOLDINGS LIMITED,15815164,"latest accounts cover 14 months (2024-07-02 to 2025-08-31): turnover and profit are not a 12-month year, so growth and size need scaling",active,2024-07-02,2025-08-31,14.0,2026-08-12,2 individual(s)
+216,D.A. CANT LTD.,03509861,"we say owned by individuals, but the register shows a company in control",active,2024-03-01,2025-02-28,12.0,2025-11-19,Gun Hill 1 Limited
+217,PORR UK LTD,09488478,,active,2025-01-01,2025-12-31,12.0,2026-03-17,Porr  Ag
+218,CHEVALIER (2015) LTD,09437359,,active,2024-08-01,2025-07-31,12.0,2026-05-09,2 individual(s)
+219,CENTREGREAT ENGINEERING LIMITED,08115193,,active,2024-06-01,2025-05-31,12.0,2025-12-31,1 individual(s)
+220,J.B. RINEY & CO. LIMITED,01386085,"insolvency history on the register; we say owned by individuals, but the register shows a company in control",active,2025-01-01,2025-12-31,12.0,2026-09-10,Tarmac Trading Limited
+221,MURRILL HOLDINGS LIMITED,09396901,,active,2024-10-01,2025-09-30,12.0,2026-05-29,2 individual(s)
+222,GGK CONTRACTS (SCOTLAND) LIMITED,SC354801,,active,2024-07-01,2025-06-30,12.0,2026-04-24,1 individual(s)
+223,SMJ CROWN LIMITED,08191387,,active,2024-04-01,2025-03-31,12.0,2025-11-12,1 individual(s)
+224,HUMBERSIDE INTERNATIONAL AIRPORT LIMITED,02175309,"we say owned by individuals, but the register shows a company in control",active,2025-01-01,2025-12-31,12.0,2026-08-27,Bristow Aviation Holdings Limited; Bristow Helicopters Limited
+225,HAFELE U.K. LIMITED,01486136,,active,2025-01-01,2025-12-31,12.0,2026-09-14,Hafele Holding Gmbh
+226,MULTIMODAL LOGISTICS LIMITED,04199202,,active,2025-01-01,2025-12-31,12.0,2026-03-06,China Shipping (Europe) Holding Gmbh
+227,W. SAUNDERS (SHIPPING & FORWARDING) LIMITED,00274602,,active,2024-10-01,2025-09-30,12.0,2026-04-18,Kiril Mischeff Limited
+228,FITZGERALD CONTRACTORS LIMITED,01536747,,active,2025-04-01,2026-03-31,12.0,2026-09-21,Fitzgerald Eot Trustee Limited
+229,LORCLON LIMITED,05779626,,active,2025-04-01,2026-03-31,12.0,2026-11-18,1 individual(s)
+230,RHENUS WAREHOUSING SOLUTIONS LTD,02516107,,active,2025-01-01,2025-12-31,12.0,2026-09-23,Rhenus Beteiligungen International Gmbh
+231,LA KATTENHORN & PARTNERS (HOLDINGS) LIMITED,04067748,"we say ""Likely sponsor-owned (check)"", but the register shows only individuals in control (check the chain above them)",active,2025-05-01,2026-04-30,12.0,2026-11-19,2 individual(s)
+232,TOLL PERISHABLES (UK) LIMITED,06953254,accounts overdue; confirmation statement overdue,active,2014-07-01,2015-06-30,12.0,2016-02-11,Toll Global Forwrding Group (Uk) Limited
+233,ERNEST V. WADDINGTON LIMITED,00463959,,active,2024-04-01,2025-03-31,12.0,2025-12-22,2 individual(s)
+234,DANAHER & WALSH GROUP LIMITED,03957969,newer accounts filed 2026-12-22 than the ones ranked (2025-12-17),active,2025-04-01,2026-03-31,12.0,2026-12-22,1 individual(s)
+235,BUSINESS MOVES GROUP LIMITED,04927047,,active,2024-11-01,2025-10-31,12.0,2026-03-25,Hartley Sas Ltd; 2 individual(s)
+236,Q.K. (HOLDINGS) LIMITED,01860327,"we say owned by individuals, but the register shows a company in control",active,2024-01-01,2024-12-31,12.0,2025-08-01,Rowanstone Limited; Alpinecove Limited
+237,ARMSTRONG GROUP OF COMPANIES LIMITED,12841180,,active,2024-10-01,2025-09-30,12.0,2026-07-28,2 individual(s)
+238,ANTRIM WAREHOUSING AND DISTRIBUTION SERVICES LIMITED,NI009305,,active,2025-07-01,2026-06-30,12.0,2026-11-16,2 individual(s)
+239,RGXTRA SOLUTIONS LIMITED,16707739,"latest accounts cover 10 months (2025-09-10 to 2026-06-30): turnover and profit are not a 12-month year, so growth and size need scaling",active,2025-09-10,2026-06-30,9.7,2026-12-09,1 individual(s)
+240,FRACHT UK LIMITED,03327321,,active,2025-01-01,2025-12-31,12.0,2026-09-28,3 individual(s)
+241,PINNACLE INTERNATIONAL FREIGHT HOLDINGS LIMITED,05012885,,active,2025-01-01,2025-12-31,12.0,2026-09-30,Pinnacle International Freight Group Limited; 1 individual(s)
+242,CARMICHAEL SITE SERVICES LIMITED,03335763,,active,2025-04-06,2026-04-05,12.0,2026-11-06,2 individual(s)
+243,FB 53 LIMITED,06469426,,active,2024-07-01,2025-06-30,12.0,2026-03-31,1 individual(s)
+244,ROCHFORD CONSTRUCTION LIMITED,03152137,,active,2024-04-01,2025-03-31,12.0,2025-06-27,2 individual(s)
+245,WALKER CONSTRUCTION (U.K.) LIMITED,00818974,,active,2024-04-01,2025-03-31,12.0,2026-01-06,4 individual(s)
+246,RAILSCAPE GROUP HOLDINGS LIMITED,13377748,,active,2024-04-01,2025-03-31,12.0,2026-03-31,1 individual(s)
+247,DAVIES TURNER & CO. LIMITED,04345197,,active,2025-04-01,2026-03-31,12.0,2026-10-05,Davies Turner Plc
+248,JHC ACQUISITIONS LIMITED,12504503,,active,2024-11-01,2025-10-31,12.0,2026-07-23,1 individual(s)
+249,CARA HOLDINGS LIMITED,04502511,"we say owned by individuals, but the register shows a company in control",active,2024-05-01,2025-04-30,12.0,2025-12-19,Cara Trustees Limited
+250,UNITED MINING SERVICES LIMITED,09411191,,active,2025-01-01,2025-12-31,12.0,2026-09-18,no-individual-or-entity-with-signficant-control
+251,NATIONWIDE ENGINEERING LTD,07613794,"we say owned by individuals, but the register shows a company in control",active,2024-10-01,2025-09-29,12.0,2026-12-18,Nationwide Engineering Group Ltd
+252,GXO LOGISTICS DRINKS LIMITED,05761433,"we say owned by individuals, but the register shows a company in control",active,2025-01-01,2025-12-31,12.0,2026-10-09,Gxo Logistics Holdings Uk Unlimited
+253,SOUTHAMPTON FREIGHT SERVICES LIMITED,03536715,,active,2024-12-01,2025-11-30,12.0,2026-09-08,1 individual(s)
+254,R.J. DANCE (CONTRACTORS) LIMITED,01428383,"we say owned by individuals, but the register shows a company in control",active,2024-11-01,2025-10-31,12.0,2026-07-30,Sidfr Holdings Limited
+255,STRATFORD CITY JV BUSINESS MANAGER LIMITED,07537018,,active,2025-01-01,2025-12-31,12.0,2026-10-02,Unibail-Rodamco-Westfield Se
+256,OA HOLDINGS LIMITED,06311845,,active,2025-01-01,2025-12-31,12.0,2026-09-30,no-individual-or-entity-with-signficant-control
+257,ASHWELL CONSTRUCTION LIMITED,11350802,"we say owned by individuals, but the register shows a company in control",active,2024-06-01,2025-05-31,12.0,2026-02-25,Ashwell Projects Limited
+258,PORTICO HOLDINGS LIMITED,16087414,"latest accounts cover 16 months (2024-11-18 to 2026-03-31): turnover and profit are not a 12-month year, so growth and size need scaling",active,2024-11-18,2026-03-31,16.4,2026-12-16,Portsmouth City Council
+259,SHIPCO TRANSPORT LIMITED,02298865,,active,2025-01-01,2025-12-31,12.0,2026-08-24,no-individual-or-entity-with-signficant-control
+260,P.M. HARRIS LIMITED,01538942,,active,2024-07-01,2025-06-30,12.0,2026-03-31,1 individual(s)
+261,AUTOLINK HOLDINGS (M6) LTD,03319443,"we say owned by individuals, but the register shows a company in control",active,2025-01-01,2025-12-31,12.0,2026-07-10,Innisfree M&G Ppp Llp
+262,REXVILLE SOLUTIONS LIMITED,08517153,,active,2025-02-01,2026-01-31,12.0,2026-10-27,C&U Limited; 1 individual(s)
+263,HOLYSTONE GROUP LIMITED,11799415,"we say owned by individuals, but the register shows a company in control; 1 charge(s) created since 2026-06-25",active,2024-04-01,2025-03-31,12.0,2025-12-22,Glps Holdings Ltd; Lco Capital Ltd
+264,NEWCOLD LTD,08674581,,active,2025-01-01,2025-12-31,12.0,2026-07-09,no-individual-or-entity-with-signficant-control
+265,TRINITY SURFACING LTD,11215848,,active,2025-08-01,2026-07-31,12.0,2026-12-15,Trinity Surfacing Group Limited
+266,PARKSIDE HOLDINGS LIMITED,04880583,,active,2025-01-01,2025-12-31,12.0,2026-07-31,2 individual(s)
+267,TELS GLOBAL UK LIMITED,04303303,,active,2024-11-01,2025-10-31,12.0,2026-11-03,1 individual(s)
+268,"WESCO AIRCRAFT EMEA, LTD.",10131931,,active,2025-01-01,2025-12-31,12.0,2026-10-20,Incora Uk Holdco Limited
+269,KINTETSU WORLD EXPRESS (U.K.) LIMITED,01888371,,active,2025-04-01,2026-03-31,12.0,2026-08-12,Kintetsu Group Holdings Co Ltd
+270,CARGO MANAGEMENT & LOGISTICS LIMITED,02973993,,active,2025-04-01,2026-03-31,12.0,2026-10-08,1 individual(s)
+271,HRCC HOLDINGS LTD,09545651,"latest accounts cover 16 months (2024-09-01 to 2025-12-31): turnover and profit are not a 12-month year, so growth and size need scaling; we say owned by individuals, but the register shows a company in control",active,2024-09-01,2025-12-31,16.0,2026-09-30,Hrcc Group Limited
+272,JET PLANT HIRE GROUP HOLDINGS LIMITED,15348681,,active,2025-02-01,2026-01-31,12.0,2026-10-27,1 individual(s)
+273,V.H.E. CONSTRUCTION PLC,01457182,newer accounts filed 2026-12-21 than the ones ranked (2025-12-22),active,2025-10-01,2026-09-30,12.0,2026-12-21,Renew Holdings Plc
+274,STEVE HOSKIN CONSTRUCTION LIMITED,03096602,,active,2025-04-01,2026-03-31,12.0,2026-12-09,1 individual(s)
+275,VTG RAIL UK LTD,04474641,,active,2025-01-01,2025-12-31,12.0,2026-09-15,L9 Investment Holdings Lp
+276,PREMIER ROAD SURFACING LIMITED,04127818,"we say owned by individuals, but the register shows a company in control",active,2024-04-01,2025-03-31,12.0,2025-10-02,Premier Holdings 2021 Ltd
+277,GATWICK AIRPORT STORAGE AND HYDRANT COMPANY LIMITED,02885038,,active,2025-01-01,2025-12-31,12.0,2026-09-18,no-individual-or-entity-with-signficant-control
+278,G. WALTERS (HOLDINGS) LIMITED,02686054,,active,2025-03-01,2026-02-28,12.0,2026-11-30,3 individual(s)
+279,ROAD MANAGEMENT SERVICES (DARRINGTON) HOLDINGS LIMITED,04612245,,active,2025-01-01,2025-12-31,12.0,2026-04-29,Semperian Ppp Investment Partners No.2 Limited
+280,CPP CIVIL ENGINEERING LIMITED,12934109,,active,2024-07-01,2025-06-30,12.0,2026-03-26,2 individual(s)
+281,UK HIGHWAYS A55 (HOLDINGS) LIMITED,03600969,,active,2025-04-01,2026-03-31,12.0,2026-10-06,Jlif (Holdings) A55 Limited
+282,MULHOLLAND HOLDINGS LIMITED,SC079540,,active,2024-08-01,2025-07-31,12.0,2026-07-10,2 individual(s)
+283,QG CONSTRUCTION UK LIMITED,10235447,,active,2024-01-01,2024-12-31,12.0,2025-11-25,no-individual-or-entity-with-signficant-control

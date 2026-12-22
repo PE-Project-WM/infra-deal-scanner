@@ -1,0 +1,19 @@
+CompanyNumber,CompanyName,business_type,note,checked_on
+02486146,HARWICH INTERNATIONAL PORT LIMITED,network_owner,From the accounts or public knowledge (deep pass): Port operator,2026-12-22
+01960484,SOUTHAMPTON CONTAINER TERMINALS LIMITED,network_owner,From the accounts or public knowledge (deep pass): Container terminal operator under a long-term port concession,2026-12-22
+NI059016,BELFAST CONTAINER TERMINAL (BCT) LIMITED,network_owner,From the accounts or public knowledge (deep pass): Container terminal operator,2026-12-22
+00829104,NAVIGATOR TERMINALS SEAL SANDS LIMITED,network_owner,From the accounts or public knowledge (deep pass): Bulk liquid and gas storage terminal,2026-12-22
+03091040,DNATA LIMITED,recurring_services,From the accounts or public knowledge (deep pass): Airport cargo and ground handling,2026-12-22
+04900961,ABM AVIATION UK LIMITED,recurring_services,From the accounts or public knowledge (deep pass): Manpower and equipment services to airports,2026-12-22
+SC051614,S&JD ROBERTSON NORTH AIR LIMITED,recurring_services,From the accounts or public knowledge (deep pass): Airfield fuelling and fuel-farm management,2026-12-22
+11748654,MAG AIRPORT LIMITED,recurring_services,From the accounts or public knowledge (deep pass): Service company for the Manchester Airports Group airports,2026-12-22
+12220433,NY HIGHWAYS LIMITED,recurring_services,From the accounts or public knowledge (deep pass): Highway maintenance contract for North Yorkshire Council,2026-12-22
+07577183,CONNECT A30/A35 HOLDINGS LIMITED,project_company,"From the accounts or public knowledge (deep pass): Road concession (design, build, finance and operate)",2026-12-22
+03319443,AUTOLINK HOLDINGS (M6) LTD,project_company,"From the accounts or public knowledge (deep pass): Road concession (design, build, finance and operate)",2026-12-22
+04612245,ROAD MANAGEMENT SERVICES (DARRINGTON) HOLDINGS LIMITED,project_company,"From the accounts or public knowledge (deep pass): Road concession (design, build, finance and operate)",2026-12-22
+03600969,UK HIGHWAYS A55 (HOLDINGS) LIMITED,project_company,"From the accounts or public knowledge (deep pass): Road concession (design, build, finance and operate)",2026-12-22
+12161321,RIVERLINX HOLDINGS LIMITED,project_company,From the accounts or public knowledge (deep pass): Silvertown Tunnel concession,2026-12-22
+04434562,NETWORK RAIL (HIGH SPEED) LIMITED,recurring_services,"From the accounts or public knowledge (deep pass): Operates, maintains and renews High Speed 1 under contract",2026-12-22
+11963946,OLIVE STORAGE MIDCO LTD,network_owner,From the accounts (deep pass): bulk liquid storage terminals,2026-12-22
+03483672,CULLEN GROUP LIMITED,recurring_services,From the accounts (deep pass): stevedoring services,2026-12-22
+11441202,PEGGY HOLDCO LIMITED,recurring_services,From the accounts (deep pass): parking management,2026-12-22

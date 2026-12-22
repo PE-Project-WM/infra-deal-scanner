@@ -292,6 +292,8 @@ def score_sector(sector):
             m = M.loc[D.at[i, 'CompanyNumber']]
             D.at[i, 'relevance'] = 'UNSURE' if m['call'] == 'CHECK' else m['call']
             D.at[i, 'relevance_reason'] = f"{m['reason']} (call checked by hand, {m['checked_on']})"
+            if 'segment' in M.columns and isinstance(m['segment'], str) and m['segment'].strip():
+                D.at[i, 'segment'] = m['segment'].strip()
         print(f'{sector}: {D["CompanyNumber"].isin(M.index).sum()} sector calls made by hand', flush=True)
     if 'project' in D.columns:
         has = D['project'].fillna('').astype(str).str.len() > 0
@@ -357,6 +359,10 @@ def score_sector(sector):
                 gb = bool(re.search(r'HOLDING|GROUP|TOPCO', D.at[b, 'CompanyName'].upper()))
                 keep, drop = (a, b) if (ga if ga != gb else ta >= tb) else (b, a)
                 D.at[drop, 'duplicate_of'] = D.at[keep, 'CompanyName']
+    MD = f'{ROOT}/config/sectors/{sector}_duplicates.csv'   # set by hand: a company whose results sit inside another ranked or larger group
+    if os.path.exists(MD):
+        for _, x in pd.read_csv(MD, dtype={'CompanyNumber': str}).iterrows():
+            D.loc[D['CompanyNumber'] == x['CompanyNumber'], 'duplicate_of'] = x['duplicate_of']
     # groups (STAGE=groups): where a company's UK holding company files group accounts, the group is the buyable
     # perimeter, so it is ranked in the company's place; a group with sales above the band is part of a larger group.
     funnel['groups_added'] = 0
@@ -392,6 +398,11 @@ def score_sector(sector):
             N = pd.DataFrame(list(new.values()))
             N = mark(N)
             D = pd.concat([D[~D['CompanyNumber'].isin(N['CompanyNumber'])], N], ignore_index=True)
+            if os.path.exists(FC):   # figures checked by hand on a holding company count for its group row too
+                for _, k in K.iterrows():
+                    m = ((D['CompanyNumber'] == k['CompanyNumber']) & (D['accounts_filed'].astype(str) == k['filed'])
+                         & ~D['figures_source'].astype(str).str.contains('corrected by hand', regex=False))
+                    D.loc[m, 'figures_source'] = D.loc[m, 'figures_source'].astype(str) + f" (corrected by hand: checked against the filing, {k['checked_on']})"
         funnel['groups_added'] = len(new)
         print(f'{sector}: {len(new)} groups ranked in place of their trading companies', flush=True)
     if os.path.exists(MC):   # a call made by hand on a holding company applies to its group row too
@@ -401,12 +412,16 @@ def score_sector(sector):
             if D.at[i, 'relevance'] != call:
                 D.at[i, 'relevance'] = call
                 D.at[i, 'relevance_reason'] = f"{m['reason']} (call checked by hand, {m['checked_on']})"
+            if 'segment' in M.columns and isinstance(m['segment'], str) and m['segment'].strip():
+                D.at[i, 'segment'] = m['segment'].strip()
 
     def exclusion(r):
         if r['relevance'] == 'OUT':
             return 'Not in this sector: ' + r['relevance_reason']
         if r['duplicate_of']:
             return 'Duplicate of ' + r['duplicate_of']
+        if 'interim' in str(r.get('accounts_kind', '')).lower() and 'corrected by hand' not in str(r.get('figures_source', '')):
+            return 'Only interim (half-year) accounts read; the annual accounts are needed'
         # foreign-owned subsidiaries and parts of larger groups stay ranked, labelled as carve-outs (William, 16 Dec 2026)
         return ''
     D['excluded_reason'] = D.apply(exclusion, axis=1)
@@ -760,7 +775,8 @@ def refresh():
         new = []
         for num in U['CompanyNumber']:
             r = A.get(f'{A.API}/company/{num}/filing-history', params={'category': 'accounts', 'items_per_page': 5})
-            items = [i for i in (r.json().get('items', []) if r is not None and r.status_code == 200 else []) if i.get('type') == 'AA']
+            items = [i for i in (r.json().get('items', []) if r is not None and r.status_code == 200 else [])
+                     if i.get('type') == 'AA' and 'interim' not in str(i.get('description', '')).lower()]   # interim accounts are not a year's results
             if items and str(items[0].get('date')) > str(last.get(num, ''))[:10]:
                 new.append(num)
         rows = [read_one(n) for n in new]

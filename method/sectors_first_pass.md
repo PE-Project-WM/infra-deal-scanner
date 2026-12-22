@@ -89,6 +89,46 @@ for the water industry).
 The same limit applies as for water and waste: only 3 of 18 logged grid and heat deals match a ranked company
 (Excalon, HVSS and the Avove group), so its weights are digital's, untested for this sector.
 
+## Transport: ranked (December 2026)
+
+Transport has had the deep pass: a sector call by hand for each of the 283 ranked companies (hauliers, freight
+forwarders, bus operators, builders, quarries, manufacturers and fund managers called out; road builders and warehousing
+kept as adjacent, as agreed), figures and owners of the leaders checked against their filings, the live register check,
+and price ranges from transport deals and listed peers (network owners 10-13-16x, recurring services 6-7.5-9x,
+contractors 4.5-5.5-7x; road concessions are project companies, valued by DCF). Several airports and their car parks
+are owned by councils or a government (Manchester Airports Group, Newcastle, Cardiff), so they carry the
+"Council-owned" or "Public-sector owned" label and cannot be bought in an ordinary sale.
+
+Checking the filings changed several leaders' figures, now corrected by hand: a road concession whose operating loss the
+scan had read as a profit; an airport whose EBITDA came from a government rescue grant (ranked before the grant); a port
+whose operating profit included a property revaluation and a land-sale gain (both taken out); an airport ranked on
+operating profit alone (depreciation added back); and two companies whose prior period was 9 months (growth now on a
+12-month basis). Two companies whose results sit inside another group (an airport's car-park company and a group
+service company) are listed as duplicates (`config/sectors/<sector>_duplicates.csv`), and two businesses that are
+winding down (a road concession that ends in 2026 and a ground handler sold to Swissport) are called out. The valuation
+workbook covers the three best realistic targets: Cullen Group (Solent Stevedores), Bridgeway Consulting and Victoria
+Wharves.
+
+## Social infrastructure: ranked (December 2026)
+
+Social infrastructure is the PFI and PF2 project companies on the HM Treasury list. The deep pass named the owner of
+each from the register and the filings: most are held by infrastructure funds (HICL and InfraRed, International Public
+Partnerships, Innisfree, Semperian, Equitix, Dalmore, DIF, BIIF, abrdn) and carry the "Fund-owned project company"
+label; others belong to construction or services groups (Veolia, SUEZ, Bouygues, BAE Systems). Figures of the leaders
+were checked against their filings. Two companies were called out: a fund manager the group rule had climbed to, and a
+diversified group with one PFI care home.
+
+Project companies are not priced on a multiple of EBITDA. Their equity is valued by discounting the remaining
+distributions to the end of each contract; listed PFI funds used discount rates of 7.6-9.1% in 2024-26. That needs each
+project's financial model, which the filed accounts do not give, so no per-company valuation is shown. One company,
+Healthcare Support (Newcastle), reports events of default under its loans.
+
+The checks also found: a plc whose latest filing was a half-year interim report (interim accounts are no longer read as
+a year's results, and are held out of the ranking until the annual accounts are read); a prior-year turnover the scan
+misread; and owners that had changed since the register entry used (for example KKR, through John Laing, and InfraRed,
+owned by Sun Life). Each leader has an infrastructure label (contract, inflation linkage, remaining term) and the flags an
+investor should know, such as concessions ending within about three years, qualified audits and lender waivers.
+
 ## Deal history and price benchmarks
 
 `config/deals/<sector>.csv` lists 65 sourced UK deals from 2023 to 2026. Most bought companies are registered under
@@ -116,10 +156,12 @@ when it is a firm.
 
 ## Limits
 
-- Provisional scores (transport, social): automatic figures and sector calls; one wrong figure can move
-  a company far. Below the top 50, water and waste figures are also read automatically.
+- Below the leaders (about the top 50 in each sector), figures are read automatically and not checked by hand; one
+  wrong figure can move a company far.
 - Water and waste, and grid and heat, weights are untested against their own deals (3 matched in each); see above.
 - The code net misses companies registered under other codes, and companies younger than three years or filing small
   accounts.
-- Scanned accounts that OCR cannot read stay unscored.
+- Scanned accounts that OCR cannot read stay unscored. A scan can drop the brackets that mark a loss; the leaders were
+  checked for this, the rest were not.
+- A figure checked by hand counts as checked for the whole row, so a check should cover every figure that was flagged.
 - Information only, never investment advice.
