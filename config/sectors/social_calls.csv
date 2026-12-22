@@ -1,4 +1,5 @@
-CompanyNumber,CompanyName,call,reason,checked_on
-03078732,INNISFREE GROUP LIMITED,OUT,"Investment manager (Innisfree) owning PFI stakes, not a project company (filed accounts)",2026-12-22
-SC026924,JAMES WALKER (LEITH) LIMITED,OUT,"Diversified group (construction, property, timber, care) that holds one PFI care home among other businesses (filed accounts)",2026-12-22
-03125840,ROAD LINK (A69) LIMITED,OUT,"Road concession expired on 31 March 2026; accounts prepared on a non-going-concern basis (filing, Dec 2026)",2026-12-22
+CompanyNumber,CompanyName,call,reason,checked_on,segment
+03078732,INNISFREE GROUP LIMITED,OUT,"Investment manager (Innisfree) owning PFI stakes, not a project company (filed accounts)",2026-12-22,
+SC026924,JAMES WALKER (LEITH) LIMITED,OUT,"Diversified group (construction, property, timber, care) that holds one PFI care home among other businesses (filed accounts)",2026-12-22,
+03125840,ROAD LINK (A69) LIMITED,OUT,"Road concession expired on 31 March 2026; accounts prepared on a non-going-concern basis (filing, Dec 2026)",2026-12-22,
+05494495,BY CHELMER (HOLDINGS) LIMITED,IN,"PFI/PF2 project company: Broomfield Hospital, Chelmsford, for the Mid and South Essex NHS trust (filing and HM Treasury list)",2026-12-22,PFI/PF2: Department of Health and Social Care (DHSC)

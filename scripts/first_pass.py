@@ -412,6 +412,8 @@ def score_sector(sector):
             if D.at[i, 'relevance'] != call:
                 D.at[i, 'relevance'] = call
                 D.at[i, 'relevance_reason'] = f"{m['reason']} (call checked by hand, {m['checked_on']})"
+            if 'segment' in M.columns and isinstance(m['segment'], str) and m['segment'].strip():
+                D.at[i, 'segment'] = m['segment'].strip()
 
     def exclusion(r):
         if r['relevance'] == 'OUT':

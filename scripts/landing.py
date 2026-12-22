@@ -149,7 +149,7 @@ def build(data):
         import pandas as pd
         R_ = pd.read_csv(p_, dtype={'CompanyNumber': str})
         if sec in SITE.get('ranked_sectors', []):   # fully ranked: shown like digital, sub-sectors and counts
-            subs_ = R_['segment'].fillna('Other').value_counts()
+            subs_ = R_['segment'].fillna('Other').str.replace(r'^PFI/PF2: ', '', regex=True).value_counts()   # social: by sponsoring department
             return (f'<p class="sx-sum">{len(subs_)} sub-sectors ranked, {len(R_)} companies in all.</p><ul class="sx-list">'
                     + ''.join(f'<li><a>{e(sn)}</a><span>{n} ranked</span></li>' for sn, n in subs_.items()) + '</ul>')
         TH_ = json.load(open(f'{ROOT}/config/thesis/{sec}.json'))
