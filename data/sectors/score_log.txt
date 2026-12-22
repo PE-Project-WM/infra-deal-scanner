@@ -151,10 +151,10 @@ water_waste: 75 owners checked by hand
     1                            PH HULL & SONS LIMITED   89.5 recurring_services        IN       High High: privately owned by individuals, direct approach possible
     2                  WASTENOTTS (RECLAMATION) LIMITED   88.4      network_owner        IN       High    Low: UK arm of a foreign group, buyable only as a carve-out
     3                  CLARET CIVIL ENGINEERING LIMITED   85.6         contractor        IN       High    Low: part of a larger UK group, buyable only as a carve-out
-    4                         P A WRIGHT & SONS LIMITED   85.5 recurring_services        IN       High                         Medium: owned via a UK holding company
-    5                        WHITEMOSS LANDFILL LIMITED   85.5      network_owner        IN       High    Low: part of a larger UK group, buyable only as a carve-out
-    6                               R.A. DALTON LIMITED   85.1 recurring_services        IN       High High: privately owned by individuals, direct approach possible
-    7                                   SHARP GROUP LTD   85.1 recurring_services        IN       High                         Medium: owned via a UK holding company
+    4                        WHITEMOSS LANDFILL LIMITED   85.5      network_owner        IN       High    Low: part of a larger UK group, buyable only as a carve-out
+    5                         P A WRIGHT & SONS LIMITED   85.5 recurring_services        IN       High                         Medium: owned via a UK holding company
+    6                                   SHARP GROUP LTD   85.1 recurring_services        IN       High                         Medium: owned via a UK holding company
+    7                               R.A. DALTON LIMITED   85.1 recurring_services        IN       High High: privately owned by individuals, direct approach possible
     8                            ASH GROUP (UK) LIMITED   84.8 recurring_services        IN     Medium                         Medium: owned via a UK holding company
     9                           MCALLISTER BROS LIMITED   84.6         contractor        IN       High    Low: UK arm of a foreign group, buyable only as a carve-out
    10 SOUTH EAST LONDON COMBINED HEAT AND POWER LIMITED   84.2      network_owner        IN       High    Low: part of a larger UK group, buyable only as a carve-out
@@ -165,10 +165,14 @@ water_waste: 75 owners checked by hand
    15                    ROBERT HOPKINS AND SON LIMITED   81.9 recurring_services        IN       High High: privately owned by individuals, direct approach possible
 OCR: figures filled for 466 scanned filings; 121 could not be read
 Hand corrections applied to 1 filings
+transport: figures read by hand for 1 rows
 transport: 3 accounts scaled to 12 months
-transport: 6 accounts scaled to 12 months
+transport: 202 sector calls made by hand
+transport: figures read by hand for 2 rows
+transport: 5 accounts scaled to 12 months
 transport: 92 groups ranked in place of their trading companies
 History: 506 companies with years read
+transport: 25 owners checked by hand
 {
  "sector": "transport",
  "universe": 989,
@@ -185,80 +189,87 @@ History: 506 companies with years read
  },
  "in_size_band": 625,
  "groups_added": 92,
- "after_sector_call_and_cleaning": 346,
- "profitable_ranked": 283,
- "needs_sector_check": 0,
+ "after_sector_call_and_cleaning": 263,
+ "profitable_ranked": 188,
+ "needs_sector_check": 12,
  "loss_making": 26,
- "realistic_targets": 192,
- "realistic_in_thesis": 35,
+ "realistic_targets": 118,
+ "realistic_in_thesis": 18,
  "by_ownership": {
-  "UK group, owner-managed": 89,
-  "Founder or family-owned": 70,
-  "Foreign-owned subsidiary": 54,
-  "Likely sponsor-owned (check)": 33,
-  "Unknown": 27,
-  "Part of a larger group": 6,
-  "Employee-owned (EOT)": 4
+  "UK group, owner-managed": 60,
+  "Founder or family-owned": 42,
+  "Foreign-owned subsidiary": 35,
+  "Unknown": 17,
+  "Likely sponsor-owned (check)": 14,
+  "Part of a larger group": 7,
+  "Council-owned": 6,
+  "Employee-owned (EOT)": 3,
+  "Sponsor-owned": 2,
+  "Public-sector owned": 1,
+  "Recently sold": 1
  },
  "by_type": {
-  "contractor": 150,
-  "recurring_services": 80,
-  "network_owner": 53
+  "contractor": 123,
+  "recurring_services": 30,
+  "network_owner": 30,
+  "project_company": 5
  },
  "by_segment": {
-  "Building roads": 121,
-  "Warehousing and cold storage": 36,
-  "Port storage": 16,
-  "Building railways": 15,
-  "Building bridges and tunnels": 14,
-  "Cargo handling at airports": 13,
-  "Airport storage": 12,
-  "Rail freight": 12,
-  "Cargo handling at ports": 11,
+  "Building roads": 108,
+  "Warehousing and cold storage": 15,
+  "Building railways": 12,
   "Airports and air transport services": 10,
-  "Pipelines": 6,
-  "Car parks, toll roads and other land transport services": 5,
-  "Ports and harbours": 5,
-  "Bus and coach stations": 3,
-  "Cargo handling on land": 3,
+  "Building bridges and tunnels": 9,
+  "Port storage": 8,
+  "Cargo handling at ports": 5,
+  "Car parks, toll roads and other land transport services": 4,
+  "Airport storage": 4,
+  "Ports and harbours": 4,
+  "Cargo handling at airports": 3,
+  "Pipelines": 3,
+  "Rail freight": 2,
   "Railway stations": 1
  },
  "confidence": {
-  "Medium": 123,
-  "Low": 111,
-  "High": 49
+  "Medium": 90,
+  "Low": 64,
+  "High": 34
  },
  "built": "2026-12-22"
 }
- rank                                 CompanyName  score      business_type relevance confidence                                                  accessibility
-    1         SWIETELSKY CONSTRUCTION COMPANY LTD   86.7         contractor        IN     Medium High: privately owned by individuals, direct approach possible
-    2       CARDIFF INTERNATIONAL AIRPORT LIMITED   86.1      network_owner        IN        Low        Medium: sponsor-owned, sale timing depends on hold year
-    3                        UCH HOLDINGS LIMITED   86.0 recurring_services  ADJACENT     Medium                         Medium: owned via a UK holding company
-    4                NEWCASTLE PARK & FLY LIMITED   83.9 recurring_services  ADJACENT        Low                         Medium: owned via a UK holding company
-    5                 ESP UTILITIES GROUP LIMITED   83.2      network_owner        IN     Medium        Medium: sponsor-owned, sale timing depends on hold year
-    6                BRIDGEWAY CONSULTING LIMITED   82.1         contractor        IN       High                         Medium: owned via a UK holding company
-    7     MANCHESTER AIRPORT CAR PARK (1) LIMITED   81.6 recurring_services  ADJACENT     Medium        Medium: sponsor-owned, sale timing depends on hold year
-    8                STOP START TRANSPORT LIMITED   81.6 recurring_services  ADJACENT     Medium    Low: UK arm of a foreign group, buyable only as a carve-out
-    9                                  RORCON LTD   81.3         contractor        IN       High                         Medium: owned via a UK holding company
-   10    CONNOR CONSTRUCTION (SOUTH WEST) LIMITED   81.3         contractor  ADJACENT       High High: privately owned by individuals, direct approach possible
-   11 EAST MIDLANDS INTERNATIONAL AIRPORT LIMITED   80.2      network_owner        IN     Medium        Medium: sponsor-owned, sale timing depends on hold year
-   12          HARWICH INTERNATIONAL PORT LIMITED   80.1 recurring_services  ADJACENT     Medium    Low: part of a larger UK group, buyable only as a carve-out
-   13                 STOLTHAVEN DAGENHAM LIMITED   80.1      network_owner  ADJACENT     Medium    Low: UK arm of a foreign group, buyable only as a carve-out
-   14                          NIAL GROUP LIMITED   79.7      network_owner        IN     Medium        Medium: sponsor-owned, sale timing depends on hold year
-   15     SOUTHAMPTON CONTAINER TERMINALS LIMITED   79.7 recurring_services  ADJACENT     Medium                         Medium: owned via a UK holding company
+ rank                                 CompanyName  score      business_type relevance confidence                                                      accessibility
+    1                NEWCASTLE PARK & FLY LIMITED   89.9 recurring_services        IN       High Low: owned by local councils, sold only through a council-run sale
+    2     MANCHESTER AIRPORT CAR PARK (1) LIMITED   87.6 recurring_services        IN       High Low: owned by local councils, sold only through a council-run sale
+    3                                  RORCON LTD   86.3         contractor  ADJACENT     Medium                             Medium: owned via a UK holding company
+    4       CARDIFF INTERNATIONAL AIRPORT LIMITED   86.1      network_owner        IN       High   Low: owned by a public body, sold only through a government sale
+    5                        UCH HOLDINGS LIMITED   86.0 recurring_services  ADJACENT     Medium                             Medium: owned via a UK holding company
+    6                        CULLEN GROUP LIMITED   84.7 recurring_services        IN       High                             Medium: owned via a UK holding company
+    7          HARWICH INTERNATIONAL PORT LIMITED   83.3      network_owner        IN       High        Low: part of a larger UK group, buyable only as a carve-out
+    8     SOUTHAMPTON CONTAINER TERMINALS LIMITED   83.1      network_owner        IN       High        Low: UK arm of a foreign group, buyable only as a carve-out
+    9                 STOLTHAVEN DAGENHAM LIMITED   82.1      network_owner        IN       High        Low: UK arm of a foreign group, buyable only as a carve-out
+   10                BRIDGEWAY CONSULTING LIMITED   82.1         contractor        IN       High                             Medium: owned via a UK holding company
+   11         SWIETELSKY CONSTRUCTION COMPANY LTD   80.6         contractor        IN     Medium        Low: UK arm of a foreign group, buyable only as a carve-out
+   12      NAVIGATOR TERMINALS SEAL SANDS LIMITED   80.4      network_owner        IN       High            Medium: sponsor-owned, sale timing depends on hold year
+   13 EAST MIDLANDS INTERNATIONAL AIRPORT LIMITED   80.2      network_owner        IN     Medium Low: owned by local councils, sold only through a council-run sale
+   14                         MAG AIRPORT LIMITED   80.0 recurring_services        IN       High Low: owned by local councils, sold only through a council-run sale
+   15                          NIAL GROUP LIMITED   79.7      network_owner        IN       High Low: owned by local councils, sold only through a council-run sale
 PFI list columns used: {'name': 'SPV Name', 'number': 'SPV Company Number', 'project': 'Project Name', 'department': 'Department', 'end': 'Contract expiry date'}
 PFI list: 654 projects with an SPV name
 PFI list: 970 -> 618 companies after exact name or number matching
 OCR: figures filled for 402 scanned filings; 62 could not be read
 Hand corrections applied to 1 filings
+social: figures read by hand for 3 rows
+social: 1 sector calls made by hand
+social: figures read by hand for 1 rows
 social: 1 accounts scaled to 12 months
 social: 68 groups ranked in place of their trading companies
 History: 202 companies with years read
+social: 87 owners checked by hand
 {
  "sector": "social",
  "universe": 618,
  "accounts_read": 536,
- "read_by_ocr": 402,
+ "read_by_ocr": 399,
  "status": {
   "Outside size band": 382,
   "Shortlist": 115,
@@ -270,26 +281,27 @@ History: 202 companies with years read
  },
  "in_size_band": 154,
  "groups_added": 68,
- "after_sector_call_and_cleaning": 144,
- "profitable_ranked": 112,
+ "after_sector_call_and_cleaning": 142,
+ "profitable_ranked": 110,
  "needs_sector_check": 0,
  "loss_making": 11,
- "realistic_targets": 82,
- "realistic_in_thesis": 82,
+ "realistic_targets": 72,
+ "realistic_in_thesis": 72,
  "by_ownership": {
-  "Likely sponsor-owned (check)": 65,
-  "Foreign-owned subsidiary": 20,
-  "UK group, owner-managed": 16,
-  "Part of a larger group": 8,
-  "Unknown": 2,
-  "Founder or family-owned": 1
+  "Fund-owned project company": 57,
+  "Foreign-owned subsidiary": 29,
+  "Likely sponsor-owned (check)": 10,
+  "UK group, owner-managed": 5,
+  "Part of a larger group": 4,
+  "Unknown": 4,
+  "Public-sector owned": 1
  },
  "by_type": {
-  "project_company": 112
+  "project_company": 110
  },
  "by_segment": {
   "PFI/PF2: Department of Health and Social Care (DHSC)": 28,
-  "PFI/PF2: Scottish Government": 20,
+  "PFI/PF2: Scottish Government": 19,
   "PFI/PF2: Department for Environment, Food and Rural Affairs (DEFRA)": 13,
   "PFI/PF2: Department for Transport (DfT)": 10,
   "PFI/PF2: Department for Education (DfE)": 10,
@@ -299,34 +311,33 @@ History: 202 companies with years read
   "PFI/PF2: Ministry of Housing, Communities and Local Government (MHCLG)": 4,
   "PFI/PF2: Cabinet Office (CO)": 3,
   "PFI/PF2: Welsh Government": 3,
-  "PFI/PF2: Security and Intelligence Agencies (SIA)": 1,
   "PFI/PF2: Department for Work and Pensions (DWP)": 1,
   "PFI/PF2 project company": 1,
   "PFI/PF2: Home Office (HO)": 1
  },
  "confidence": {
-  "Medium": 51,
-  "Low": 37,
-  "High": 24
+  "Medium": 61,
+  "High": 25,
+  "Low": 24
  },
  "built": "2026-12-22"
 }
- rank                                      CompanyName  score   business_type relevance confidence                                               accessibility
-    1                            FAST HOLDINGS LIMITED   90.6 project_company        IN       High                      Medium: owned via a UK holding company
-    2                                RMPA SERVICES PLC   89.7 project_company        IN       High     Medium: sponsor-owned, sale timing depends on hold year
-    3                          VEOLIA ES LEEDS LIMITED   88.9 project_company        IN       High Low: part of a larger UK group, buyable only as a carve-out
-    4       INSPIRED EDUCATION (SOUTH LANARKSHIRE) PLC   88.5 project_company        IN        Low     Medium: sponsor-owned, sale timing depends on hold year
-    5        HIGHWAY MANAGEMENT (CITY) HOLDING LIMITED   87.8 project_company        IN     Medium     Medium: sponsor-owned, sale timing depends on hold year
-    6 INSPIRED EDUCATION (EAST DUNBARTONSHIRE) LIMITED   87.8 project_company        IN     Medium     Medium: sponsor-owned, sale timing depends on hold year
-    7                          INNISFREE GROUP LIMITED   87.0 project_company        IN       High     Medium: sponsor-owned, sale timing depends on hold year
-    8     THE RENFREWSHIRE SCHOOLS PARTNERSHIP LIMITED   86.6 project_company        IN     Medium Low: UK arm of a foreign group, buyable only as a carve-out
-    9  HEALTHCARE SUPPORT (NEWCASTLE) HOLDINGS LIMITED   85.5 project_company        IN        Low                      Medium: owned via a UK holding company
-   10            CRITERION HEALTHCARE HOLDINGS LIMITED   85.3 project_company        IN     Medium     Medium: sponsor-owned, sale timing depends on hold year
-   11                 EXCHEQUER PARTNERSHIP (NO.2) PLC   85.2 project_company        IN        Low Low: UK arm of a foreign group, buyable only as a carve-out
-   12          SUEZ RECYCLING AND RECOVERY SUFFOLK LTD   85.0 project_company        IN     Medium                      Medium: owned via a UK holding company
-   13                         HEALTH (PEMBURY) LIMITED   84.9 project_company        IN        Low                      Medium: owned via a UK holding company
-   14                     EDUCATION 4 AYRSHIRE LIMITED   84.3 project_company        IN     Medium                      Medium: owned via a UK holding company
-   15                      ROEHAMPTON HOSPITAL LIMITED   84.2 project_company        IN        Low Low: UK arm of a foreign group, buyable only as a carve-out
+ rank                                      CompanyName  score   business_type relevance confidence                                                                        accessibility
+    1                            FAST HOLDINGS LIMITED   90.6 project_company        IN       High                          Low: part of a larger UK group, buyable only as a carve-out
+    2                                RMPA SERVICES PLC   89.7 project_company        IN       High                              Medium: sponsor-owned, sale timing depends on hold year
+    3                          VEOLIA ES LEEDS LIMITED   88.9 project_company        IN       High                          Low: UK arm of a foreign group, buyable only as a carve-out
+    4       INSPIRED EDUCATION (SOUTH LANARKSHIRE) PLC   88.5 project_company        IN        Low Medium: project company held by infrastructure investors; stakes trade between funds
+    5   HPC KING'S COLLEGE HOSPITAL (HOLDINGS) LIMITED   88.0 project_company        IN     Medium                              Medium: sponsor-owned, sale timing depends on hold year
+    6 INSPIRED EDUCATION (EAST DUNBARTONSHIRE) LIMITED   87.8 project_company        IN     Medium Medium: project company held by infrastructure investors; stakes trade between funds
+    7        HIGHWAY MANAGEMENT (CITY) HOLDING LIMITED   87.8 project_company        IN     Medium Medium: project company held by infrastructure investors; stakes trade between funds
+    8     THE RENFREWSHIRE SCHOOLS PARTNERSHIP LIMITED   86.6 project_company        IN     Medium                                                           Check: ownership not found
+    9  HEALTHCARE SUPPORT (NEWCASTLE) HOLDINGS LIMITED   85.5 project_company        IN        Low                                               Medium: owned via a UK holding company
+   10            CRITERION HEALTHCARE HOLDINGS LIMITED   85.3 project_company        IN     Medium Medium: project company held by infrastructure investors; stakes trade between funds
+   11                 EXCHEQUER PARTNERSHIP (NO.2) PLC   85.2 project_company        IN     Medium                                                           Check: ownership not found
+   12          SUEZ RECYCLING AND RECOVERY SUFFOLK LTD   85.0 project_company        IN     Medium                          Low: UK arm of a foreign group, buyable only as a carve-out
+   13                         HEALTH (PEMBURY) LIMITED   84.9 project_company        IN        Low Medium: project company held by infrastructure investors; stakes trade between funds
+   14                     EDUCATION 4 AYRSHIRE LIMITED   84.3 project_company        IN     Medium                          Low: part of a larger UK group, buyable only as a carve-out
+   15                          ENSIGN HIGHWAYS LIMITED   84.0 project_company        IN       High                          Low: UK arm of a foreign group, buyable only as a carve-out
 # First pass: new sectors (provisional)
 
 Built 2026-12-22. Same scoring as digital (method v4) with each sector's settings in config/thesis/. Nothing checked by hand: one year of accounts, automatic sector calls, ownership from the register. Realistic targets = ranked companies whose ownership reads privately owned by individuals, sponsor-owned or owned through a UK holding company.
@@ -335,5 +346,5 @@ Built 2026-12-22. Same scoring as digital (method v4) with each sector's setting
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | grid_heat | 2208 | 919 (402) | 551 | 39 | 19 | 10 | 9 | 3 |
 | water_waste | 858 | 745 (350) | 592 | 345 | 216 | 119 | 45 | 0 |
-| transport | 989 | 849 (466) | 625 | 283 | 192 | 35 | 26 | 0 |
-| social | 618 | 536 (402) | 154 | 112 | 82 | 82 | 11 | 0 |
+| transport | 989 | 849 (466) | 625 | 188 | 118 | 18 | 26 | 12 |
+| social | 618 | 536 (399) | 154 | 110 | 72 | 72 | 11 | 0 |
