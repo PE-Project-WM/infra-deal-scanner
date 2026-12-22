@@ -171,7 +171,6 @@ SC211701,470855.0,Operating profit + D&A (OCR),241015.0,R1 R&D tax credit of £0
 10902222,4501268.0,Operating profit + D&A (OCR),4501268.0,,,False,
 05556360,2875919.0,Operating profit + D&A,2875919.0,,,False,
 02946493,276198.0,Operating profit + D&A,276198.0,,,False,
-08824522,14824.0,ESTIMATE: operating profit only (no D&A tagged),14824.0,,,False,
 14849638,2116915.0,Operating profit + D&A,2116915.0,,,False,
 08414530,5127856.0,Operating profit + D&A,5127856.0,,,False,
 13315180,476255.0,ESTIMATE: operating profit only (no D&A tagged),476255.0,,,False,
@@ -207,6 +206,7 @@ NI655901,-17351071.0,"ESTIMATE: operating profit only (OCR, no D&A found)",-1572
 05456590,-240136.0,ESTIMATE: operating profit only (no D&A tagged),-240136.0,,,False,
 11641366,-1188421.0,ESTIMATE: operating profit only (no D&A tagged),445948.0,R0 D&A of £1.63m read from the accounts text added,,False,Operating profit + D&A (D&A read from the text)
 13930218,-1141964.0,ESTIMATE: operating profit only (no D&A tagged),-682971.0,R0 D&A of £0.46m read from the accounts text added,,False,Operating profit + D&A (D&A read from the text)
+08824522,-557589.0,ESTIMATE: operating profit only (no D&A tagged),-557589.0,,,False,
 09273460,-4695855.0,Operating profit + D&A (OCR),-4695855.0,,,False,
 07412021,-1082441.0,ESTIMATE: operating profit only (no D&A tagged),-192596.0,R0 D&A of £0.89m read from the accounts text added,,False,Operating profit + D&A (D&A read from the text)
 05823408,-10224242.0,Operating profit + D&A (OCR),-10224242.0,,R4 exceptional item of about £3.56m in the accounts: not applied until checked,False,

@@ -5,7 +5,7 @@
  "headline": "0 new in the top 10, 0 dropped out, 0 moved within it",
  "method_changed": false,
  "method_version": "v4",
- "events_count": 60,
+ "events_count": 62,
  "companies_checked": 144,
  "top10": [
   {
@@ -249,6 +249,19 @@
  ],
  "all_moves": [
   {
+   "company": "Fourway Communication",
+   "number": "00714431",
+   "kind": "up",
+   "from": 139,
+   "to": 138,
+   "score_from": 38.8,
+   "score_to": 38.8,
+   "reasons": [
+    "moved because companies around it entered or left the ranking"
+   ],
+   "events": []
+  },
+  {
    "company": "Durkin And Sons",
    "number": "01729334",
    "kind": "up",
@@ -269,6 +282,34 @@
    "to": 115,
    "score_from": 50.7,
    "score_to": 50.7,
+   "reasons": [
+    "moved because companies around it entered or left the ranking"
+   ],
+   "events": []
+  },
+  {
+   "company": "Kcom Group",
+   "number": "02150618",
+   "kind": "down",
+   "from": 50,
+   "to": 51,
+   "score_from": 71.1,
+   "score_to": 71.1,
+   "reasons": [
+    "moved because companies around it entered or left the ranking"
+   ],
+   "events": [
+    "Director resigned (2026-12-18): Greenleaf, Richard resigned"
+   ]
+  },
+  {
+   "company": "Vanco UK",
+   "number": "02296733",
+   "kind": "up",
+   "from": 119,
+   "to": 118,
+   "score_from": 50.3,
+   "score_to": 50.3,
    "reasons": [
     "moved because companies around it entered or left the ranking"
    ],
@@ -398,6 +439,19 @@
    "events": []
   },
   {
+   "company": "ERH Communications",
+   "number": "02697046",
+   "kind": "up",
+   "from": 130,
+   "to": 129,
+   "score_from": 45.8,
+   "score_to": 45.8,
+   "reasons": [
+    "moved because companies around it entered or left the ranking"
+   ],
+   "events": []
+  },
+  {
    "company": "John Henry Group",
    "number": "02763306",
    "kind": "up",
@@ -465,10 +519,10 @@
    "events": [
     "Director appointed (2026-11-11): Brar, Taranjit Singh appointed",
     "Director appointed (2026-11-11): Parkman, Ross Stuart appointed",
-    "Director resigned (2026-11-11): Stevenson, Kelly Louise resigned",
     "Director appointed (2026-11-11): Pitt, Jonathan Louis appointed",
+    "Director resigned (2026-11-11): Crawford, Amy Elizabeth resigned",
     "Director appointed (2026-11-11): Skiba, Giles Tomasz Christopher appointed",
-    "Director resigned (2026-11-11): Crawford, Amy Elizabeth resigned"
+    "Director resigned (2026-11-11): Stevenson, Kelly Louise resigned"
    ]
   },
   {
@@ -479,6 +533,32 @@
    "to": 75,
    "score_from": 66.8,
    "score_to": 66.8,
+   "reasons": [
+    "moved because companies around it entered or left the ranking"
+   ],
+   "events": []
+  },
+  {
+   "company": "Teligent",
+   "number": "02893478",
+   "kind": "up",
+   "from": 136,
+   "to": 135,
+   "score_from": 41.6,
+   "score_to": 41.6,
+   "reasons": [
+    "moved because companies around it entered or left the ranking"
+   ],
+   "events": []
+  },
+  {
+   "company": "Corporate Direct (Europe)",
+   "number": "02946493",
+   "kind": "up",
+   "from": 144,
+   "to": 143,
+   "score_from": 35.0,
+   "score_to": 35.0,
    "reasons": [
     "moved because companies around it entered or left the ranking"
    ],
@@ -524,6 +604,19 @@
    "events": []
   },
   {
+   "company": "A-2-Sea Solutions",
+   "number": "03223673",
+   "kind": "up",
+   "from": 51,
+   "to": 50,
+   "score_from": 71.1,
+   "score_to": 71.1,
+   "reasons": [
+    "moved because companies around it entered or left the ranking"
+   ],
+   "events": []
+  },
+  {
    "company": "Electralink",
    "number": "03271981",
    "kind": "down",
@@ -544,6 +637,19 @@
    "to": 58,
    "score_from": 69.6,
    "score_to": 69.6,
+   "reasons": [
+    "moved because companies around it entered or left the ranking"
+   ],
+   "events": []
+  },
+  {
+   "company": "Paradigm Communication Systems",
+   "number": "03425054",
+   "kind": "down",
+   "from": 47,
+   "to": 48,
+   "score_from": 71.3,
+   "score_to": 71.3,
    "reasons": [
     "moved because companies around it entered or left the ranking"
    ],
@@ -576,6 +682,45 @@
    ]
   },
   {
+   "company": "Telstra UK",
+   "number": "03830643",
+   "kind": "down",
+   "from": 38,
+   "to": 40,
+   "score_from": 72.1,
+   "score_to": 72.1,
+   "reasons": [
+    "moved because companies around it entered or left the ranking"
+   ],
+   "events": []
+  },
+  {
+   "company": "Medhurst Communications",
+   "number": "03868503",
+   "kind": "up",
+   "from": 138,
+   "to": 137,
+   "score_from": 40.4,
+   "score_to": 40.4,
+   "reasons": [
+    "moved because companies around it entered or left the ranking"
+   ],
+   "events": []
+  },
+  {
+   "company": "Nsslglobal",
+   "number": "03879526",
+   "kind": "up",
+   "from": 64,
+   "to": 63,
+   "score_from": 69.3,
+   "score_to": 69.3,
+   "reasons": [
+    "moved because companies around it entered or left the ranking"
+   ],
+   "events": []
+  },
+  {
    "company": "Alert Communications",
    "number": "03912906",
    "kind": "same",
@@ -587,6 +732,19 @@
    "events": [
     "Director appointed (2026-11-04): Britton, Cara Marie appointed"
    ]
+  },
+  {
+   "company": "Team Blue Internet Services UK",
+   "number": "03913408",
+   "kind": "up",
+   "from": 40,
+   "to": 38,
+   "score_from": 72.1,
+   "score_to": 72.1,
+   "reasons": [
+    "moved because companies around it entered or left the ranking"
+   ],
+   "events": []
   },
   {
    "company": "I.T. Professional Services",
@@ -604,11 +762,50 @@
    ]
   },
   {
+   "company": "Tratos Cavi UK",
+   "number": "03971894",
+   "kind": "up",
+   "from": 143,
+   "to": 142,
+   "score_from": 37.2,
+   "score_to": 37.2,
+   "reasons": [
+    "moved because companies around it entered or left the ranking"
+   ],
+   "events": []
+  },
+  {
+   "company": "Enconvo UK",
+   "number": "04021816",
+   "kind": "up",
+   "from": 134,
+   "to": 133,
+   "score_from": 42.4,
+   "score_to": 42.4,
+   "reasons": [
+    "moved because companies around it entered or left the ranking"
+   ],
+   "events": []
+  },
+  {
+   "company": "FLR Spectron",
+   "number": "04085164",
+   "kind": "up",
+   "from": 67,
+   "to": 66,
+   "score_from": 68.9,
+   "score_to": 68.9,
+   "reasons": [
+    "moved because companies around it entered or left the ranking"
+   ],
+   "events": []
+  },
+  {
    "company": "Masergy Communications UK",
    "number": "04170863",
    "kind": "up",
    "from": 62,
-   "to": 60,
+   "to": 61,
    "score_from": 69.4,
    "score_to": 69.4,
    "reasons": [
@@ -634,7 +831,7 @@
    "number": "04213760",
    "kind": "up",
    "from": 68,
-   "to": 66,
+   "to": 67,
    "score_from": 68.9,
    "score_to": 68.9,
    "reasons": [
@@ -642,9 +839,35 @@
    ],
    "events": [
     "Director resigned (2026-11-19): Clark, Alexander Ross resigned",
-    "Director appointed (2026-11-09): Serajian-Esfahan, Saam appointed",
-    "Director appointed (2026-11-09): Thompson, Neil Philip appointed"
+    "Director appointed (2026-11-09): Thompson, Neil Philip appointed",
+    "Director appointed (2026-11-09): Serajian-Esfahan, Saam appointed"
    ]
+  },
+  {
+   "company": "VCG Technology Services",
+   "number": "04380546",
+   "kind": "up",
+   "from": 132,
+   "to": 131,
+   "score_from": 43.0,
+   "score_to": 43.0,
+   "reasons": [
+    "moved because companies around it entered or left the ranking"
+   ],
+   "events": []
+  },
+  {
+   "company": "NEW Technology Group Holdings PLC",
+   "number": "04503928",
+   "kind": "up",
+   "from": 131,
+   "to": 130,
+   "score_from": 44.3,
+   "score_to": 44.3,
+   "reasons": [
+    "moved because companies around it entered or left the ranking"
+   ],
+   "events": []
   },
   {
    "company": "Radiocoms Systems",
@@ -744,12 +967,14 @@
   {
    "company": "Digital Space Group",
    "number": "04841830",
-   "kind": "same",
+   "kind": "up",
    "from": 135,
-   "to": 135,
+   "to": 134,
    "score_from": 42.0,
    "score_to": 42.0,
-   "reasons": [],
+   "reasons": [
+    "moved because companies around it entered or left the ranking"
+   ],
    "events": [
     "New accounts (2026-12-15): New accounts filed, but figures could not be read (PDF or untagged)"
    ]
@@ -805,8 +1030,8 @@
     "moved because companies around it entered or left the ranking"
    ],
    "events": [
-    "Director appointed (2026-10-28): Mauguy, Philippe Robert Francis appointed",
-    "Director resigned (2026-10-28): Crawford, David William resigned"
+    "Director resigned (2026-10-28): Crawford, David William resigned",
+    "Director appointed (2026-10-28): Mauguy, Philippe Robert Francis appointed"
    ]
   },
   {
@@ -865,11 +1090,37 @@
    "events": []
   },
   {
+   "company": "Nomios UK&I",
+   "number": "05787755",
+   "kind": "down",
+   "from": 118,
+   "to": 119,
+   "score_from": 50.3,
+   "score_to": 50.3,
+   "reasons": [
+    "moved because companies around it entered or left the ranking"
+   ],
+   "events": []
+  },
+  {
+   "company": "York Telecom",
+   "number": "05942331",
+   "kind": "up",
+   "from": 133,
+   "to": 132,
+   "score_from": 42.7,
+   "score_to": 42.7,
+   "reasons": [
+    "moved because companies around it entered or left the ranking"
+   ],
+   "events": []
+  },
+  {
    "company": "Natilik",
    "number": "05954905",
    "kind": "up",
    "from": 58,
-   "to": 57,
+   "to": 56,
    "score_from": 69.8,
    "score_to": 69.8,
    "reasons": [
@@ -946,8 +1197,8 @@
    ],
    "events": [
     "Director appointed (2026-10-07): Milton, Paul Stephen appointed",
-    "Director appointed (2026-10-07): Morten, Stuart Norman appointed",
     "Director appointed (2026-10-07): Smith, Nigel Paul appointed",
+    "Director appointed (2026-10-07): Morten, Stuart Norman appointed",
     "Director appointed (2026-10-07): Ullah, Karen appointed",
     "Director resigned (2026-10-07): Scutt, Gary resigned"
    ]
@@ -957,9 +1208,22 @@
    "number": "06521296",
    "kind": "up",
    "from": 104,
-   "to": 102,
+   "to": 103,
    "score_from": 55.4,
    "score_to": 55.4,
+   "reasons": [
+    "moved because companies around it entered or left the ranking"
+   ],
+   "events": []
+  },
+  {
+   "company": "CCN Communications",
+   "number": "06567705",
+   "kind": "up",
+   "from": 141,
+   "to": 140,
+   "score_from": 38.4,
+   "score_to": 38.4,
    "reasons": [
     "moved because companies around it entered or left the ranking"
    ],
@@ -983,7 +1247,7 @@
    "number": "06968249",
    "kind": "up",
    "from": 65,
-   "to": 63,
+   "to": 64,
    "score_from": 69.3,
    "score_to": 69.3,
    "reasons": [
@@ -1025,6 +1289,19 @@
    "to": 71,
    "score_from": 68.0,
    "score_to": 68.0,
+   "reasons": [
+    "moved because companies around it entered or left the ranking"
+   ],
+   "events": []
+  },
+  {
+   "company": "Alan Dick Communications",
+   "number": "07780713",
+   "kind": "up",
+   "from": 137,
+   "to": 136,
+   "score_from": 41.3,
+   "score_to": 41.3,
    "reasons": [
     "moved because companies around it entered or left the ranking"
    ],
@@ -1091,6 +1368,21 @@
    "events": []
   },
   {
+   "company": "Abacus Information Technology UK",
+   "number": "08824522",
+   "kind": "out",
+   "from": 129,
+   "to": null,
+   "score_from": 46.6,
+   "score_to": null,
+   "reasons": [
+    "no longer on the profitable shortlist"
+   ],
+   "events": [
+    "New accounts (2026-12-22): New accounts filed (made up to 2025-12-31): turnover \u00a320.7m (+56%), EBITDA margin -3%"
+   ]
+  },
+  {
    "company": "Tampnet UK",
    "number": "08979990",
    "kind": "up",
@@ -1098,6 +1390,19 @@
    "to": 70,
    "score_from": 68.2,
    "score_to": 68.2,
+   "reasons": [
+    "moved because companies around it entered or left the ranking"
+   ],
+   "events": []
+  },
+  {
+   "company": "ICE Telecommunications",
+   "number": "09180490",
+   "kind": "up",
+   "from": 140,
+   "to": 139,
+   "score_from": 38.5,
+   "score_to": 38.5,
    "reasons": [
     "moved because companies around it entered or left the ranking"
    ],
@@ -1118,11 +1423,11 @@
     "Charge satisfied (2026-11-27): Security for Glas Trust Corporation Limited as Pledgee released (debt repaid or refinanced)",
     "Charge satisfied (2026-11-27): Security for Glas Trust Corporation Limited (As Security Agent) released (debt repaid or refinanced)",
     "Charge satisfied (2026-11-27): Security for Glas Trust Corporation Limited (As Security Agent) released (debt repaid or refinanced)",
-    "Director resigned (2026-11-25): Jones Iii, Walter Alpheus resigned",
-    "New owner (2026-11-25): Super Finco Limited registered as a person with significant control",
-    "Owner left (2026-11-25): Damoco Midco Limited ceased to be a person with significant control",
+    "Director resigned (2026-11-25): Workman, Michael Lee resigned",
     "Director appointed (2026-11-25): Jodicke, Ralf Holger appointed",
-    "Director resigned (2026-11-25): Workman, Michael Lee resigned"
+    "Owner left (2026-11-25): Damoco Midco Limited ceased to be a person with significant control",
+    "New owner (2026-11-25): Super Finco Limited registered as a person with significant control",
+    "Director resigned (2026-11-25): Jones Iii, Walter Alpheus resigned"
    ]
   },
   {
@@ -1143,7 +1448,7 @@
    "number": "09585068",
    "kind": "up",
    "from": 63,
-   "to": 61,
+   "to": 62,
    "score_from": 69.4,
    "score_to": 69.4,
    "reasons": [
@@ -1183,9 +1488,9 @@
   {
    "company": "Nano Fibre UK",
    "number": "10174559",
-   "kind": "down",
+   "kind": "up",
    "from": 61,
-   "to": 62,
+   "to": 60,
    "score_from": 69.4,
    "score_to": 69.4,
    "reasons": [
@@ -1220,6 +1525,19 @@
    ]
   },
   {
+   "company": "Spitfire Technology Holdings",
+   "number": "11641366",
+   "kind": "up",
+   "from": 103,
+   "to": 102,
+   "score_from": 55.4,
+   "score_to": 55.4,
+   "reasons": [
+    "moved because companies around it entered or left the ranking"
+   ],
+   "events": []
+  },
+  {
    "company": "Soracom Corporation,",
    "number": "12311887",
    "kind": "up",
@@ -1227,19 +1545,6 @@
    "to": 52,
    "score_from": 70.2,
    "score_to": 70.2,
-   "reasons": [
-    "moved because companies around it entered or left the ranking"
-   ],
-   "events": []
-  },
-  {
-   "company": "Nets International",
-   "number": "12421328",
-   "kind": "up",
-   "from": 57,
-   "to": 56,
-   "score_from": 69.8,
-   "score_to": 69.8,
    "reasons": [
     "moved because companies around it entered or left the ranking"
    ],
@@ -1304,6 +1609,32 @@
    ]
   },
   {
+   "company": "Retn Networks",
+   "number": "14786486",
+   "kind": "down",
+   "from": 18,
+   "to": 19,
+   "score_from": 77.9,
+   "score_to": 77.9,
+   "reasons": [
+    "moved because companies around it entered or left the ranking"
+   ],
+   "events": []
+  },
+  {
+   "company": "Lumen Technologies Solutions UK",
+   "number": "14849638",
+   "kind": "up",
+   "from": 19,
+   "to": 18,
+   "score_from": 77.9,
+   "score_to": 77.9,
+   "reasons": [
+    "moved because companies around it entered or left the ranking"
+   ],
+   "events": []
+  },
+  {
    "company": "OCU Nettworx",
    "number": "NI612801",
    "kind": "up",
@@ -1332,6 +1663,19 @@
    "events": []
   },
   {
+   "company": "Pelion IOT",
+   "number": "SC211701",
+   "kind": "up",
+   "from": 142,
+   "to": 141,
+   "score_from": 38.4,
+   "score_to": 38.4,
+   "reasons": [
+    "moved because companies around it entered or left the ranking"
+   ],
+   "events": []
+  },
+  {
    "company": "Norpower",
    "number": "SC258471",
    "kind": "up",
@@ -1347,12 +1691,14 @@
   {
    "company": "Systal Technology Solutions",
    "number": "SC345442",
-   "kind": "same",
+   "kind": "up",
    "from": 48,
-   "to": 48,
+   "to": 47,
    "score_from": 71.3,
    "score_to": 71.3,
-   "reasons": [],
+   "reasons": [
+    "moved because companies around it entered or left the ranking"
+   ],
    "events": [
     "New accounts (2026-09-30): New accounts filed (made up to 2025-12-31): turnover \u00a361.9m (+41%), EBITDA margin 6%"
    ]
@@ -1386,6 +1732,13 @@
  ],
  "events": [
   {
+   "CompanyNumber": "08824522",
+   "CompanyName": "ABACUS INFORMATION TECHNOLOGY UK LIMITED",
+   "event": "New accounts",
+   "date": "2026-12-22",
+   "detail": "New accounts filed (made up to 2025-12-31): turnover \u00a320.7m (+56%), EBITDA margin -3%"
+  },
+  {
    "CompanyNumber": "08682562",
    "CompanyName": "ARQIVA SMART METERING LIMITED",
    "event": "New accounts",
@@ -1398,6 +1751,13 @@
    "event": "Charge satisfied",
    "date": "2026-12-18",
    "detail": "Security for Nordea Bank Abp, Filial I Sverige (As Security Agent) released (debt repaid or refinanced)"
+  },
+  {
+   "CompanyNumber": "02150618",
+   "CompanyName": "KCOM GROUP LIMITED",
+   "event": "Director resigned",
+   "date": "2026-12-18",
+   "detail": "Greenleaf, Richard resigned"
   },
   {
    "CompanyNumber": "02796345",
@@ -1474,21 +1834,7 @@
    "CompanyName": "DAMOCO BIDCO LIMITED",
    "event": "Director resigned",
    "date": "2026-11-25",
-   "detail": "Jones Iii, Walter Alpheus resigned"
-  },
-  {
-   "CompanyNumber": "09317188",
-   "CompanyName": "DAMOCO BIDCO LIMITED",
-   "event": "New owner",
-   "date": "2026-11-25",
-   "detail": "Super Finco Limited registered as a person with significant control"
-  },
-  {
-   "CompanyNumber": "09317188",
-   "CompanyName": "DAMOCO BIDCO LIMITED",
-   "event": "Owner left",
-   "date": "2026-11-25",
-   "detail": "Damoco Midco Limited ceased to be a person with significant control"
+   "detail": "Workman, Michael Lee resigned"
   },
   {
    "CompanyNumber": "09317188",
@@ -1500,9 +1846,23 @@
   {
    "CompanyNumber": "09317188",
    "CompanyName": "DAMOCO BIDCO LIMITED",
+   "event": "Owner left",
+   "date": "2026-11-25",
+   "detail": "Damoco Midco Limited ceased to be a person with significant control"
+  },
+  {
+   "CompanyNumber": "09317188",
+   "CompanyName": "DAMOCO BIDCO LIMITED",
+   "event": "New owner",
+   "date": "2026-11-25",
+   "detail": "Super Finco Limited registered as a person with significant control"
+  },
+  {
+   "CompanyNumber": "09317188",
+   "CompanyName": "DAMOCO BIDCO LIMITED",
    "event": "Director resigned",
    "date": "2026-11-25",
-   "detail": "Workman, Michael Lee resigned"
+   "detail": "Jones Iii, Walter Alpheus resigned"
   },
   {
    "CompanyNumber": "13549340",
@@ -1535,16 +1895,16 @@
   {
    "CompanyNumber": "02804354",
    "CompanyName": "CHARTERHOUSE VOICE & DATA LIMITED",
-   "event": "Director resigned",
+   "event": "Director appointed",
    "date": "2026-11-11",
-   "detail": "Stevenson, Kelly Louise resigned"
+   "detail": "Pitt, Jonathan Louis appointed"
   },
   {
    "CompanyNumber": "02804354",
    "CompanyName": "CHARTERHOUSE VOICE & DATA LIMITED",
-   "event": "Director appointed",
+   "event": "Director resigned",
    "date": "2026-11-11",
-   "detail": "Pitt, Jonathan Louis appointed"
+   "detail": "Crawford, Amy Elizabeth resigned"
   },
   {
    "CompanyNumber": "02804354",
@@ -1558,7 +1918,7 @@
    "CompanyName": "CHARTERHOUSE VOICE & DATA LIMITED",
    "event": "Director resigned",
    "date": "2026-11-11",
-   "detail": "Crawford, Amy Elizabeth resigned"
+   "detail": "Stevenson, Kelly Louise resigned"
   },
   {
    "CompanyNumber": "02641951",
@@ -1572,14 +1932,14 @@
    "CompanyName": "BABBLE CLOUD LIMITED",
    "event": "Director appointed",
    "date": "2026-11-09",
-   "detail": "Serajian-Esfahan, Saam appointed"
+   "detail": "Thompson, Neil Philip appointed"
   },
   {
    "CompanyNumber": "04213760",
    "CompanyName": "BABBLE CLOUD LIMITED",
    "event": "Director appointed",
    "date": "2026-11-09",
-   "detail": "Thompson, Neil Philip appointed"
+   "detail": "Serajian-Esfahan, Saam appointed"
   },
   {
    "CompanyNumber": "13549340",
@@ -1612,23 +1972,16 @@
   {
    "CompanyNumber": "05217343",
    "CompanyName": "NORTH PB LIMITED",
-   "event": "Director appointed",
-   "date": "2026-10-28",
-   "detail": "Mauguy, Philippe Robert Francis appointed"
-  },
-  {
-   "CompanyNumber": "05217343",
-   "CompanyName": "NORTH PB LIMITED",
    "event": "Director resigned",
    "date": "2026-10-28",
    "detail": "Crawford, David William resigned"
   },
   {
-   "CompanyNumber": "06089258",
-   "CompanyName": "ICOMERA UK LIMITED",
+   "CompanyNumber": "05217343",
+   "CompanyName": "NORTH PB LIMITED",
    "event": "Director appointed",
-   "date": "2026-10-26",
-   "detail": "Noble, Jeremy appointed"
+   "date": "2026-10-28",
+   "detail": "Mauguy, Philippe Robert Francis appointed"
   },
   {
    "CompanyNumber": "03591105",
@@ -1652,19 +2005,12 @@
    "detail": "Heneghan, Patrick William resigned"
   },
   {
-   "CompanyNumber": "05448638",
-   "CompanyName": "4NET TECHNOLOGIES LTD",
-   "event": "New charge",
-   "date": "2026-10-23",
-   "detail": "Security registered in favour of Alter Domus Trustees (UK) Limited, as Security Agent (possible new borrowing)"
-  },
-  {
-   "CompanyNumber": "02657917",
-   "CompanyName": "MLL TELECOM LTD.",
-   "event": "New owner",
-   "date": "2026-10-21",
-   "detail": "Arva Limited registered as a person with significant control"
+   "CompanyNumber": "06089258",
+   "CompanyName": "ICOMERA UK LIMITED",
+   "event": "Director appointed",
+   "date": "2026-10-26",
+   "detail": "Noble, Jeremy appointed"
   }
  ],
- "ranked": 144
+ "ranked": 143
 }

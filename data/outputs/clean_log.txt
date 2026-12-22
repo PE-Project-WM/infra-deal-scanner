@@ -3,10 +3,10 @@ OCR: figures filled for 602 scanned filings; 234 could not be read
 Hand corrections applied to 36 filings
 Candidates to clean: 1308
 status
-Shortlist                  1014
+Shortlist                  1013
+Watchlist (loss-making)     148
 In band, EBITDA unknown     147
-Watchlist (loss-making)     147
-Companies with a number to check: 41
+Companies with a number to check: 40
                                                  CompanyName     turnover        ebitda  ebitda_margin  turnover_growth                    figures_source                                            data_flags
 52                                      AVANTI SPACE LIMITED   18089972.8  1.322845e+07          0.731           -0.199   OCR, check (converted from USD)                               EBITDA margin above 60%
 67                                BREEZE BIDCO (TNC) LIMITED   16778000.0  1.367300e+07          0.815           -0.187                        OCR, check                               EBITDA margin above 60%
@@ -25,7 +25,6 @@ Companies with a number to check: 41
 509                                              SUMANDO LTD   20875588.0  3.435804e+07          1.646            1.528                  FROM TEXT, check  EBITDA margin above 60%; EBITDA bigger than turnover
 529                         MARITIME CARGO PROCESSING P.L.C.   17622891.0  1.259322e+07          0.715            0.005                  FROM TEXT, check                               EBITDA margin above 60%
 555                                               SYSDIG LTD   13621000.0  6.593368e+08         48.406           -0.034  FROM TEXT, check (read as £000s)  EBITDA margin above 60%; EBITDA bigger than turnover
-558                 ABACUS INFORMATION TECHNOLOGY UK LIMITED   13256290.0  1.482400e+04          0.001            1.445                  FROM TEXT, check                EBITDA margin under 0.5% (check scale)
 561                             ASSET SERVICES GROUP LIMITED   12836723.0  3.736700e+04          0.003           -0.037                  FROM TEXT, check                EBITDA margin under 0.5% (check scale)
 623                                 J.T.MACKLEY & CO.LIMITED   48194000.0  3.363200e+08          6.978           -0.038  FROM TEXT, check (read as £000s)  EBITDA margin above 60%; EBITDA bigger than turnover
 639            SOUTH WALES SPORTS GROUND CONTRACTORS LIMITED   15104000.0  4.346470e+08         28.777           -0.068  FROM TEXT, check (read as £000s)  EBITDA margin above 60%; EBITDA bigger than turnover
@@ -89,7 +88,7 @@ Companies with a number to check: 41
 950/1308 | 16.6 min
 975/1308 | 17.1 min
 1000/1308 | 17.4 min
-1025/1308 | 17.7 min
+1025/1308 | 17.8 min
 1050/1308 | 18.1 min
 1075/1308 | 18.5 min
 1100/1308 | 18.7 min
@@ -101,7 +100,7 @@ Companies with a number to check: 41
 1250/1308 | 20.6 min
 1275/1308 | 21.0 min
 1300/1308 | 21.3 min
-1308/1308 | 21.4 min
+1308/1308 | 21.5 min
 Ownership overrides applied: 53
 
 ownership
@@ -223,17 +222,17 @@ Candidates: 1308 | going forward: 230 | excluded: 1078
 
 Going forward, by status:
 status
-Shortlist                  142
-Watchlist (loss-making)     45
+Shortlist                  141
+Watchlist (loss-making)     46
 In band, EBITDA unknown     43
 
 Shortlist going forward, by relevance and ownership:
 ownership  Employee-owned (EOT)  Foreign parent, founder group  Foreign-owned subsidiary  Founder or family-owned  Founder-led, minority investor  Likely sponsor-owned (check)  Part of a larger group  Sponsor-owned, recent entry  UK group, owner-managed  Unknown  All
 relevance                                                                                                                                                                                                                                                                  
-ADJACENT                      1                              0                        26                       21                               1                            16                       5                            2                       15        5   92
+ADJACENT                      1                              0                        25                       21                               1                            16                       5                            2                       15        5   91
 IN                            2                              1                        20                        7                               1                             7                       4                            2                        3        1   48
 UNSURE                        0                              0                         1                        0                               0                             0                       0                            0                        1        0    2
-All                           3                              1                        47                       28                               2                            23                       9                            4                       19        6  142
+All                           3                              1                        46                       28                               2                            23                       9                            4                       19        6  141
 
 PLCs to check are not listed: ['BISTECH GROUP PLC', 'NEW TECHNOLOGY GROUP HOLDINGS PLC']
 Saved candidates_clean.csv and excluded_log.csv to data/outputs

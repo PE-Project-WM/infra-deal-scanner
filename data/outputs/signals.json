@@ -3,15 +3,6 @@
  "events_since": "2026-09-23",
  "signals": [
   {
-   "number": "05448638",
-   "company": "4Net Technologies",
-   "date": "2026-10-23",
-   "signal": "New debt from a fund or security agent",
-   "strength": "strong",
-   "why": "Security in favour of a security agent, fund or private equity firm, which often comes with a buyout or a private credit loan",
-   "evidence": "1 new charge (Alter Domus Trustees (UK) Limited, as Security Agent)"
-  },
-  {
    "number": "09317188",
    "company": "Damoco Bidco",
    "date": "2026-11-25",
