@@ -5,6 +5,6 @@ Built 2026-12-22. Same scoring as digital (method v4) with each sector's setting
 | Sector | Companies under the codes | Accounts read (of which by OCR) | In the £10-250m band | Ranked (profitable, in sector) | Realistic targets | of which IN the thesis | Loss-making | Needs a sector check |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | grid_heat | 2208 | 919 (402) | 551 | 39 | 19 | 10 | 9 | 3 |
-| water_waste | 858 | 745 (350) | 592 | 345 | 221 | 123 | 45 | 0 |
+| water_waste | 858 | 745 (350) | 592 | 345 | 216 | 119 | 45 | 0 |
 | transport | 989 | 849 (466) | 625 | 283 | 192 | 35 | 26 | 0 |
 | social | 618 | 536 (402) | 154 | 112 | 82 | 82 | 11 | 0 |
