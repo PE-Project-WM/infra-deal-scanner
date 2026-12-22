@@ -1,8 +1,8 @@
 CompanyNumber,ownership,owner_chain,note,source,checked_on
 05279323,Foreign-owned subsidiary,Swietelsky AG (Austria),Rail track contractor,"Filing (controlling party note), checked 22 Dec 2026",2026-12-22
 02076096,Public-sector owned,The Welsh Ministers (via WGC Holdco),Cardiff Airport,"Register and filing, checked 22 Dec 2026",2026-12-22
-02881861,Council-owned,Newcastle International Airport (majority owned by seven North East councils; 49% Aena),Airport car parks,"Filing (parent note) and deal records, checked 22 Dec 2026",2026-12-22
-05959081,Council-owned,"Seven North East councils (51%) and Aena (49%, bought Dec 2025)",Newcastle International Airport,"Register and Aena deal (Dec 2025), checked 22 Dec 2026",2026-12-22
+02881861,Council-owned,"NIAL Services > NIAL Group (Newcastle International Airport, majority council-owned)",Airport car parks,"Filing (controlling party note), checked 22 Dec 2026",2026-12-22
+05959081,Council-owned,Seven North East councils (51%); the other 49% is held by a holding company in which Aena bought 51% from Infrabridge in Dec 2025,Newcastle International Airport,"Register and the Aena deal (Dec 2025), checked 22 Dec 2026",2026-12-22
 11877526,Council-owned,Manchester Airports Group (majority council-owned),Airport car park,"Filing (parent note), checked 22 Dec 2026",2026-12-22
 02078271,Council-owned,Manchester Airports Group (majority council-owned),East Midlands Airport,"Filing (parent note), checked 22 Dec 2026",2026-12-22
 11748654,Council-owned,Manchester Airports Group (majority council-owned),Group service company,"Filing (parent note), checked 22 Dec 2026",2026-12-22
@@ -17,7 +17,7 @@ NI030516,Founder or family-owned,Owned by individuals,Quarrying and road constru
 06566309,Founder or family-owned,Owned by an individual,,"Filing (controlling party note), checked 22 Dec 2026",2026-12-22
 08014176,Founder or family-owned,Owned by individuals,Surfacing services and farming,"Filing (controlling party note), checked 22 Dec 2026",2026-12-22
 11441202,Recently sold,Dorchester Peggy Bidco (acquired the ParkingEye group on 19 Dec 2025),Parking management (ParkingEye),"Filing (related parties note), checked 22 Dec 2026",2026-12-22
-NI059016,Unknown,Ultimate parent not named in the accounts extract (operates the Belfast Harbour container terminal),Not founder-owned: check the parent,"Filing, checked 22 Dec 2026",2026-12-22
+NI059016,Foreign-owned subsidiary,Dublin Ferryport Container Terminals > Irish Continental Group plc (Ireland),Belfast Harbour container terminal,"Filing (controlling party note), checked 22 Dec 2026",2026-12-22
 SC155442,Part of a larger group,Forth Ports group (owned by PSP Investments and Arcus),Port of Dundee,"Filing (parent note), checked 22 Dec 2026",2026-12-22
 02989838,Foreign-owned subsidiary,Fluxys (Belgium) via Fluxys UK,Bacton-Zeebrugge gas pipeline,"Register chain, checked 22 Dec 2026",2026-12-22
 01228157,Part of a larger group,BP and Shell (joint operating company),Pipelines and terminals,"Filing (related parties note), checked 22 Dec 2026",2026-12-22

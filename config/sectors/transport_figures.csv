@@ -9,3 +9,9 @@ CompanyNumber,CompanyName,filed,field,value,note
 03104926,VICTORIA WHARVES LIMITED,2026-03-11,ebitda,2029000,"Operating profit £1,807k + depreciation £222k"
 03887506,WORLDWIDE FLIGHT SERVICES LIMITED,2025-12-21,ebitda,8258258,"Operating profit £6,512,058 + depreciation £1,746,200 (owned and financed assets)"
 03104926,VICTORIA WHARVES LIMITED,2026-03-11,turnover_prior,14216000,"Prior period was 9 months to 30 Jun 2024 (£10,662k); scaled to 12 months"
+03600969,UK HIGHWAYS A55 (HOLDINGS) LIMITED,2026-10-06,operating_profit,-6483000,"Operating loss £6,483k (OCR had read it as a profit)"
+03600969,UK HIGHWAYS A55 (HOLDINGS) LIMITED,2026-10-06,ebitda,-160000,"Operating loss £6,483k + depreciation £6,323k; the loss comes from £9.0m of major maintenance before the concession ends in Dec 2028"
+02078271,EAST MIDLANDS INTERNATIONAL AIRPORT LIMITED,2026-10-07,ebitda,47902000,"Operating profit £27,795k + D&A £20,107k (adjusted EBITDA £49,014k less operating profit before adjusted items £28,907k)"
+02076096,CARDIFF INTERNATIONAL AIRPORT LIMITED,2025-11-25,ebitda,-5579000,EBITDA before the £11.8m release of government grant under the 5-year rescue and restructuring agreement (with it: £5.7m)
+02659118,PORT OF TILBURY LONDON LIMITED,2026-07-05,ebitda,90279000,"Operating profit £98,430k less investment property revaluation £32,438k and gain on disposal £6,261k, plus D&A £30,548k"
+00829104,NAVIGATOR TERMINALS SEAL SANDS LIMITED,2026-07-18,turnover_prior,26663000,"Prior period was 9 months to 31 Dec 2024 (£19,997k); scaled to 12 months"

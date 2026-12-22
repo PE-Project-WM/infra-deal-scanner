@@ -39,3 +39,6 @@ SC683607,SHARP GROUP LTD,2025-12-22,ebitda_basis,Operating profit + D&A (read by
 01835363,ENVOLVE INFRASTRUCTURE LIMITED,2026-12-21,operating_profit,6280000,Year to 30 Sep 2026
 01835363,ENVOLVE INFRASTRUCTURE LIMITED,2026-12-21,ebitda,7274000,"Operating profit £6,280k + depreciation of owned (£489k) and leased (£505k) assets"
 SC186492,CATCHMENT TAY LIMITED,2026-09-21,ebitda,15285331,"Operating profit £8,078,432 + depreciation £7,206,899"
+13512747,ELEIA LIMITED,2026-07-12,ebitda,43814000,"Underlying EBITDA: operating profit before D&A £47,411k less a non-underlying credit of £3,597k"
+05283349,INTEGRATED WATER SERVICES LIMITED,2026-01-05,operating_profit,-763000,Operating loss £763k (OCR had read it as a profit)
+05283349,INTEGRATED WATER SERVICES LIMITED,2026-01-05,ebitda,-229000,EBITDA loss £229k as stated in the strategic report

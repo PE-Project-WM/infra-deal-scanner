@@ -1,17 +1,17 @@
 CompanyNumber,ownership,owner_chain,note,source,checked_on
 04240493,Part of a larger group,BAE Systems plc (listed),PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
 07876913,Foreign-owned subsidiary,Veolia (France),PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
-05502166,Fund-owned project company,InspirED Education (South Lanarkshire) Holdings > Semperian PPP and two Innisfree PFI secondary funds (joint control),Schools PFI,"Filing (controlling party note), checked 22 Dec 2026",2026-12-22
+05502166,Fund-owned project company,"InspirED Education (South Lanarkshire) Holdings > Semperian PPP Holdings 42.5%, two Innisfree PFI secondary funds 22.7% and 19.8%, Craighouse UK 3 15% (no controlling party)",Schools PFI,"Filing (controlling party note), checked 22 Dec 2026",2026-12-22
 NI056489,Fund-owned project company,British Columbia Investment Management Corporation (BCI),PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
-05368807,Fund-owned project company,Innisfree funds,PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
+05368807,Fund-owned project company,InspirED Education (East Dunbartonshire) Holdings > Innisfree PFI secondary funds and Semperian PPP (joint control),Schools PFI,"Filing (controlling party note), checked 22 Dec 2026",2026-12-22
 03078732,Fund-owned project company,Innisfree funds,PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
 07346155,Foreign-owned subsidiary,SUEZ (France),PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
-05309721,Fund-owned project company,Innisfree funds,PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
-SC300217,Part of a larger group,Lloyds Banking Group plc (listed),PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
+05309721,Fund-owned project company,"50% JLIF Holdings (Pembury Hospital) (Dalmore Capital), 50% Innisfree PFI Secondary Fund",Pembury hospital PFI,"Filing (controlling party note), checked 22 Dec 2026",2026-12-22
+SC300217,Fund-owned project company,Education 4 Ayrshire (Holdings) > Isaak Bidco 1 > John Laing Group > KKR & Co (USA),Schools PFI,"Filing (controlling party note), checked 22 Dec 2026",2026-12-22
 04528405,Fund-owned project company,Civis PFI/PPP Infrastructure Fund,PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
 06256563,Foreign-owned subsidiary,Veolia (France),PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
 06025789,Fund-owned project company,InfraRed Capital Partners (HICL),PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
-05440243,Foreign-owned subsidiary,Marubeni (Japan),PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
+05440243,Fund-owned project company,"InfraRed Partners funds (InfraRed is owned by Sun Life Financial, Canada); bought on 6 May 2022","Queen Alexandra Hospital PFI, Portsmouth","Filing (controlling party note), checked 22 Dec 2026",2026-12-22
 04076709,Fund-owned project company,International Public Partnerships (Amber),PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
 04287524,Fund-owned project company,Dalmore Capital funds,PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
 07582396,Fund-owned project company,InfraRed Capital Partners (HICL),PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
@@ -73,9 +73,9 @@ SC206929,Fund-owned project company,Semperian,PFI/PF2 project company,"Register 
 04612245,Fund-owned project company,Semperian,PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
 03319443,Fund-owned project company,M&G infrastructure funds,PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
 03509050,Foreign-owned subsidiary,"CoreCivic (US, listed)",PFI/PF2 project company,"Register chain (owner named on the register), checked 22 Dec 2026",2026-12-22
-03672920,Fund-owned project company,InfraRed Capital Partners via HPC BAS,Hospital PFI,"Filing (controlling party note), checked 22 Dec 2026",2026-12-22
+03672920,Fund-owned project company,"HPC BAS 19.99%, HPC Bishop Auckland Hospital 44.01%, Infrastructure Investments LP 36%; controlling party Equitix Fund II LP",Hospital PFI,"Filing (controlling party note), checked 22 Dec 2026",2026-12-22
 SC257330,Unknown,RSP (Holdings) Limited; owner above it not named in the accounts,Schools PFI,"Filing, checked 22 Dec 2026",2026-12-22
-04426513,Unknown,Exchequer Partnership (No. 2) Holdings Limited; owner above it not named in the accounts,Government offices PFI,"Filing, checked 22 Dec 2026",2026-12-22
+04426513,Fund-owned project company,"Exchequer Partnership (No.2) Holdings: 50% Consolidated Investment Holdings, 50% Aberdeen Sidecar LP",Government offices PFI,"Filing (controlling party note), checked 22 Dec 2026",2026-12-22
 SC290718,Fund-owned project company,"NVSH Holdco (50%; BIIF), UME PFI Investments (25%) and Infrastructure Investment Holdings (25%)",Hospital PFI,"Filing (controlling party note), checked 22 Dec 2026",2026-12-22
 04710791,Fund-owned project company,Innisfree (via Innisfree Schools (F2C)),Schools PFI,"Filing (controlling party note), checked 22 Dec 2026",2026-12-22
 05537895,Fund-owned project company,"HICL Infrastructure and InfraRed funds, with Balfour Beatty",Hospital PFI,"Filing (ownership note), checked 22 Dec 2026",2026-12-22

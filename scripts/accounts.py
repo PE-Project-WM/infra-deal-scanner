@@ -42,6 +42,8 @@ def latest_accounts(num):
         return None, f'filing history error {getattr(r, "status_code", "none")}'
     for item in r.json().get('items', []):
         meta = item.get('links', {}).get('document_metadata')
+        if 'interim' in str(item.get('description', '')).lower():   # interim accounts (a plc's half year) are not a year's results
+            continue
         if item.get('type') == 'AA' and meta:   # AA = accounts; skips AA01 year-end changes
             return item, None
     return None, 'no accounts document'
