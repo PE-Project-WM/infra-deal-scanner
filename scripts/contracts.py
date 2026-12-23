@@ -238,12 +238,14 @@ if __name__ == '__main__':
     elif STAGE == 'update':
         update()
     elif STAGE == 'probe':   # what a page looks like: keys, headers, paging hints
-        for src, prm in [('fts', {'updatedFrom': '2026-01-16T00:00:00', 'updatedTo': '2026-01-17T00:00:00', 'stages': 'award', 'limit': 100}),
+        for src, prm in [('fts', {'updatedFrom': '2026-01-16T00:00:00', 'updatedTo': '2026-01-17T00:00:00', 'limit': 100}),
+                         ('fts', {'updatedFrom': '2026-01-16T00:00:00', 'updatedTo': '2026-01-17T00:00:00', 'stages': 'tender', 'limit': 100}),
+                         ('fts', {'updatedFrom': '2026-01-16T12:00:00', 'updatedTo': '2026-01-16T23:59:59', 'stages': 'award', 'limit': 100}),
                          ('cf', {'publishedFrom': '2026-01-16T00:00:00', 'publishedTo': '2026-01-17T00:00:00', 'stages': 'award', 'limit': 100})]:
             r = S.get(API[src], params=prm, timeout=90)
             j = r.json(); rel = j.get('releases') or []
             print(src, r.status_code, 'keys', list(j.keys()), 'releases', len(rel), 'headers', {k: v for k, v in r.headers.items() if k.lower() not in ('set-cookie', 'content-security-policy')})
             print('  links', j.get('links'), 'ids', [x.get('id') for x in rel][:5], '...', [x.get('id') for x in rel][-3:])
-            print('  has 004082:', any(str(x.get('id', '')).startswith('004082') for x in rel), 'cursor-ish keys:', [k for k in j if 'cur' in k.lower() or 'next' in k.lower() or 'page' in k.lower()])
+            print('  has 004082:', [(x.get('id'), x.get('tag'), x.get('date')) for x in rel if str(x.get('id', '')).startswith('004082')], 'cursor-ish keys:', [k for k in j if 'cur' in k.lower() or 'next' in k.lower() or 'page' in k.lower()])
     else:
         match()
