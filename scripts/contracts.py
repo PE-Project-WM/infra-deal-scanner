@@ -84,8 +84,11 @@ def window(src, a, b, w, seen, depth=0):
         # Find a Tender's stage filter misses Procurement Act 2023 award notices (from 24 Feb 2025), e.g. 2026/S 000-004082:
         # read every release instead; only those with awards give rows
         params.pop('stages')
-    url, n, pages = API[src], 0, 0
+    url, n, pages, urls, stale = API[src], 0, 0, set(), 0
     while url:
+        if url in urls and params is None:
+            print(f'  {src} {a}..{b}: next link repeats after {pages} pages, stopping', flush=True); return n
+        urls.add(url)
         pkg = get(url, params)
         if pkg is None:
             print(f'  {src} {a}..{b}: gave up after {pages} pages', flush=True); return n
@@ -95,14 +98,21 @@ def window(src, a, b, w, seen, depth=0):
         if len(rels) >= 100 and not nxt and not cur and pages == 0 and (b - a).total_seconds() > 300:
             mid = a + (b - a) / 2   # full page and no way to page on: split the window
             return window(src, a, mid, w, seen, depth + 1) + window(src, mid, b, w, seen, depth + 1)
+        new = 0
         for rel in rels:
             rid = (rel.get('ocid'), rel.get('id'))
             if rid in seen:
                 continue
+            new += 1
             seen.add(rid)
             for row in rows_of(rel, src):
                 w.writerow(row); n += 1
         pages += 1
+        stale = stale + 1 if rels and not new else 0
+        if stale >= 20:   # twenty pages in a row with nothing new: the paging has looped
+            print(f'  {src} {a}..{b}: 20 pages with nothing new after {pages} pages, stopping', flush=True); return n
+        if pages % 200 == 0:
+            print(f'  {src} {a}..{b}: {pages} pages, {n} rows', flush=True)
         if nxt:
             url, params = nxt, None
         elif cur and len(rels) >= 100:
