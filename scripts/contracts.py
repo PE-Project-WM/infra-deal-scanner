@@ -149,12 +149,25 @@ def update():
 SUFFIX = re.compile(r'\b(LIMITED|LTD|PLC|LLP|PUBLIC LIMITED COMPANY|COMPANY|CO|UK|U K|GROUP|HOLDINGS|THE)\b')
 
 
-def norm(n):
+def norm(n, strip=True):
+    """Upper case, '&' as AND, punctuation out; words in brackets kept (they tell 'Services (Contracting)' from
+    'Services (Commercial)'). strip=True also drops company-form words (Limited, Group, Holdings, UK, The)."""
     n = str(n or '').upper().replace('&', ' AND ')
-    n = re.sub(r'\(.*?\)', ' ', n)
     n = re.sub(r'[^A-Z0-9 ]', ' ', n)
-    n = SUFFIX.sub(' ', n)
+    if strip:
+        n = SUFFIX.sub(' ', n)
     return re.sub(r'\s+', ' ', n).strip()
+
+
+def name_ok(supplier, company):
+    """A one-word key (e.g. SHARP from Sharp Group) is too loose: then the names must agree before stripping too,
+    apart from the legal form."""
+    k = norm(company)
+    if len(k.split()) > 1 and len(k) >= 8:
+        return True
+    legal = re.compile(r'\b(LIMITED|LTD|PLC|LLP|PUBLIC LIMITED COMPANY)\b')
+    f = lambda x: re.sub(r'\s+', ' ', legal.sub(' ', norm(x, strip=False))).strip()
+    return f(supplier) == f(company)
 
 
 def ranked():
@@ -198,19 +211,30 @@ def match():
             k = norm(nm)
             if len(k) >= 4:
                 by_name.setdefault(k, set()).add(i)
+    alias_keys = {}
+    RJ = f'{ROOT}/config/contracts_rejects.csv'   # name matches checked by hand and found wrong: CompanyNumber, supplier_name
+    REJ = set()
+    if os.path.exists(RJ):
+        for _, x in pd.read_csv(RJ, dtype=str).iterrows():
+            REJ.add((x['CompanyNumber'], norm(x['supplier_name'])))
     for _, al in AL.iterrows():   # group members: their number and name point at the ranked group
         i = K.index[(K['sector'] == al['sector']) & (K['CompanyNumber'] == al['CompanyNumber'])][0]
         by_num.setdefault(al['member_number'], []).append(i)
         k = norm(al['member'])
         if len(k) >= 4:
             by_name.setdefault(k, set()).add(i)
+            alias_keys.setdefault(i, set()).add(k)
     out = []
     for _, a in A.iterrows():
         hit, how = [], ''
         if a['supplier_coh'] and a['supplier_coh'] in by_num:
             hit, how = by_num[a['supplier_coh']], 'confirmed (company number)'
         elif a['key'] in by_name and not a['supplier_coh']:
-            hit, how = sorted(by_name[a['key']]), 'possible (name)'
+            hit = [i for i in sorted(by_name[a['key']]) if name_ok(a['supplier_name'], K.at[i, 'CompanyName'])
+                   or name_ok(a['supplier_name'], K.at[i, 'trading_company']) or a['key'] in alias_keys.get(i, set())]
+            how = 'possible (name)'
+        if hit and REJ and any((K.at[i, 'CompanyNumber'], a['key']) in REJ for i in hit):
+            hit = [i for i in hit if (K.at[i, 'CompanyNumber'], a['key']) not in REJ]
         for i in hit:
             r = K.loc[i]
             out.append({**r.to_dict(), 'match': how, **{c: a[c] for c in COLS}})
