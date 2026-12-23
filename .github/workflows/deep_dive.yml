@@ -755,3 +755,15 @@ jobs:
           git commit -m "Contract awards updated $(date -u +%Y-%m-%d)" || echo "Nothing to commit"
           git pull --rebase -X theirs origin ${{ github.ref_name }}
           git push origin HEAD:${{ github.ref_name }}
+
+  contracts-probe:
+    if: ${{ inputs.mode == 'contracts_probe' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas requests
+      - run: STAGE=probe python scripts/contracts.py
