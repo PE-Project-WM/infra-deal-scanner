@@ -302,7 +302,8 @@ def main():
     S['years_read'] = S['CompanyNumber'].map(lambda n: hist(n, 'years_of_sales'))
     S['business_type_label'] = S['business_type'].map(lambda t: TYPES[t]['label'])
     S['accessibility'] = S['ownership'].map(C['accessibility']).fillna('Check')
-    S = S.sort_values('score', ascending=False).reset_index(drop=True)
+    # ties on score are broken by EBITDA, then company number, so a rerun with nothing changed keeps every rank
+    S = S.sort_values(['score', 'ebitda', 'CompanyNumber'], ascending=[False, False, True], na_position='last', kind='mergesort').reset_index(drop=True)
     S.insert(0, 'rank', S.index + 1)
     S['scored_on'] = datetime.date.today().isoformat()
     S['method_version'] = C['method_version'].split(' ')[0]

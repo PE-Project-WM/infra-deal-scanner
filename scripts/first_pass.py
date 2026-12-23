@@ -474,7 +474,8 @@ def score_sector(sector):
                 S.at[i, 'relevance_reason'] = f"{S.at[i, 'relevance_reason']}. Ownership checked {o['checked_on']}: {o['note']}"
         print(f'{sector}: {S["CompanyNumber"].isin(O.index).sum()} owners checked by hand', flush=True)
     S['accessibility'] = S['ownership'].map(t['accessibility']).fillna('Check')
-    S = S.sort_values('score', ascending=False).reset_index(drop=True)
+    # ties on score are broken by EBITDA, then company number, so a rerun with nothing changed keeps every rank
+    S = S.sort_values(['score', 'ebitda', 'CompanyNumber'], ascending=[False, False, True], na_position='last', kind='mergesort').reset_index(drop=True)
     S.insert(0, 'rank', S.index + 1)
     S['scored_on'] = datetime.date.today().isoformat()
     S['method_version'] = 'v4-first-pass'
