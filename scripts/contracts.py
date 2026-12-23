@@ -115,12 +115,13 @@ def window(src, a, b, w, seen, depth=0):
 
 def fetch(src, year):
     os.makedirs(f'{OUT}/raw', exist_ok=True)
-    path = f'{OUT}/raw/{src}_{year}.csv.gz'
+    m1, m2 = (int(x) for x in os.environ.get('MONTHS', '1-12').split('-'))   # MONTHS=4-6: one quarter, its own file
+    path = f'{OUT}/raw/{src}_{year}.csv.gz' if (m1, m2) == (1, 12) else f'{OUT}/raw/{src}_{year}_m{m1:02d}-{m2:02d}.csv.gz'
     seen, n = set(), 0
     with gzip.open(path, 'wt', newline='') as f:
         w = csv.writer(f); w.writerow(COLS)
-        day = datetime.datetime(year, 1, 1)
-        while day.year == year and day < datetime.datetime.utcnow():
+        day = datetime.datetime(year, m1, 1)
+        while day.year == year and day.month <= m2 and day < datetime.datetime.utcnow():
             nxt = day + datetime.timedelta(days=1)
             n += window(src, day, nxt, w, seen)
             if day.day == 1:
