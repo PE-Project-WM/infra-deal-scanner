@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'top10 = last 3 tagged accounts of the top 10; history = last 3 accounts (tagged and scanned) of every company going forward; universe = add companies under the extra industry codes; fetch_filings = fetch the latest accounts of the companies in input numbers for a check by hand; contracts = download every contract award from Find a Tender and Contracts Finder (2021 on) and match the suppliers to every ranked company; contracts_match = rematch the award files already on the branch; contracts_fts_recent = download Find a Tender 2025-26 again and rematch; contracts_update = add the latest month of awards and rematch (runs by itself on the 1st of each month); register_check = rescore with the corrections, then check every ranked company against the live register; first_pass = company list, latest accounts and provisional ranking for the new sectors; first_pass_score = rescore the new sectors from the files already on the branch; first_pass_ocr = read the scanned accounts of the new sectors, then rescore; first_pass_groups = read the UK holding companies and rank groups, then rescore; first_pass_deal_codes = look up where the sector deal targets are registered; first_pass_history = read three years of accounts for the ranked companies of the new sectors, then rescore; first_pass_register = live register check (incl. accounting period length) of every ranked company in the new sectors'
+        description: 'top10 = last 3 tagged accounts of the top 10; history = last 3 accounts (tagged and scanned) of every company going forward; universe = add companies under the extra industry codes; fetch_filings = fetch the latest accounts of the companies in input numbers for a check by hand; contracts = download every contract award from Find a Tender and Contracts Finder (2021 on) and match the suppliers to every ranked company; contracts_match = rematch the award files already on the branch; contracts_fts_recent = download Find a Tender 2025-26 again and rematch; contracts_fts_months = download Find a Tender Oct 2025 to Jun 2026 month by month, reuse the other quarters from prev_run, and rematch; contracts_update = add the latest month of awards and rematch (runs by itself on the 1st of each month); register_check = rescore with the corrections, then check every ranked company against the live register; first_pass = company list, latest accounts and provisional ranking for the new sectors; first_pass_score = rescore the new sectors from the files already on the branch; first_pass_ocr = read the scanned accounts of the new sectors, then rescore; first_pass_groups = read the UK holding companies and rank groups, then rescore; first_pass_deal_codes = look up where the sector deal targets are registered; first_pass_history = read three years of accounts for the ranked companies of the new sectors, then rescore; first_pass_register = live register check (incl. accounting period length) of every ranked company in the new sectors'
         required: false
         default: 'top10'
       shards:
@@ -19,6 +19,10 @@ on:
         description: 'first_pass_history only: filings per company (3 = every ranked company, used in the score; more = top 20 per sector only, shown not scored)'
         required: false
         default: '3'
+      prev_run:
+        description: 'contracts_fts_months only: id of the earlier quarterly run whose finished quarter files are reused'
+        required: false
+        default: ''
       numbers:
         description: 'History mode only: comma-separated company numbers for a top-up run (blank = every company going forward). first_pass mode: new = read only companies not read before'
         required: false
@@ -33,6 +37,7 @@ on:
 
 permissions:
   contents: write
+  actions: read
 
 jobs:
   deep-dive:
@@ -821,5 +826,73 @@ jobs:
           git config user.email "screener-bot@users.noreply.github.com"
           git add data/contracts
           git commit -m "Contract awards matched (Find a Tender 2025-26 re-read) $(date -u +%Y-%m-%dT%H:%MZ)" || echo "Nothing to commit"
+          git pull --rebase -X theirs origin ${{ github.ref_name }}
+          git push origin HEAD:${{ github.ref_name }}
+
+  contracts-fts-months:
+    if: ${{ inputs.mode == 'contracts_fts_months' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 9
+      matrix:
+        ym: ['2025-10', '2025-11', '2025-12', '2026-1', '2026-2', '2026-3', '2026-4', '2026-5', '2026-6']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas requests
+      - name: Fetch fts month ${{ matrix.ym }}
+        env:
+          STAGE: fetch
+          SOURCE: fts
+          YM: ${{ matrix.ym }}
+        run: |
+          export YEAR=${YM%-*} M=${YM#*-}
+          export MONTHS=$M-$M
+          python scripts/contracts.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: awards-fts-month-${{ matrix.ym }}
+          path: data/contracts/raw/fts_*_m*.csv.gz
+
+  contracts-fts-months-match:
+    needs: contracts-fts-months
+    if: ${{ always() && inputs.mode == 'contracts_fts_months' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas requests
+      - name: Stop if a month is missing
+        if: ${{ needs.contracts-fts-months.result != 'success' }}
+        run: echo "A month did not finish; nothing is rematched" && exit 1
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: awards-fts-month-*
+          path: dl
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: awards-fts-*
+          path: prev
+          run-id: ${{ inputs.prev_run }}
+          github-token: ${{ github.token }}
+      - run: |
+          rm -f data/contracts/raw/fts_2025.csv.gz data/contracts/raw/fts_2026.csv.gz   # replaced by the quarter and month files
+          for q in 2025-1-3 2025-4-6 2025-7-9 2026-7-9 2026-10-12; do test -d prev/awards-fts-$q || { echo "missing quarter $q in run ${{ inputs.prev_run }}"; exit 1; }; done
+          find prev/awards-fts-2025-1-3 prev/awards-fts-2025-4-6 prev/awards-fts-2025-7-9 prev/awards-fts-2026-7-9 prev/awards-fts-2026-10-12 dl -name '*.csv.gz' -exec cp {} data/contracts/raw/ \;
+          ls data/contracts/raw
+          STAGE=match python scripts/contracts.py 2>&1 | tee data/contracts/match_log.txt
+      - name: Save to this branch
+        run: |
+          git config user.name "screener-bot"
+          git config user.email "screener-bot@users.noreply.github.com"
+          git add data/contracts
+          git commit -m "Contract awards matched (Find a Tender 2025-26, months) $(date -u +%Y-%m-%dT%H:%MZ)" || echo "Nothing to commit"
           git pull --rebase -X theirs origin ${{ github.ref_name }}
           git push origin HEAD:${{ github.ref_name }}
