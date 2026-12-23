@@ -1,0 +1,208 @@
+"""Public contract awards for every ranked company (Find a Tender and Contracts Finder, OCDS, Open Government Licence).
+
+STAGE=fetch SOURCE=fts|cf YEAR=2024  -> data/contracts/raw/<source>_<year>.csv.gz : one row per award x supplier
+STAGE=match                          -> data/contracts/matches.csv (each award matched to a ranked company) and
+                                        data/contracts/summary.csv (one row per ranked company)
+Matching: the supplier's Companies House number when the notice gives one (confirmed); otherwise the supplier's
+name, normalised, equal to the ranked company's name or to the trading company a group was ranked in place of
+(possible). Shown beside the score, never added to it. A framework's value is the whole framework's, shared by
+every supplier on it, so it is never shown as one company's income.
+"""
+import os, sys, re, csv, gzip, json, time, glob, datetime
+import requests
+import pandas as pd
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT = f'{ROOT}/data/contracts'
+STAGE = os.environ.get('STAGE', 'match')
+API = {'fts': 'https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages',
+       'cf': 'https://www.contractsfinder.service.gov.uk/Published/Notices/OCDS/Search'}
+def notice_url(src, rel):
+    ocid = str(rel.get('ocid') or '')
+    if src == 'fts':
+        return f'https://www.find-tender.service.gov.uk/procurement/{ocid}'
+    return f"https://www.contractsfinder.service.gov.uk/Notice/{re.sub(r'^ocds-[a-z0-9]+-', '', ocid)}"
+COLS = ['source', 'release_id', 'ocid', 'date', 'buyer', 'title', 'award_id', 'award_title', 'award_date', 'status',
+        'supplier_name', 'supplier_coh', 'n_suppliers', 'value', 'currency', 'start', 'end', 'framework', 'url']
+S = requests.Session()
+S.headers['User-Agent'] = 'Northing research (contract award matching)'
+
+
+def get(url, params=None):
+    for attempt in range(8):
+        try:
+            r = S.get(url, params=params, timeout=90)
+        except requests.RequestException:
+            time.sleep(10 * (attempt + 1)); continue
+        if r.status_code == 200:
+            return r.json()
+        if r.status_code in (403, 429, 503):   # Contracts Finder says wait 5 minutes on 403; others send Retry-After
+            wait = int(r.headers.get('Retry-After', 300 if r.status_code == 403 else 30))
+            print(f'  {r.status_code}, waiting {wait}s', flush=True); time.sleep(min(wait, 300)); continue
+        print(f'  HTTP {r.status_code} {r.url[:160]}', flush=True); time.sleep(5)
+    return None
+
+
+def coh(party):
+    ids = [party.get('identifier') or {}] + (party.get('additionalIdentifiers') or [])
+    for i in ids:
+        sch, v = str(i.get('scheme') or '').upper(), str(i.get('id') or '').strip().upper().replace(' ', '')
+        if sch in ('GB-COH', 'COH') and v:
+            v = re.sub(r'^GB-?COH-?', '', v)
+            return v.zfill(8) if v.isdigit() else v
+    return ''
+
+
+def rows_of(rel, src):
+    parties = {p.get('id'): p for p in rel.get('parties') or []}
+    tender = rel.get('tender') or {}
+    fw = bool((tender.get('techniques') or {}).get('hasFrameworkAgreement')) or 'framework' in str(tender.get('title', '')).lower()
+    buyer = (rel.get('buyer') or {}).get('name') or next((p.get('name') for p in parties.values() if 'buyer' in (p.get('roles') or [])), '')
+    contracts = {c.get('awardID'): c for c in rel.get('contracts') or []}
+    out = []
+    for a in rel.get('awards') or []:
+        sups = a.get('suppliers') or []
+        c = contracts.get(a.get('id'), {})
+        val = (a.get('value') or c.get('value') or {})
+        per = a.get('contractPeriod') or c.get('period') or {}
+        for s in sups:
+            p = parties.get(s.get('id'), {})
+            out.append([src, rel.get('id'), rel.get('ocid'), str(rel.get('date', ''))[:10], buyer, tender.get('title', ''), a.get('id'),
+                        a.get('title', ''), str(a.get('date', ''))[:10], a.get('status', ''), s.get('name') or p.get('name', ''),
+                        coh(p), len(sups), val.get('amount', ''), val.get('currency', ''), str(per.get('startDate', ''))[:10],
+                        str(per.get('endDate', ''))[:10], fw, notice_url(src, rel)])
+    return out
+
+
+def fetch(src, year):
+    os.makedirs(f'{OUT}/raw', exist_ok=True)
+    path = f'{OUT}/raw/{src}_{year}.csv.gz'
+    seen, n = set(), 0
+    with gzip.open(path, 'wt', newline='') as f:
+        w = csv.writer(f); w.writerow(COLS)
+        for m in range(1, 13):
+            a = datetime.datetime(year, m, 1)
+            if a > datetime.datetime.utcnow():
+                break
+            b = datetime.datetime(year + (m == 12), m % 12 + 1, 1)
+            key = ('updatedFrom', 'updatedTo') if src == 'fts' else ('publishedFrom', 'publishedTo')
+            params = {key[0]: a.strftime('%Y-%m-%dT%H:%M:%S'), key[1]: b.strftime('%Y-%m-%dT%H:%M:%S'), 'stages': 'award', 'limit': 100}
+            url, pages = API[src], 0
+            while url:
+                pkg = get(url, params)
+                if pkg is None:
+                    print(f'  {src} {a:%Y-%m}: gave up after page {pages}', flush=True); break
+                for rel in pkg.get('releases') or []:
+                    rid = rel.get('id')
+                    if rid in seen:
+                        continue
+                    seen.add(rid)
+                    for row in rows_of(rel, src):
+                        w.writerow(row); n += 1
+                pages += 1
+                nxt = (pkg.get('links') or {}).get('next')
+                if nxt:
+                    url, params = nxt, None
+                elif pkg.get('cursor') or pkg.get('nextCursor'):
+                    params = dict(params or {}); params['cursor'] = pkg.get('cursor') or pkg.get('nextCursor')
+                else:
+                    url = None
+                time.sleep(0.3)
+            print(f'{src} {a:%Y-%m}: {pages} pages, {n} award rows so far', flush=True)
+    print(f'wrote {path}: {n} rows, {len(seen)} releases')
+
+
+SUFFIX = re.compile(r'\b(LIMITED|LTD|PLC|LLP|PUBLIC LIMITED COMPANY|COMPANY|CO|UK|U K|GROUP|HOLDINGS|THE)\b')
+
+
+def norm(n):
+    n = str(n or '').upper().replace('&', ' AND ')
+    n = re.sub(r'\(.*?\)', ' ', n)
+    n = re.sub(r'[^A-Z0-9 ]', ' ', n)
+    n = SUFFIX.sub(' ', n)
+    return re.sub(r'\s+', ' ', n).strip()
+
+
+def ranked():
+    rows = []
+    D = pd.read_csv(f'{ROOT}/data/outputs/ranking_latest.csv', dtype={'CompanyNumber': str})
+    for _, r in D.iterrows():
+        rows.append(('digital', int(r['rank']), r['CompanyNumber'], r['CompanyName'], ''))
+    for s in ['water_waste', 'grid_heat', 'transport', 'social']:
+        R = pd.read_csv(f'{ROOT}/data/sectors/{s}/ranking_provisional.csv', dtype={'CompanyNumber': str})
+        for _, r in R.iterrows():
+            m = re.search(r'UK holding company of (.+?)\)', str(r.get('relevance_reason', '')))
+            rows.append((s, int(r['rank']), r['CompanyNumber'], r['CompanyName'], m.group(1) if m else ''))
+    K = pd.DataFrame(rows, columns=['sector', 'rank', 'CompanyNumber', 'CompanyName', 'trading_company'])
+    # companies ranked inside a group (excluded as 'Duplicate of <group>'): their awards count for the group
+    alias = []
+    for s in ['water_waste', 'grid_heat', 'transport', 'social']:
+        p = f'{ROOT}/data/sectors/{s}/excluded.csv'
+        if not os.path.exists(p):
+            continue
+        X = pd.read_csv(p, dtype={'CompanyNumber': str})
+        X = X[X['excluded_reason'].astype(str).str.startswith('Duplicate of ')]
+        names = K[K['sector'] == s].set_index(K[K['sector'] == s]['CompanyName'].str.upper())
+        for _, x in X.iterrows():
+            g = str(x['excluded_reason'])[len('Duplicate of '):].split(' (')[0].strip().upper()
+            if g in names.index:
+                r = names.loc[[g]].iloc[0]
+                alias.append((s, r['rank'], r['CompanyNumber'], r['CompanyName'], x['CompanyName'], x['CompanyNumber']))
+    return K, pd.DataFrame(alias, columns=['sector', 'rank', 'CompanyNumber', 'CompanyName', 'member', 'member_number'])
+
+
+def match():
+    K, AL = ranked()
+    files = sorted(glob.glob(f'{OUT}/raw/*.csv.gz'))
+    A = pd.concat([pd.read_csv(f, dtype=str, keep_default_na=False) for f in files], ignore_index=True)
+    A['key'] = A['supplier_name'].map(norm)
+    by_num, by_name = {}, {}
+    for i, r in K.iterrows():
+        by_num.setdefault(r['CompanyNumber'], []).append(i)
+        for nm in (r['CompanyName'], r['trading_company']):
+            k = norm(nm)
+            if len(k) >= 4:
+                by_name.setdefault(k, set()).add(i)
+    for _, al in AL.iterrows():   # group members: their number and name point at the ranked group
+        i = K.index[(K['sector'] == al['sector']) & (K['CompanyNumber'] == al['CompanyNumber'])][0]
+        by_num.setdefault(al['member_number'], []).append(i)
+        k = norm(al['member'])
+        if len(k) >= 4:
+            by_name.setdefault(k, set()).add(i)
+    out = []
+    for _, a in A.iterrows():
+        hit, how = [], ''
+        if a['supplier_coh'] and a['supplier_coh'] in by_num:
+            hit, how = by_num[a['supplier_coh']], 'confirmed (company number)'
+        elif a['key'] in by_name and not a['supplier_coh']:
+            hit, how = sorted(by_name[a['key']]), 'possible (name)'
+        for i in hit:
+            r = K.loc[i]
+            out.append({**r.to_dict(), 'match': how, **{c: a[c] for c in COLS}})
+    M = pd.DataFrame(out)
+    if not len(M):
+        print('no matches'); return
+    M = M.drop_duplicates(['sector', 'CompanyNumber', 'ocid', 'award_id', 'supplier_name'])
+    M['value'] = pd.to_numeric(M['value'], errors='coerce')
+    M = M.sort_values(['sector', 'rank', 'date'], ascending=[True, True, False])
+    M.to_csv(f'{OUT}/matches.csv', index=False)
+    rows = []
+    for (s, num), g in M.groupby(['sector', 'CompanyNumber']):
+        single = g[(g['n_suppliers'].astype(int) == 1) & (g['framework'] != 'True')]
+        rows.append({'sector': s, 'rank': g['rank'].iloc[0], 'CompanyNumber': num, 'CompanyName': g['CompanyName'].iloc[0],
+                     'awards': g['ocid'].nunique(), 'confirmed': int(g['match'].str.startswith('confirmed').sum()),
+                     'frameworks': int(g.loc[g['framework'] == 'True', 'ocid'].nunique()),
+                     'sole_supplier_value_gbp': single.loc[single['currency'].isin(['GBP', '']), 'value'].sum() or None,
+                     'latest_award': g['date'].max(), 'latest_end': g['end'].replace('', None).max(),
+                     'main_buyers': '; '.join(g['buyer'].value_counts().head(3).index)})
+    U = pd.DataFrame(rows).sort_values(['sector', 'rank'])
+    U.to_csv(f'{OUT}/summary.csv', index=False)
+    print(f'{len(M)} matched award rows; {len(U)} of {len(K)} ranked companies have at least one award')
+    print(U.groupby('sector').size().to_string())
+
+
+if __name__ == '__main__':
+    if STAGE == 'fetch':
+        fetch(os.environ['SOURCE'], int(os.environ['YEAR']))
+    else:
+        match()
