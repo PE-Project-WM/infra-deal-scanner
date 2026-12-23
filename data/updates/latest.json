@@ -1,12 +1,12 @@
 {
- "date": "2026-12-22",
- "checked_since": "2026-09-23",
+ "date": "2026-12-23",
+ "checked_since": "2026-09-24",
  "previous_scored_on": "2026-12-18",
  "headline": "0 new in the top 10, 0 dropped out, 0 moved within it",
  "method_changed": false,
  "method_version": "v4",
- "events_count": 62,
- "companies_checked": 144,
+ "events_count": 60,
+ "companies_checked": 143,
  "top10": [
   {
    "rank": 1,
@@ -290,9 +290,9 @@
   {
    "company": "Kcom Group",
    "number": "02150618",
-   "kind": "down",
+   "kind": "up",
    "from": 50,
-   "to": 51,
+   "to": 49,
    "score_from": 71.1,
    "score_to": 71.1,
    "reasons": [
@@ -301,19 +301,6 @@
    "events": [
     "Director resigned (2026-12-18): Greenleaf, Richard resigned"
    ]
-  },
-  {
-   "company": "Vanco UK",
-   "number": "02296733",
-   "kind": "up",
-   "from": 119,
-   "to": 118,
-   "score_from": 50.3,
-   "score_to": 50.3,
-   "reasons": [
-    "moved because companies around it entered or left the ranking"
-   ],
-   "events": []
   },
   {
    "company": "Westbase Technology",
@@ -488,8 +475,8 @@
    "reasons": [],
    "events": [
     "Charge satisfied (2026-12-18): Security for Nordea Bank Abp, Filial I Sverige (As Security Agent) released (debt repaid or refinanced)",
-    "Charge satisfied (2026-12-18): Security for Nordea Bank Abp, Filial I Sverige released (debt repaid or refinanced)",
-    "Charge satisfied (2026-12-18): Security for Nordea Bank Abp, Filial I Sverige (As Security Agent) released (debt repaid or refinanced)"
+    "Charge satisfied (2026-12-18): Security for Nordea Bank Abp, Filial I Sverige (As Security Agent) released (debt repaid or refinanced)",
+    "Charge satisfied (2026-12-18): Security for Nordea Bank Abp, Filial I Sverige released (debt repaid or refinanced)"
    ]
   },
   {
@@ -510,7 +497,7 @@
    "number": "02804354",
    "kind": "up",
    "from": 101,
-   "to": 100,
+   "to": 99,
    "score_from": 56.1,
    "score_to": 56.1,
    "reasons": [
@@ -604,19 +591,6 @@
    "events": []
   },
   {
-   "company": "A-2-Sea Solutions",
-   "number": "03223673",
-   "kind": "up",
-   "from": 51,
-   "to": 50,
-   "score_from": 71.1,
-   "score_to": 71.1,
-   "reasons": [
-    "moved because companies around it entered or left the ranking"
-   ],
-   "events": []
-  },
-  {
    "company": "Electralink",
    "number": "03271981",
    "kind": "down",
@@ -643,13 +617,13 @@
    "events": []
   },
   {
-   "company": "Paradigm Communication Systems",
-   "number": "03425054",
+   "company": "5G Communications",
+   "number": "03513467",
    "kind": "down",
-   "from": 47,
-   "to": 48,
-   "score_from": 71.3,
-   "score_to": 71.3,
+   "from": 39,
+   "to": 40,
+   "score_from": 72.1,
+   "score_to": 72.1,
    "reasons": [
     "moved because companies around it entered or left the ranking"
    ],
@@ -680,19 +654,6 @@
    "events": [
     "Director appointed (2026-10-26): Howat, Noreen Bridget appointed"
    ]
-  },
-  {
-   "company": "Telstra UK",
-   "number": "03830643",
-   "kind": "down",
-   "from": 38,
-   "to": 40,
-   "score_from": 72.1,
-   "score_to": 72.1,
-   "reasons": [
-    "moved because companies around it entered or left the ranking"
-   ],
-   "events": []
   },
   {
    "company": "Medhurst Communications",
@@ -738,7 +699,7 @@
    "number": "03913408",
    "kind": "up",
    "from": 40,
-   "to": 38,
+   "to": 39,
    "score_from": 72.1,
    "score_to": 72.1,
    "reasons": [
@@ -788,24 +749,11 @@
    "events": []
   },
   {
-   "company": "FLR Spectron",
-   "number": "04085164",
-   "kind": "up",
-   "from": 67,
-   "to": 66,
-   "score_from": 68.9,
-   "score_to": 68.9,
-   "reasons": [
-    "moved because companies around it entered or left the ranking"
-   ],
-   "events": []
-  },
-  {
    "company": "Masergy Communications UK",
    "number": "04170863",
    "kind": "up",
    "from": 62,
-   "to": 61,
+   "to": 60,
    "score_from": 69.4,
    "score_to": 69.4,
    "reasons": [
@@ -831,7 +779,7 @@
    "number": "04213760",
    "kind": "up",
    "from": 68,
-   "to": 67,
+   "to": 66,
    "score_from": 68.9,
    "score_to": 68.9,
    "reasons": [
@@ -1072,8 +1020,7 @@
    "score_to": 72.2,
    "reasons": [],
    "events": [
-    "New charge (2026-10-23): Security registered in favour of Alter Domus Trustees (UK) Limited, as Security Agent (possible new borrowing)",
-    "Charge satisfied (2026-09-23): Security for Alter Domus Trustees (UK) Limited as Security Agent released (debt repaid or refinanced)"
+    "New charge (2026-10-23): Security registered in favour of Alter Domus Trustees (UK) Limited, as Security Agent (possible new borrowing)"
    ]
   },
   {
@@ -1084,19 +1031,6 @@
    "to": 25,
    "score_from": 76.1,
    "score_to": 76.1,
-   "reasons": [
-    "moved because companies around it entered or left the ranking"
-   ],
-   "events": []
-  },
-  {
-   "company": "Nomios UK&I",
-   "number": "05787755",
-   "kind": "down",
-   "from": 118,
-   "to": 119,
-   "score_from": 50.3,
-   "score_to": 50.3,
    "reasons": [
     "moved because companies around it entered or left the ranking"
    ],
@@ -1144,14 +1078,12 @@
   {
    "company": "Icomera UK",
    "number": "06089258",
-   "kind": "up",
+   "kind": "same",
    "from": 100,
-   "to": 99,
+   "to": 100,
    "score_from": 56.1,
    "score_to": 56.1,
-   "reasons": [
-    "moved because companies around it entered or left the ranking"
-   ],
+   "reasons": [],
    "events": [
     "Director appointed (2026-10-26): Noble, Jeremy appointed",
     "Director resigned (2026-10-13): Kingsland, Peter John resigned"
@@ -1197,8 +1129,8 @@
    ],
    "events": [
     "Director appointed (2026-10-07): Milton, Paul Stephen appointed",
-    "Director appointed (2026-10-07): Smith, Nigel Paul appointed",
     "Director appointed (2026-10-07): Morten, Stuart Norman appointed",
+    "Director appointed (2026-10-07): Smith, Nigel Paul appointed",
     "Director appointed (2026-10-07): Ullah, Karen appointed",
     "Director resigned (2026-10-07): Scutt, Gary resigned"
    ]
@@ -1208,7 +1140,7 @@
    "number": "06521296",
    "kind": "up",
    "from": 104,
-   "to": 103,
+   "to": 102,
    "score_from": 55.4,
    "score_to": 55.4,
    "reasons": [
@@ -1378,9 +1310,7 @@
    "reasons": [
     "no longer on the profitable shortlist"
    ],
-   "events": [
-    "New accounts (2026-12-22): New accounts filed (made up to 2025-12-31): turnover \u00a320.7m (+56%), EBITDA margin -3%"
-   ]
+   "events": []
   },
   {
    "company": "Tampnet UK",
@@ -1423,11 +1353,11 @@
     "Charge satisfied (2026-11-27): Security for Glas Trust Corporation Limited as Pledgee released (debt repaid or refinanced)",
     "Charge satisfied (2026-11-27): Security for Glas Trust Corporation Limited (As Security Agent) released (debt repaid or refinanced)",
     "Charge satisfied (2026-11-27): Security for Glas Trust Corporation Limited (As Security Agent) released (debt repaid or refinanced)",
+    "Director resigned (2026-11-25): Jones Iii, Walter Alpheus resigned",
     "Director resigned (2026-11-25): Workman, Michael Lee resigned",
-    "Director appointed (2026-11-25): Jodicke, Ralf Holger appointed",
     "Owner left (2026-11-25): Damoco Midco Limited ceased to be a person with significant control",
     "New owner (2026-11-25): Super Finco Limited registered as a person with significant control",
-    "Director resigned (2026-11-25): Jones Iii, Walter Alpheus resigned"
+    "Director appointed (2026-11-25): Jodicke, Ralf Holger appointed"
    ]
   },
   {
@@ -1486,19 +1416,6 @@
    "events": []
   },
   {
-   "company": "Nano Fibre UK",
-   "number": "10174559",
-   "kind": "up",
-   "from": 61,
-   "to": 60,
-   "score_from": 69.4,
-   "score_to": 69.4,
-   "reasons": [
-    "moved because companies around it entered or left the ranking"
-   ],
-   "events": []
-  },
-  {
    "company": "Novo Technologies",
    "number": "10305880",
    "kind": "up",
@@ -1523,19 +1440,6 @@
    "events": [
     "New charge (2026-10-16): Security registered in favour of Barclays Bank PLC (possible new borrowing)"
    ]
-  },
-  {
-   "company": "Spitfire Technology Holdings",
-   "number": "11641366",
-   "kind": "up",
-   "from": 103,
-   "to": 102,
-   "score_from": 55.4,
-   "score_to": 55.4,
-   "reasons": [
-    "moved because companies around it entered or left the ranking"
-   ],
-   "events": []
   },
   {
    "company": "Soracom Corporation,",
@@ -1609,26 +1513,13 @@
    ]
   },
   {
-   "company": "Retn Networks",
-   "number": "14786486",
+   "company": "Powerteam Electrical Services (UK)",
+   "number": "NI034635",
    "kind": "down",
-   "from": 18,
-   "to": 19,
-   "score_from": 77.9,
-   "score_to": 77.9,
-   "reasons": [
-    "moved because companies around it entered or left the ranking"
-   ],
-   "events": []
-  },
-  {
-   "company": "Lumen Technologies Solutions UK",
-   "number": "14849638",
-   "kind": "up",
-   "from": 19,
-   "to": 18,
-   "score_from": 77.9,
-   "score_to": 77.9,
+   "from": 49,
+   "to": 50,
+   "score_from": 71.1,
+   "score_to": 71.1,
    "reasons": [
     "moved because companies around it entered or left the ranking"
    ],
@@ -1691,14 +1582,12 @@
   {
    "company": "Systal Technology Solutions",
    "number": "SC345442",
-   "kind": "up",
+   "kind": "same",
    "from": 48,
-   "to": 47,
+   "to": 48,
    "score_from": 71.3,
    "score_to": 71.3,
-   "reasons": [
-    "moved because companies around it entered or left the ranking"
-   ],
+   "reasons": [],
    "events": [
     "New accounts (2026-09-30): New accounts filed (made up to 2025-12-31): turnover \u00a361.9m (+41%), EBITDA margin 6%"
    ]
@@ -1732,13 +1621,6 @@
  ],
  "events": [
   {
-   "CompanyNumber": "08824522",
-   "CompanyName": "ABACUS INFORMATION TECHNOLOGY UK LIMITED",
-   "event": "New accounts",
-   "date": "2026-12-22",
-   "detail": "New accounts filed (made up to 2025-12-31): turnover \u00a320.7m (+56%), EBITDA margin -3%"
-  },
-  {
    "CompanyNumber": "08682562",
    "CompanyName": "ARQIVA SMART METERING LIMITED",
    "event": "New accounts",
@@ -1764,14 +1646,14 @@
    "CompanyName": "ARELION UK LTD",
    "event": "Charge satisfied",
    "date": "2026-12-18",
-   "detail": "Security for Nordea Bank Abp, Filial I Sverige released (debt repaid or refinanced)"
+   "detail": "Security for Nordea Bank Abp, Filial I Sverige (As Security Agent) released (debt repaid or refinanced)"
   },
   {
    "CompanyNumber": "02796345",
    "CompanyName": "ARELION UK LTD",
    "event": "Charge satisfied",
    "date": "2026-12-18",
-   "detail": "Security for Nordea Bank Abp, Filial I Sverige (As Security Agent) released (debt repaid or refinanced)"
+   "detail": "Security for Nordea Bank Abp, Filial I Sverige released (debt repaid or refinanced)"
   },
   {
    "CompanyNumber": "04841830",
@@ -1834,14 +1716,14 @@
    "CompanyName": "DAMOCO BIDCO LIMITED",
    "event": "Director resigned",
    "date": "2026-11-25",
-   "detail": "Workman, Michael Lee resigned"
+   "detail": "Jones Iii, Walter Alpheus resigned"
   },
   {
    "CompanyNumber": "09317188",
    "CompanyName": "DAMOCO BIDCO LIMITED",
-   "event": "Director appointed",
+   "event": "Director resigned",
    "date": "2026-11-25",
-   "detail": "Jodicke, Ralf Holger appointed"
+   "detail": "Workman, Michael Lee resigned"
   },
   {
    "CompanyNumber": "09317188",
@@ -1860,9 +1742,9 @@
   {
    "CompanyNumber": "09317188",
    "CompanyName": "DAMOCO BIDCO LIMITED",
-   "event": "Director resigned",
+   "event": "Director appointed",
    "date": "2026-11-25",
-   "detail": "Jones Iii, Walter Alpheus resigned"
+   "detail": "Jodicke, Ralf Holger appointed"
   },
   {
    "CompanyNumber": "13549340",
@@ -2010,6 +1892,13 @@
    "event": "Director appointed",
    "date": "2026-10-26",
    "detail": "Noble, Jeremy appointed"
+  },
+  {
+   "CompanyNumber": "05448638",
+   "CompanyName": "4NET TECHNOLOGIES LTD",
+   "event": "New charge",
+   "date": "2026-10-23",
+   "detail": "Security registered in favour of Alter Domus Trustees (UK) Limited, as Security Agent (possible new borrowing)"
   }
  ],
  "ranked": 143

@@ -1,10 +1,9 @@
 CompanyNumber,CompanyName,event,date,detail
-08824522,ABACUS INFORMATION TECHNOLOGY UK LIMITED,New accounts,2026-12-22,"New accounts filed (made up to 2025-12-31): turnover £20.7m (+56%), EBITDA margin -3%"
 08682562,ARQIVA SMART METERING LIMITED,New accounts,2026-12-20,"New accounts filed, but figures could not be read (PDF or untagged)"
 02796345,ARELION UK LTD,Charge satisfied,2026-12-18,"Security for Nordea Bank Abp, Filial I Sverige (As Security Agent) released (debt repaid or refinanced)"
 02150618,KCOM GROUP LIMITED,Director resigned,2026-12-18,"Greenleaf, Richard resigned"
-02796345,ARELION UK LTD,Charge satisfied,2026-12-18,"Security for Nordea Bank Abp, Filial I Sverige released (debt repaid or refinanced)"
 02796345,ARELION UK LTD,Charge satisfied,2026-12-18,"Security for Nordea Bank Abp, Filial I Sverige (As Security Agent) released (debt repaid or refinanced)"
+02796345,ARELION UK LTD,Charge satisfied,2026-12-18,"Security for Nordea Bank Abp, Filial I Sverige released (debt repaid or refinanced)"
 04841830,DIGITAL SPACE GROUP LIMITED,New accounts,2026-12-15,"New accounts filed, but figures could not be read (PDF or untagged)"
 04579191,CENTRAL TECHNOLOGY LIMITED,New accounts,2026-12-08,"New accounts filed (made up to 2025-12-31): turnover £14.1m (+22%), EBITDA margin 6%"
 03930001,I.T. PROFESSIONAL SERVICES LIMITED,New charge,2026-12-04,Security registered in favour of Glas Trust Corporation Limited (As Security Agent) (possible new borrowing)
@@ -13,11 +12,11 @@ CompanyNumber,CompanyName,event,date,detail
 09317188,DAMOCO BIDCO LIMITED,Charge satisfied,2026-11-27,Security for Glas Trust Corporation Limited (As Security Agent) released (debt repaid or refinanced)
 09317188,DAMOCO BIDCO LIMITED,Charge satisfied,2026-11-27,Security for Glas Trust Corporation Limited (As Security Agent) released (debt repaid or refinanced)
 09585068,CROFT COMMUNICATIONS LIMITED,Director appointed,2026-11-26,"Storey, James appointed"
+09317188,DAMOCO BIDCO LIMITED,Director resigned,2026-11-25,"Jones Iii, Walter Alpheus resigned"
 09317188,DAMOCO BIDCO LIMITED,Director resigned,2026-11-25,"Workman, Michael Lee resigned"
-09317188,DAMOCO BIDCO LIMITED,Director appointed,2026-11-25,"Jodicke, Ralf Holger appointed"
 09317188,DAMOCO BIDCO LIMITED,Owner left,2026-11-25,Damoco Midco Limited ceased to be a person with significant control
 09317188,DAMOCO BIDCO LIMITED,New owner,2026-11-25,Super Finco Limited registered as a person with significant control
-09317188,DAMOCO BIDCO LIMITED,Director resigned,2026-11-25,"Jones Iii, Walter Alpheus resigned"
+09317188,DAMOCO BIDCO LIMITED,Director appointed,2026-11-25,"Jodicke, Ralf Holger appointed"
 13549340,FRANKLIN TOPCO LIMITED,Director appointed,2026-11-24,"Liu, Kailong Alexander appointed"
 04213760,BABBLE CLOUD LIMITED,Director resigned,2026-11-19,"Clark, Alexander Ross resigned"
 02804354,CHARTERHOUSE VOICE & DATA LIMITED,Director appointed,2026-11-11,"Brar, Taranjit Singh appointed"
@@ -44,8 +43,8 @@ CompanyNumber,CompanyName,event,date,detail
 11480193,RAPID RESPONSE TELECOMS LTD,New charge,2026-10-16,Security registered in favour of Barclays Bank PLC (possible new borrowing)
 06089258,ICOMERA UK LIMITED,Director resigned,2026-10-13,"Kingsland, Peter John resigned"
 06472696,4COM NETWORK SERVICES LIMITED,Director appointed,2026-10-07,"Milton, Paul Stephen appointed"
-06472696,4COM NETWORK SERVICES LIMITED,Director appointed,2026-10-07,"Smith, Nigel Paul appointed"
 06472696,4COM NETWORK SERVICES LIMITED,Director appointed,2026-10-07,"Morten, Stuart Norman appointed"
+06472696,4COM NETWORK SERVICES LIMITED,Director appointed,2026-10-07,"Smith, Nigel Paul appointed"
 06472696,4COM NETWORK SERVICES LIMITED,Director appointed,2026-10-07,"Ullah, Karen appointed"
 06472696,4COM NETWORK SERVICES LIMITED,Director resigned,2026-10-07,"Scutt, Gary resigned"
 13567332,SAINT TOPCO LIMITED,Director appointed,2026-10-05,"Pile, Daryl James appointed"
@@ -60,4 +59,3 @@ SC345442,SYSTAL TECHNOLOGY SOLUTIONS LIMITED,New accounts,2026-09-30,"New accoun
 07306352,COLT DATA CENTRE SERVICES UK LIMITED,Director resigned,2026-09-30,"Crowther, David resigned"
 02328219,WESTBASE TECHNOLOGY LIMITED,New accounts,2026-09-28,"New accounts filed (made up to 2025-12-31): turnover £26.4m (+32%), EBITDA margin 2%"
 06366153,11:11 SYSTEMS UK LIMITED,New charge,2026-09-25,"Security registered in favour of Clarus Capital Funding I, Llc (possible new borrowing)"
-05448638,4NET TECHNOLOGIES LTD,Charge satisfied,2026-09-23,Security for Alter Domus Trustees (UK) Limited as Security Agent released (debt repaid or refinanced)
