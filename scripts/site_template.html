@@ -699,6 +699,15 @@ function infraBlock(I) {
     <div><dt>Evidence</dt><dd>${esc(I.evidence)} <span style="color:var(--mute)">Source: ${esc(I.source)}.</span></dd></div>
   </dl>`;
 }
+function contractsBlock(C) {
+  const money = v => v >= 1e6 ? '£' + (v/1e6).toFixed(1) + 'm' : '£' + Math.round(v/1e3).toLocaleString('en-GB') + 'k';
+  const head = `<h4 style="margin-top:20px">Public contracts</h4><p style="color:var(--mute);margin:0 0 8px">Awards on Find a Tender and Contracts Finder since 2021. Shown for information; not part of the score.</p>`;
+  if (!C.awards) return head + `<p>None found under this company's name or number. It may win work under another name, or as a subcontractor.</p>`;
+  const rows = (C.list || []).map(x => `<li>${esc(fmtDate(x.date))}: ${esc(x.buyer)}, ${esc(x.title)}${x.value != null ? (x.shared ? ` (framework or shared award, ${money(x.value)} in total, not this company's income)` : `, ${money(x.value)}`) : ''}${x.match.startsWith('possible') ? ' <span style="color:var(--mute)">(matched by name)</span>' : ''} <a href="${esc(x.url)}" target="_blank" rel="noopener">notice</a></li>`).join('');
+  return head + `<dl class="facts"><div><dt>Awards found</dt><dd>${C.awards}${C.frameworks ? `, ${C.frameworks} of them frameworks` : ''}; latest ${esc(fmtDate(C.latest))}</dd></div>
+    <div><dt>Main buyers</dt><dd>${esc(C.buyers)}</dd></div>
+    ${C.sole_value ? `<div><dt>Won alone (not frameworks)</dt><dd>${money(C.sole_value)} in total contract value</dd></div>` : ''}</dl><ul>${rows}</ul>`;
+}
 const histTable = h => !h || !h.length ? '' : `<table class="hist"><thead><tr><th>Year</th>${h.map(x => `<th>${x.year}</th>`).join('')}</tr></thead><tbody>
   <tr><td>Sales</td>${h.map(x => `<td>${money(x.sales)}</td>`).join('')}</tr>
   <tr><td>${esc(h[h.length-1].basis === 'Operating profit' ? 'Operating margin' : 'Pre-tax margin')}</td>${h.map(x => `<td>${x.margin != null ? pct(x.margin) : '–'}</td>`).join('')}</tr></tbody></table>`;
@@ -726,6 +735,7 @@ document.getElementById('rank').innerHTML = U.top10.map(t => {
       ${P.confidence ? `<div><dt>Confidence</dt><dd>${esc(P.confidence)}${P.confidence_reasons ? ': ' + esc(P.confidence_reasons) : ': figures tagged in the filing, three or more years read'}.</dd></div>` : ''}
     </dl>
       ${P.infra_test ? infraBlock(P.infra_test) : ''}
+      ${P.contracts ? contractsBlock(P.contracts) : ''}
     </div>
     <div>
       <h4>Results by year</h4>${histTable(P.history) || `<p style="margin-bottom:20px">Latest year only: sales ${money(t.turnover)}${t.growth != null ? `, ${t.growth >= 0 ? 'up' : 'down'} ${pct(Math.abs(t.growth))} on the year before` : ''}, EBITDA margin ${t.margin != null ? pct(t.margin) : 'not available'}.</p>`}

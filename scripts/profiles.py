@@ -131,6 +131,29 @@ def infra(num):
             'infra_tier', 'tier_reason', 'barriers_to_entry', 'essential_service', 'evidence', 'source', 'infra_confidence']
     return {k: (t[k] if t[k] != '' else None) for k in keys}
 
+# public contract awards (scripts/contracts.py): shown beside the score, never added to it
+CS_P, CM_P = f'{ROOT}/data/contracts/summary.csv', f'{ROOT}/data/contracts/matches.csv'
+CS = pd.read_csv(CS_P, dtype={'CompanyNumber': str}) if os.path.exists(CS_P) else None
+CM = pd.read_csv(CM_P, dtype={'CompanyNumber': str}, keep_default_na=False) if os.path.exists(CM_P) else None
+if CS is not None:
+    CS = CS[CS['sector'] == 'digital'].set_index('CompanyNumber')
+    CM = CM[CM['sector'] == 'digital']
+
+def contracts(num):
+    if CS is None:
+        return None   # not downloaded yet: show nothing rather than "none found"
+    if num not in CS.index:
+        return {'awards': 0}
+    t = CS.loc[num]
+    g = CM[CM['CompanyNumber'] == num].sort_values('date', ascending=False).drop_duplicates('ocid').head(5)
+    val = lambda x: float(x) if str(x) not in ('', 'nan') else None
+    return {'awards': int(t['awards']), 'confirmed': int(t['confirmed']), 'frameworks': int(t['frameworks']),
+            'sole_value': None if pd.isna(t['sole_supplier_value_gbp']) else float(t['sole_supplier_value_gbp']),
+            'latest': t['latest_award'], 'buyers': t['main_buyers'],
+            'list': [{'date': x['date'], 'buyer': x['buyer'], 'title': x['title'] or x['award_title'], 'value': val(x['value']),
+                      'shared': str(x['framework']) == 'True' or str(x['n_suppliers']) not in ('1', '1.0'), 'match': x['match'],
+                      'url': x['url']} for _, x in g.iterrows()]}
+
 P = {}
 for _, r in R.iterrows():
     num = r['CompanyNumber']
@@ -138,7 +161,7 @@ for _, r in R.iterrows():
               'why': why(r), 'checks': checks(r), 'history': history(num), 'ebitda': None if pd.isna(r['ebitda']) else float(r['ebitda']),
               'interest_cover': hs(num, 'interest_cover'), 'revenue_mix': RM.at[num, 'evidence'] if num in RM.index else None,
               'revenue_mix_source': RM.at[num, 'source'] if num in RM.index else None, 'capex_share': hs(num, 'capex_share_avg'),
-              'infra_test': infra(num)}
+              'infra_test': infra(num), 'contracts': contracts(num)}
 json.dump(P, open(f'{OUT}/profiles.json', 'w'), indent=1, default=str)
 for num, p in list(P.items())[:3]:
     print(R.loc[R['CompanyNumber'] == num, 'CompanyName'].iloc[0], json.dumps(p, indent=1, default=str)[:900])
