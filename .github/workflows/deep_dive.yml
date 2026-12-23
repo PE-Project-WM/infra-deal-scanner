@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'top10 = last 3 tagged accounts of the top 10; history = last 3 accounts (tagged and scanned) of every company going forward; universe = add companies under the extra industry codes; fetch_filings = fetch the latest accounts of the companies in input numbers for a check by hand; contracts = download every contract award from Find a Tender and Contracts Finder (2021 on) and match the suppliers to every ranked company; contracts_match = rematch the award files already on the branch; register_check = rescore with the corrections, then check every ranked company against the live register; first_pass = company list, latest accounts and provisional ranking for the new sectors; first_pass_score = rescore the new sectors from the files already on the branch; first_pass_ocr = read the scanned accounts of the new sectors, then rescore; first_pass_groups = read the UK holding companies and rank groups, then rescore; first_pass_deal_codes = look up where the sector deal targets are registered; first_pass_history = read three years of accounts for the ranked companies of the new sectors, then rescore; first_pass_register = live register check (incl. accounting period length) of every ranked company in the new sectors'
+        description: 'top10 = last 3 tagged accounts of the top 10; history = last 3 accounts (tagged and scanned) of every company going forward; universe = add companies under the extra industry codes; fetch_filings = fetch the latest accounts of the companies in input numbers for a check by hand; contracts = download every contract award from Find a Tender and Contracts Finder (2021 on) and match the suppliers to every ranked company; contracts_match = rematch the award files already on the branch; contracts_update = add the latest month of awards and rematch (runs by itself on the 1st of each month); register_check = rescore with the corrections, then check every ranked company against the live register; first_pass = company list, latest accounts and provisional ranking for the new sectors; first_pass_score = rescore the new sectors from the files already on the branch; first_pass_ocr = read the scanned accounts of the new sectors, then rescore; first_pass_groups = read the UK holding companies and rank groups, then rescore; first_pass_deal_codes = look up where the sector deal targets are registered; first_pass_history = read three years of accounts for the ranked companies of the new sectors, then rescore; first_pass_register = live register check (incl. accounting period length) of every ranked company in the new sectors'
         required: false
         default: 'top10'
       shards:
@@ -730,5 +730,28 @@ jobs:
           git config user.email "screener-bot@users.noreply.github.com"
           git add data/contracts
           git commit -m "Contract awards matched $(date -u +%Y-%m-%dT%H:%MZ)" || echo "Nothing to commit"
+          git pull --rebase -X theirs origin ${{ github.ref_name }}
+          git push origin HEAD:${{ github.ref_name }}
+
+  contracts-monthly:
+    if: ${{ inputs.mode == 'contracts_update' || github.event_name == 'schedule' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas requests
+      - name: Add last month's awards and rematch
+        run: |
+          STAGE=update python scripts/contracts.py
+          STAGE=match python scripts/contracts.py 2>&1 | tee data/contracts/match_log.txt
+      - name: Save to this branch
+        run: |
+          git config user.name "screener-bot"
+          git config user.email "screener-bot@users.noreply.github.com"
+          git add data/contracts
+          git commit -m "Contract awards updated $(date -u +%Y-%m-%d)" || echo "Nothing to commit"
           git pull --rebase -X theirs origin ${{ github.ref_name }}
           git push origin HEAD:${{ github.ref_name }}

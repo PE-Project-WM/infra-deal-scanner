@@ -191,50 +191,6 @@ def build_flags(wb):
         ws.column_dimensions[get_column_letter(j)].width = w
 
 
-def build_contracts(wb):
-    """Public contract awards (Find a Tender, Contracts Finder; scripts/contracts.py). Shown, not scored."""
-    pm, ps = f'{REPO}/data/contracts/matches.csv', f'{REPO}/data/contracts/summary.csv'
-    if not (os.path.exists(pm) and os.path.exists(ps)):
-        return
-    U = pd.read_csv(ps, dtype={'CompanyNumber': str})
-    U = U[U['sector'] == SECTOR].set_index('CompanyNumber')
-    M = pd.read_csv(pm, dtype={'CompanyNumber': str}, keep_default_na=False)
-    M = M[M['sector'] == SECTOR]
-    ws = wb.create_sheet('Contracts')
-    title(ws, 'Public contracts: awards on Find a Tender and Contracts Finder since 2021',
-          'Matched by Companies House number (confirmed) or by name (possible). A framework value is the whole framework, shared by '
-          'every supplier, not this company\'s income. Shown for information; not part of the score.')
-    header_row(ws, 4, ['Rank', 'Company', 'Awards found', 'Of which frameworks', 'Matched by number', 'Won alone (£m)', 'Latest award', 'Main buyers'])
-    top = R.head(25)
-    for i, (_, r) in enumerate(top.iterrows()):
-        u = U.loc[r['CompanyNumber']] if r['CompanyNumber'] in U.index else None
-        vals = [int(r['rank']), str(r['CompanyName']).title()] + ([int(u['awards']), int(u['frameworks']), int(u['confirmed']),
-                round(u['sole_supplier_value_gbp'] / 1e6, 2) if pd.notna(u['sole_supplier_value_gbp']) else None, u['latest_award'], u['main_buyers']]
-                if u is not None else [0, 0, 0, None, 'none found', ''])
-        for j, v in enumerate(vals, 1):
-            c = ws.cell(row=5 + i, column=j, value=v); c.font = font(); c.border = BOX
-    r0 = 5 + len(top) + 2
-    ws.cell(row=r0, column=1, value='Awards to the three valued companies (most recent first)').font = font(bold=True)
-    heads = ['Company', 'Date', 'Buyer', 'Title', 'Value (£m)', 'Shared or framework', 'Contract start', 'Contract end', 'Match', 'Notice']
-    header_row(ws, r0 + 1, heads)
-    row = r0 + 2
-    for p in PICKS:
-        g = M[M['CompanyNumber'] == p['num']].sort_values('date', ascending=False).drop_duplicates(['ocid', 'award_id'])
-        if not len(g):
-            ws.cell(row=row, column=1, value=p['name']).font = font(); ws.cell(row=row, column=3, value='None found').font = font(); row += 1
-            continue
-        for _, x in g.head(25).iterrows():
-            v = pd.to_numeric(x['value'], errors='coerce')
-            shared = str(x['framework']) == 'True' or str(x['n_suppliers']) not in ('1', '1.0')
-            vals = [p['name'], x['date'], x['buyer'], x['title'] or x['award_title'], round(v / 1e6, 3) if pd.notna(v) else None,
-                    'yes' if shared else 'no', x['start'], x['end'], x['match'], x['url']]
-            for j, val in enumerate(vals, 1):
-                c = ws.cell(row=row, column=j, value=val); c.font = font(); c.border = BOX
-            row += 1
-    for j, w in enumerate([34, 12, 34, 50, 12, 14, 13, 13, 24, 60], 1):
-        ws.column_dimensions[get_column_letter(j)].width = w
-
-
 def build_notes(wb):
     ws = wb.create_sheet('Notes')
     title(ws, 'Notes: method, sources and known limits', 'Read this before relying on any number in the workbook.')
@@ -293,7 +249,7 @@ if __name__ == '__main__':
                         'Illustrative only: projections are simple percentage assumptions, not management forecasts. Public data only; not investment advice.'])
     build_labels(wb)
     build_flags(wb)
-    build_contracts(wb)
+    build_contracts(wb, SECTOR, R, [(p['num'], p['name']) for p in PICKS])
     build_notes(wb)
     wb.save(out_path)
     print('saved', out_path)

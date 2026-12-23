@@ -67,7 +67,7 @@ def build_scorecard(wb, R, C):
             c = ws.cell(row=row, column=4 + j, value=round(float(r[f'pts_{k}']) / W[k], 3) if W[k] else 0)
             c.font = font(BLUE); c.number_format = '0.00'
         ws.cell(row=row, column=SC, value=f'=SUMPRODUCT(D{row}:{L(3 + n)}{row},$D$5:${L(3 + n)}$5)').number_format = '0.0'
-        ws.cell(row=row, column=RK, value=f'=RANK({L(SC)}{row},${L(SC)}${first}:${L(SC)}${first + len(R) - 1})')
+        ws.cell(row=row, column=RK, value=f'=RANK({L(SC)}{row},${L(SC)}${first}:${L(SC)}${first + len(R) - 1})+COUNTIF(${L(SC)}${first}:{L(SC)}{row},{L(SC)}{row})-1')   # ties take the ranking's order
         ws.cell(row=row, column=AC, value=r['accessibility'])
         ws.cell(row=row, column=RB, value=r['revenue_visibility_basis'])
         for col in range(1, RB + 1):

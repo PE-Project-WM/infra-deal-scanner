@@ -1,6 +1,7 @@
 """Public contract awards for every ranked company (Find a Tender and Contracts Finder, OCDS, Open Government Licence).
 
 STAGE=fetch SOURCE=fts|cf YEAR=2024  -> data/contracts/raw/<source>_<year>.csv.gz : one row per award x supplier
+STAGE=update                         -> data/contracts/raw/<source>_upd_<yyyymm>.csv.gz : awards since the start of last month
 STAGE=match                          -> data/contracts/matches.csv (each award matched to a ranked company) and
                                         data/contracts/summary.csv (one row per ranked company)
 Matching: the supplier's Companies House number when the notice gives one (confirmed); otherwise the supplier's
@@ -124,6 +125,23 @@ def fetch(src, year):
     print(f'wrote {path}: {n} rows, {len(seen)} releases')
 
 
+def update():
+    """Monthly top-up: awards from the start of last month to now, for both sources (rematched by STAGE=match)."""
+    os.makedirs(f'{OUT}/raw', exist_ok=True)
+    now = datetime.datetime.utcnow()
+    start = (now.replace(day=1) - datetime.timedelta(days=1)).replace(day=1, hour=0, minute=0, second=0, microsecond=0)
+    for src in ('fts', 'cf'):
+        path = f'{OUT}/raw/{src}_upd_{now:%Y%m}.csv.gz'
+        seen, n, day = set(), 0, start
+        with gzip.open(path, 'wt', newline='') as f:
+            w = csv.writer(f); w.writerow(COLS)
+            while day < now:
+                nxt = day + datetime.timedelta(days=1)
+                n += window(src, day, min(nxt, now), w, seen)
+                day = nxt
+        print(f'wrote {path}: {n} rows, {len(seen)} releases since {start:%Y-%m-%d}')
+
+
 SUFFIX = re.compile(r'\b(LIMITED|LTD|PLC|LLP|PUBLIC LIMITED COMPANY|COMPANY|CO|UK|U K|GROUP|HOLDINGS|THE)\b')
 
 
@@ -167,6 +185,7 @@ def match():
     K, AL = ranked()
     files = sorted(glob.glob(f'{OUT}/raw/*.csv.gz'))
     A = pd.concat([pd.read_csv(f, dtype=str, keep_default_na=False) for f in files], ignore_index=True)
+    A = A.drop_duplicates(['source', 'ocid', 'award_id', 'supplier_name'], keep='last')   # a notice in both a year file and a top-up counts once
     A['key'] = A['supplier_name'].map(norm)
     by_num, by_name = {}, {}
     for i, r in K.iterrows():
@@ -216,5 +235,7 @@ def match():
 if __name__ == '__main__':
     if STAGE == 'fetch':
         fetch(os.environ['SOURCE'], int(os.environ['YEAR']))
+    elif STAGE == 'update':
+        update()
     else:
         match()
