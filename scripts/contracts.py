@@ -80,6 +80,10 @@ def window(src, a, b, w, seen, depth=0):
     or cursor when the service gives one; otherwise, when a page comes back full, splits the window in two."""
     key = ('updatedFrom', 'updatedTo') if src == 'fts' else ('publishedFrom', 'publishedTo')
     params = {key[0]: a.strftime('%Y-%m-%dT%H:%M:%S'), key[1]: b.strftime('%Y-%m-%dT%H:%M:%S'), 'stages': 'award', 'limit': 100}
+    if src == 'fts' and a >= datetime.datetime(2025, 2, 1):
+        # Find a Tender's stage filter misses Procurement Act 2023 award notices (from 24 Feb 2025), e.g. 2026/S 000-004082:
+        # read every release instead; only those with awards give rows
+        params.pop('stages')
     url, n, pages = API[src], 0, 0
     while url:
         pkg = get(url, params)
