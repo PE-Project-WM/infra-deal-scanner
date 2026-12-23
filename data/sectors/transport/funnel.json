@@ -18,20 +18,22 @@
  "profitable_ranked": 181,
  "needs_sector_check": 12,
  "loss_making": 27,
- "realistic_targets": 115,
+ "realistic_targets": 113,
  "realistic_in_thesis": 16,
  "by_ownership": {
-  "UK group, owner-managed": 58,
-  "Founder or family-owned": 43,
-  "Foreign-owned subsidiary": 39,
-  "Unknown": 12,
-  "Likely sponsor-owned (check)": 11,
-  "Part of a larger group": 6,
+  "UK group, owner-managed": 59,
+  "Founder or family-owned": 46,
+  "Foreign-owned subsidiary": 43,
+  "Part of a larger group": 12,
   "Council-owned": 4,
-  "Sponsor-owned": 3,
-  "Employee-owned (EOT)": 3,
+  "Sponsor-owned": 4,
+  "Employee-owned (EOT)": 4,
+  "Fund-owned project company": 3,
+  "Foreign parent, founder group": 2,
   "Recently sold": 1,
-  "Public-sector owned": 1
+  "Public-sector owned": 1,
+  "Likely sponsor-owned (check)": 1,
+  "Unknown": 1
  },
  "by_type": {
   "contractor": 121,
@@ -61,5 +63,5 @@
   "Low": 62,
   "High": 34
  },
- "built": "2026-12-22"
+ "built": "2026-12-23"
 }

@@ -59,7 +59,7 @@ grid_heat: 39 owners checked by hand
   "Medium": 18,
   "Low": 1
  },
- "built": "2026-12-22"
+ "built": "2026-12-23"
 }
  rank                                      CompanyName  score      business_type relevance confidence                                                                      accessibility
     1              GLOBAL SUBSTATION SOLUTIONS LIMITED   95.0         contractor        IN     Medium                     High: privately owned by individuals, direct approach possible
@@ -86,7 +86,7 @@ water_waste: figures read by hand for 5 rows
 water_waste: 12 accounts scaled to 12 months
 water_waste: 122 groups ranked in place of their trading companies
 History: 526 companies with years read
-water_waste: 75 owners checked by hand
+water_waste: 107 owners checked by hand
 {
  "sector": "water_waste",
  "universe": 858,
@@ -106,21 +106,24 @@ water_waste: 75 owners checked by hand
  "profitable_ranked": 344,
  "needs_sector_check": 0,
  "loss_making": 46,
- "realistic_targets": 215,
- "realistic_in_thesis": 118,
+ "realistic_targets": 206,
+ "realistic_in_thesis": 114,
  "by_ownership": {
-  "UK group, owner-managed": 101,
-  "Founder or family-owned": 78,
-  "Foreign-owned subsidiary": 71,
-  "Part of a larger group": 38,
-  "Likely sponsor-owned (check)": 32,
-  "Unknown": 12,
+  "UK group, owner-managed": 102,
+  "Founder or family-owned": 81,
+  "Foreign-owned subsidiary": 77,
+  "Part of a larger group": 41,
+  "Likely sponsor-owned (check)": 8,
+  "Sponsor-owned": 8,
+  "Fund-owned project company": 6,
+  "Recently sold": 4,
+  "Employee-owned (EOT)": 4,
+  "Unknown": 4,
   "Council-owned": 3,
-  "Employee-owned (EOT)": 3,
-  "Fund-owned project company": 2,
-  "Sponsor-owned": 2,
-  "Recently sold": 1,
-  "Sponsor-owned, recent entry": 1
+  "Sponsor-owned, recent entry": 3,
+  "Foreign parent, founder group": 1,
+  "Public-sector owned": 1,
+  "Founder-led, minority investor": 1
  },
  "by_type": {
   "recurring_services": 161,
@@ -145,7 +148,7 @@ water_waste: 75 owners checked by hand
   "High": 118,
   "Low": 103
  },
- "built": "2026-12-22"
+ "built": "2026-12-23"
 }
  rank                                       CompanyName  score      business_type relevance confidence                                                  accessibility
     1                            PH HULL & SONS LIMITED   89.5 recurring_services        IN       High High: privately owned by individuals, direct approach possible
@@ -153,8 +156,8 @@ water_waste: 75 owners checked by hand
     3                  CLARET CIVIL ENGINEERING LIMITED   85.6         contractor        IN       High    Low: part of a larger UK group, buyable only as a carve-out
     4                         P A WRIGHT & SONS LIMITED   85.5 recurring_services        IN       High                         Medium: owned via a UK holding company
     5                        WHITEMOSS LANDFILL LIMITED   85.5      network_owner        IN       High    Low: part of a larger UK group, buyable only as a carve-out
-    6                               R.A. DALTON LIMITED   85.1 recurring_services        IN       High High: privately owned by individuals, direct approach possible
-    7                                   SHARP GROUP LTD   85.1 recurring_services        IN       High                         Medium: owned via a UK holding company
+    6                                   SHARP GROUP LTD   85.1 recurring_services        IN       High                         Medium: owned via a UK holding company
+    7                               R.A. DALTON LIMITED   85.1 recurring_services        IN       High High: privately owned by individuals, direct approach possible
     8                            ASH GROUP (UK) LIMITED   84.8 recurring_services        IN     Medium                         Medium: owned via a UK holding company
     9                           MCALLISTER BROS LIMITED   84.6         contractor        IN       High    Low: UK arm of a foreign group, buyable only as a carve-out
    10 SOUTH EAST LONDON COMBINED HEAT AND POWER LIMITED   84.2      network_owner        IN       High    Low: part of a larger UK group, buyable only as a carve-out
@@ -172,7 +175,7 @@ transport: figures read by hand for 4 rows
 transport: 5 accounts scaled to 12 months
 transport: 92 groups ranked in place of their trading companies
 History: 506 companies with years read
-transport: 31 owners checked by hand
+transport: 52 owners checked by hand
 {
  "sector": "transport",
  "universe": 989,
@@ -193,20 +196,22 @@ transport: 31 owners checked by hand
  "profitable_ranked": 181,
  "needs_sector_check": 12,
  "loss_making": 27,
- "realistic_targets": 115,
+ "realistic_targets": 113,
  "realistic_in_thesis": 16,
  "by_ownership": {
-  "UK group, owner-managed": 58,
-  "Founder or family-owned": 43,
-  "Foreign-owned subsidiary": 39,
-  "Unknown": 12,
-  "Likely sponsor-owned (check)": 11,
-  "Part of a larger group": 6,
+  "UK group, owner-managed": 59,
+  "Founder or family-owned": 46,
+  "Foreign-owned subsidiary": 43,
+  "Part of a larger group": 12,
   "Council-owned": 4,
-  "Sponsor-owned": 3,
-  "Employee-owned (EOT)": 3,
+  "Sponsor-owned": 4,
+  "Employee-owned (EOT)": 4,
+  "Fund-owned project company": 3,
+  "Foreign parent, founder group": 2,
   "Recently sold": 1,
-  "Public-sector owned": 1
+  "Public-sector owned": 1,
+  "Likely sponsor-owned (check)": 1,
+  "Unknown": 1
  },
  "by_type": {
   "contractor": 121,
@@ -236,7 +241,7 @@ transport: 31 owners checked by hand
   "Low": 62,
   "High": 34
  },
- "built": "2026-12-22"
+ "built": "2026-12-23"
 }
  rank                                 CompanyName  score      business_type relevance confidence                                                      accessibility
     1     MANCHESTER AIRPORT CAR PARK (1) LIMITED   87.6 recurring_services        IN       High Low: owned by local councils, sold only through a council-run sale
@@ -245,8 +250,8 @@ transport: 31 owners checked by hand
     4                        CULLEN GROUP LIMITED   84.7 recurring_services        IN       High                             Medium: owned via a UK holding company
     5          HARWICH INTERNATIONAL PORT LIMITED   83.3      network_owner        IN       High        Low: part of a larger UK group, buyable only as a carve-out
     6     SOUTHAMPTON CONTAINER TERMINALS LIMITED   83.1      network_owner        IN       High        Low: UK arm of a foreign group, buyable only as a carve-out
-    7                 STOLTHAVEN DAGENHAM LIMITED   82.1      network_owner        IN       High        Low: UK arm of a foreign group, buyable only as a carve-out
-    8                BRIDGEWAY CONSULTING LIMITED   82.1         contractor        IN       High                             Medium: owned via a UK holding company
+    7                BRIDGEWAY CONSULTING LIMITED   82.1         contractor        IN       High                             Medium: owned via a UK holding company
+    8                 STOLTHAVEN DAGENHAM LIMITED   82.1      network_owner        IN       High        Low: UK arm of a foreign group, buyable only as a carve-out
     9                        MORROW GROUP LIMITED   81.8         contractor  ADJACENT     Medium     High: privately owned by individuals, direct approach possible
    10 EAST MIDLANDS INTERNATIONAL AIRPORT LIMITED   81.7      network_owner        IN     Medium Low: owned by local councils, sold only through a council-run sale
    11         SWIETELSKY CONSTRUCTION COMPANY LTD   80.6         contractor        IN     Medium        Low: UK arm of a foreign group, buyable only as a carve-out
@@ -265,7 +270,7 @@ social: figures read by hand for 2 rows
 social: 1 accounts scaled to 12 months
 social: 68 groups ranked in place of their trading companies
 History: 202 companies with years read
-social: 92 owners checked by hand
+social: 96 owners checked by hand
 {
  "sector": "social",
  "universe": 618,
@@ -289,12 +294,12 @@ social: 92 owners checked by hand
  "realistic_targets": 74,
  "realistic_in_thesis": 74,
  "by_ownership": {
-  "Fund-owned project company": 65,
+  "Fund-owned project company": 69,
   "Foreign-owned subsidiary": 29,
-  "Likely sponsor-owned (check)": 6,
   "Unknown": 3,
   "UK group, owner-managed": 3,
   "Part of a larger group": 2,
+  "Likely sponsor-owned (check)": 2,
   "Public-sector owned": 1
  },
  "by_type": {
@@ -320,7 +325,7 @@ social: 92 owners checked by hand
   "High": 31,
   "Low": 16
  },
- "built": "2026-12-22"
+ "built": "2026-12-23"
 }
  rank                                      CompanyName  score   business_type relevance confidence                                                                        accessibility
     1                            FAST HOLDINGS LIMITED   90.6 project_company        IN       High                          Low: part of a larger UK group, buyable only as a carve-out
@@ -328,8 +333,8 @@ social: 92 owners checked by hand
     3                          VEOLIA ES LEEDS LIMITED   88.9 project_company        IN       High                          Low: UK arm of a foreign group, buyable only as a carve-out
     4       INSPIRED EDUCATION (SOUTH LANARKSHIRE) PLC   88.5 project_company        IN     Medium Medium: project company held by infrastructure investors; stakes trade between funds
     5   HPC KING'S COLLEGE HOSPITAL (HOLDINGS) LIMITED   88.0 project_company        IN     Medium Medium: project company held by infrastructure investors; stakes trade between funds
-    6 INSPIRED EDUCATION (EAST DUNBARTONSHIRE) LIMITED   87.8 project_company        IN     Medium Medium: project company held by infrastructure investors; stakes trade between funds
-    7        HIGHWAY MANAGEMENT (CITY) HOLDING LIMITED   87.8 project_company        IN     Medium Medium: project company held by infrastructure investors; stakes trade between funds
+    6        HIGHWAY MANAGEMENT (CITY) HOLDING LIMITED   87.8 project_company        IN     Medium Medium: project company held by infrastructure investors; stakes trade between funds
+    7 INSPIRED EDUCATION (EAST DUNBARTONSHIRE) LIMITED   87.8 project_company        IN     Medium Medium: project company held by infrastructure investors; stakes trade between funds
     8     THE RENFREWSHIRE SCHOOLS PARTNERSHIP LIMITED   86.6 project_company        IN     Medium                                                           Check: ownership not found
     9  HEALTHCARE SUPPORT (NEWCASTLE) HOLDINGS LIMITED   85.5 project_company        IN        Low Medium: project company held by infrastructure investors; stakes trade between funds
    10            CRITERION HEALTHCARE HOLDINGS LIMITED   85.3 project_company        IN     Medium Medium: project company held by infrastructure investors; stakes trade between funds
@@ -340,11 +345,11 @@ social: 92 owners checked by hand
    15                          ENSIGN HIGHWAYS LIMITED   84.0 project_company        IN       High                          Low: UK arm of a foreign group, buyable only as a carve-out
 # First pass: new sectors (provisional)
 
-Built 2026-12-22. Same scoring as digital (method v4) with each sector's settings in config/thesis/. Nothing checked by hand: one year of accounts, automatic sector calls, ownership from the register. Realistic targets = ranked companies whose ownership reads privately owned by individuals, sponsor-owned or owned through a UK holding company.
+Built 2026-12-23. Same scoring as digital (method v4) with each sector's settings in config/thesis/. Nothing checked by hand: one year of accounts, automatic sector calls, ownership from the register. Realistic targets = ranked companies whose ownership reads privately owned by individuals, sponsor-owned or owned through a UK holding company.
 
 | Sector | Companies under the codes | Accounts read (of which by OCR) | In the £10-250m band | Ranked (profitable, in sector) | Realistic targets | of which IN the thesis | Loss-making | Needs a sector check |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | grid_heat | 2208 | 919 (402) | 551 | 39 | 19 | 10 | 9 | 3 |
-| water_waste | 858 | 745 (349) | 592 | 344 | 215 | 118 | 46 | 0 |
-| transport | 989 | 849 (461) | 625 | 181 | 115 | 16 | 27 | 12 |
+| water_waste | 858 | 745 (349) | 592 | 344 | 206 | 114 | 46 | 0 |
+| transport | 989 | 849 (461) | 625 | 181 | 113 | 16 | 27 | 12 |
 | social | 618 | 536 (397) | 154 | 109 | 74 | 74 | 11 | 0 |

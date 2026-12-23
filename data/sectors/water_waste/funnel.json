@@ -17,21 +17,24 @@
  "profitable_ranked": 344,
  "needs_sector_check": 0,
  "loss_making": 46,
- "realistic_targets": 215,
- "realistic_in_thesis": 118,
+ "realistic_targets": 206,
+ "realistic_in_thesis": 114,
  "by_ownership": {
-  "UK group, owner-managed": 101,
-  "Founder or family-owned": 78,
-  "Foreign-owned subsidiary": 71,
-  "Part of a larger group": 38,
-  "Likely sponsor-owned (check)": 32,
-  "Unknown": 12,
+  "UK group, owner-managed": 102,
+  "Founder or family-owned": 81,
+  "Foreign-owned subsidiary": 77,
+  "Part of a larger group": 41,
+  "Likely sponsor-owned (check)": 8,
+  "Sponsor-owned": 8,
+  "Fund-owned project company": 6,
+  "Recently sold": 4,
+  "Employee-owned (EOT)": 4,
+  "Unknown": 4,
   "Council-owned": 3,
-  "Employee-owned (EOT)": 3,
-  "Fund-owned project company": 2,
-  "Sponsor-owned": 2,
-  "Recently sold": 1,
-  "Sponsor-owned, recent entry": 1
+  "Sponsor-owned, recent entry": 3,
+  "Foreign parent, founder group": 1,
+  "Public-sector owned": 1,
+  "Founder-led, minority investor": 1
  },
  "by_type": {
   "recurring_services": 161,
@@ -56,5 +59,5 @@
   "High": 118,
   "Low": 103
  },
- "built": "2026-12-22"
+ "built": "2026-12-23"
 }

@@ -21,12 +21,12 @@
  "realistic_targets": 74,
  "realistic_in_thesis": 74,
  "by_ownership": {
-  "Fund-owned project company": 65,
+  "Fund-owned project company": 69,
   "Foreign-owned subsidiary": 29,
-  "Likely sponsor-owned (check)": 6,
   "Unknown": 3,
   "UK group, owner-managed": 3,
   "Part of a larger group": 2,
+  "Likely sponsor-owned (check)": 2,
   "Public-sector owned": 1
  },
  "by_type": {
@@ -52,5 +52,5 @@
   "High": 31,
   "Low": 16
  },
- "built": "2026-12-22"
+ "built": "2026-12-23"
 }
