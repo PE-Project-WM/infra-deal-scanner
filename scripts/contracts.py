@@ -74,41 +74,53 @@ def rows_of(rel, src):
     return out
 
 
+def window(src, a, b, w, seen, depth=0):
+    """All award releases updated (Find a Tender) or published (Contracts Finder) between a and b. Follows a next link
+    or cursor when the service gives one; otherwise, when a page comes back full, splits the window in two."""
+    key = ('updatedFrom', 'updatedTo') if src == 'fts' else ('publishedFrom', 'publishedTo')
+    params = {key[0]: a.strftime('%Y-%m-%dT%H:%M:%S'), key[1]: b.strftime('%Y-%m-%dT%H:%M:%S'), 'stages': 'award', 'limit': 100}
+    url, n, pages = API[src], 0, 0
+    while url:
+        pkg = get(url, params)
+        if pkg is None:
+            print(f'  {src} {a}..{b}: gave up after {pages} pages', flush=True); return n
+        rels = pkg.get('releases') or []
+        nxt = (pkg.get('links') or {}).get('next')
+        cur = pkg.get('cursor') or pkg.get('nextCursor') or (pkg.get('links') or {}).get('cursor')
+        if len(rels) >= 100 and not nxt and not cur and pages == 0 and (b - a).total_seconds() > 300:
+            mid = a + (b - a) / 2   # full page and no way to page on: split the window
+            return window(src, a, mid, w, seen, depth + 1) + window(src, mid, b, w, seen, depth + 1)
+        for rel in rels:
+            rid = (rel.get('ocid'), rel.get('id'))
+            if rid in seen:
+                continue
+            seen.add(rid)
+            for row in rows_of(rel, src):
+                w.writerow(row); n += 1
+        pages += 1
+        if nxt:
+            url, params = nxt, None
+        elif cur and len(rels) >= 100:
+            params = dict(params or {}); params['cursor'] = cur
+        else:
+            url = None
+        time.sleep(0.25)
+    return n
+
+
 def fetch(src, year):
     os.makedirs(f'{OUT}/raw', exist_ok=True)
     path = f'{OUT}/raw/{src}_{year}.csv.gz'
     seen, n = set(), 0
     with gzip.open(path, 'wt', newline='') as f:
         w = csv.writer(f); w.writerow(COLS)
-        for m in range(1, 13):
-            a = datetime.datetime(year, m, 1)
-            if a > datetime.datetime.utcnow():
-                break
-            b = datetime.datetime(year + (m == 12), m % 12 + 1, 1)
-            key = ('updatedFrom', 'updatedTo') if src == 'fts' else ('publishedFrom', 'publishedTo')
-            params = {key[0]: a.strftime('%Y-%m-%dT%H:%M:%S'), key[1]: b.strftime('%Y-%m-%dT%H:%M:%S'), 'stages': 'award', 'limit': 100}
-            url, pages = API[src], 0
-            while url:
-                pkg = get(url, params)
-                if pkg is None:
-                    print(f'  {src} {a:%Y-%m}: gave up after page {pages}', flush=True); break
-                for rel in pkg.get('releases') or []:
-                    rid = rel.get('id')
-                    if rid in seen:
-                        continue
-                    seen.add(rid)
-                    for row in rows_of(rel, src):
-                        w.writerow(row); n += 1
-                pages += 1
-                nxt = (pkg.get('links') or {}).get('next')
-                if nxt:
-                    url, params = nxt, None
-                elif pkg.get('cursor') or pkg.get('nextCursor'):
-                    params = dict(params or {}); params['cursor'] = pkg.get('cursor') or pkg.get('nextCursor')
-                else:
-                    url = None
-                time.sleep(0.3)
-            print(f'{src} {a:%Y-%m}: {pages} pages, {n} award rows so far', flush=True)
+        day = datetime.datetime(year, 1, 1)
+        while day.year == year and day < datetime.datetime.utcnow():
+            nxt = day + datetime.timedelta(days=1)
+            n += window(src, day, nxt, w, seen)
+            if day.day == 1:
+                print(f'{src} {day:%Y-%m}: {n} award rows, {len(seen)} releases so far', flush=True)
+            day = nxt
     print(f'wrote {path}: {n} rows, {len(seen)} releases')
 
 
