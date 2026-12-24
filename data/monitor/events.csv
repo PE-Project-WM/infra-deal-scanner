@@ -1,39 +1,43 @@
 CompanyNumber,CompanyName,event,date,detail
+09180490,ICE TELECOMMUNICATIONS LTD,New accounts,2026-12-23,"New accounts filed (made up to 2025-12-29): turnover £18.1m (-4%), EBITDA margin -0%"
+04380546,VCG TECHNOLOGY SERVICES LIMITED,New accounts,2026-12-23,"New accounts filed (made up to 2026-03-31): turnover £22.2m (+6%), EBITDA margin 0%"
+14849638,LUMEN TECHNOLOGIES SOLUTIONS UK LIMITED,New accounts,2026-12-23,"New accounts filed (made up to 2025-12-31): turnover £9.0m (-30%), EBITDA margin 10%"
+SC467509,HFD DATAVITA LIMITED,New accounts,2026-12-23,"New accounts filed (made up to 2026-09-30): turnover £23.6m (+99%), EBITDA margin 33%"
 08682562,ARQIVA SMART METERING LIMITED,New accounts,2026-12-20,"New accounts filed, but figures could not be read (PDF or untagged)"
 02796345,ARELION UK LTD,Charge satisfied,2026-12-18,"Security for Nordea Bank Abp, Filial I Sverige (As Security Agent) released (debt repaid or refinanced)"
-02150618,KCOM GROUP LIMITED,Director resigned,2026-12-18,"Greenleaf, Richard resigned"
 02796345,ARELION UK LTD,Charge satisfied,2026-12-18,"Security for Nordea Bank Abp, Filial I Sverige (As Security Agent) released (debt repaid or refinanced)"
 02796345,ARELION UK LTD,Charge satisfied,2026-12-18,"Security for Nordea Bank Abp, Filial I Sverige released (debt repaid or refinanced)"
+02150618,KCOM GROUP LIMITED,Director resigned,2026-12-18,"Greenleaf, Richard resigned"
 04841830,DIGITAL SPACE GROUP LIMITED,New accounts,2026-12-15,"New accounts filed, but figures could not be read (PDF or untagged)"
 04579191,CENTRAL TECHNOLOGY LIMITED,New accounts,2026-12-08,"New accounts filed (made up to 2025-12-31): turnover £14.1m (+22%), EBITDA margin 6%"
 03930001,I.T. PROFESSIONAL SERVICES LIMITED,New charge,2026-12-04,Security registered in favour of Glas Trust Corporation Limited (As Security Agent) (possible new borrowing)
 14354114,TALK STRAIGHT HOLDINGS LIMITED,Director appointed,2026-12-01,"Grove, Shayne appointed"
+09317188,DAMOCO BIDCO LIMITED,Charge satisfied,2026-11-27,Security for Glas Trust Corporation Limited (As Security Agent) released (debt repaid or refinanced)
+09317188,DAMOCO BIDCO LIMITED,Charge satisfied,2026-11-27,Security for Glas Trust Corporation Limited (As Security Agent) released (debt repaid or refinanced)
 09317188,DAMOCO BIDCO LIMITED,Charge satisfied,2026-11-27,Security for Glas Trust Corporation Limited as Pledgee released (debt repaid or refinanced)
-09317188,DAMOCO BIDCO LIMITED,Charge satisfied,2026-11-27,Security for Glas Trust Corporation Limited (As Security Agent) released (debt repaid or refinanced)
-09317188,DAMOCO BIDCO LIMITED,Charge satisfied,2026-11-27,Security for Glas Trust Corporation Limited (As Security Agent) released (debt repaid or refinanced)
 09585068,CROFT COMMUNICATIONS LIMITED,Director appointed,2026-11-26,"Storey, James appointed"
+09317188,DAMOCO BIDCO LIMITED,Director appointed,2026-11-25,"Jodicke, Ralf Holger appointed"
 09317188,DAMOCO BIDCO LIMITED,Director resigned,2026-11-25,"Jones Iii, Walter Alpheus resigned"
 09317188,DAMOCO BIDCO LIMITED,Director resigned,2026-11-25,"Workman, Michael Lee resigned"
 09317188,DAMOCO BIDCO LIMITED,Owner left,2026-11-25,Damoco Midco Limited ceased to be a person with significant control
 09317188,DAMOCO BIDCO LIMITED,New owner,2026-11-25,Super Finco Limited registered as a person with significant control
-09317188,DAMOCO BIDCO LIMITED,Director appointed,2026-11-25,"Jodicke, Ralf Holger appointed"
 13549340,FRANKLIN TOPCO LIMITED,Director appointed,2026-11-24,"Liu, Kailong Alexander appointed"
 04213760,BABBLE CLOUD LIMITED,Director resigned,2026-11-19,"Clark, Alexander Ross resigned"
-02804354,CHARTERHOUSE VOICE & DATA LIMITED,Director appointed,2026-11-11,"Brar, Taranjit Singh appointed"
-02804354,CHARTERHOUSE VOICE & DATA LIMITED,Director appointed,2026-11-11,"Parkman, Ross Stuart appointed"
-02804354,CHARTERHOUSE VOICE & DATA LIMITED,Director appointed,2026-11-11,"Pitt, Jonathan Louis appointed"
+02804354,CHARTERHOUSE VOICE & DATA LIMITED,Director resigned,2026-11-11,"Stevenson, Kelly Louise resigned"
 02804354,CHARTERHOUSE VOICE & DATA LIMITED,Director resigned,2026-11-11,"Crawford, Amy Elizabeth resigned"
 02804354,CHARTERHOUSE VOICE & DATA LIMITED,Director appointed,2026-11-11,"Skiba, Giles Tomasz Christopher appointed"
-02804354,CHARTERHOUSE VOICE & DATA LIMITED,Director resigned,2026-11-11,"Stevenson, Kelly Louise resigned"
+02804354,CHARTERHOUSE VOICE & DATA LIMITED,Director appointed,2026-11-11,"Pitt, Jonathan Louis appointed"
+02804354,CHARTERHOUSE VOICE & DATA LIMITED,Director appointed,2026-11-11,"Parkman, Ross Stuart appointed"
+02804354,CHARTERHOUSE VOICE & DATA LIMITED,Director appointed,2026-11-11,"Brar, Taranjit Singh appointed"
 02641951,CAMEO COMPUTER SERVICES (UK) LIMITED,New accounts,2026-11-10,"New accounts filed (made up to 2026-01-31): turnover £14.3m (-10%), EBITDA margin 18%"
-04213760,BABBLE CLOUD LIMITED,Director appointed,2026-11-09,"Thompson, Neil Philip appointed"
 04213760,BABBLE CLOUD LIMITED,Director appointed,2026-11-09,"Serajian-Esfahan, Saam appointed"
+04213760,BABBLE CLOUD LIMITED,Director appointed,2026-11-09,"Thompson, Neil Philip appointed"
 13549340,FRANKLIN TOPCO LIMITED,Director resigned,2026-11-06,"Bertini, Edoardo Maria resigned"
 07867043,COMMUNICATE TECHNOLOGY LIMITED,Director resigned,2026-11-04,"Mullen, Christopher resigned"
 03912906,ALERT COMMUNICATIONS LIMITED,Director appointed,2026-11-04,"Britton, Cara Marie appointed"
 04840874,EUNETWORKS FIBER UK LIMITED,Director resigned,2026-10-30,"Taylor, Richard Henry resigned"
-05217343,NORTH PB LIMITED,Director resigned,2026-10-28,"Crawford, David William resigned"
 05217343,NORTH PB LIMITED,Director appointed,2026-10-28,"Mauguy, Philippe Robert Francis appointed"
+05217343,NORTH PB LIMITED,Director resigned,2026-10-28,"Crawford, David William resigned"
 03591105,JSM GROUP SERVICES LIMITED,Director appointed,2026-10-26,"Howat, Noreen Bridget appointed"
 09956206,HENEGHAN HOLDINGS LIMITED,Director resigned,2026-10-26,"Heneghan, Michael Edward resigned"
 09956206,HENEGHAN HOLDINGS LIMITED,Director resigned,2026-10-26,"Heneghan, Patrick William resigned"
@@ -42,8 +46,8 @@ CompanyNumber,CompanyName,event,date,detail
 02657917,MLL TELECOM LTD.,New owner,2026-10-21,Arva Limited registered as a person with significant control
 11480193,RAPID RESPONSE TELECOMS LTD,New charge,2026-10-16,Security registered in favour of Barclays Bank PLC (possible new borrowing)
 06089258,ICOMERA UK LIMITED,Director resigned,2026-10-13,"Kingsland, Peter John resigned"
-06472696,4COM NETWORK SERVICES LIMITED,Director appointed,2026-10-07,"Milton, Paul Stephen appointed"
 06472696,4COM NETWORK SERVICES LIMITED,Director appointed,2026-10-07,"Morten, Stuart Norman appointed"
+06472696,4COM NETWORK SERVICES LIMITED,Director appointed,2026-10-07,"Milton, Paul Stephen appointed"
 06472696,4COM NETWORK SERVICES LIMITED,Director appointed,2026-10-07,"Smith, Nigel Paul appointed"
 06472696,4COM NETWORK SERVICES LIMITED,Director appointed,2026-10-07,"Ullah, Karen appointed"
 06472696,4COM NETWORK SERVICES LIMITED,Director resigned,2026-10-07,"Scutt, Gary resigned"

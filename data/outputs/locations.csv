@@ -106,7 +106,6 @@ CompanyNumber,district,region,country,lat,lon,status,checked_on
 08682562,SO21,South East,England,51.0752,-1.3166,located,2026-12-16
 08709631,CT1,South East,England,51.2774,1.0856,located,2026-12-11
 08979990,LS1,Yorkshire and The Humber,England,53.7976,-1.5513,located,2026-12-16
-09180490,CW2,North West,England,53.0793,-2.4462,located,2026-12-11
 09228224,RG12,South East,England,51.4067,-0.7498,located,2026-12-11
 09317188,GU1,South East,England,51.2431,-0.5648,located,2026-12-16
 09348602,SW1H,London,England,51.4986,-0.1335,located,2026-12-16
@@ -128,7 +127,6 @@ CompanyNumber,district,region,country,lat,lon,status,checked_on
 13567332,RG25,South East,England,51.2273,-1.1632,located,2026-12-11
 14354114,LS29,Yorkshire and The Humber,England,53.9184,-1.7987,located,2026-12-11
 14786486,E14,London,England,51.5062,-0.0181,located,2026-12-17
-14849638,HG1,Yorkshire and The Humber,England,54.0002,-1.5346,located,2026-12-16
 NI034635,BT3,Northern Ireland,Northern Ireland,54.617,-5.904,located,2026-12-17
 NI612801,BT1,Northern Ireland,Northern Ireland,54.5998,-5.9285,located,2026-12-11
 NI614374,BT3,Northern Ireland,Northern Ireland,54.617,-5.904,located,2026-12-11

@@ -1,4 +1,4 @@
-## Deal types and correlation (2026-12-23)
+## Deal types and correlation (2026-12-24)
 
 **The top 10 is about 5 independent bets, not 10.**
 
@@ -29,7 +29,7 @@ Correlation flag for the top 10: **GREEN** (amber when 30% of the top 10, weight
 
 Top 20: about 6 independent bets (flag green).
 
-Deal types across all ranked companies: Between buckets 42, Under pressure 36, Steady compounder 30, High-growth 30, Numbers to check 5.
-Watchlist (42 loss-making companies): Under pressure 23, Growth infrastructure 18, Numbers to check 1.
+Deal types across all ranked companies: Between buckets 42, Under pressure 34, Steady compounder 30, High-growth 29, Numbers to check 6.
+Watchlist (43 loss-making companies): Under pressure 24, Growth infrastructure 18, Numbers to check 1.
 
 _Splits for the top 10 are estimated from the accounts and web checks (config/demand_driver_split.csv); companies with two named drivers are assumed 70/30; the rest come from judgement or rules and should be confirmed._

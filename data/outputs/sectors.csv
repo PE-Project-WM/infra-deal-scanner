@@ -132,18 +132,17 @@ NI612801,build,checked,Main activity from the checked company description (25 No
 06366153,datacentres,industry code,"Industry code 63110 only, not yet checked"
 00714431,build,checked,Main activity from the checked company description (25 Nov 2026)
 10779280,services,checked,Main activity from the checked company description (25 Nov 2026)
+04380546,services,checked,Main activity from the checked company description (25 Nov 2026)
 05942331,services,checked,Main activity from the checked company description (25 Nov 2026)
 07395042,wireless,industry code,"Industry code 61200 only, not yet checked"
 12311887,,industry code,No sector
 06089258,services,industry code,"Industry code 61900 only, not yet checked"
 07800863,build,checked,Main activity from the checked company description (25 Nov 2026)
-04380546,services,checked,Main activity from the checked company description (25 Nov 2026)
 03513467,services,checked,Main activity from the checked company description (25 Nov 2026)
 06391276,build,checked,Main activity from the checked company description (25 Nov 2026)
 06518721,datacentres,industry code,"Industry code 63110 only, not yet checked"
 03930001,,industry code,No sector
 02652955,services,checked,Main activity from the checked company description (25 Nov 2026)
-09180490,services,checked,Main activity from the checked company description (25 Nov 2026)
 06968249,services,checked,Main activity from the checked company description (25 Nov 2026)
 NI624452,build,industry code,"Industry code 42220 only, not yet checked"
 06011062,build,checked,Main activity from the checked company description (25 Nov 2026)
@@ -171,7 +170,6 @@ SC211701,wireless,checked,Main activity from the checked company description (25
 10902222,critical,checked,Main activity from the checked company description (25 Nov 2026)
 05556360,build,checked,Main activity from the checked company description (25 Nov 2026)
 02946493,services,checked,Main activity from the checked company description (25 Nov 2026)
-14849638,fibre,industry code,"Industry code 61100 only, not yet checked"
 08414530,services,industry code,"Industry code 61900 only, not yet checked"
 13315180,datacentres,industry code,"Industry code 63110 only, not yet checked"
 04560277,critical,checked,Main activity from the checked company description (25 Nov 2026)
@@ -208,6 +206,7 @@ NI655901,fibre,checked,"Main activity from the sector call (rulebook, 26 Nov 202
 13930218,datacentres,industry code,"Industry code 63110 only, not yet checked"
 08824522,datacentres,industry code,"Industry code 63110 only, not yet checked"
 09273460,datacentres,industry code,"Industry code 63110 only, not yet checked"
+09180490,services,checked,Main activity from the checked company description (25 Nov 2026)
 07412021,services,checked,"Main activity from the sector call (rulebook, 26 Nov 2026)"
 05823408,fibre,checked,"Main activity from the sector call (rulebook, 26 Nov 2026)"
 04128539,build,checked,"Main activity from the sector call (rulebook, 26 Nov 2026)"

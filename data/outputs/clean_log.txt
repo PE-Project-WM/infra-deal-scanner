@@ -1,12 +1,12 @@
 Universe widened by 2858 companies under the extra industry codes
 OCR: figures filled for 602 scanned filings; 234 could not be read
 Hand corrections applied to 36 filings
-Candidates to clean: 1308
+Candidates to clean: 1307
 status
-Shortlist                  1013
-Watchlist (loss-making)     148
+Shortlist                  1011
+Watchlist (loss-making)     149
 In band, EBITDA unknown     147
-Companies with a number to check: 40
+Companies with a number to check: 41
                                                  CompanyName     turnover        ebitda  ebitda_margin  turnover_growth                    figures_source                                            data_flags
 52                                      AVANTI SPACE LIMITED   18089972.8  1.322845e+07          0.731           -0.199   OCR, check (converted from USD)                               EBITDA margin above 60%
 67                                BREEZE BIDCO (TNC) LIMITED   16778000.0  1.367300e+07          0.815           -0.187                        OCR, check                               EBITDA margin above 60%
@@ -22,91 +22,92 @@ Companies with a number to check: 40
 355                                       TALKMOBILE LIMITED   73305000.0  5.523500e+07          0.753            0.276                        OCR, check                               EBITDA margin above 60%
 398                              VIASAT TECHNOLOGIES LIMITED   41269502.4  2.738421e+07          0.664           -0.137   OCR, check (converted from USD)                               EBITDA margin above 60%
 492                                        PADERO SOLAER LTD   25490037.0  3.679265e+07          1.443            2.005                            Tagged  EBITDA margin above 60%; EBITDA bigger than turnover
+508                          VCG TECHNOLOGY SERVICES LIMITED   22174733.0  2.352600e+04          0.001            0.057                            Tagged                EBITDA margin under 0.5% (check scale)
 509                                              SUMANDO LTD   20875588.0  3.435804e+07          1.646            1.528                  FROM TEXT, check  EBITDA margin above 60%; EBITDA bigger than turnover
 529                         MARITIME CARGO PROCESSING P.L.C.   17622891.0  1.259322e+07          0.715            0.005                  FROM TEXT, check                               EBITDA margin above 60%
 555                                               SYSDIG LTD   13621000.0  6.593368e+08         48.406           -0.034  FROM TEXT, check (read as £000s)  EBITDA margin above 60%; EBITDA bigger than turnover
-561                             ASSET SERVICES GROUP LIMITED   12836723.0  3.736700e+04          0.003           -0.037                  FROM TEXT, check                EBITDA margin under 0.5% (check scale)
-623                                 J.T.MACKLEY & CO.LIMITED   48194000.0  3.363200e+08          6.978           -0.038  FROM TEXT, check (read as £000s)  EBITDA margin above 60%; EBITDA bigger than turnover
-639            SOUTH WALES SPORTS GROUND CONTRACTORS LIMITED   15104000.0  4.346470e+08         28.777           -0.068  FROM TEXT, check (read as £000s)  EBITDA margin above 60%; EBITDA bigger than turnover
-650                             FRENCON CONSTRUCTION LIMITED   30847990.0  5.804800e+04          0.002            0.156                  FROM TEXT, check                EBITDA margin under 0.5% (check scale)
-687                       MICRO COMPUTER CONSULTANTS LIMITED   40633000.0  1.902266e+08          4.682           -0.194  FROM TEXT, check (read as £000s)  EBITDA margin above 60%; EBITDA bigger than turnover
-709                                  VALCON GROUP UK LIMITED   37238803.0  1.097970e+05          0.003            0.030                  FROM TEXT, check                EBITDA margin under 0.5% (check scale)
-748                                     WALTERS U.K. LIMITED  157063000.0  4.930489e+09         31.392            0.305  FROM TEXT, check (read as £000s)  EBITDA margin above 60%; EBITDA bigger than turnover
-869                                  ESPIRE INFOLABS LIMITED   29506831.0  1.017150e+05          0.003            0.064                            Tagged                EBITDA margin under 0.5% (check scale)
-909   THAMES VALLEY CONSTRUCTION & CIVIL ENGINEERING LIMITED   17724000.0  8.056310e+08         45.454              NaN  FROM TEXT, check (read as £000s)  EBITDA margin above 60%; EBITDA bigger than turnover
-946                              HEALTHLINE MEDIA UK LIMITED   12978244.0  9.853507e+06          0.759            0.023                            Tagged                               EBITDA margin above 60%
-955                     STERLING SERVICES (NORTHERN) LIMITED   14415303.0  2.410000e+04          0.002           -0.041                  FROM TEXT, check                EBITDA margin under 0.5% (check scale)
-972                                           CALROM LIMITED   10514545.0  1.418800e+04          0.001            0.090                  FROM TEXT, check                EBITDA margin under 0.5% (check scale)
-992                                     IGLOO VISION LIMITED   15649107.0  2.885500e+04          0.002            0.082                  FROM TEXT, check                EBITDA margin under 0.5% (check scale)
-1015                                    BLACKBAUD GLOBAL LTD   46376000.0  4.635600e+07          1.000            0.332                            Tagged                               EBITDA margin above 60%
-1025                             CILANTRO ENGINEERING UK LTD   23003000.0  3.343091e+09        145.333            0.226  FROM TEXT, check (read as £000s)  EBITDA margin above 60%; EBITDA bigger than turnover
-1035                                    UNBIASED EC1 LIMITED   17939000.0  2.420498e+09        134.929            0.299  FROM TEXT, check (read as £000s)  EBITDA margin above 60%; EBITDA bigger than turnover
-1099                                       SARAGOSSA LIMITED   28370188.0  5.031100e+05          0.018            8.320                  FROM TEXT, check                            turnover growth above 300%
-1190                                 THE MISCO GROUP LIMITED  121928000.0  8.902080e+09         73.011            0.360  FROM TEXT, check (read as £000s)  EBITDA margin above 60%; EBITDA bigger than turnover
-1194                                  DATATONIC HOLDINGS LTD   29325131.0  2.607310e+06          0.089           10.585                  FROM TEXT, check                            turnover growth above 300%
-1211                                 UNRVLD HOLDINGS LIMITED   18201334.0  2.107400e+04          0.001           -0.016                  FROM TEXT, check                EBITDA margin under 0.5% (check scale)
-1221                             MERIT INCENTIVES EUROPE LTD   14367533.0  2.676800e+04          0.002           -0.017                  FROM TEXT, check                EBITDA margin under 0.5% (check scale)
-1231                  WORLDLINE MERCHANT SERVICES UK LIMITED   15997301.0  1.800369e+06          0.113          518.342                            Tagged                            turnover growth above 300%
-1240                                             CALITII LTD   24147588.0  3.739111e+06          0.155            6.739                  FROM TEXT, check                            turnover growth above 300%
-25/1308 | 0.5 min
-50/1308 | 1.0 min
-75/1308 | 1.4 min
-100/1308 | 1.8 min
-125/1308 | 2.2 min
-150/1308 | 2.7 min
-175/1308 | 3.1 min
-200/1308 | 3.5 min
-225/1308 | 4.0 min
-250/1308 | 4.5 min
-275/1308 | 5.1 min
-300/1308 | 5.5 min
-325/1308 | 6.0 min
-350/1308 | 6.4 min
-375/1308 | 6.8 min
-400/1308 | 7.2 min
-425/1308 | 7.7 min
-450/1308 | 8.1 min
-475/1308 | 8.5 min
-500/1308 | 8.9 min
-525/1308 | 9.4 min
-550/1308 | 9.7 min
-575/1308 | 10.1 min
-600/1308 | 10.5 min
-625/1308 | 11.0 min
-650/1308 | 11.5 min
-675/1308 | 11.9 min
-700/1308 | 12.3 min
-725/1308 | 12.8 min
-750/1308 | 13.2 min
-775/1308 | 13.6 min
-800/1308 | 14.1 min
-825/1308 | 14.5 min
-850/1308 | 14.9 min
-875/1308 | 15.4 min
-900/1308 | 15.8 min
-925/1308 | 16.2 min
-950/1308 | 16.7 min
-975/1308 | 17.1 min
-1000/1308 | 17.4 min
-1025/1308 | 17.7 min
-1050/1308 | 18.1 min
-1075/1308 | 18.5 min
-1100/1308 | 18.8 min
-1125/1308 | 19.1 min
-1150/1308 | 19.4 min
-1175/1308 | 19.7 min
-1200/1308 | 20.1 min
-1225/1308 | 20.3 min
-1250/1308 | 20.6 min
-1275/1308 | 21.0 min
-1300/1308 | 21.4 min
-1308/1308 | 21.5 min
+560                             ASSET SERVICES GROUP LIMITED   12836723.0  3.736700e+04          0.003           -0.037                  FROM TEXT, check                EBITDA margin under 0.5% (check scale)
+622                                 J.T.MACKLEY & CO.LIMITED   48194000.0  3.363200e+08          6.978           -0.038  FROM TEXT, check (read as £000s)  EBITDA margin above 60%; EBITDA bigger than turnover
+638            SOUTH WALES SPORTS GROUND CONTRACTORS LIMITED   15104000.0  4.346470e+08         28.777           -0.068  FROM TEXT, check (read as £000s)  EBITDA margin above 60%; EBITDA bigger than turnover
+649                             FRENCON CONSTRUCTION LIMITED   30847990.0  5.804800e+04          0.002            0.156                  FROM TEXT, check                EBITDA margin under 0.5% (check scale)
+686                       MICRO COMPUTER CONSULTANTS LIMITED   40633000.0  1.902266e+08          4.682           -0.194  FROM TEXT, check (read as £000s)  EBITDA margin above 60%; EBITDA bigger than turnover
+708                                  VALCON GROUP UK LIMITED   37238803.0  1.097970e+05          0.003            0.030                  FROM TEXT, check                EBITDA margin under 0.5% (check scale)
+747                                     WALTERS U.K. LIMITED  157063000.0  4.930489e+09         31.392            0.305  FROM TEXT, check (read as £000s)  EBITDA margin above 60%; EBITDA bigger than turnover
+868                                  ESPIRE INFOLABS LIMITED   29506831.0  1.017150e+05          0.003            0.064                            Tagged                EBITDA margin under 0.5% (check scale)
+908   THAMES VALLEY CONSTRUCTION & CIVIL ENGINEERING LIMITED   17724000.0  8.056310e+08         45.454              NaN  FROM TEXT, check (read as £000s)  EBITDA margin above 60%; EBITDA bigger than turnover
+945                              HEALTHLINE MEDIA UK LIMITED   12978244.0  9.853507e+06          0.759            0.023                            Tagged                               EBITDA margin above 60%
+954                     STERLING SERVICES (NORTHERN) LIMITED   14415303.0  2.410000e+04          0.002           -0.041                  FROM TEXT, check                EBITDA margin under 0.5% (check scale)
+971                                           CALROM LIMITED   10514545.0  1.418800e+04          0.001            0.090                  FROM TEXT, check                EBITDA margin under 0.5% (check scale)
+991                                     IGLOO VISION LIMITED   15649107.0  2.885500e+04          0.002            0.082                  FROM TEXT, check                EBITDA margin under 0.5% (check scale)
+1014                                    BLACKBAUD GLOBAL LTD   46376000.0  4.635600e+07          1.000            0.332                            Tagged                               EBITDA margin above 60%
+1024                             CILANTRO ENGINEERING UK LTD   23003000.0  3.343091e+09        145.333            0.226  FROM TEXT, check (read as £000s)  EBITDA margin above 60%; EBITDA bigger than turnover
+1034                                    UNBIASED EC1 LIMITED   17939000.0  2.420498e+09        134.929            0.299  FROM TEXT, check (read as £000s)  EBITDA margin above 60%; EBITDA bigger than turnover
+1098                                       SARAGOSSA LIMITED   28370188.0  5.031100e+05          0.018            8.320                  FROM TEXT, check                            turnover growth above 300%
+1189                                 THE MISCO GROUP LIMITED  121928000.0  8.902080e+09         73.011            0.360  FROM TEXT, check (read as £000s)  EBITDA margin above 60%; EBITDA bigger than turnover
+1193                                  DATATONIC HOLDINGS LTD   29325131.0  2.607310e+06          0.089           10.585                  FROM TEXT, check                            turnover growth above 300%
+1210                                 UNRVLD HOLDINGS LIMITED   18201334.0  2.107400e+04          0.001           -0.016                  FROM TEXT, check                EBITDA margin under 0.5% (check scale)
+1220                             MERIT INCENTIVES EUROPE LTD   14367533.0  2.676800e+04          0.002           -0.017                  FROM TEXT, check                EBITDA margin under 0.5% (check scale)
+1230                  WORLDLINE MERCHANT SERVICES UK LIMITED   15997301.0  1.800369e+06          0.113          518.342                            Tagged                            turnover growth above 300%
+1239                                             CALITII LTD   24147588.0  3.739111e+06          0.155            6.739                  FROM TEXT, check                            turnover growth above 300%
+25/1307 | 0.5 min
+50/1307 | 0.9 min
+75/1307 | 1.3 min
+100/1307 | 1.7 min
+125/1307 | 2.2 min
+150/1307 | 2.6 min
+175/1307 | 3.1 min
+200/1307 | 3.5 min
+225/1307 | 4.0 min
+250/1307 | 4.5 min
+275/1307 | 5.0 min
+300/1307 | 5.5 min
+325/1307 | 6.0 min
+350/1307 | 6.3 min
+375/1307 | 6.8 min
+400/1307 | 7.2 min
+425/1307 | 7.6 min
+450/1307 | 8.0 min
+475/1307 | 8.5 min
+500/1307 | 8.9 min
+525/1307 | 9.3 min
+550/1307 | 9.7 min
+575/1307 | 10.1 min
+600/1307 | 10.4 min
+625/1307 | 10.9 min
+650/1307 | 11.4 min
+675/1307 | 11.9 min
+700/1307 | 12.3 min
+725/1307 | 12.7 min
+750/1307 | 13.1 min
+775/1307 | 13.6 min
+800/1307 | 14.0 min
+825/1307 | 14.5 min
+850/1307 | 14.9 min
+875/1307 | 15.3 min
+900/1307 | 15.8 min
+925/1307 | 16.2 min
+950/1307 | 16.6 min
+975/1307 | 17.0 min
+1000/1307 | 17.4 min
+1025/1307 | 17.7 min
+1050/1307 | 18.1 min
+1075/1307 | 18.4 min
+1100/1307 | 18.7 min
+1125/1307 | 19.1 min
+1150/1307 | 19.4 min
+1175/1307 | 19.7 min
+1200/1307 | 20.0 min
+1225/1307 | 20.2 min
+1250/1307 | 20.6 min
+1275/1307 | 21.0 min
+1300/1307 | 21.3 min
+1307/1307 | 21.4 min
 Ownership overrides applied: 53
 
 ownership
 UK group, owner-managed           287
 Founder or family-owned           277
-Foreign-owned subsidiary          264
+Foreign-owned subsidiary          263
 Likely sponsor-owned (check)      218
 Unknown                           213
 Employee-owned (EOT)               25
@@ -161,78 +162,78 @@ Duplicates found: 96
 533                            ELITETELE.COM LIMITED                       NEW TECHNOLOGY GROUP HOLDINGS PLC   16889840.0
 537                 TAILOR MADE TECHNOLOGIES LIMITED                         GLOBAL 4 COMMUNICATIONS LIMITED   15663157.0
 539                   HUTCHISON TECHNOLOGIES LIMITED                                       HUTCHISON LIMITED   15444387.0
-561                     ASSET SERVICES GROUP LIMITED                                   PROJECT PENNY LIMITED   12836723.0
-569                            TALK STRAIGHT LIMITED                          TALK STRAIGHT HOLDINGS LIMITED   12319667.0
-572              MMX COMMUNICATIONS SERVICES LIMITED                                         TXO SYSTEMS LTD   11872782.0
-583                 TALKTALK BUSINESS DIRECT LIMITED                                    TFP TELECOMS LIMITED   78040000.0
-624                     BETHELL CONSTRUCTION LIMITED                              BETHELL GROUP HOLDINGS LTD   70092784.0
-633                               VALLECTRIC LIMITED                           VALLECTRIC (HOLDINGS) LIMITED   10781391.0
-642               CHEETHAM HILL CONSTRUCTION LIMITED                                       DRILLWAVE LIMITED   27149440.0
-651                   TRUSTLAND CONSTRUCTION LIMITED                              TRUSTLAND HOLDINGS LIMITED   15030004.0
-672                      HEYROD CONSTRUCTION LIMITED                                     HEYROD HOLDINGS LTD   24426850.0
-674                                WRIGHT BUILD LTD.                      JOHN TURNER CONSTRUCTION GROUP LTD   10662742.0
-676               SIGHT AND SOUND TECHNOLOGY LIMITED                                     SECKLOE 402 LIMITED   33979538.0
-694                     KIRKMAN AND JOURDAIN LIMITED               KIRKMAN AND JOURDAIN CONSTRUCTION LIMITED   25464893.0
-715   INFORMATION AND DATA NETWORKS SUPPLIES LIMITED                                   IDNS HOLDINGS LIMITED   19723988.0
-719            PBS CONSTRUCTION (NORTH EAST) LIMITED                              PBS CONSTRUCTION GROUP LTD   26674320.0
-720                                   NVIRON LIMITED                                        NVIRON GROUP LTD   15579375.0
-722                        EAST WEST CONNECT LIMITED                                 EAST WEST GROUP LIMITED   52414870.0
-732                                     CEMA LIMITED                                          CEMA GROUP LTD   31871739.0
-752                       INFORMED SOLUTIONS LIMITED                              THE INFORMED GROUP LIMITED   21001909.0
-757           BRIDGES (ELECTRICAL ENGINEERS) LIMITED                                   BRIDGES TOPCO LIMITED   50007448.0
-765                          THE CONFIG TEAM LIMITED                                             TC TEAM LTD   22179216.0
-771                                  OPENBET LIMITED                            OPENBET TECHNOLOGIES LIMITED   59107000.0
-805           HARLAXTON ENGINEERING SERVICES LIMITED                              HARLAXTON HOLDINGS LIMITED   17603787.0
-820                                       UNRVLD LTD                                 UNRVLD HOLDINGS LIMITED   18201334.0
-824                               SWITCHSHOP LIMITED                             SWITCHSHOP HOLDINGS LIMITED   30214047.0
-832                               GIVING.COM LIMITED                                    BLACKBAUD GLOBAL LTD   67582058.0
-836                                 CISILION LIMITED                                CISILION (GROUP) LIMITED   74828442.0
-857                      MWAY COMMUNICATIONS LIMITED                                           NOTUL LIMITED   23754681.0
-873                       UBDS IT CONSULTING LIMITED                                 UBDS GROUP HOLDINGS LTD   28189190.0
-893             EVOLUTION TECHNICAL SERVICES LIMITED            EVOLUTION TECHNICAL SERVICES (GROUP) LIMITED   10568474.0
-898               SLEAFORD BUILDING SERVICES LIMITED                      SLEAFORD BUILDING HOLDINGS LIMITED   12844387.0
-916                           TPT FIRE PROJECTS LTD.                             TPT FIRE SYSTEMS GROUP LTD.   23099129.0
-955             STERLING SERVICES (NORTHERN) LIMITED                      STERLING SERVICES HOLDINGS LIMITED   14415303.0
-959                            ATECH SUPPORT LIMITED                                        IOMART GROUP PLC   44408804.0
-997                     ELECTRACOM PROJECTS (UK) LTD                                   IKAN PROJECTS LIMITED   25988912.0
-1001                       IKONIC TECHNOLOGY LIMITED                      IKONIC TECHNOLOGY HOLDINGS LIMITED   70372552.0
-1003                     TRIPLEPLAY SERVICES LIMITED                    TRIPLEPLAY SERVICES HOLDINGS LIMITED   21895328.0
-1019                      MISCO TECHNOLOGIES LIMITED                                 THE MISCO GROUP LIMITED  119328709.0
-1032                     THE INFORMATION LAB LIMITED                         THE INFORMATION LAB HOLDING LTD   39215064.0
-1033                       TOTUS ENGINEERING LIMITED                TOTUS ENGINEERING GROUP HOLDINGS LIMITED   39737009.0
-1043                             GLOSTER MEP LIMITED                                               MAYA5 LTD   45193785.0
-1079                SOFYNE ACTIVE TECHNOLOGY LIMITED                                   CALIX HOLDING LIMITED   14691935.0
-1125                HSO ENTERPRISE SOLUTIONS LIMITED                                  HSO UK HOLDING LIMITED   56623594.0
-1144                             CDS SUPPORT LIMITED                     CORPORATE DOCUMENT SERVICES LIMITED   20656364.0
-1207                  MIDA CIVIL ENGINEERING LIMITED                                   MIDA HOLDINGS LIMITED  110733127.0
-1238                      CLOUDCLEVR INVESTMENTS LTD                             CLOUDCLEVR HOLDINGS LIMITED   31149980.0
-1240                                     CALITII LTD                                       SYNECHRON LIMITED   24147588.0
-1250                                       P MCK LTD                                   PMCK HOLDINGS LIMITED   16850070.0
-1256         LAGAN AVIATION & INFRASTRUCTURE LIMITED  LAGAN AVIATION & INFRASTRUCTURE GROUP HOLDINGS LIMITED  105025953.0
-1265                      TOUGH CONSTRUCTION LIMITED                         TOUGH CIVIL ENGINEERING LIMITED   61528646.0
-1280          ORIGO SECURE INTERNET SERVICES LIMITED                                  ORIGO SERVICES LIMITED   17425000.0
-1291               SYNERGY CIVIL ENGINEERING LIMITED                     SYNERGY HOLDINGS (SCOTLAND) LIMITED   19441189.0
-1301                      EQUATOR (SCOTLAND) LIMITED                          EQUATOR GROUP HOLDINGS LIMITED   15602885.0
+560                     ASSET SERVICES GROUP LIMITED                                   PROJECT PENNY LIMITED   12836723.0
+568                            TALK STRAIGHT LIMITED                          TALK STRAIGHT HOLDINGS LIMITED   12319667.0
+571              MMX COMMUNICATIONS SERVICES LIMITED                                         TXO SYSTEMS LTD   11872782.0
+582                 TALKTALK BUSINESS DIRECT LIMITED                                    TFP TELECOMS LIMITED   78040000.0
+623                     BETHELL CONSTRUCTION LIMITED                              BETHELL GROUP HOLDINGS LTD   70092784.0
+632                               VALLECTRIC LIMITED                           VALLECTRIC (HOLDINGS) LIMITED   10781391.0
+641               CHEETHAM HILL CONSTRUCTION LIMITED                                       DRILLWAVE LIMITED   27149440.0
+650                   TRUSTLAND CONSTRUCTION LIMITED                              TRUSTLAND HOLDINGS LIMITED   15030004.0
+671                      HEYROD CONSTRUCTION LIMITED                                     HEYROD HOLDINGS LTD   24426850.0
+673                                WRIGHT BUILD LTD.                      JOHN TURNER CONSTRUCTION GROUP LTD   10662742.0
+675               SIGHT AND SOUND TECHNOLOGY LIMITED                                     SECKLOE 402 LIMITED   33979538.0
+693                     KIRKMAN AND JOURDAIN LIMITED               KIRKMAN AND JOURDAIN CONSTRUCTION LIMITED   25464893.0
+714   INFORMATION AND DATA NETWORKS SUPPLIES LIMITED                                   IDNS HOLDINGS LIMITED   19723988.0
+718            PBS CONSTRUCTION (NORTH EAST) LIMITED                              PBS CONSTRUCTION GROUP LTD   26674320.0
+719                                   NVIRON LIMITED                                        NVIRON GROUP LTD   15579375.0
+721                        EAST WEST CONNECT LIMITED                                 EAST WEST GROUP LIMITED   52414870.0
+731                                     CEMA LIMITED                                          CEMA GROUP LTD   31871739.0
+751                       INFORMED SOLUTIONS LIMITED                              THE INFORMED GROUP LIMITED   21001909.0
+756           BRIDGES (ELECTRICAL ENGINEERS) LIMITED                                   BRIDGES TOPCO LIMITED   50007448.0
+764                          THE CONFIG TEAM LIMITED                                             TC TEAM LTD   22179216.0
+770                                  OPENBET LIMITED                            OPENBET TECHNOLOGIES LIMITED   59107000.0
+804           HARLAXTON ENGINEERING SERVICES LIMITED                              HARLAXTON HOLDINGS LIMITED   17603787.0
+819                                       UNRVLD LTD                                 UNRVLD HOLDINGS LIMITED   18201334.0
+823                               SWITCHSHOP LIMITED                             SWITCHSHOP HOLDINGS LIMITED   30214047.0
+831                               GIVING.COM LIMITED                                    BLACKBAUD GLOBAL LTD   67582058.0
+835                                 CISILION LIMITED                                CISILION (GROUP) LIMITED   74828442.0
+856                      MWAY COMMUNICATIONS LIMITED                                           NOTUL LIMITED   23754681.0
+872                       UBDS IT CONSULTING LIMITED                                 UBDS GROUP HOLDINGS LTD   28189190.0
+892             EVOLUTION TECHNICAL SERVICES LIMITED            EVOLUTION TECHNICAL SERVICES (GROUP) LIMITED   10568474.0
+897               SLEAFORD BUILDING SERVICES LIMITED                      SLEAFORD BUILDING HOLDINGS LIMITED   12844387.0
+915                           TPT FIRE PROJECTS LTD.                             TPT FIRE SYSTEMS GROUP LTD.   23099129.0
+954             STERLING SERVICES (NORTHERN) LIMITED                      STERLING SERVICES HOLDINGS LIMITED   14415303.0
+958                            ATECH SUPPORT LIMITED                                        IOMART GROUP PLC   44408804.0
+996                     ELECTRACOM PROJECTS (UK) LTD                                   IKAN PROJECTS LIMITED   25988912.0
+1000                       IKONIC TECHNOLOGY LIMITED                      IKONIC TECHNOLOGY HOLDINGS LIMITED   70372552.0
+1002                     TRIPLEPLAY SERVICES LIMITED                    TRIPLEPLAY SERVICES HOLDINGS LIMITED   21895328.0
+1018                      MISCO TECHNOLOGIES LIMITED                                 THE MISCO GROUP LIMITED  119328709.0
+1031                     THE INFORMATION LAB LIMITED                         THE INFORMATION LAB HOLDING LTD   39215064.0
+1032                       TOTUS ENGINEERING LIMITED                TOTUS ENGINEERING GROUP HOLDINGS LIMITED   39737009.0
+1042                             GLOSTER MEP LIMITED                                               MAYA5 LTD   45193785.0
+1078                SOFYNE ACTIVE TECHNOLOGY LIMITED                                   CALIX HOLDING LIMITED   14691935.0
+1124                HSO ENTERPRISE SOLUTIONS LIMITED                                  HSO UK HOLDING LIMITED   56623594.0
+1143                             CDS SUPPORT LIMITED                     CORPORATE DOCUMENT SERVICES LIMITED   20656364.0
+1206                  MIDA CIVIL ENGINEERING LIMITED                                   MIDA HOLDINGS LIMITED  110733127.0
+1237                      CLOUDCLEVR INVESTMENTS LTD                             CLOUDCLEVR HOLDINGS LIMITED   31149980.0
+1239                                     CALITII LTD                                       SYNECHRON LIMITED   24147588.0
+1249                                       P MCK LTD                                   PMCK HOLDINGS LIMITED   16850070.0
+1255         LAGAN AVIATION & INFRASTRUCTURE LIMITED  LAGAN AVIATION & INFRASTRUCTURE GROUP HOLDINGS LIMITED  105025953.0
+1264                      TOUGH CONSTRUCTION LIMITED                         TOUGH CIVIL ENGINEERING LIMITED   61528646.0
+1279          ORIGO SECURE INTERNET SERVICES LIMITED                                  ORIGO SERVICES LIMITED   17425000.0
+1290               SYNERGY CIVIL ENGINEERING LIMITED                     SYNERGY HOLDINGS (SCOTLAND) LIMITED   19441189.0
+1300                      EQUATOR (SCOTLAND) LIMITED                          EQUATOR GROUP HOLDINGS LIMITED   15602885.0
 relevance
 OUT         1017
 ADJACENT     122
 UNSURE        85
-IN            84
-Candidates: 1308 | going forward: 230 | excluded: 1078
+IN            83
+Candidates: 1307 | going forward: 229 | excluded: 1078
 
 Going forward, by status:
 status
-Shortlist                  141
-Watchlist (loss-making)     46
+Shortlist                  139
+Watchlist (loss-making)     47
 In band, EBITDA unknown     43
 
 Shortlist going forward, by relevance and ownership:
 ownership  Employee-owned (EOT)  Foreign parent, founder group  Foreign-owned subsidiary  Founder or family-owned  Founder-led, minority investor  Likely sponsor-owned (check)  Part of a larger group  Sponsor-owned, recent entry  UK group, owner-managed  Unknown  All
 relevance                                                                                                                                                                                                                                                                  
-ADJACENT                      1                              0                        25                       21                               1                            16                       5                            2                       15        5   91
-IN                            2                              1                        20                        7                               1                             7                       4                            2                        3        1   48
+ADJACENT                      1                              0                        25                       21                               1                            16                       5                            2                       14        5   90
+IN                            2                              1                        19                        7                               1                             7                       4                            2                        3        1   47
 UNSURE                        0                              0                         1                        0                               0                             0                       0                            0                        1        0    2
-All                           3                              1                        46                       28                               2                            23                       9                            4                       19        6  141
+All                           3                              1                        45                       28                               2                            23                       9                            4                       18        6  139
 
 PLCs to check are not listed: ['BISTECH GROUP PLC', 'NEW TECHNOLOGY GROUP HOLDINGS PLC']
 Saved candidates_clean.csv and excluded_log.csv to data/outputs

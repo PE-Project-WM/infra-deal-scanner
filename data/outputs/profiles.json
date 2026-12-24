@@ -59,6 +59,9 @@
    "evidence": "Recurring infrastructure services were \u00a331.2m of \u00a338.9m (80%) of sales; site agreements with mobile operators for towers and in-building systems (length not stated in the accounts).",
    "source": "WIG accounts (filed Sep 2025), turnover note",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "03921568": {
@@ -122,6 +125,61 @@
    "evidence": "Network access revenue repeats; project works for customers sit alongside it. Serves military bases, student housing and holiday parks under site agreements (length not stated).",
    "source": "Wifinity accounts (filed Jun 2025), strategic report",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 11,
+   "confirmed": 4,
+   "frameworks": 2,
+   "sole_value": 5853065.6633,
+   "latest": "2026-10-26",
+   "buyers": "CIMPLE LIMITED; enFrame CIC (Contracting Authority); University of Sunderland",
+   "list": [
+    {
+     "date": "2026-10-26",
+     "buyer": "Housing 21",
+     "title": "Housing 21 - Broadband Lines",
+     "value": null,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-0661f7"
+    },
+    {
+     "date": "2026-06-11",
+     "buyer": "Llywodraeth Cymru / Welsh Government",
+     "title": "Extending High Speed Broadband Framework Agreement",
+     "value": 10000000.0,
+     "shared": true,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-0507e1"
+    },
+    {
+     "date": "2026-05-19",
+     "buyer": "Enfield Council",
+     "title": "Direct Internet Access",
+     "value": 442232.0,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/909b1b9f-6c26-4d81-b060-5256cf2b4042"
+    },
+    {
+     "date": "2026-04-27",
+     "buyer": "Ministry of Defence",
+     "title": "Project Jute - Provision of WiFi Services",
+     "value": 71250.0,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-068b9a"
+    },
+    {
+     "date": "2025-08-18",
+     "buyer": "Edinburgh Napier University",
+     "title": "Managed Internet Connectivity Services for Student Accommodation Sites.",
+     "value": 148917.0,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-048874"
+    }
+   ]
   }
  },
  "13433533": {
@@ -181,6 +239,9 @@
    "evidence": "Fibre maintenance contracts (about 1.28m premises) plus build and civils projects; the accounts call contracts long-term but periodically renewed.",
    "source": "VEA accounts FY Feb 2026, business review",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "04840874": {
@@ -231,6 +292,9 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "03208975": {
@@ -292,6 +356,61 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 22,
+   "confirmed": 20,
+   "frameworks": 4,
+   "sole_value": 17533807.4,
+   "latest": "2026-11-27",
+   "buyers": "Crown Commercial Service; Home Office; MINISTRY OF DEFENCE",
+   "list": [
+    {
+     "date": "2026-11-27",
+     "buyer": "Northern Powergrid (Northeast) plc",
+     "title": "Information Systems Services Framework Agreement",
+     "value": null,
+     "shared": true,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-05d028"
+    },
+    {
+     "date": "2026-09-15",
+     "buyer": "MINISTRY OF DEFENCE",
+     "title": "AWS Direct Connect",
+     "value": 43560.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/fabccdc0-7367-4298-98fe-e292fc1aa6d2"
+    },
+    {
+     "date": "2026-08-05",
+     "buyer": "NATIONAL GRID UK LIMITED",
+     "title": "Audio Visual and Video Conferencing Services - Updated Request",
+     "value": null,
+     "shared": true,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06bb92"
+    },
+    {
+     "date": "2026-07-24",
+     "buyer": "Government Commercial Agency",
+     "title": "G Cloud 15",
+     "value": 14000000000.0,
+     "shared": true,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-0504a3"
+    },
+    {
+     "date": "2026-07-22",
+     "buyer": "Crown Commercial Service",
+     "title": "Technology Services 4",
+     "value": 960000000.0,
+     "shared": true,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-04eac3"
+    }
+   ]
   }
  },
  "07667393": {
@@ -355,6 +474,61 @@
    "evidence": "Connectivity \u00a37.5m (41%), labour and support \u00a33.2m, materials \u00a37.4m; \u00a34.4m received in advance points to prepaid contracted services. Public-sector network contracts, length not stated.",
    "source": "TNP accounts FY Mar 2026, turnover note",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 44,
+   "confirmed": 21,
+   "frameworks": 4,
+   "sole_value": 27476133.090000004,
+   "latest": "2026-12-23",
+   "buyers": "Cumberland Council; YPO; GENOMICS ENGLAND LIMITED",
+   "list": [
+    {
+     "date": "2026-12-23",
+     "buyer": "Lancashire Fire & Rescue Service",
+     "title": "Firewall Replacement Solution",
+     "value": 261569.51,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/b1ec7e67-3594-4866-9920-d676f38f69b2"
+    },
+    {
+     "date": "2026-12-18",
+     "buyer": "Wirral Borough Council",
+     "title": "SASE - Secure Access Service Edge (Palo Alto)",
+     "value": 157684.87,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/631a11fd-a07b-46b8-9823-63b4dde4a870"
+    },
+    {
+     "date": "2026-12-10",
+     "buyer": "Trafford Council",
+     "title": "Renewal of SOCaaS",
+     "value": 35340.2,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07cfbf"
+    },
+    {
+     "date": "2026-12-03",
+     "buyer": "GOVERNMENT COMMERCIAL AGENCY",
+     "title": "Provision of Wide Area Network Connectivity Service",
+     "value": 888329.29,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/6d78bdc9-529a-4384-929a-97073f9c2618"
+    },
+    {
+     "date": "2026-11-11",
+     "buyer": "Sefton Metropolitan Borough Council",
+     "title": "Corporate SD-WAN",
+     "value": 856366.14,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07b9c4"
+    }
+   ]
   }
  },
  "09228224": {
@@ -418,6 +592,43 @@
    "evidence": "Recurring licence and usage revenue 86% of sales, churn 2.8%: repeat but renewed within a few years.",
    "source": "Redwood accounts (filed Jun 2025), strategic report",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 3,
+   "confirmed": 0,
+   "frameworks": 0,
+   "sole_value": 1215202.4,
+   "latest": "2025-03-06",
+   "buyers": "British Transport Police Authority; Scottish Prison Service; Surrey and Borders Partnership NHS Foundation Trust",
+   "list": [
+    {
+     "date": "2025-03-06",
+     "buyer": "British Transport Police Authority",
+     "title": "ICCS Symphony Recorder Support contract Renewal 2025",
+     "value": null,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-04e9e2"
+    },
+    {
+     "date": "2022-02-08",
+     "buyer": "Scottish Prison Service",
+     "title": "Maintenance of Prisoner Telephony System",
+     "value": 1117563.0,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-031452"
+    },
+    {
+     "date": "2021-05-27",
+     "buyer": "Surrey and Borders Partnership NHS Foundation Trust",
+     "title": "Sussex Partnership NHS Foundation Trust Cloud Contact Centre Platform",
+     "value": 97639.4,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/829be56b-31d3-4150-9773-1e69efddf96b"
+    }
+   ]
   }
  },
  "05412813": {
@@ -481,6 +692,9 @@
    "evidence": "Owns fibre networks on new-build estates and earns per connected home, so revenue depends on take-up. The accounts value the networks on an RPI-based revenue growth model.",
    "source": "OFNL accounts (filed Jul 2025), valuation note",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "SC492820": {
@@ -532,6 +746,52 @@
    "evidence": "Equipment sales and installation plus connectivity subscriptions; example contract: 12-month CalMac fleet contract. Resells Starlink, OneWeb and Amazon Leo.",
    "source": "Clarus accounts FY Dec 2025, strategic report",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 4,
+   "confirmed": 3,
+   "frameworks": 0,
+   "sole_value": 354185.0,
+   "latest": "2026-05-01",
+   "buyers": "NHS SOUTH, CENTRAL AND WEST COMMISSIONING SUPPORT UNIT; GREAT BRITISH ENERGY - NUCLEAR; AFFINITY WATER LIMITED",
+   "list": [
+    {
+     "date": "2026-05-01",
+     "buyer": "NHS SOUTH, CENTRAL AND WEST COMMISSIONING SUPPORT UNIT",
+     "title": "NECS / DD ICB -  Starlink Internet Services for CoIN",
+     "value": 216340.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/5abdf554-cd04-4697-8c01-1e4bb4ab8955"
+    },
+    {
+     "date": "2026-04-13",
+     "buyer": "GREAT BRITISH ENERGY - NUCLEAR",
+     "title": "Oldbury LEO Internet",
+     "value": 14245.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/43346291-cab1-4003-8be0-2a7805fece68"
+    },
+    {
+     "date": "2025-07-18",
+     "buyer": "AFFINITY WATER LIMITED",
+     "title": "UVDB Powered by Achilles QUDM for Goods, Works and Services",
+     "value": null,
+     "shared": true,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-04e7a8"
+    },
+    {
+     "date": "2024-05-24",
+     "buyer": "UK Research & Innovation",
+     "title": "GB-Swindon: UKRI-3950 BAS Starlink trial for SDA and all Antarctic bases",
+     "value": 123600.0,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/ee304d6e-c3bf-40d3-a55b-7154af469dae"
+    }
+   ]
   }
  },
  "06366153": {
@@ -580,6 +840,25 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 1,
+   "confirmed": 1,
+   "frameworks": 0,
+   "sole_value": 23709.6,
+   "latest": "2022-03-25",
+   "buyers": "City College Plymouth",
+   "list": [
+    {
+     "date": "2022-03-25",
+     "buyer": "City College Plymouth",
+     "title": "Cloud Backup Services",
+     "value": 23709.6,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/e4d96a06-ff41-4366-b189-da2c91495343"
+    }
+   ]
   }
  },
  "07867043": {
@@ -631,6 +910,61 @@
    "evidence": "Managed IT, network and cloud services to SMEs and business-park tenants on contracts the accounts call long-term (length not given).",
    "source": "Communicate Technology accounts (filed Sep 2026), strategic report",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 5,
+   "confirmed": 2,
+   "frameworks": 1,
+   "sole_value": 327965.88,
+   "latest": "2026-07-24",
+   "buyers": "Sefton Council; Government Commercial Agency; Sefton Metropolitan Borough Council",
+   "list": [
+    {
+     "date": "2026-07-24",
+     "buyer": "Government Commercial Agency",
+     "title": "G Cloud 15",
+     "value": 14000000000.0,
+     "shared": true,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-0504a3"
+    },
+    {
+     "date": "2026-07-20",
+     "buyer": "Sefton Council",
+     "title": "ANNUAL RENEWAL OF EGRESS LICENSES",
+     "value": 85461.6,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06cf0c"
+    },
+    {
+     "date": "2025-08-08",
+     "buyer": "Sefton Metropolitan Borough Council",
+     "title": "Egress Licence Renewal For the Period of 3rd August 2025 to 2nd August 2026",
+     "value": 79871.89,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-058426"
+    },
+    {
+     "date": "2024-07-30",
+     "buyer": "Sefton Council",
+     "title": "Egress Licence Renewal",
+     "value": 74632.39,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/7e91f68a-8d2b-4a1b-94fe-1a68a8fcff5d"
+    },
+    {
+     "date": "2023-07-24",
+     "buyer": "St.Helens Council",
+     "title": "SEIM AND SOC MANAGEMENT 2023",
+     "value": 88000.0,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/15767ab5-64a9-4890-b782-8c82ae0958ae"
+    }
+   ]
   }
  },
  "11480193": {
@@ -689,6 +1023,9 @@
    "evidence": "Fibre build and installation priced under fixed framework contracts: repeat work, but project by project.",
    "source": "Rapid Response accounts (filed Jul 2026), strategic report",
    "infra_confidence": "Medium"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "03912906": {
@@ -750,6 +1087,9 @@
    "evidence": "Single Ministry of Defence PFI contract to finance, operate and maintain a communications link, in year 22, ending 2033. PFI payments are normally indexed; not confirmed in these accounts.",
    "source": "Alert accounts (filed Nov 2026)",
    "infra_confidence": "Medium"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "10902222": {
@@ -807,6 +1147,9 @@
    "evidence": "Subsidiary MRTC makes and rents out radio equipment; rental repeats, no split given.",
    "source": "Badger Group accounts (filed Oct 2025), strategic report",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "07800863": {
@@ -863,6 +1206,9 @@
    "evidence": "Not read yet: business-type default",
    "source": "Business type (config/business_type.csv or sector default)",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "01708481": {
@@ -913,6 +1259,43 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 3,
+   "confirmed": 2,
+   "frameworks": 0,
+   "sole_value": 73397.01999999999,
+   "latest": "2026-03-30",
+   "buyers": "UK Hydrographic Office",
+   "list": [
+    {
+     "date": "2026-03-30",
+     "buyer": "UK Hydrographic Office",
+     "title": "Geocable Database",
+     "value": 92400.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-067850"
+    },
+    {
+     "date": "2022-12-20",
+     "buyer": "UK Hydrographic Office",
+     "title": "GeoCable Data Sets Batch 2 (2023-25)",
+     "value": 50771.02,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/b964ce8b-cc79-4f70-930e-fc936f801f69"
+    },
+    {
+     "date": "2022-04-06",
+     "buyer": "UK Hydrographic Office",
+     "title": "Geocable Database",
+     "value": 22626.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/53061a07-ac11-41dd-9840-26ef34c64d37"
+    }
+   ]
   }
  },
  "07306352": {
@@ -961,6 +1344,9 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "14786486": {
@@ -1010,58 +1396,13 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
-  }
- },
- "14849638": {
-  "rank": 19,
-  "confidence": "High",
-  "confidence_reasons": "two years read; recurring revenue estimated",
-  "why": [
-   "Squarely inside the investment case",
-   "Sales up 98% last year",
-   "A type of business that usually earns repeat revenue (estimated)"
-  ],
-  "checks": [
-   "Sales up 98% in one year: check how much came from acquisitions or one-off contracts",
-   "Repeat revenue is estimated from the type of business: get the contract mix, customer concentration and renewal rates"
-  ],
-  "history": [
-   {
-    "year": 2024,
-    "sales": 6517910.0,
-    "margin": null,
-    "basis": "Profit before tax"
-   },
-   {
-    "year": 2025,
-    "sales": 12913201.0,
-    "margin": 0.048665934960665444,
-    "basis": "Operating profit"
-   }
-  ],
-  "ebitda": 2116915.0,
-  "interest_cover": null,
-  "revenue_mix": null,
-  "revenue_mix_source": null,
-  "capex_share": null,
-  "infra_test": {
-   "revenue_type": "mixed",
-   "revenue_type_basis": "inferred",
-   "contract_length": "unknown",
-   "contract_length_basis": "inferred",
-   "inflation_linkage": "unknown",
-   "inflation_basis": "inferred",
-   "infra_tier": "core-plus",
-   "tier_reason": null,
-   "barriers_to_entry": null,
-   "essential_service": null,
-   "evidence": "New to the ranking: business-type default until read",
-   "source": "Business type",
-   "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "04014628": {
-  "rank": 20,
+  "rank": 19,
   "confidence": "Medium",
   "confidence_reasons": "figures checked against the filing; missing net assets; two years read; recurring revenue estimated",
   "why": [
@@ -1107,10 +1448,13 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "03591105": {
-  "rank": 21,
+  "rank": 20,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing; recurring revenue estimated",
   "why": [
@@ -1168,10 +1512,29 @@
    "evidence": "High-voltage power for data centres, grid reinforcement and renewables, and digital network installation; the accounts tie results to the timing of major customer programmes (project work).",
    "source": "JSM Group accounts FY Dec 2025 (filed Oct 2026), strategic report",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 1,
+   "confirmed": 1,
+   "frameworks": 0,
+   "sole_value": null,
+   "latest": "2026-12-11",
+   "buyers": "AFFINITY WATER LIMITED",
+   "list": [
+    {
+     "date": "2026-12-11",
+     "buyer": "AFFINITY WATER LIMITED",
+     "title": "UVDB Powered by Achilles QUDM for Goods, Works and Services",
+     "value": null,
+     "shared": true,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-04e7a8"
+    }
+   ]
   }
  },
  "05759363": {
-  "rank": 22,
+  "rank": 21,
   "confidence": "Low",
   "confidence_reasons": "figures read by OCR, not yet checked; two years read; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -1217,10 +1580,13 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "04729738": {
-  "rank": 23,
+  "rank": 22,
   "confidence": "Medium",
   "confidence_reasons": "figures checked against the filing; EBITDA estimated (no D&A found); two years read; recurring revenue estimated",
   "why": [
@@ -1266,10 +1632,13 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "NI612801": {
-  "rank": 24,
+  "rank": 23,
   "confidence": "Medium",
   "confidence_reasons": "figures checked against the filing; two years read; only adjacent to the thesis",
   "why": [
@@ -1317,10 +1686,13 @@
    "evidence": "Project-by-project work with price risk on projects.",
    "source": "OCU Nettworx accounts (filed Dec 2024), strategic report",
    "infra_confidence": "Medium"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "05556360": {
-  "rank": 25,
+  "rank": 24,
   "confidence": "High",
   "confidence_reasons": "only adjacent to the thesis",
   "why": [
@@ -1373,10 +1745,47 @@
    "evidence": "Groundworks \u00a311.8m of \u00a313.5m (project work); machine hire \u00a31.6m.",
    "source": "Taylor Plant accounts (filed Nov 2026), turnover note",
    "infra_confidence": "Medium"
+  },
+  "contracts": {
+   "awards": 3,
+   "confirmed": 3,
+   "frameworks": 1,
+   "sole_value": 125621.0,
+   "latest": "2026-12-18",
+   "buyers": "AFFINITY WATER LIMITED; NATIONAL GRID UK LIMITED; WESTFIELD PARISH COUNCIL",
+   "list": [
+    {
+     "date": "2026-12-18",
+     "buyer": "AFFINITY WATER LIMITED",
+     "title": "UVDB Powered by Achilles QUDM for Goods, Works and Services",
+     "value": null,
+     "shared": true,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-04e7a8"
+    },
+    {
+     "date": "2026-11-06",
+     "buyer": "NATIONAL GRID UK LIMITED",
+     "title": "Specialised Civils",
+     "value": null,
+     "shared": true,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-02874d"
+    },
+    {
+     "date": "2025-02-13",
+     "buyer": "WESTFIELD PARISH COUNCIL",
+     "title": "Improvements to Paths at Waterside Valley",
+     "value": 125621.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/3d91f448-0a29-40b3-9034-a1924466f6e1"
+    }
+   ]
   }
  },
  "04186486": {
-  "rank": 26,
+  "rank": 25,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing; recurring revenue estimated",
   "why": [
@@ -1436,10 +1845,13 @@
    "evidence": "Not read yet: business-type default",
    "source": "Business type (config/business_type.csv or sector default)",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "03752620": {
-  "rank": 27,
+  "rank": 26,
   "confidence": "Medium",
   "confidence_reasons": "figures checked against the filing; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -1499,10 +1911,47 @@
    "evidence": "Not read yet: business-type default",
    "source": "Ofcom statement on inflation-linked price rises (Jul 2024, in force 17 Jan 2025)",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 3,
+   "confirmed": 2,
+   "frameworks": 1,
+   "sole_value": 2570400.0,
+   "latest": "2026-07-24",
+   "buyers": "Government Commercial Agency; THIRTEEN HOUSING GROUP LIMITED; Hertfordshire County Council",
+   "list": [
+    {
+     "date": "2026-07-24",
+     "buyer": "Government Commercial Agency",
+     "title": "G Cloud 15",
+     "value": 14000000000.0,
+     "shared": true,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-0504a3"
+    },
+    {
+     "date": "2024-01-16",
+     "buyer": "THIRTEEN HOUSING GROUP LIMITED",
+     "title": "0300 Number - 23 - 25",
+     "value": 50400.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/f3178853-6f99-4f3f-9ac5-1d1b95cd6eed"
+    },
+    {
+     "date": "2024-01-05",
+     "buyer": "Hertfordshire County Council",
+     "title": "HCC - Provision of Mobile Voice and Data Services",
+     "value": 2520000.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/7c20dc86-fc14-44d0-8977-7aa656e576f0"
+    }
+   ]
   }
  },
  "02386327": {
-  "rank": 28,
+  "rank": 27,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing; missing cash",
   "why": [
@@ -1561,10 +2010,47 @@
    "evidence": "Wholesale fibre, managed services and radio connectivity, with rental income from mobile operators; low churn.",
    "source": "National Grid Telecoms accounts (filed Nov 2026), strategic report",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 3,
+   "confirmed": 0,
+   "frameworks": 0,
+   "sole_value": 43811.56,
+   "latest": "2025-09-24",
+   "buyers": "University of Plymouth; UNIVERSITY OF PLYMOUTH",
+   "list": [
+    {
+     "date": "2025-09-24",
+     "buyer": "University of Plymouth",
+     "title": "IT Services",
+     "value": null,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-05a09f"
+    },
+    {
+     "date": "2025-08-07",
+     "buyer": "University of Plymouth",
+     "title": "IT Services",
+     "value": null,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-05837a"
+    },
+    {
+     "date": "2024-10-17",
+     "buyer": "UNIVERSITY OF PLYMOUTH",
+     "title": "IT Services",
+     "value": 43811.56,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/8bf040ce-d06d-4f7e-bbe2-2770df97f744"
+    }
+   ]
   }
  },
  "09317188": {
-  "rank": 29,
+  "rank": 28,
   "confidence": "High",
   "confidence_reasons": "only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -1623,10 +2109,13 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "03271981": {
-  "rank": 30,
+  "rank": 29,
   "confidence": "Low",
   "confidence_reasons": "figures read by OCR, not yet checked; two years read; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -1672,10 +2161,38 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 2,
+   "confirmed": 1,
+   "frameworks": 0,
+   "sole_value": null,
+   "latest": "2025-04-09",
+   "buyers": "AFFINITY WATER LIMITED; Department for Business, Energy & Industrial Strategy",
+   "list": [
+    {
+     "date": "2025-04-09",
+     "buyer": "AFFINITY WATER LIMITED",
+     "title": "UVDB Powered by Achilles QUDM for Goods, Works and Services",
+     "value": null,
+     "shared": true,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-04e7a8"
+    },
+    {
+     "date": "2022-09-15",
+     "buyer": "Department for Business, Energy & Industrial Strategy",
+     "title": "SBRI - Automatic Asset Registration Programme: Phase 1 projects",
+     "value": 433449.58,
+     "shared": true,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/f2a26cc7-a979-4d31-befa-61afdbd07707"
+    }
+   ]
   }
  },
  "NI624500": {
-  "rank": 31,
+  "rank": 30,
   "confidence": "Medium",
   "confidence_reasons": "figures checked against the filing; two years read; only adjacent to the thesis",
   "why": [
@@ -1722,10 +2239,47 @@
    "evidence": "Not read yet: business-type default",
    "source": "Ofcom statement on inflation-linked price rises (Jul 2024, in force 17 Jan 2025)",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 3,
+   "confirmed": 4,
+   "frameworks": 2,
+   "sole_value": null,
+   "latest": "2026-10-02",
+   "buyers": "PLATFORM HOUSING LIMITED; Government Commercial Agency; Crown Commercial Service",
+   "list": [
+    {
+     "date": "2026-10-02",
+     "buyer": "Government Commercial Agency",
+     "title": "Mobile Voice and Data Services 2",
+     "value": 300000000.0,
+     "shared": true,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-04fc61"
+    },
+    {
+     "date": "2026-07-22",
+     "buyer": "Crown Commercial Service",
+     "title": "Technology Services 4",
+     "value": 480000000.0,
+     "shared": true,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-04eac3"
+    },
+    {
+     "date": "2026-03-11",
+     "buyer": "PLATFORM HOUSING LIMITED",
+     "title": "Mobile Telephony Connections",
+     "value": null,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-060fd4"
+    }
+   ]
   }
  },
  "04536010": {
-  "rank": 32,
+  "rank": 31,
   "confidence": "Low",
   "confidence_reasons": "figures read by OCR, not yet checked; missing net assets; two years read; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -1771,10 +2325,38 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 2,
+   "confirmed": 1,
+   "frameworks": 0,
+   "sole_value": 350159.0,
+   "latest": "2026-11-24",
+   "buyers": "Crown Commercial Service; TRANSPORT UK EAST MIDLANDS LIMITED",
+   "list": [
+    {
+     "date": "2026-11-24",
+     "buyer": "Crown Commercial Service",
+     "title": "Space Technology Solutions",
+     "value": null,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-0510f8"
+    },
+    {
+     "date": "2026-05-12",
+     "buyer": "TRANSPORT UK EAST MIDLANDS LIMITED",
+     "title": "On Board Wi-Fi and Associated Support Services",
+     "value": 350159.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-0688f5"
+    }
+   ]
   }
  },
  "08414530": {
-  "rank": 33,
+  "rank": 32,
   "confidence": "High",
   "confidence_reasons": "two years read; only adjacent to the thesis",
   "why": [
@@ -1820,10 +2402,13 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "03592271": {
-  "rank": 34,
+  "rank": 33,
   "confidence": "Medium",
   "confidence_reasons": "figures checked against the filing; missing cash, net assets; only adjacent to the thesis",
   "why": [
@@ -1888,10 +2473,13 @@
    "evidence": "Fixed and mobile services billed as line rental and call charges.",
    "source": "TML accounts (filed Dec 2024); Ofcom statement on inflation-linked price rises (Jul 2024, in force 17 Jan 2025)",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "10779280": {
-  "rank": 35,
+  "rank": 34,
   "confidence": "Medium",
   "confidence_reasons": "figures checked against the filing; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -1943,10 +2531,65 @@
    "evidence": "Not read yet: business-type default",
    "source": "Business type (config/business_type.csv or sector default)",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 14,
+   "confirmed": 6,
+   "frameworks": 2,
+   "sole_value": 22135480.9,
+   "latest": "2026-02-04",
+   "buyers": "Procurement for Housing; Department for Education; Sefton Council",
+   "list": [
+    {
+     "date": "2026-02-04",
+     "buyer": "Procurement for Housing",
+     "title": "Telecoms Network and Infrastructure Framework",
+     "value": 10000000.0,
+     "shared": true,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-051536"
+    },
+    {
+     "date": "2026-01-08",
+     "buyer": "Sefton Council",
+     "title": "Mobile Telecommunication Provision",
+     "value": 296744.4,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/1f848887-2f36-4baf-98db-2ca8c551a770"
+    },
+    {
+     "date": "2025-10-31",
+     "buyer": "ScotRail Trains Limited",
+     "title": "SDWAN Network Connectivity",
+     "value": 8100000.0,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-041aed"
+    },
+    {
+     "date": "2023-06-01",
+     "buyer": "Yorkshire and the Humber Procurement",
+     "title": "SHYP Wide Area Network",
+     "value": 6350365.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/bba8a91b-55fe-4a03-a203-b4ef4252d6cc"
+    },
+    {
+     "date": "2022-10-25",
+     "buyer": "Norfolk County Council",
+     "title": "Invitation to Participate in a Further Competition to Provide Network Services",
+     "value": 3000000.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/c883d7b8-4691-4b9c-bb39-6eb47b5f20b3"
+    }
+   ]
   }
  },
  "03193093": {
-  "rank": 36,
+  "rank": 35,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing; only adjacent to the thesis",
   "why": [
@@ -2004,10 +2647,65 @@
    "evidence": "The accounts describe medium to long-term contracts, with revenue recognised by stage of completion: long contracts, but work is ordered under them.",
    "source": "Ferns accounts (filed Feb 2026), strategic report",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 16,
+   "confirmed": 8,
+   "frameworks": 9,
+   "sole_value": 5594322.38,
+   "latest": "2026-12-04",
+   "buyers": "Kent County Council; Wiltshire Council; KENT COUNTY COUNCIL",
+   "list": [
+    {
+     "date": "2026-12-04",
+     "buyer": "AFFINITY WATER LIMITED",
+     "title": "UVDB Powered by Achilles QUDM for Goods, Works and Services",
+     "value": null,
+     "shared": true,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-04e7a8"
+    },
+    {
+     "date": "2026-09-14",
+     "buyer": "Wiltshire Council",
+     "title": "HE2395_Wiltshire Council Specialist Highway Works Framework",
+     "value": 384000.0,
+     "shared": true,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-0604cb"
+    },
+    {
+     "date": "2026-04-30",
+     "buyer": "Kent County Council",
+     "title": "Emergency Tree Works",
+     "value": 5000000.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-05cd31"
+    },
+    {
+     "date": "2025-07-09",
+     "buyer": "South Gloucestershire Council",
+     "title": "Framework for the Provision of Civil Engineering Labour",
+     "value": 30000000.0,
+     "shared": true,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/4f50c5f2-c57a-4b7d-912a-ed5a78b5e5ea"
+    },
+    {
+     "date": "2025-02-26",
+     "buyer": "Kent County Council",
+     "title": "SC22331 - Drainage Works Framework",
+     "value": null,
+     "shared": true,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-03a4f3"
+    }
+   ]
   }
  },
  "05448638": {
-  "rank": 37,
+  "rank": 36,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing; only adjacent to the thesis",
   "why": [
@@ -2065,10 +2763,65 @@
    "evidence": "Contracted recurring base; managed services paid in advance.",
    "source": "4net accounts (filed Apr 2025), strategic report",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 48,
+   "confirmed": 23,
+   "frameworks": 6,
+   "sole_value": 45400987.06,
+   "latest": "2026-12-02",
+   "buyers": "YPO; NHS Shared Business Services; British Transport Police",
+   "list": [
+    {
+     "date": "2026-12-02",
+     "buyer": "MCA - Maritime and Coastguard Agency",
+     "title": "Antenna Telephony Platform",
+     "value": 763098.0,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/11c1c5f9-e127-42cc-bf2d-3d3adf676976"
+    },
+    {
+     "date": "2026-09-29",
+     "buyer": "The Police, Fire and Crime Commissioner for Northamptonshire",
+     "title": "The provision of FCR Transformation technology",
+     "value": 5360389.23,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-067739"
+    },
+    {
+     "date": "2026-07-29",
+     "buyer": "BANK OF ENGLAND",
+     "title": "Telephony Managed Services",
+     "value": 4743000.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/281b8abf-d5e8-4a50-b929-bb152b5dd62d"
+    },
+    {
+     "date": "2026-07-24",
+     "buyer": "Government Commercial Agency",
+     "title": "G Cloud 15",
+     "value": 14000000000.0,
+     "shared": true,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-0504a3"
+    },
+    {
+     "date": "2026-06-12",
+     "buyer": "Bishop Burton College",
+     "title": "Wireless Access Point Replacement",
+     "value": null,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-0670a9"
+    }
+   ]
   }
  },
  "03830643": {
-  "rank": 38,
+  "rank": 37,
   "confidence": "Low",
   "confidence_reasons": "figures read by OCR, not yet checked; missing cash; two years read; recurring revenue estimated",
   "why": [
@@ -2114,10 +2867,65 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 16,
+   "confirmed": 20,
+   "frameworks": 1,
+   "sole_value": 10443007.0,
+   "latest": "2025-11-20",
+   "buyers": "BANK OF ENGLAND",
+   "list": [
+    {
+     "date": "2025-11-20",
+     "buyer": "BANK OF ENGLAND",
+     "title": "Technology services",
+     "value": 27390.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/0de5b58f-ca39-47df-93ff-31678d5aa461"
+    },
+    {
+     "date": "2025-10-09",
+     "buyer": "BANK OF ENGLAND",
+     "title": "Technology Support Services Framework (TSSF)",
+     "value": 101340284.0,
+     "shared": true,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-03e48d"
+    },
+    {
+     "date": "2025-10-02",
+     "buyer": "BANK OF ENGLAND",
+     "title": "Technology services",
+     "value": 321960.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/49f45f6d-fba2-4201-97e5-9d6e3170c645"
+    },
+    {
+     "date": "2025-08-28",
+     "buyer": "BANK OF ENGLAND",
+     "title": "Technology services",
+     "value": 1984210.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/aeba67eb-c6b7-472c-8a7d-904dd1d07e85"
+    },
+    {
+     "date": "2025-07-09",
+     "buyer": "BANK OF ENGLAND",
+     "title": "Professional technology services",
+     "value": 880590.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/e20a949b-52c5-4552-acf2-1fe649470f1e"
+    }
+   ]
   }
  },
  "03913408": {
-  "rank": 39,
+  "rank": 38,
   "confidence": "Low",
   "confidence_reasons": "figures read by OCR, not yet checked; two years read; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -2162,10 +2970,13 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "03513467": {
-  "rank": 40,
+  "rank": 39,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing; only adjacent to the thesis",
   "why": [
@@ -2224,10 +3035,13 @@
    "evidence": "Business phone systems and fixed lines, plus fibre cabling and installation.",
    "source": "5G Communications accounts (filed Jun 2026); Ofcom statement on inflation-linked price rises (Jul 2024, in force 17 Jan 2025)",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "05992614": {
-  "rank": 41,
+  "rank": 40,
   "confidence": "Low",
   "confidence_reasons": "figures read by OCR, not yet checked; missing cash; two years read; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -2272,10 +3086,13 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "06457839": {
-  "rank": 42,
+  "rank": 41,
   "confidence": "High",
   "confidence_reasons": "two years read; recurring revenue estimated",
   "why": [
@@ -2319,10 +3136,13 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "12520403": {
-  "rank": 43,
+  "rank": 42,
   "confidence": "Medium",
   "confidence_reasons": "figures checked against the filing; missing cash; only adjacent to the thesis",
   "why": [
@@ -2376,10 +3196,13 @@
    "evidence": "Recurring revenue 90% of sales, low churn.",
    "source": "Opus Tech accounts (filed Feb 2026), strategic report",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "09956206": {
-  "rank": 44,
+  "rank": 43,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing; only adjacent to the thesis",
   "why": [
@@ -2432,10 +3255,13 @@
    "evidence": "Groundworks and cabling for telecoms; directors say telecoms funding has been reduced.",
    "source": "Heneghan accounts (filed Nov 2025), strategic report",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "04031272": {
-  "rank": 45,
+  "rank": 44,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing; only adjacent to the thesis",
   "why": [
@@ -2492,10 +3318,65 @@
    "evidence": "About 86% of revenue recurring (business mobile and fixed).",
    "source": "Onecom accounts (filed Dec 2025); Ofcom statement on inflation-linked price rises (Jul 2024, in force 17 Jan 2025)",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 10,
+   "confirmed": 9,
+   "frameworks": 0,
+   "sole_value": 5959377.13,
+   "latest": "2026-12-21",
+   "buyers": "Kent County Council trading as Procurement Services; HEART ACADEMIES TRUST; GOVERNMENT COMMERCIAL AGENCY",
+   "list": [
+    {
+     "date": "2026-12-21",
+     "buyer": "Kent County Council trading as Procurement Services",
+     "title": "Communications Solution and Telephony Services",
+     "value": 20000000.0,
+     "shared": true,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-065a6d"
+    },
+    {
+     "date": "2026-12-15",
+     "buyer": "HEART ACADEMIES TRUST",
+     "title": "Cloud Telephony System",
+     "value": 215682.13,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/8e969d9e-b1b6-46f2-9998-2921df977040"
+    },
+    {
+     "date": "2026-10-26",
+     "buyer": "GOVERNMENT COMMERCIAL AGENCY",
+     "title": "Provision of Cloud Based Telephony",
+     "value": 1000000.0,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/e3d341e8-4531-4c01-ab69-bf2005b0116f"
+    },
+    {
+     "date": "2026-08-07",
+     "buyer": "Malvern Hills District Council",
+     "title": "Malvern Theatres Server Procurement",
+     "value": 53111.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06df47"
+    },
+    {
+     "date": "2026-07-07",
+     "buyer": "Independent Parliamentry Standards Authority",
+     "title": "Provision of Broadband Services for MPs",
+     "value": 2580000.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06c57a"
+    }
+   ]
   }
  },
  "07974624": {
-  "rank": 46,
+  "rank": 45,
   "confidence": "Medium",
   "confidence_reasons": "figures checked against the filing; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -2553,10 +3434,29 @@
    "evidence": "Not read yet: business-type default",
    "source": "Business type (config/business_type.csv or sector default)",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 1,
+   "confirmed": 1,
+   "frameworks": 0,
+   "sole_value": 350000.0,
+   "latest": "2023-08-02",
+   "buyers": "Broadacres",
+   "list": [
+    {
+     "date": "2023-08-02",
+     "buyer": "Broadacres",
+     "title": "Mobile Contract Tender - 2023",
+     "value": 350000.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/c2334782-a7c2-43e4-b282-3e59104ab056"
+    }
+   ]
   }
  },
  "03425054": {
-  "rank": 47,
+  "rank": 46,
   "confidence": "Medium",
   "confidence_reasons": "figures checked against the filing; two years read; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -2603,10 +3503,13 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "SC345442": {
-  "rank": 48,
+  "rank": 47,
   "confidence": "High",
   "confidence_reasons": "two years read; recurring revenue estimated",
   "why": [
@@ -2652,10 +3555,38 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 2,
+   "confirmed": 6,
+   "frameworks": 1,
+   "sole_value": null,
+   "latest": "2026-12-18",
+   "buyers": "Crown Commercial Service; AFFINITY WATER LIMITED",
+   "list": [
+    {
+     "date": "2026-12-18",
+     "buyer": "AFFINITY WATER LIMITED",
+     "title": "UVDB Powered by Achilles QUDM for Goods, Works and Services",
+     "value": null,
+     "shared": true,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-04e7a8"
+    },
+    {
+     "date": "2026-07-22",
+     "buyer": "Crown Commercial Service",
+     "title": "Technology Services 4",
+     "value": 960000000.0,
+     "shared": true,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-04eac3"
+    }
+   ]
   }
  },
  "02150618": {
-  "rank": 49,
+  "rank": 48,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing; recurring revenue estimated",
   "why": [
@@ -2717,10 +3648,65 @@
    "evidence": "Regulated by Ofcom as the network owner in the Hull area, plus retail and enterprise services elsewhere.",
    "source": "KCOM accounts (filed Oct 2024), principal risks",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 54,
+   "confirmed": 39,
+   "frameworks": 1,
+   "sole_value": 14651034.96,
+   "latest": "2026-11-20",
+   "buyers": "HULL UNIVERSITY TEACHING HOSPITALS NHS TRUST; YPO; East Riding of Yorkshire Council",
+   "list": [
+    {
+     "date": "2026-11-20",
+     "buyer": "Humberside Fire and Rescue Service",
+     "title": "GB-Hull: WAN, Firewall, Internet and Co-Location Services",
+     "value": 2021167.0,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/85b15538-cfb2-4dcc-966a-e465832410cf"
+    },
+    {
+     "date": "2026-10-15",
+     "buyer": "East Riding of Yorkshire Council",
+     "title": "Wide Area Network (WAN) Connectivity",
+     "value": 785000.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-05d5d0"
+    },
+    {
+     "date": "2026-08-10",
+     "buyer": "Home Office",
+     "title": "King George Dock Internet Services",
+     "value": 22546.23,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06df9c"
+    },
+    {
+     "date": "2026-08-06",
+     "buyer": "Bristol City Council",
+     "title": "Social Care and Education Placement",
+     "value": null,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06de31"
+    },
+    {
+     "date": "2026-05-26",
+     "buyer": "HULL UNIVERSITY TEACHING HOSPITALS NHS TRUST",
+     "title": "Group Network Services",
+     "value": 3000000.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/ad019775-9b9c-483a-84d7-7983f7bfd787"
+    }
+   ]
   }
  },
  "NI034635": {
-  "rank": 50,
+  "rank": 49,
   "confidence": "Low",
   "confidence_reasons": "figures read by OCR, not yet checked; two years read; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -2767,10 +3753,38 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 2,
+   "confirmed": 2,
+   "frameworks": 0,
+   "sole_value": 2032517.0,
+   "latest": "2026-10-26",
+   "buyers": "NATIONAL GRID UK LIMITED; PUBLIC POWER SOLUTIONS LIMITED",
+   "list": [
+    {
+     "date": "2026-10-26",
+     "buyer": "NATIONAL GRID UK LIMITED",
+     "title": "Major Projects QUDM",
+     "value": null,
+     "shared": true,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06b11f"
+    },
+    {
+     "date": "2023-01-25",
+     "buyer": "PUBLIC POWER SOLUTIONS LIMITED",
+     "title": "Brindley 12MW Battery Energy Storage System",
+     "value": 2032517.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/249c005f-c1c6-4996-addd-99d7686d90f8"
+    }
+   ]
   }
  },
  "03223673": {
-  "rank": 51,
+  "rank": 50,
   "confidence": "High",
   "confidence_reasons": "",
   "why": [
@@ -2829,10 +3843,65 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 5,
+   "confirmed": 0,
+   "frameworks": 0,
+   "sole_value": 7230934.0,
+   "latest": "2024-10-31",
+   "buyers": "Teignbridge District Council; The North Yorkshire Council; New Forest District Council",
+   "list": [
+    {
+     "date": "2024-10-31",
+     "buyer": "The North Yorkshire Council",
+     "title": "North East Regional Coastal Monitoring Bathymetric Surveys 2024",
+     "value": 221934.0,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/9b6f356d-c95e-4bb6-87b5-a3b5783d9eea"
+    },
+    {
+     "date": "2024-05-01",
+     "buyer": "Teignbridge District Council",
+     "title": "MBSW09 - Bideford Bay",
+     "value": 279500.0,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-04567e"
+    },
+    {
+     "date": "2024-04-30",
+     "buyer": "Teignbridge District Council",
+     "title": "MBSW09 - Bideford Bay",
+     "value": 279500.0,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/ac668ede-6c71-4e5e-b42b-20779d6e6033"
+    },
+    {
+     "date": "2024-03-22",
+     "buyer": "New Forest District Council",
+     "title": "Mini-Competition for the provision of Swath Bathymetry Services to the Southeast Regional Coastal Monitoring Programme",
+     "value": 450000.0,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-044b9c"
+    },
+    {
+     "date": "2023-07-10",
+     "buyer": "MCA - Maritime and Coastguard Agency",
+     "title": "Hydrographic Survey Services Lot 2 - Medium Water",
+     "value": 6000000.0,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/5cf3b290-34a0-45a3-b7f0-304efcc7da50"
+    }
+   ]
   }
  },
  "12311887": {
-  "rank": 52,
+  "rank": 51,
   "confidence": "Low",
   "confidence_reasons": "figures read from the accounts text, not yet checked; EBITDA estimated (no D&A found); two years read; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -2879,10 +3948,13 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "06797181": {
-  "rank": 53,
+  "rank": 52,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing; only adjacent to the thesis",
   "why": [
@@ -2939,10 +4011,13 @@
    "evidence": "Most revenue contractual and recurring.",
    "source": "Bistech accounts (filed Jan 2025), strategic report",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "06391276": {
-  "rank": 54,
+  "rank": 53,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing",
   "why": [
@@ -3002,10 +4077,13 @@
    "evidence": "One class of business: installation and maintenance of fibre-optic cables.",
    "source": "Centercomms accounts (filed Mar 2025), turnover note",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "04210561": {
-  "rank": 55,
+  "rank": 54,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing; only adjacent to the thesis",
   "why": [
@@ -3065,10 +4143,65 @@
    "evidence": "Recurring revenue \u00a334.8m, 88% of \u00a339.7m.",
    "source": "IP Integration accounts (filed Jun 2026), strategic report",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 5,
+   "confirmed": 1,
+   "frameworks": 1,
+   "sole_value": 2247741.85,
+   "latest": "2026-12-08",
+   "buyers": "United Lincolnshire Teaching Hospitals NHS Trust; MONEY AND PENSIONS SERVICE; Government Commercial Agency",
+   "list": [
+    {
+     "date": "2026-12-08",
+     "buyer": "MONEY AND PENSIONS SERVICE",
+     "title": "Genesys Cloud WFM Support",
+     "value": 25000.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07cd9e"
+    },
+    {
+     "date": "2026-07-24",
+     "buyer": "Government Commercial Agency",
+     "title": "G Cloud 15",
+     "value": 14000000000.0,
+     "shared": true,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-0504a3"
+    },
+    {
+     "date": "2026-03-31",
+     "buyer": "United Lincolnshire Teaching Hospitals NHS Trust",
+     "title": "Fixed Telephone Solution - Maintenance, Support SIP and Network charges",
+     "value": 1719482.0,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/569bbd94-94e2-45e4-889a-ff4948a08a5f"
+    },
+    {
+     "date": "2025-11-07",
+     "buyer": "United Lincolnshire Teaching Hospitals NHS Trust",
+     "title": "Telephone Platform Upgrade",
+     "value": 64816.85,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/f6ed6ad3-5e66-42d4-82d0-f2580c16ff52"
+    },
+    {
+     "date": "2025-05-01",
+     "buyer": "United Lincolnshire Teaching Hospitals NHS Trust",
+     "title": "Fixed Telephone Solution - Licencing, Maintenance and Support",
+     "value": 438443.0,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/b660378f-bb79-4bb5-bc79-c2b1517718b7"
+    }
+   ]
   }
  },
  "05954905": {
-  "rank": 56,
+  "rank": 55,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing; only adjacent to the thesis",
   "why": [
@@ -3125,10 +4258,13 @@
    "evidence": "Recurring revenue 70% of sales.",
    "source": "Natilik accounts (filed Dec 2024), strategic report",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "12421328": {
-  "rank": 57,
+  "rank": 56,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing",
   "why": [
@@ -3179,10 +4315,38 @@
    "evidence": "Wired network installation plus hardware and professional services; some multi-year revenue.",
    "source": "Nets International accounts (filed Apr 2025), strategic report",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 2,
+   "confirmed": 1,
+   "frameworks": 0,
+   "sole_value": 1784864.83,
+   "latest": "2026-11-30",
+   "buyers": "KEYSTONE ACADEMY TRUST; Bradford Teaching Hospitals NHS Foundation Trust",
+   "list": [
+    {
+     "date": "2026-11-30",
+     "buyer": "KEYSTONE ACADEMY TRUST",
+     "title": "Keystone Academy Trust - ICT Managed Service",
+     "value": 1750000.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-065b92"
+    },
+    {
+     "date": "2024-07-02",
+     "buyer": "Bradford Teaching Hospitals NHS Foundation Trust",
+     "title": "BTHE2384 - Theatre Networking Project",
+     "value": 34864.83,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/a1578201-bf9a-4edb-91d3-df1a47b4d3b2"
+    }
+   ]
   }
  },
  "03368473": {
-  "rank": 58,
+  "rank": 57,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing; two years read; recurring revenue estimated",
   "why": [
@@ -3228,10 +4392,13 @@
    "evidence": "Not read yet: business-type default",
    "source": "Business type (config/business_type.csv or sector default)",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "04544886": {
-  "rank": 59,
+  "rank": 58,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing; only adjacent to the thesis",
   "why": [
@@ -3284,10 +4451,65 @@
    "evidence": "Large projects won through long-term framework agreements.",
    "source": "Radiocoms accounts (filed Feb 2026), strategic report",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 85,
+   "confirmed": 48,
+   "frameworks": 6,
+   "sole_value": 129952472.86999999,
+   "latest": "2026-12-15",
+   "buyers": "MINISTRY OF DEFENCE; FCDO Services; Ministry of Defence",
+   "list": [
+    {
+     "date": "2026-12-15",
+     "buyer": "AFFINITY WATER LIMITED",
+     "title": "UVDB Powered by Achilles QUDM for Goods, Works and Services",
+     "value": null,
+     "shared": true,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-04e7a8"
+    },
+    {
+     "date": "2026-10-28",
+     "buyer": "London Borough of Croydon",
+     "title": "Parking Enforcement Body Worn Video Cameras with GPS Tracking and Emergency Alarm",
+     "value": 57282.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06bdd4"
+    },
+    {
+     "date": "2026-10-07",
+     "buyer": "MINISTRY OF DEFENCE",
+     "title": "Tactical Hearing Protection System Specialist User (THPS SU) Attrition Stock",
+     "value": 15625676.07,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/9c49a0f6-8207-4d1e-a3b8-3ce1211a447e"
+    },
+    {
+     "date": "2026-09-30",
+     "buyer": "West Sussex County Council",
+     "title": "For the provision of Network Services (Radio equipment)",
+     "value": 424572.12,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/d39acf7f-e650-4d5c-91ea-0422d4a21dd2"
+    },
+    {
+     "date": "2026-08-25",
+     "buyer": "Security Industry Authority",
+     "title": "Provision of Interview Recording/Body Worn Video Devices",
+     "value": 47342.4,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/540b3fc4-cdf6-4f4d-a509-2247408c597d"
+    }
+   ]
   }
  },
  "04170863": {
-  "rank": 60,
+  "rank": 59,
   "confidence": "Low",
   "confidence_reasons": "figures read by OCR, not yet checked; two years read; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -3331,10 +4553,29 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 1,
+   "confirmed": 1,
+   "frameworks": 0,
+   "sole_value": 108328.0,
+   "latest": "2024-05-24",
+   "buyers": "Broadacres Housing Association",
+   "list": [
+    {
+     "date": "2024-05-24",
+     "buyer": "Broadacres Housing Association",
+     "title": "Broadacres WAN Renewal Project",
+     "value": 108328.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/c59f2612-109d-4187-8416-155f57f924c0"
+    }
+   ]
   }
  },
  "10174559": {
-  "rank": 61,
+  "rank": 60,
   "confidence": "High",
   "confidence_reasons": "",
   "why": [
@@ -3386,10 +4627,13 @@
    "evidence": "Installations \u00a321.7m and civils \u00a32.5m: all project work.",
    "source": "Nano Fibre accounts (filed Oct 2026), turnover note",
    "infra_confidence": "Medium"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "09585068": {
-  "rank": 62,
+  "rank": 61,
   "confidence": "Medium",
   "confidence_reasons": "figures checked against the filing; two years read; only adjacent to the thesis",
   "why": [
@@ -3436,10 +4680,38 @@
    "evidence": "Mission-critical services with recurring revenue; mix moving towards hardware and cloud resale.",
    "source": "Croft accounts (filed Mar 2026), strategic report",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 2,
+   "confirmed": 0,
+   "frameworks": 0,
+   "sole_value": 375514.0,
+   "latest": "2025-10-08",
+   "buyers": "West Hertfordshire Teaching Hospital NHS Trust; University Of Bedfordshire",
+   "list": [
+    {
+     "date": "2025-10-08",
+     "buyer": "West Hertfordshire Teaching Hospital NHS Trust",
+     "title": "WHHT - Telephony Refresh Project",
+     "value": 196000.0,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/66f517f1-fb1d-4b9e-bf6b-9f6d6cc829ad"
+    },
+    {
+     "date": "2022-09-07",
+     "buyer": "University Of Bedfordshire",
+     "title": "Unify Openscape Enterprise Maintenance 3 Year 24/7 *4 hour response contract",
+     "value": 179514.0,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/7a223170-d46c-45db-9564-3d0c95288f1c"
+    }
+   ]
   }
  },
  "03879526": {
-  "rank": 63,
+  "rank": 62,
   "confidence": "Low",
   "confidence_reasons": "figures read by OCR, not yet checked; two years read; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -3484,10 +4756,65 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 14,
+   "confirmed": 16,
+   "frameworks": 5,
+   "sole_value": 12508340.0,
+   "latest": "2026-07-28",
+   "buyers": "Crown Commercial Service; Government Commercial Agency; Ministry of Defence",
+   "list": [
+    {
+     "date": "2026-07-28",
+     "buyer": "Government Commercial Agency",
+     "title": "Tactical Communications Systems",
+     "value": 2600000000.0,
+     "shared": true,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-04ff3b"
+    },
+    {
+     "date": "2026-07-24",
+     "buyer": "Government Commercial Agency",
+     "title": "G Cloud 15",
+     "value": 14000000000.0,
+     "shared": true,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-0504a3"
+    },
+    {
+     "date": "2026-07-22",
+     "buyer": "Crown Commercial Service",
+     "title": "Technology Services 4",
+     "value": 1600000000.0,
+     "shared": true,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-04eac3"
+    },
+    {
+     "date": "2026-07-21",
+     "buyer": "Crown Commercial Service",
+     "title": "Digital Outcomes and Specialists 7",
+     "value": 3240000000.0,
+     "shared": true,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-04fb0d"
+    },
+    {
+     "date": "2026-07-01",
+     "buyer": "The Corporation of Trinity House",
+     "title": "Maritime Broadband",
+     "value": 999552.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-067c3c"
+    }
+   ]
   }
  },
  "06968249": {
-  "rank": 64,
+  "rank": 63,
   "confidence": "Medium",
   "confidence_reasons": "figures checked against the filing; EBITDA estimated (no D&A found); missing net assets; only adjacent to the thesis",
   "why": [
@@ -3546,10 +4873,38 @@
    "evidence": "All turnover is fee income (cloud telephony subscriptions).",
    "source": "Natterbox accounts (filed Sep 2025), turnover note",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 2,
+   "confirmed": 0,
+   "frameworks": 0,
+   "sole_value": 128096.5,
+   "latest": "2026-06-11",
+   "buyers": "UK Research & Innovation (UKRI); UK Research & Innovation",
+   "list": [
+    {
+     "date": "2026-06-11",
+     "buyer": "UK Research & Innovation (UKRI)",
+     "title": "Natterbox renewal",
+     "value": 93861.0,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06b372"
+    },
+    {
+     "date": "2022-09-26",
+     "buyer": "UK Research & Innovation",
+     "title": "GB-Swindon: UKRI-2417 Cloud-based Telephony for the Customer Support Service",
+     "value": 34235.5,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/9ac01606-d70d-4f69-a26a-fe5077e617c5"
+    }
+   ]
   }
  },
  "10021562": {
-  "rank": 65,
+  "rank": 64,
   "confidence": "Low",
   "confidence_reasons": "figures confirmed by the next filing; EBITDA estimated (no D&A found); two years read; only adjacent to the thesis",
   "why": [
@@ -3596,10 +4951,13 @@
    "evidence": "Power distribution, civils, fibre connections and EV charging delivered as projects.",
    "source": "Glenelly accounts (filed Dec 2025), strategic report",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "04213760": {
-  "rank": 66,
+  "rank": 65,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing; only adjacent to the thesis",
   "why": [
@@ -3659,10 +5017,65 @@
    "evidence": "Contracted and usage-based recurring revenue; O2 Business said it would end its contracted volumes.",
    "source": "Babble accounts (filed Jun 2026); Ofcom statement on inflation-linked price rises (Jul 2024, in force 17 Jan 2025)",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 5,
+   "confirmed": 1,
+   "frameworks": 2,
+   "sole_value": 423661.74,
+   "latest": "2026-09-28",
+   "buyers": "Crescent Purchasing Limited; Government Commercial Agency; Hertfordshire Partnership University NHS Foundation Trust",
+   "list": [
+    {
+     "date": "2026-09-28",
+     "buyer": "Hertfordshire Partnership University NHS Foundation Trust",
+     "title": "HPFT - SPA Non Geographic Telephone Lines Babble",
+     "value": 11029.74,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-077b8a"
+    },
+    {
+     "date": "2026-07-24",
+     "buyer": "Government Commercial Agency",
+     "title": "G Cloud 15",
+     "value": 14000000000.0,
+     "shared": true,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-0504a3"
+    },
+    {
+     "date": "2024-05-23",
+     "buyer": "KARBON HOMES LIMITED",
+     "title": "CA9188 - Mobile Voice and Data Services",
+     "value": 412632.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/d4900bfb-73c5-4427-ad60-c07f6b6c1380"
+    },
+    {
+     "date": "2023-01-11",
+     "buyer": "Crescent Purchasing Limited",
+     "title": "CA10681 - Communications Solutions",
+     "value": 90000000.0,
+     "shared": true,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/9ef8bb57-754e-45b7-b776-a54c212e6abd"
+    },
+    {
+     "date": "2023-01-11",
+     "buyer": "Crescent Purchasing Limited",
+     "title": "Communications Solutions",
+     "value": 15000000.0,
+     "shared": true,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-034db9"
+    }
+   ]
   }
  },
  "04085164": {
-  "rank": 67,
+  "rank": 66,
   "confidence": "High",
   "confidence_reasons": "only adjacent to the thesis",
   "why": [
@@ -3718,10 +5131,29 @@
    "evidence": "Growing recurring service models; project work moved to FLR Projects.",
    "source": "FLR Spectron accounts (filed Feb 2026), strategic report",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 1,
+   "confirmed": 1,
+   "frameworks": 0,
+   "sole_value": null,
+   "latest": "2026-12-07",
+   "buyers": "AFFINITY WATER LIMITED",
+   "list": [
+    {
+     "date": "2026-12-07",
+     "buyer": "AFFINITY WATER LIMITED",
+     "title": "UVDB Powered by Achilles QUDM for Goods, Works and Services",
+     "value": null,
+     "shared": true,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-04e7a8"
+    }
+   ]
   }
  },
  "03188615": {
-  "rank": 68,
+  "rank": 67,
   "confidence": "Medium",
   "confidence_reasons": "figures confirmed by the next filing; missing net assets; recurring revenue estimated",
   "why": [
@@ -3781,10 +5213,65 @@
    "evidence": "Broadband supplied to student and residential buildings under agreements with building operators (length not stated); invests in its own core network.",
    "source": "Glide accounts (filed Jul 2025), strategic report",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 22,
+   "confirmed": 13,
+   "frameworks": 5,
+   "sole_value": 6533196.300000001,
+   "latest": "2026-12-22",
+   "buyers": "Offshore Renewable Energy Catapult; YPO; Southampton Solent University",
+   "list": [
+    {
+     "date": "2026-12-22",
+     "buyer": "Norfolk County Council",
+     "title": "Framework Agreement for Connectivity Services for Educational Establishments",
+     "value": 1500000.0,
+     "shared": true,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06eacc"
+    },
+    {
+     "date": "2026-11-18",
+     "buyer": "Regenda Limited (Redwing)",
+     "title": "Managed Internet Services at Plaza 1821",
+     "value": null,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07becb"
+    },
+    {
+     "date": "2026-06-29",
+     "buyer": "LINCOLN ANGLICAN ACADEMY TRUST",
+     "title": "Lincoln Anglican Academy Trust Connectivity & Security Services Partner",
+     "value": 900000.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-061472"
+    },
+    {
+     "date": "2026-02-16",
+     "buyer": "MAIDEN ERLEGH TRUST",
+     "title": "Maiden Erlegh Trust - ICT Communications & Security",
+     "value": 550000.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-059dea"
+    },
+    {
+     "date": "2026-02-12",
+     "buyer": "Offshore Renewable Energy Catapult",
+     "title": "Information, Communication & Technology Framework -",
+     "value": 15000000.0,
+     "shared": true,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-04a7aa"
+    }
+   ]
   }
  },
  "02557464": {
-  "rank": 69,
+  "rank": 68,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing; only adjacent to the thesis",
   "why": [
@@ -3842,10 +5329,29 @@
    "evidence": "Cloud services replacing on-premise work; no customer above 20% of revenue.",
    "source": "Connect Managed Services accounts (filed Dec 2024), strategic report",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 1,
+   "confirmed": 1,
+   "frameworks": 0,
+   "sole_value": null,
+   "latest": "2026-12-02",
+   "buyers": "AFFINITY WATER LIMITED",
+   "list": [
+    {
+     "date": "2026-12-02",
+     "buyer": "AFFINITY WATER LIMITED",
+     "title": "UVDB Powered by Achilles QUDM for Goods, Works and Services",
+     "value": null,
+     "shared": true,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-04e7a8"
+    }
+   ]
   }
  },
  "08979990": {
-  "rank": 70,
+  "rank": 69,
   "confidence": "Medium",
   "confidence_reasons": "EBITDA estimated (no D&A found); two years read; recurring revenue estimated",
   "why": [
@@ -3890,10 +5396,13 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "07413288": {
-  "rank": 71,
+  "rank": 70,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing; missing net assets; recurring revenue estimated",
   "why": [
@@ -3954,10 +5463,38 @@
    "evidence": "Sells fibre broadband to homes and businesses in London on consumer-style contracts; take-up risk.",
    "source": "Community Fibre accounts (filed May 2025); Ofcom statement on inflation-linked price rises (Jul 2024, in force 17 Jan 2025)",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 2,
+   "confirmed": 0,
+   "frameworks": 0,
+   "sole_value": 30083880.0,
+   "latest": "2023-11-13",
+   "buyers": "London Grid for Learning Trust; London Borough of Hackney",
+   "list": [
+    {
+     "date": "2023-11-13",
+     "buyer": "London Grid for Learning Trust",
+     "title": "Network Services.",
+     "value": 30000000.0,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-0417f7"
+    },
+    {
+     "date": "2023-08-25",
+     "buyer": "London Borough of Hackney",
+     "title": "Full Fibre Connectivity for operational buildings",
+     "value": 83880.0,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/c3dd0953-39db-4a60-a16e-e04d84875a3a"
+    }
+   ]
   }
  },
  "06011062": {
-  "rank": 72,
+  "rank": 71,
   "confidence": "High",
   "confidence_reasons": "",
   "why": [
@@ -4008,10 +5545,65 @@
    "evidence": "Project-manages installation, repair and relocation of cabling for main contractors and councils.",
    "source": "CA Telecom accounts (filed Jul 2025), strategic report",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 8,
+   "confirmed": 0,
+   "frameworks": 0,
+   "sole_value": 670917.04,
+   "latest": "2026-06-26",
+   "buyers": "Peterborough City Council; Plymouth City Council; ORE Catapult",
+   "list": [
+    {
+     "date": "2026-06-26",
+     "buyer": "ORE Catapult",
+     "title": "Telecoms Installation",
+     "value": 66012.03,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06bd9e"
+    },
+    {
+     "date": "2024-11-08",
+     "buyer": "Plymouth City Council",
+     "title": "CityFibre Diversionary Works",
+     "value": 182251.86,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/f3737909-337d-4d70-806a-1b1b5c9bbf83"
+    },
+    {
+     "date": "2024-10-07",
+     "buyer": "Plymouth City Council",
+     "title": "Fibre diversionary works - Charlton Road",
+     "value": 83825.02,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/e6a57255-f51b-454c-9b30-caf7cbf48220"
+    },
+    {
+     "date": "2023-12-15",
+     "buyer": "Peterborough City Council",
+     "title": "Diversionary works of CityFibre apparatus for the A1260 Nene Parkway Junction 3 improvement scheme",
+     "value": 67419.11,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/1200f0e2-f5b4-4433-822d-267563ff7ddc"
+    },
+    {
+     "date": "2023-11-21",
+     "buyer": "Peterborough City Council",
+     "title": "Award of a contract to CA Telecom Ltd for diversionary works of CityFibre apparatus for the Thorpe Wood cycleway scheme",
+     "value": 81900.45,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/bc75c6ba-7803-4a3f-8851-70446200474a"
+    }
+   ]
   }
  },
  "NI620995": {
-  "rank": 73,
+  "rank": 72,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing",
   "why": [
@@ -4062,10 +5654,29 @@
    "evidence": "Delivery and installation of civil engineering and telecoms projects.",
    "source": "GCU accounts (filed Nov 2026), principal activity",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 1,
+   "confirmed": 1,
+   "frameworks": 0,
+   "sole_value": null,
+   "latest": "2026-12-08",
+   "buyers": "AFFINITY WATER LIMITED",
+   "list": [
+    {
+     "date": "2026-12-08",
+     "buyer": "AFFINITY WATER LIMITED",
+     "title": "UVDB Powered by Achilles QUDM for Goods, Works and Services",
+     "value": null,
+     "shared": true,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-04e7a8"
+    }
+   ]
   }
  },
  "06472696": {
-  "rank": 74,
+  "rank": 73,
   "confidence": "Medium",
   "confidence_reasons": "figures checked against the filing; EBITDA estimated (no D&A found); only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -4125,10 +5736,13 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "02853596": {
-  "rank": 75,
+  "rank": 74,
   "confidence": "High",
   "confidence_reasons": "",
   "why": [
@@ -4180,10 +5794,13 @@
    "evidence": "Services to network operators, utilities and public bodies; no split between maintenance and build.",
    "source": "MAP Group accounts (filed Jun 2026)",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "08043921": {
-  "rank": 76,
+  "rank": 75,
   "confidence": "Medium",
   "confidence_reasons": "figures checked against the filing; missing cash; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -4239,10 +5856,13 @@
    "evidence": "Not read yet: business-type default",
    "source": "Ofcom statement on inflation-linked price rises (Jul 2024, in force 17 Jan 2025)",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "02952557": {
-  "rank": 77,
+  "rank": 76,
   "confidence": "Low",
   "confidence_reasons": "figures read by OCR, not yet checked; missing cash; two years read; recurring revenue estimated",
   "why": [
@@ -4286,10 +5906,13 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "05141256": {
-  "rank": 78,
+  "rank": 77,
   "confidence": "Low",
   "confidence_reasons": "figures read by OCR, not yet checked; missing cash; two years read; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -4335,10 +5958,13 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "04546642": {
-  "rank": 79,
+  "rank": 78,
   "confidence": "Low",
   "confidence_reasons": "figures read from the accounts text, not yet checked; two years read; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -4383,10 +6009,13 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "05217343": {
-  "rank": 80,
+  "rank": 79,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing; only adjacent to the thesis",
   "why": [
@@ -4446,10 +6075,65 @@
    "evidence": "Design, project installation and service for smart buildings and networks.",
    "source": "North PB accounts (filed Jan 2025), strategic report",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 29,
+   "confirmed": 10,
+   "frameworks": 6,
+   "sole_value": 17433580.830000002,
+   "latest": "2026-12-04",
+   "buyers": "YPO; Red Kite Learning Trust; Scottish Prison Service",
+   "list": [
+    {
+     "date": "2026-12-04",
+     "buyer": "Victoria and Albert Museum",
+     "title": "Video Management System Migration: Genetec",
+     "value": 391214.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-078f82"
+    },
+    {
+     "date": "2026-11-04",
+     "buyer": "Mayor's Office for Policing and Crime",
+     "title": "Precise Policing 2",
+     "value": null,
+     "shared": true,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-05cf48"
+    },
+    {
+     "date": "2026-09-18",
+     "buyer": "Government Commercial Agency",
+     "title": "Facilities Management and Security Services",
+     "value": 120000000000.0,
+     "shared": true,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-0503cf"
+    },
+    {
+     "date": "2026-08-17",
+     "buyer": "Crown Prosecution Service",
+     "title": "Provision of Cabling and Circuitry",
+     "value": 331820.83,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-05627a"
+    },
+    {
+     "date": "2026-07-24",
+     "buyer": "Government Commercial Agency",
+     "title": "G Cloud 15",
+     "value": 14000000000.0,
+     "shared": true,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-0504a3"
+    }
+   ]
   }
  },
  "03101568": {
-  "rank": 81,
+  "rank": 80,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing; only adjacent to the thesis",
   "why": [
@@ -4508,10 +6192,29 @@
    "evidence": "Broadband and connectivity subscriptions to consumers, businesses and partners.",
    "source": "Zen accounts (filed Feb 2025); Ofcom statement on inflation-linked price rises (Jul 2024, in force 17 Jan 2025)",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 1,
+   "confirmed": 0,
+   "frameworks": 0,
+   "sole_value": 100000.0,
+   "latest": "2022-06-16",
+   "buyers": "Leeds City Council",
+   "list": [
+    {
+     "date": "2022-06-16",
+     "buyer": "Leeds City Council",
+     "title": "ITS190138 Provision of ADSL, VDSL and Ethernet circuits for Urban Traffic Management Control operation",
+     "value": 100000.0,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/aeda9961-fb7e-44d6-a145-3221f7715ee3"
+    }
+   ]
   }
  },
  "02763306": {
-  "rank": 82,
+  "rank": 81,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing",
   "why": [
@@ -4570,10 +6273,29 @@
    "evidence": "Fibre upgrade works and national network maintenance under frameworks, plus project work; the accounts cite data-centre power demand.",
    "source": "John Henry accounts (filed Nov 2025), strategic report",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 1,
+   "confirmed": 1,
+   "frameworks": 0,
+   "sole_value": null,
+   "latest": "2026-10-26",
+   "buyers": "NATIONAL GRID UK LIMITED",
+   "list": [
+    {
+     "date": "2026-10-26",
+     "buyer": "NATIONAL GRID UK LIMITED",
+     "title": "Major Projects QUDM",
+     "value": null,
+     "shared": true,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06b11f"
+    }
+   ]
   }
  },
  "02657917": {
-  "rank": 83,
+  "rank": 82,
   "confidence": "Low",
   "confidence_reasons": "figures read by OCR, not yet checked; missing net assets; two years read; recurring revenue estimated",
   "why": [
@@ -4617,10 +6339,65 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 35,
+   "confirmed": 19,
+   "frameworks": 10,
+   "sole_value": 35830321.42,
+   "latest": "2026-08-26",
+   "buyers": "YPO; The Queen Elizabeth Hospital King's Lynn Nhs Foundation Trust; East Sussex County Council",
+   "list": [
+    {
+     "date": "2026-08-26",
+     "buyer": "Brighton & Hove City Council",
+     "title": "BHCC DH LAN Refresh",
+     "value": 392695.2,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/b0a24d0e-dc8d-4159-9013-cb966d9adede"
+    },
+    {
+     "date": "2026-07-24",
+     "buyer": "Government Commercial Agency",
+     "title": "G Cloud 15",
+     "value": 14000000000.0,
+     "shared": true,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-0504a3"
+    },
+    {
+     "date": "2026-06-26",
+     "buyer": "Essex County Council",
+     "title": "Managed Network Services",
+     "value": null,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-0592b5"
+    },
+    {
+     "date": "2026-04-02",
+     "buyer": "East Sussex County Council",
+     "title": "25/26 LAN Refresh",
+     "value": 348200.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/f1bc8e55-82ed-486e-95c0-46ef4460539e"
+    },
+    {
+     "date": "2026-02-04",
+     "buyer": "Procurement for Housing",
+     "title": "Telecoms Network and Infrastructure Framework",
+     "value": 10000000.0,
+     "shared": true,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-051536"
+    }
+   ]
   }
  },
  "02641951": {
-  "rank": 84,
+  "rank": 83,
   "confidence": "Medium",
   "confidence_reasons": "EBITDA estimated (no D&A found); two years read; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -4666,10 +6443,13 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "02665837": {
-  "rank": 85,
+  "rank": 84,
   "confidence": "Medium",
   "confidence_reasons": "figures checked against the filing; missing cash; only adjacent to the thesis",
   "why": [
@@ -4726,10 +6506,65 @@
    "evidence": "Recurring \u00a368.4m and project \u00a323.8m (74% recurring).",
    "source": "Maintel Europe accounts (filed Mar 2026), strategic report",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 78,
+   "confirmed": 29,
+   "frameworks": 6,
+   "sole_value": 32110247.740000002,
+   "latest": "2026-12-11",
+   "buyers": "Durham County Council; Bromsgrove District Council; Government Commercial Agency",
+   "list": [
+    {
+     "date": "2026-12-11",
+     "buyer": "AFFINITY WATER LIMITED",
+     "title": "UVDB Powered by Achilles QUDM for Goods, Works and Services",
+     "value": null,
+     "shared": true,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-04e7a8"
+    },
+    {
+     "date": "2026-11-03",
+     "buyer": "Durham County Council",
+     "title": "Talkative Enterprise Platform Licence via RM6116",
+     "value": 31950.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/9d6d3433-8c82-4651-bbfc-a731fff6f3a9"
+    },
+    {
+     "date": "2026-11-03",
+     "buyer": "Durham County Council",
+     "title": "Eckho IVR Renewal & Upgrade via RM6116",
+     "value": 208681.54,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/0abf94cf-85cb-4fff-b6dd-a091084fb1dd"
+    },
+    {
+     "date": "2026-10-29",
+     "buyer": "Hywel Dda University Health Board",
+     "title": "TELEPHONY MODERNISATION SUBSCRIPTION RENEWAL",
+     "value": 999981.06,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-079371"
+    },
+    {
+     "date": "2026-10-27",
+     "buyer": "NORTH TYNESIDE COUNCIL",
+     "title": "Telephony Replacement Services",
+     "value": 39826.88,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/132ada71-458d-42e3-8a32-b95d7c5901b1"
+    }
+   ]
   }
  },
  "SC467509": {
-  "rank": 86,
+  "rank": 85,
   "confidence": "Medium",
   "confidence_reasons": "EBITDA estimated (no D&A found); two years read; recurring revenue estimated",
   "why": [
@@ -4776,10 +6611,29 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 1,
+   "confirmed": 4,
+   "frameworks": 1,
+   "sole_value": null,
+   "latest": "2026-07-22",
+   "buyers": "Crown Commercial Service",
+   "list": [
+    {
+     "date": "2026-07-22",
+     "buyer": "Crown Commercial Service",
+     "title": "Technology Services 4",
+     "value": 960000000.0,
+     "shared": true,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-04eac3"
+    }
+   ]
   }
  },
  "10305880": {
-  "rank": 87,
+  "rank": 86,
   "confidence": "Low",
   "confidence_reasons": "figures read by OCR, not yet checked; two years read; recurring revenue estimated",
   "why": [
@@ -4822,10 +6676,13 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "08682562": {
-  "rank": 88,
+  "rank": 87,
   "confidence": "Low",
   "confidence_reasons": "figures checked against the filing; EBITDA estimated (no D&A found); only one year read; recurring revenue estimated; newer accounts filed 2026-12-20, not yet read: figures are from the previous accounts",
   "why": [
@@ -4864,10 +6721,13 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "04579191": {
-  "rank": 89,
+  "rank": 88,
   "confidence": "Medium",
   "confidence_reasons": "EBITDA estimated (no D&A found); two years read; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -4912,10 +6772,47 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 3,
+   "confirmed": 1,
+   "frameworks": 1,
+   "sole_value": 313920.67,
+   "latest": "2026-07-24",
+   "buyers": "Government Commercial Agency; The City of Liverpool College; North Lincolnshire Council",
+   "list": [
+    {
+     "date": "2026-07-24",
+     "buyer": "Government Commercial Agency",
+     "title": "G Cloud 15",
+     "value": 14000000000.0,
+     "shared": true,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-0504a3"
+    },
+    {
+     "date": "2026-07-17",
+     "buyer": "The City of Liverpool College",
+     "title": "Cloud Backup - 1TB Storage",
+     "value": 26016.67,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06cdd4"
+    },
+    {
+     "date": "2022-12-23",
+     "buyer": "North Lincolnshire Council",
+     "title": "IT Backup Solution",
+     "value": 287904.0,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/4f7e0ee4-db8d-4ce2-897c-54aa0e727851"
+    }
+   ]
   }
  },
  "05240202": {
-  "rank": 90,
+  "rank": 89,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing; only adjacent to the thesis",
   "why": [
@@ -4973,10 +6870,65 @@
    "evidence": "Connectivity subscriptions grow with devices installed; hardware sales are large and lumpy.",
    "source": "Ground Control accounts (filed Nov 2025), strategic report",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 9,
+   "confirmed": 1,
+   "frameworks": 1,
+   "sole_value": 1424415.0,
+   "latest": "2026-11-05",
+   "buyers": "Met Office; Trinity House; UK Research and Innovation",
+   "list": [
+    {
+     "date": "2026-11-05",
+     "buyer": "Trinity House",
+     "title": "CM79 - TELEMETRY SATELLITE COMMUNICATION",
+     "value": 631495.0,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-078555"
+    },
+    {
+     "date": "2025-09-19",
+     "buyer": "UK Research and Innovation",
+     "title": "CSP25326 - Rock Remote Mini Iridium Certus Modems",
+     "value": 15843.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-059dc0"
+    },
+    {
+     "date": "2025-05-08",
+     "buyer": "Met Office",
+     "title": "Iridium Satellite Modem Supply",
+     "value": 180000.0,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/83d04abf-b410-4f12-9694-98b9735f0b31"
+    },
+    {
+     "date": "2025-05-08",
+     "buyer": "Met Office",
+     "title": "Iridium Satellite Modem Supply",
+     "value": 180000.0,
+     "shared": true,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-04e2b3"
+    },
+    {
+     "date": "2025-04-01",
+     "buyer": "Home Office",
+     "title": "Annual Air Time & help line support for vessel tracking system",
+     "value": 20000.0,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-04fb90"
+    }
+   ]
   }
  },
  "01729334": {
-  "rank": 91,
+  "rank": 90,
   "confidence": "Low",
   "confidence_reasons": "figures read from the accounts text, not yet checked; two years read; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -5022,10 +6974,38 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 2,
+   "confirmed": 2,
+   "frameworks": 0,
+   "sole_value": null,
+   "latest": "2026-10-26",
+   "buyers": "NATIONAL GRID UK LIMITED; AFFINITY WATER LIMITED",
+   "list": [
+    {
+     "date": "2026-10-26",
+     "buyer": "NATIONAL GRID UK LIMITED",
+     "title": "Major Projects QUDM",
+     "value": null,
+     "shared": true,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06b11f"
+    },
+    {
+     "date": "2025-07-18",
+     "buyer": "AFFINITY WATER LIMITED",
+     "title": "UVDB Powered by Achilles QUDM for Goods, Works and Services",
+     "value": null,
+     "shared": true,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-04e7a8"
+    }
+   ]
   }
  },
  "05208041": {
-  "rank": 92,
+  "rank": 91,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing; converted from USD at 1.32 per \u00a3",
   "why": [
@@ -5103,10 +7083,13 @@
    "evidence": "All sales are satellite airtime billed by usage; the accounts say most customers are contracted on 3\u20135 year terms.",
    "source": "Satcom Global accounts (filed Mar 2025), strategic report",
    "infra_confidence": "Medium"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "03930001": {
-  "rank": 93,
+  "rank": 92,
   "confidence": "Low",
   "confidence_reasons": "figures read from the accounts text, not yet checked; EBITDA estimated (no D&A found); two years read; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -5152,10 +7135,65 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 11,
+   "confirmed": 11,
+   "frameworks": 2,
+   "sole_value": 2960096.78,
+   "latest": "2026-11-27",
+   "buyers": "Northern Powergrid (Northeast) plc; Westmorland and Furness Council; Government Commercial Agency",
+   "list": [
+    {
+     "date": "2026-11-27",
+     "buyer": "Northern Powergrid (Northeast) plc",
+     "title": "Information Systems Services Framework Agreement",
+     "value": null,
+     "shared": true,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-05d028"
+    },
+    {
+     "date": "2026-07-24",
+     "buyer": "Government Commercial Agency",
+     "title": "G Cloud 15",
+     "value": 14000000000.0,
+     "shared": true,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-0504a3"
+    },
+    {
+     "date": "2026-07-24",
+     "buyer": "RAILWAY HOUSING ASSOCIATION AND BENEFIT FUND",
+     "title": "VCloud Estate Migration and Managed Hosting Service",
+     "value": null,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06d32a"
+    },
+    {
+     "date": "2026-03-24",
+     "buyer": "Westmorland and Furness Council",
+     "title": "Comms Circuits for Disaster Recovery and Backup Services",
+     "value": 81720.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-067332"
+    },
+    {
+     "date": "2026-03-24",
+     "buyer": "Westmorland and Furness Council",
+     "title": "Backup and Disaster Recovery Services - (South Lakes)",
+     "value": 65301.8,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-067327"
+    }
+   ]
   }
  },
  "02776038": {
-  "rank": 94,
+  "rank": 93,
   "confidence": "Low",
   "confidence_reasons": "figures read by OCR, not yet checked; two years read; only adjacent to the thesis; recurring revenue estimated",
   "why": [],
@@ -5197,10 +7235,29 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 1,
+   "confirmed": 1,
+   "frameworks": 0,
+   "sole_value": null,
+   "latest": "2026-08-06",
+   "buyers": "Bristol City Council",
+   "list": [
+    {
+     "date": "2026-08-06",
+     "buyer": "Bristol City Council",
+     "title": "Social Care and Education Placement",
+     "value": null,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06de36"
+    }
+   ]
   }
  },
  "13567332": {
-  "rank": 95,
+  "rank": 94,
   "confidence": "Medium",
   "confidence_reasons": "figures confirmed by the next filing; missing net assets; only adjacent to the thesis",
   "why": [
@@ -5256,10 +7313,13 @@
    "evidence": "Business voice, data, cloud and mobile with low revenue churn.",
    "source": "Saint Topco accounts (filed Nov 2024); Ofcom statement on inflation-linked price rises (Jul 2024, in force 17 Jan 2025)",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "09348602": {
-  "rank": 96,
+  "rank": 95,
   "confidence": "Medium",
   "confidence_reasons": "EBITDA estimated (no D&A found); two years read; only adjacent to the thesis; recurring revenue estimated",
   "why": [],
@@ -5301,10 +7361,13 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "03526932": {
-  "rank": 97,
+  "rank": 96,
   "confidence": "Medium",
   "confidence_reasons": "figures checked against the filing; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -5354,10 +7417,38 @@
    "evidence": "Not read yet: business-type default",
    "source": "Ofcom statement on inflation-linked price rises (Jul 2024, in force 17 Jan 2025)",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 2,
+   "confirmed": 2,
+   "frameworks": 0,
+   "sole_value": 209742.0,
+   "latest": "2025-05-16",
+   "buyers": "Torridge District Council; LEEDS FEDERATED HOUSING ASSOCIATION LIMITED",
+   "list": [
+    {
+     "date": "2025-05-16",
+     "buyer": "Torridge District Council",
+     "title": "Broadband Lease Line for Operational Services Centre",
+     "value": 31800.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-0515da"
+    },
+    {
+     "date": "2022-10-05",
+     "buyer": "LEEDS FEDERATED HOUSING ASSOCIATION LIMITED",
+     "title": "Telephony system",
+     "value": 177942.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/f69b8c46-811f-4a76-b07f-fd66d511a103"
+    }
+   ]
   }
  },
  "02328219": {
-  "rank": 98,
+  "rank": 97,
   "confidence": "Low",
   "confidence_reasons": "figures read from the accounts text, not yet checked; EBITDA estimated (no D&A found); two years read; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -5403,10 +7494,13 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "02804354": {
-  "rank": 99,
+  "rank": 98,
   "confidence": "Medium",
   "confidence_reasons": "figures checked against the filing; missing net assets; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -5463,10 +7557,65 @@
    "evidence": "Not read yet: business-type default",
    "source": "Ofcom statement on inflation-linked price rises (Jul 2024, in force 17 Jan 2025)",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 72,
+   "confirmed": 31,
+   "frameworks": 4,
+   "sole_value": 24992303.89,
+   "latest": "2026-12-22",
+   "buyers": "West Suffolk NHS Foundation Trust; Kent County Council trading as Procurement Services; UK Research and Innovation",
+   "list": [
+    {
+     "date": "2026-12-22",
+     "buyer": "PCC for Wiltshire",
+     "title": "Wiltshire Checkpoint",
+     "value": 195132.63,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/fb937790-9147-4693-8d68-2dc2988c7271"
+    },
+    {
+     "date": "2026-12-21",
+     "buyer": "Kent County Council trading as Procurement Services",
+     "title": "Communications Solution and Telephony Services",
+     "value": 20000000.0,
+     "shared": true,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-065a6d"
+    },
+    {
+     "date": "2026-11-11",
+     "buyer": "South Staffordshire Dist Council",
+     "title": "Contact Centre Telephony",
+     "value": 201009.94,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/ab2839ec-12f5-4244-9203-4e5215aec260"
+    },
+    {
+     "date": "2026-11-04",
+     "buyer": "UK Research and Innovation",
+     "title": "DDaT26534 - Hardware and Software Support",
+     "value": 36533.16,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07b2b1"
+    },
+    {
+     "date": "2026-10-13",
+     "buyer": "The Rotherham NHS Foundation Trust",
+     "title": "NAC License",
+     "value": 12469.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07868d"
+    }
+   ]
   }
  },
  "06089258": {
-  "rank": 100,
+  "rank": 99,
   "confidence": "High",
   "confidence_reasons": "two years read; recurring revenue estimated",
   "why": [
@@ -5509,10 +7658,65 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 10,
+   "confirmed": 5,
+   "frameworks": 0,
+   "sole_value": 29688689.229999997,
+   "latest": "2026-12-23",
+   "buyers": "Government Commercial Agency; Transport for Wales Rail Limited (Utility Buyer); TransPennine Trains Limited",
+   "list": [
+    {
+     "date": "2026-12-23",
+     "buyer": "Transport for Wales Rail Limited (Utility Buyer)",
+     "title": "Class 153 and Active Travel Units \u2013 Cab HVAC modification",
+     "value": 1285000.0,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07da31"
+    },
+    {
+     "date": "2026-12-09",
+     "buyer": "TransPennine Trains Limited",
+     "title": "Network Onboard Wi-Fi",
+     "value": 10000000.0,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-05f014"
+    },
+    {
+     "date": "2026-12-07",
+     "buyer": "NETWORK RAIL INFRASTRUCTURE LIMITED",
+     "title": "UK5 - Transparency Notice",
+     "value": 415000.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07cc49"
+    },
+    {
+     "date": "2026-10-13",
+     "buyer": "Thameslink Southern Great Northern Limited (TSGN)",
+     "title": "Extension of Service Agreement relating to the provision of a passenger Wi-Fi system and associated services",
+     "value": 1434823.2,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-077508"
+    },
+    {
+     "date": "2026-09-24",
+     "buyer": "Government Commercial Agency",
+     "title": "Space Technology Solutions",
+     "value": null,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-0510f8"
+    }
+   ]
   }
  },
  "04560277": {
-  "rank": 101,
+  "rank": 100,
   "confidence": "Medium",
   "confidence_reasons": "figures checked against the filing; missing cash; only adjacent to the thesis",
   "why": [],
@@ -5568,10 +7772,65 @@
    "evidence": "Paging and critical messaging billed in advance (deferred income \u00a33.2m).",
    "source": "PageOne accounts (filed Sep 2025)",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 27,
+   "confirmed": 19,
+   "frameworks": 2,
+   "sole_value": 5236788.08,
+   "latest": "2026-12-02",
+   "buyers": "West Sussex County Council; Essex Police, Fire & Crime Commissioner Fire & Rescue Authority; JISC",
+   "list": [
+    {
+     "date": "2026-12-02",
+     "buyer": "JISC",
+     "title": "Group messaging framework",
+     "value": null,
+     "shared": true,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-05d681"
+    },
+    {
+     "date": "2026-11-26",
+     "buyer": "Lincolnshire County Council",
+     "title": "Fire & Rescue Station End Equipment",
+     "value": 1330793.28,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-064a60"
+    },
+    {
+     "date": "2026-10-08",
+     "buyer": "British Transport Police Authority",
+     "title": "Alerting text service for BTP 61016",
+     "value": 49620.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07841f"
+    },
+    {
+     "date": "2026-02-16",
+     "buyer": "House Of Commons",
+     "title": "PI1301815 - SMS Text Messaging Service",
+     "value": 527712.0,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/04193b82-76ec-41c7-888c-bcd52ddcdbeb"
+    },
+    {
+     "date": "2026-02-16",
+     "buyer": "Corporate Officer of the House of Commons",
+     "title": "SMS Bulk Text Messaging",
+     "value": 527712.0,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-0654de"
+    }
+   ]
   }
  },
  "06521296": {
-  "rank": 102,
+  "rank": 101,
   "confidence": "Medium",
   "confidence_reasons": "figures checked against the filing; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -5622,10 +7881,13 @@
    "evidence": "Not read yet: business-type default",
    "source": "Business type (config/business_type.csv or sector default)",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "11641366": {
-  "rank": 103,
+  "rank": 102,
   "confidence": "High",
   "confidence_reasons": "figures confirmed by the next filing; recurring revenue estimated",
   "why": [
@@ -5676,10 +7938,13 @@
    "evidence": "Not read yet: business-type default",
    "source": "Business type (config/business_type.csv or sector default)",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "02622534": {
-  "rank": 104,
+  "rank": 103,
   "confidence": "High",
   "confidence_reasons": "two years read; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -5723,10 +7988,13 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "02797895": {
-  "rank": 105,
+  "rank": 104,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing; only adjacent to the thesis",
   "why": [
@@ -5778,10 +8046,13 @@
    "evidence": "86% contracted recurring revenue; legacy small-business connectivity churns 16% a year.",
    "source": "Chess accounts (filed Jan 2026); Ofcom statement on inflation-linked price rises (Jul 2024, in force 17 Jan 2025)",
    "infra_confidence": "Medium"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "07020016": {
-  "rank": 106,
+  "rank": 105,
   "confidence": "Medium",
   "confidence_reasons": "figures checked against the filing; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -5831,10 +8102,13 @@
    "evidence": "Not read yet: business-type default",
    "source": "Ofcom statement on inflation-linked price rises (Jul 2024, in force 17 Jan 2025)",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "02652955": {
-  "rank": 107,
+  "rank": 106,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing; only adjacent to the thesis",
   "why": [
@@ -5886,10 +8160,38 @@
    "evidence": "Focus on recurring revenue; bought a managed service provider.",
    "source": "BDR accounts (filed Jun 2026); Ofcom statement on inflation-linked price rises (Jul 2024, in force 17 Jan 2025)",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 2,
+   "confirmed": 3,
+   "frameworks": 0,
+   "sole_value": 123960.61,
+   "latest": "2026-12-21",
+   "buyers": "Kent County Council trading as Procurement Services; UK SHARED BUSINESS SERVICES LIMITED",
+   "list": [
+    {
+     "date": "2026-12-21",
+     "buyer": "Kent County Council trading as Procurement Services",
+     "title": "Communications Solution and Telephony Services",
+     "value": 20000000.0,
+     "shared": true,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-065a6d"
+    },
+    {
+     "date": "2026-02-06",
+     "buyer": "UK SHARED BUSINESS SERVICES LIMITED",
+     "title": "DDaT25419 - Contract Centre Solutions",
+     "value": 123960.61,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/c7171825-806f-4d12-bc40-44599f1f1543"
+    }
+   ]
   }
  },
  "13315180": {
-  "rank": 108,
+  "rank": 107,
   "confidence": "Medium",
   "confidence_reasons": "EBITDA estimated (no D&A found); two years read; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -5933,10 +8235,13 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "SC646446": {
-  "rank": 109,
+  "rank": 108,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing; only adjacent to the thesis",
   "why": [
@@ -5993,10 +8298,13 @@
    "evidence": "Contracts with corporate and public-sector customers on a UK-wide network, with renewal dates.",
    "source": "Highlands Bidco accounts (filed Jul 2025), strategic report",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "02338401": {
-  "rank": 110,
+  "rank": 109,
   "confidence": "Low",
   "confidence_reasons": "figures checked against the filing; EBITDA estimated (no D&A found); two years read; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -6042,10 +8350,65 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 6,
+   "confirmed": 1,
+   "frameworks": 2,
+   "sole_value": 464258.42000000004,
+   "latest": "2026-10-01",
+   "buyers": "Government Commercial Agency; YPO; The Christie NHS Foundation Trust",
+   "list": [
+    {
+     "date": "2026-10-01",
+     "buyer": "The Christie NHS Foundation Trust",
+     "title": "Telephony Maintenance and Support Renewal  - Mitel",
+     "value": 73721.39,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/7ea6246a-8243-42cf-b2cc-948ddf6f9215"
+    },
+    {
+     "date": "2026-07-24",
+     "buyer": "Government Commercial Agency",
+     "title": "G Cloud 15",
+     "value": 14000000000.0,
+     "shared": true,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-0504a3"
+    },
+    {
+     "date": "2025-10-10",
+     "buyer": "Plymouth City Council",
+     "title": "Oceansgate communication services diversion",
+     "value": 247084.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-05ac8c"
+    },
+    {
+     "date": "2025-04-03",
+     "buyer": "YPO",
+     "title": "YPO - 001229 Network Connectivity and Telecommunication Solutions II",
+     "value": 750000000.0,
+     "shared": true,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-046c25"
+    },
+    {
+     "date": "2025-03-26",
+     "buyer": "YPO",
+     "title": "YPO - 001229 Network Connectivity and Telecommunication Solutions II",
+     "value": 750000000.0,
+     "shared": true,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/6212055d-26d2-4254-87f0-1950695d3f55"
+    }
+   ]
   }
  },
  "05024088": {
-  "rank": 111,
+  "rank": 110,
   "confidence": "High",
   "confidence_reasons": "two years read; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -6088,10 +8451,56 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 4,
+   "confirmed": 0,
+   "frameworks": 1,
+   "sole_value": 1223535.5,
+   "latest": "2026-07-24",
+   "buyers": "Government Commercial Agency; Bournemouth Christchurch and Poole Council; Cheshire Constabulary",
+   "list": [
+    {
+     "date": "2026-07-24",
+     "buyer": "Government Commercial Agency",
+     "title": "G Cloud 15",
+     "value": 14000000000.0,
+     "shared": true,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-0504a3"
+    },
+    {
+     "date": "2025-10-22",
+     "buyer": "Bournemouth Christchurch and Poole Council",
+     "title": "Direct Routing Services",
+     "value": 869228.0,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/d9b01afa-31ed-403d-821f-de4873fd4937"
+    },
+    {
+     "date": "2025-09-11",
+     "buyer": "Cheshire Constabulary",
+     "title": "SIP Trunking (999 calls) CPA/SPU/2522P - AWARD",
+     "value": 137000.0,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/dbe6ca0e-3dc0-429d-98b6-4e9be06c806e"
+    },
+    {
+     "date": "2025-03-25",
+     "buyer": "Bournemouth Christchurch and Poole Council",
+     "title": "Direct Routing Services for Microsoft Teams",
+     "value": 217307.5,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/6d1d2f0d-f398-4f99-b35a-ca21e60b606d"
+    }
+   ]
   }
  },
  "13549340": {
-  "rank": 112,
+  "rank": 111,
   "confidence": "Low",
   "confidence_reasons": "figures read by OCR, not yet checked; two years read; recurring revenue estimated",
   "why": [
@@ -6135,10 +8544,13 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "05272339": {
-  "rank": 113,
+  "rank": 112,
   "confidence": "Medium",
   "confidence_reasons": "figures confirmed by the next filing; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -6194,10 +8606,38 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 2,
+   "confirmed": 0,
+   "frameworks": 0,
+   "sole_value": 2.0,
+   "latest": "2022-03-04",
+   "buyers": "The British Broadcasting Corporation (BBC)",
+   "list": [
+    {
+     "date": "2022-03-04",
+     "buyer": "The British Broadcasting Corporation (BBC)",
+     "title": "International Bureaux Managed Video Services",
+     "value": 1.0,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/a13036fe-c873-4d69-888c-9637f4edb743"
+    },
+    {
+     "date": "2022-03-03",
+     "buyer": "The British Broadcasting Corporation (BBC)",
+     "title": "International Bureaux Managed Video Services",
+     "value": 1.0,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-02ac02"
+    }
+   ]
   }
  },
  "SC258471": {
-  "rank": 114,
+  "rank": 113,
   "confidence": "Low",
   "confidence_reasons": "figures read by OCR, not yet checked; missing net assets; two years read; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -6242,10 +8682,29 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 1,
+   "confirmed": 0,
+   "frameworks": 1,
+   "sole_value": null,
+   "latest": "2022-09-16",
+   "buyers": "Scottish Hydro Electric Transmission Plc",
+   "list": [
+    {
+     "date": "2022-09-16",
+     "buyer": "Scottish Hydro Electric Transmission Plc",
+     "title": "text",
+     "value": null,
+     "shared": true,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-02874d"
+    }
+   ]
   }
  },
  "01763970": {
-  "rank": 115,
+  "rank": 114,
   "confidence": "Medium",
   "confidence_reasons": "figures checked against the filing; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -6301,10 +8760,65 @@
    "evidence": "Not read yet: business-type default",
    "source": "Business type (config/business_type.csv or sector default)",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 40,
+   "confirmed": 24,
+   "frameworks": 5,
+   "sole_value": 4149915.81,
+   "latest": "2026-12-15",
+   "buyers": "University of Essex; Hampshire County Council; Isle of Wight Council",
+   "list": [
+    {
+     "date": "2026-12-15",
+     "buyer": "The National Archives",
+     "title": "Unified Communications",
+     "value": 82658.64,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/9eeccd6a-c9b5-4ddd-b23a-bda6197f3993"
+    },
+    {
+     "date": "2026-11-18",
+     "buyer": "Isle of Wight Council",
+     "title": "Provision of Microsoft Teams Meeting Room Technology Solutions",
+     "value": 64955.72,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/5a03dee8-979f-416f-ab42-4aab8aadd636"
+    },
+    {
+     "date": "2026-10-22",
+     "buyer": "Wilton Park",
+     "title": "Radio System Install",
+     "value": 25000.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-078e33"
+    },
+    {
+     "date": "2026-08-11",
+     "buyer": "University of the West of England",
+     "title": "Motorala R7 FKP",
+     "value": 38235.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06e1ba"
+    },
+    {
+     "date": "2026-04-01",
+     "buyer": "University Hospitals Sussex NHS Foundation Trust",
+     "title": "Radios West Project",
+     "value": 161887.0,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/7f9652bf-98f9-4118-8d7e-bcb52fd87f06"
+    }
+   ]
   }
  },
  "08709631": {
-  "rank": 116,
+  "rank": 115,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing",
   "why": [
@@ -6357,10 +8871,47 @@
    "evidence": "Larger projects for Tier 1 customers under long-term framework agreements; growing owned fibre assets.",
    "source": "NPS accounts (filed Oct 2025), strategic report",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 3,
+   "confirmed": 3,
+   "frameworks": 2,
+   "sole_value": null,
+   "latest": "2026-12-18",
+   "buyers": "THAMES WATER UTILITIES LIMITED; N H S Shared Business Services; NHS Shared Business Services Limited",
+   "list": [
+    {
+     "date": "2026-12-18",
+     "buyer": "THAMES WATER UTILITIES LIMITED",
+     "title": "Control and Automation",
+     "value": 0.0,
+     "shared": true,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-0602e6"
+    },
+    {
+     "date": "2025-12-11",
+     "buyer": "N H S Shared Business Services",
+     "title": "Digital Workplace Solutions 2",
+     "value": 2500000000.0,
+     "shared": true,
+     "match": "confirmed (company number)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/b3c87c56-3e2f-4e57-87fa-3e8b964bcc3a"
+    },
+    {
+     "date": "2025-11-18",
+     "buyer": "NHS Shared Business Services Limited",
+     "title": "Digital Workplace Solutions 2",
+     "value": 2500000000.0,
+     "shared": true,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-03f5e3"
+    }
+   ]
   }
  },
  "01938625": {
-  "rank": 117,
+  "rank": 116,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing; only adjacent to the thesis",
   "why": [
@@ -6417,10 +8968,65 @@
    "evidence": "IT managed services, hosting and mobility; some churn and contract erosion.",
    "source": "Intercity accounts (filed Oct 2025), strategic report",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 21,
+   "confirmed": 9,
+   "frameworks": 2,
+   "sole_value": 3368411.8600000003,
+   "latest": "2026-10-28",
+   "buyers": "YPO; ST BASILS; UK Research and Innovation",
+   "list": [
+    {
+     "date": "2026-10-28",
+     "buyer": "ST BASILS",
+     "title": "ICT Consultancy and Transformation Support Services",
+     "value": 28640.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07926b"
+    },
+    {
+     "date": "2026-10-28",
+     "buyer": "ST BASILS",
+     "title": "Microsoft 365 Licenses",
+     "value": 50223.96,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-079246"
+    },
+    {
+     "date": "2026-04-02",
+     "buyer": "UK Research and Innovation",
+     "title": "DDaT26212 - Firewall Protection Licence",
+     "value": 24122.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-067c50"
+    },
+    {
+     "date": "2026-04-02",
+     "buyer": "ST BASILS",
+     "title": "Provision of Interim Enterprise Server Infrastructure (1-3 Year Horizon)",
+     "value": 77224.2,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-067c47"
+    },
+    {
+     "date": "2025-07-29",
+     "buyer": "whg",
+     "title": "Mobile Comms",
+     "value": 433540.0,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/037a085c-5c43-484b-b1b3-2ee4b637001b"
+    }
+   ]
   }
  },
  "05787755": {
-  "rank": 118,
+  "rank": 117,
   "confidence": "Medium",
   "confidence_reasons": "figures checked against the filing; two years read; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -6465,10 +9071,38 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 2,
+   "confirmed": 1,
+   "frameworks": 0,
+   "sole_value": 111096.0,
+   "latest": "2026-01-13",
+   "buyers": "COTTSWAY HOUSING ASSOCIATION LIMITED; East Suffolk District Council",
+   "list": [
+    {
+     "date": "2026-01-13",
+     "buyer": "COTTSWAY HOUSING ASSOCIATION LIMITED",
+     "title": "Zero Trust Network Access tool & professional services relating to cyber security.",
+     "value": 49896.0,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06048f"
+    },
+    {
+     "date": "2025-04-10",
+     "buyer": "East Suffolk District Council",
+     "title": "Azure Sentinel Management for ESC and ESSL",
+     "value": 61200.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/49859a92-76c3-4740-b24f-ea9e3ad8e6bd"
+    }
+   ]
   }
  },
  "02296733": {
-  "rank": 119,
+  "rank": 118,
   "confidence": "Medium",
   "confidence_reasons": "figures checked against the filing; missing net assets; only adjacent to the thesis",
   "why": [
@@ -6526,10 +9160,13 @@
    "evidence": "Managed network services for customers of the GCX group.",
    "source": "Vanco UK accounts (filed Dec 2024), strategic report",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "NI624452": {
-  "rank": 120,
+  "rank": 119,
   "confidence": "Medium",
   "confidence_reasons": "figures checked against the filing; two years read; only adjacent to the thesis",
   "why": [
@@ -6574,10 +9211,13 @@
    "evidence": "Construction of utility projects, revenue by stage of completion.",
    "source": "Electricityworx accounts, accounting policy",
    "infra_confidence": "Medium"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "NI614374": {
-  "rank": 121,
+  "rank": 120,
   "confidence": "High",
   "confidence_reasons": "only adjacent to the thesis",
   "why": [
@@ -6639,10 +9279,29 @@
    "evidence": "Construction of utility projects for electricity and telecoms.",
    "source": "M&M Contractors accounts (filed Feb 2026), principal activity",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 1,
+   "confirmed": 0,
+   "frameworks": 1,
+   "sole_value": null,
+   "latest": "2025-06-17",
+   "buyers": "Antrim and Newtownabbey Borough Council",
+   "list": [
+    {
+     "date": "2025-06-17",
+     "buyer": "Antrim and Newtownabbey Borough Council",
+     "title": "Framework for the Provision of Electrical Maintenance",
+     "value": 6000000.0,
+     "shared": true,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-04e45f"
+    }
+   ]
   }
  },
  "04729732": {
-  "rank": 122,
+  "rank": 121,
   "confidence": "Low",
   "confidence_reasons": "numbers flagged",
   "why": [
@@ -6687,10 +9346,13 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "04632756": {
-  "rank": 123,
+  "rank": 122,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing; only adjacent to the thesis",
   "why": [
@@ -6741,10 +9403,13 @@
    "evidence": "Recurring revenue base; elevated churn in the sector.",
    "source": "Telappliant accounts (filed Sep 2026); Ofcom statement on inflation-linked price rises (Jul 2024, in force 17 Jan 2025)",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "14354114": {
-  "rank": 124,
+  "rank": 123,
   "confidence": "Medium",
   "confidence_reasons": "figures checked against the filing; two years read; only adjacent to the thesis",
   "why": [
@@ -6791,10 +9456,65 @@
    "evidence": "Service contracts billed in advance to schools and NHS bodies (deferred income \u00a36.8m).",
    "source": "Talk Straight accounts (filed Feb 2026), strategic report",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 17,
+   "confirmed": 0,
+   "frameworks": 9,
+   "sole_value": 8467816.56,
+   "latest": "2026-11-02",
+   "buyers": "YPO; University of Essex; Crescent Purchasing Limited",
+   "list": [
+    {
+     "date": "2026-11-02",
+     "buyer": "Leicester City Council",
+     "title": "Internet Connectivity, Firewall & Web Filtering",
+     "value": 44698.56,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/dc00ce6a-0b24-421f-a9d0-85bd8ae8b158"
+    },
+    {
+     "date": "2026-01-16",
+     "buyer": "Bristol City Council",
+     "title": "Internet Connectivity Service - RM6116 Lot1a (Wider Area Network)",
+     "value": 2940000.0,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/834016ae-1335-4faa-b567-5db28992aa09"
+    },
+    {
+     "date": "2025-09-11",
+     "buyer": "University of Essex",
+     "title": "CA15266 - Communications Solutions",
+     "value": 3000000.0,
+     "shared": true,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/b68a2600-03ad-4bd2-97ac-0be3e0b1a518"
+    },
+    {
+     "date": "2025-09-11",
+     "buyer": "University of Essex",
+     "title": "Communications Solutions",
+     "value": 22000000.0,
+     "shared": true,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-04e55f"
+    },
+    {
+     "date": "2025-04-03",
+     "buyer": "YPO",
+     "title": "YPO - 001229 Network Connectivity and Telecommunication Solutions II",
+     "value": 750000000.0,
+     "shared": true,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-046c25"
+    }
+   ]
   }
  },
  "SC365069": {
-  "rank": 125,
+  "rank": 124,
   "confidence": "Medium",
   "confidence_reasons": "only one year read; only adjacent to the thesis; recurring revenue estimated",
   "why": [],
@@ -6829,10 +9549,13 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "02796345": {
-  "rank": 126,
+  "rank": 125,
   "confidence": "Medium",
   "confidence_reasons": "figures checked against the filing; missing cash, net assets; recurring revenue estimated",
   "why": [
@@ -6887,10 +9610,13 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "04407184": {
-  "rank": 127,
+  "rank": 126,
   "confidence": "Low",
   "confidence_reasons": "figures read by OCR, not yet checked; missing cash, net assets; two years read; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -6935,10 +9661,65 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 18,
+   "confirmed": 9,
+   "frameworks": 2,
+   "sole_value": 2620607.12,
+   "latest": "2026-12-02",
+   "buyers": "UK SHARED BUSINESS SERVICES LIMITED; Jisc Services Limited; Jisc",
+   "list": [
+    {
+     "date": "2026-12-02",
+     "buyer": "JISC",
+     "title": "Juniper Network Components",
+     "value": 1000000.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07c872"
+    },
+    {
+     "date": "2026-11-26",
+     "buyer": "UK Research and Innovation",
+     "title": "DDaT26555 - software, hardware and support",
+     "value": 25269.85,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07c4ab"
+    },
+    {
+     "date": "2025-06-16",
+     "buyer": "Jisc Services Limited",
+     "title": "Network Solution Framework",
+     "value": 160000000.0,
+     "shared": true,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-04b3c4"
+    },
+    {
+     "date": "2025-04-03",
+     "buyer": "UK SHARED BUSINESS SERVICES LIMITED",
+     "title": "Juniper equipment Support",
+     "value": 142586.97,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/e18112da-eef9-4330-bf86-27d636f7e137"
+    },
+    {
+     "date": "2025-03-11",
+     "buyer": "Jisc",
+     "title": "Network Equipment Framework Agreement",
+     "value": 172500000.0,
+     "shared": true,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-04eb48"
+    }
+   ]
   }
  },
  "06329180": {
-  "rank": 128,
+  "rank": 127,
   "confidence": "Medium",
   "confidence_reasons": "missing cash; two years read; only adjacent to the thesis; recurring revenue estimated",
   "why": [],
@@ -6979,10 +9760,13 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "02697046": {
-  "rank": 129,
+  "rank": 128,
   "confidence": "Medium",
   "confidence_reasons": "figures checked against the filing; two years read; only adjacent to the thesis",
   "why": [
@@ -7026,10 +9810,56 @@
    "evidence": "Civil and fibre-optic engineering, installation and maintenance.",
    "source": "ERH accounts (filed Dec 2024), principal activity",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 4,
+   "confirmed": 2,
+   "frameworks": 2,
+   "sole_value": 277437.54,
+   "latest": "2026-12-22",
+   "buyers": "Cardiff Council; The Chief Constable of Thames Valley Police; Police and Crime Commissioner for Gwent",
+   "list": [
+    {
+     "date": "2026-12-22",
+     "buyer": "The Chief Constable of Thames Valley Police",
+     "title": "AUTOMATIC NUMBERPLATE RECOGNITION (ANPR), SERVICING, MAINTENANCE AND ASSOCIATED SERVICES",
+     "value": 180516.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07d8c6"
+    },
+    {
+     "date": "2026-10-27",
+     "buyer": "Cardiff Council",
+     "title": "(Contract modification notice) South East & Mid Wales Highways & Civil Engineering Framework (SEWH4)",
+     "value": 230000000.0,
+     "shared": true,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-029434"
+    },
+    {
+     "date": "2025-12-15",
+     "buyer": "Police and Crime Commissioner for Gwent",
+     "title": "Purchase and Installation of ANPR Cameras",
+     "value": 96921.54,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-05f561"
+    },
+    {
+     "date": "2022-05-20",
+     "buyer": "Caerphilly County Borough Council",
+     "title": "Purchase & Hire of Operated & Non Operated Plant and Equipment",
+     "value": 8000000.0,
+     "shared": true,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-02e673"
+    }
+   ]
   }
  },
  "04503928": {
-  "rank": 130,
+  "rank": 129,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing; only adjacent to the thesis",
   "why": [
@@ -7081,69 +9911,13 @@
    "evidence": "Moving to recurring cloud and managed services; operates in Ofcom-regulated markets.",
    "source": "New Technology Group accounts (filed Jan 2026); Ofcom statement on inflation-linked price rises (Jul 2024, in force 17 Jan 2025)",
    "infra_confidence": "Low"
-  }
- },
- "04380546": {
-  "rank": 131,
-  "confidence": "Medium",
-  "confidence_reasons": "EBITDA estimated (no D&A found); only adjacent to the thesis",
-  "why": [],
-  "checks": [
-   "Probably owned by a private equity fund: check when it bought in",
-   "Sales fell 29% last year: find out why",
-   "EBITDA is estimated because depreciation is not tagged: confirm from the accounts",
-   "Only adjacent to the investment case: confirm it owns or runs infrastructure",
-   "Repeat revenue is read from the accounts, which rarely give renewal rates: get the contract list and renewal history"
-  ],
-  "history": [
-   {
-    "year": 2022,
-    "sales": 24369933.0,
-    "margin": -0.01234898758236225,
-    "basis": "Operating profit"
-   },
-   {
-    "year": 2023,
-    "sales": 24417062.0,
-    "margin": 0.00580438383618799,
-    "basis": "Operating profit"
-   },
-   {
-    "year": 2024,
-    "sales": 29380521.0,
-    "margin": 0.02227526870609272,
-    "basis": "Operating profit"
-   },
-   {
-    "year": 2025,
-    "sales": 20980894.0,
-    "margin": 0.02662956116169311,
-    "basis": "Operating profit"
-   }
-  ],
-  "ebitda": 558712.0,
-  "interest_cover": 18.108838686675526,
-  "revenue_mix": "Strategic report: building contracted recurring revenue as a managed service provider",
-  "revenue_mix_source": "Vcg Technology Services Limited accounts, latest filing (read 26 Nov 2026)",
-  "capex_share": 0.011945101065430529,
-  "infra_test": {
-   "revenue_type": "merchant",
-   "revenue_type_basis": "described",
-   "contract_length": "1\u20133 years",
-   "contract_length_basis": "inferred",
-   "inflation_linkage": "unknown",
-   "inflation_basis": "inferred",
-   "infra_tier": "hybrid",
-   "tier_reason": null,
-   "barriers_to_entry": null,
-   "essential_service": null,
-   "evidence": "Building contracted recurring revenue as a managed service provider.",
-   "source": "VCG accounts (filed Dec 2025), strategic report",
-   "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "05942331": {
-  "rank": 132,
+  "rank": 130,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing; only adjacent to the thesis",
   "why": [
@@ -7200,10 +9974,13 @@
    "evidence": "Project implementation plus maintenance of video conferencing systems.",
    "source": "York Telecom accounts (filed Jun 2025), strategic report",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "04021816": {
-  "rank": 133,
+  "rank": 131,
   "confidence": "Medium",
   "confidence_reasons": "EBITDA estimated (no D&A found); two years read; only adjacent to the thesis; recurring revenue estimated",
   "why": [],
@@ -7245,10 +10022,29 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 1,
+   "confirmed": 0,
+   "frameworks": 0,
+   "sole_value": 24000.0,
+   "latest": "2026-07-17",
+   "buyers": "Mid and West Wales Fire and Rescue Authority",
+   "list": [
+    {
+     "date": "2026-07-17",
+     "buyer": "Mid and West Wales Fire and Rescue Authority",
+     "title": "2G CSD Sim cards",
+     "value": 24000.0,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-0681f0"
+    }
+   ]
   }
  },
  "04841830": {
-  "rank": 134,
+  "rank": 132,
   "confidence": "Low",
   "confidence_reasons": "numbers flagged",
   "why": [
@@ -7295,10 +10091,47 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 3,
+   "confirmed": 2,
+   "frameworks": 0,
+   "sole_value": 327800.76,
+   "latest": "2024-08-13",
+   "buyers": "FINANCIAL SERVICES COMPENSATION SCHEME LIMITED; Flagship Housing Group",
+   "list": [
+    {
+     "date": "2024-08-13",
+     "buyer": "FINANCIAL SERVICES COMPENSATION SCHEME LIMITED",
+     "title": "Data link connection to WAR site (BofE)",
+     "value": 36000.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/c0e950d9-4f8d-46e7-a385-c1ff8808ecb7"
+    },
+    {
+     "date": "2022-10-24",
+     "buyer": "FINANCIAL SERVICES COMPENSATION SCHEME LIMITED",
+     "title": "One-off Back-up Service",
+     "value": 86000.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/da79f3f3-14e5-4da5-8ab3-7bf7f4e56d88"
+    },
+    {
+     "date": "2022-01-14",
+     "buyer": "Flagship Housing Group",
+     "title": "SD WAN",
+     "value": 205800.76,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/4ebb47bd-5215-4764-bbdb-2149bdeacbe4"
+    }
+   ]
   }
  },
  "02893478": {
-  "rank": 135,
+  "rank": 133,
   "confidence": "High",
   "confidence_reasons": "",
   "why": [
@@ -7357,10 +10190,65 @@
    "evidence": "Mast build programmes for mobile operators.",
    "source": "Teligent accounts (filed Aug 2026), strategic report",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 6,
+   "confirmed": 4,
+   "frameworks": 0,
+   "sole_value": 50000000.0,
+   "latest": "2025-11-18",
+   "buyers": "Home Office; The Home Office; ATAMIS LTD",
+   "list": [
+    {
+     "date": "2025-11-18",
+     "buyer": "Home Office",
+     "title": "SRN ADB Services for Telecoms Mast Base Station Sites-Teligent Ltd 2021/25 - Publication",
+     "value": 0.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/ca03096a-90bd-48bf-900e-6a37035e2efc"
+    },
+    {
+     "date": "2024-10-22",
+     "buyer": "Home Office",
+     "title": "SRN ADB Services for Telecoms Mast Base Station Sites-Teligent Ltd 2021/25 - Publication",
+     "value": 0.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/88200b65-e8ae-41c3-b433-3d8a4c17670c"
+    },
+    {
+     "date": "2024-10-17",
+     "buyer": "Home Office",
+     "title": "The Supply of Acquisition, Design and Build Services for Telecoms Mast Base Station Sites for the Emergency Services Mobile Communications Programme (ESMCP) and Shared Rural Network (SRN) - Teligent Ltd",
+     "value": 0.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/d8882c71-316c-464e-a5cc-4a63ba568085"
+    },
+    {
+     "date": "2024-04-24",
+     "buyer": "Home Office",
+     "title": "The Supply of Acquisition, Design and Build Services for Telecoms Mast Base Station Sites for the Emergency Services Mobile Communications Programme (ESMCP) and Shared Rural Network (SRN) - Teligent Ltd",
+     "value": 10000000.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/dc1a6238-753a-4efa-b8c9-88a42ec946a6"
+    },
+    {
+     "date": "2023-11-02",
+     "buyer": "The Home Office",
+     "title": "The Supply of Acquisition, Design and Build Services for Telecoms Mast Base Station Sites for the Emergency Services Mobile Communications Programme (ESMCP) and Shared Rural Network (SRN) - Teligent Ltd",
+     "value": 10000000.0,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/9aba712f-7f4d-4fcd-a089-dcd448b94ea0"
+    }
+   ]
   }
  },
  "07780713": {
-  "rank": 136,
+  "rank": 134,
   "confidence": "Low",
   "confidence_reasons": "figures read from the accounts text, not yet checked; two years read; recurring revenue estimated",
   "why": [
@@ -7403,10 +10291,56 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 4,
+   "confirmed": 3,
+   "frameworks": 1,
+   "sole_value": 27491932.0,
+   "latest": "2026-12-18",
+   "buyers": "Network Rail Infrastructure Ltd; Transport for London; NORTHERN TRAINS LIMITED",
+   "list": [
+    {
+     "date": "2026-12-18",
+     "buyer": "Network Rail Infrastructure Ltd",
+     "title": "Southern Region Minor Works Telecoms Framework",
+     "value": 40000000.0,
+     "shared": true,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07d6b3"
+    },
+    {
+     "date": "2026-07-01",
+     "buyer": "Transport for London",
+     "title": "BT Megastream Enabling Works Delivery",
+     "value": 111932.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06c1c6"
+    },
+    {
+     "date": "2025-05-15",
+     "buyer": "NORTHERN TRAINS LIMITED",
+     "title": "Service and support Agreement covering CCTV, Automatic Passenger Counting, Media screens and Single Point Sign On",
+     "value": 7350000.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-0512d8"
+    },
+    {
+     "date": "2024-05-01",
+     "buyer": "Merseytravel",
+     "title": "Merseytravel Train Connectivity and Information System (TCIS) Project",
+     "value": 20030000.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-04568e"
+    }
+   ]
   }
  },
  "03868503": {
-  "rank": 137,
+  "rank": 135,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing; only adjacent to the thesis",
   "why": [
@@ -7458,10 +10392,65 @@
    "evidence": "IT consultancy, maintenance and hardware; the growing hardware-as-a-service part runs on 3\u20137 year terms.",
    "source": "Medhurst accounts (filed Jul 2026), accounting policy",
    "infra_confidence": "Medium"
+  },
+  "contracts": {
+   "awards": 21,
+   "confirmed": 13,
+   "frameworks": 13,
+   "sole_value": 6180501.33,
+   "latest": "2026-12-10",
+   "buyers": "enFrame CIC; Crown Commercial Service; Crescent Purchasing Consortium Limited",
+   "list": [
+    {
+     "date": "2026-12-10",
+     "buyer": "Kent County Council (T/a Procurement Services)",
+     "title": "IT Hardware, ITAD and Associates Services",
+     "value": 250000000.0,
+     "shared": true,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-055242"
+    },
+    {
+     "date": "2026-11-23",
+     "buyer": "GLF SCHOOLS",
+     "title": "Supply and Installation of a WiFi Network Infrastructure",
+     "value": 2437543.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06be2d"
+    },
+    {
+     "date": "2026-11-18",
+     "buyer": "HAMPSHIRE COUNTY COUNCIL",
+     "title": "IT Equipment for a Capital Build Project",
+     "value": 880000.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/b2019463-4369-4c6e-888f-59775f8521df"
+    },
+    {
+     "date": "2026-08-16",
+     "buyer": "PALLADIAN ACADEMY TRUST",
+     "title": "Palladian Academy Trust - ICT Managed Service",
+     "value": 2750000.0,
+     "shared": false,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-066ecb"
+    },
+    {
+     "date": "2026-07-22",
+     "buyer": "Crown Commercial Service",
+     "title": "Technology Services 4",
+     "value": 960000000.0,
+     "shared": true,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-04eac3"
+    }
+   ]
   }
  },
  "00714431": {
-  "rank": 138,
+  "rank": 136,
   "confidence": "High",
   "confidence_reasons": "only adjacent to the thesis",
   "why": [],
@@ -7521,67 +10510,13 @@
    "evidence": "Survey, design and installation projects; order book of contracts.",
    "source": "Fourway accounts (filed Dec 2025), strategic report",
    "infra_confidence": "Low"
-  }
- },
- "09180490": {
-  "rank": 139,
-  "confidence": "High",
-  "confidence_reasons": "only adjacent to the thesis",
-  "why": [],
-  "checks": [
-   "Margin moved between -23% and 6% over the years read: find out what drives it",
-   "Only adjacent to the investment case: confirm it owns or runs infrastructure",
-   "Repeat revenue is read from the accounts, which rarely give renewal rates: get the contract list and renewal history"
-  ],
-  "history": [
-   {
-    "year": 2021,
-    "sales": 18381930.0,
-    "margin": 0.055519142984441786,
-    "basis": "Operating profit"
-   },
-   {
-    "year": 2022,
-    "sales": 14821906.0,
-    "margin": -0.2317779508249479,
-    "basis": "Operating profit"
-   },
-   {
-    "year": 2023,
-    "sales": 17003298.0,
-    "margin": 0.013457683327081605,
-    "basis": "Operating profit"
-   },
-   {
-    "year": 2024,
-    "sales": 19246654.0,
-    "margin": 0.021420502493576285,
-    "basis": "Operating profit"
-   }
-  ],
-  "ebitda": 868427.0,
-  "interest_cover": 8.628749032001506,
-  "revenue_mix": "Strategic report: over 67,000 mobile connections and landline, VoIP and hosted services to over 4,000 businesses",
-  "revenue_mix_source": "Ice Telecommunications Ltd accounts, latest filing (read 26 Nov 2026)",
-  "capex_share": 0.000819927514804435,
-  "infra_test": {
-   "revenue_type": "merchant",
-   "revenue_type_basis": "described",
-   "contract_length": "1\u20133 years",
-   "contract_length_basis": "inferred",
-   "inflation_linkage": "partial",
-   "inflation_basis": "stated",
-   "infra_tier": "hybrid",
-   "tier_reason": null,
-   "barriers_to_entry": null,
-   "essential_service": null,
-   "evidence": "Over 67,000 mobile connections and landline, VoIP and hosted services to 4,000+ businesses; the accounts book RPI-linked increases, which Ofcom bars in new small-business contracts since Jan 2025.",
-   "source": "ICE accounts (filed Aug 2025), revenue policy; Ofcom statement on inflation-linked price rises (Jul 2024, in force 17 Jan 2025)",
-   "infra_confidence": "Medium"
+  },
+  "contracts": {
+   "awards": 0
   }
  },
  "06567705": {
-  "rank": 140,
+  "rank": 137,
   "confidence": "Low",
   "confidence_reasons": "figures read by OCR, not yet checked; two years read; recurring revenue estimated",
   "why": [
@@ -7625,10 +10560,29 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 1,
+   "confirmed": 0,
+   "frameworks": 0,
+   "sole_value": 76815.0,
+   "latest": "2022-05-27",
+   "buyers": "Bournemouth Christchurch and Poole Council",
+   "list": [
+    {
+     "date": "2022-05-27",
+     "buyer": "Bournemouth Christchurch and Poole Council",
+     "title": "Installation of digital connectivity fibre at Pokesdown",
+     "value": 76815.0,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/0cad4d4c-a8a2-4988-a83c-13dd377180b1"
+    }
+   ]
   }
  },
  "SC211701": {
-  "rank": 141,
+  "rank": 138,
   "confidence": "Medium",
   "confidence_reasons": "figures checked against the filing; only adjacent to the thesis; recurring revenue estimated",
   "why": [
@@ -7687,10 +10641,29 @@
    "evidence": "Not read yet: business-type default",
    "source": "Business type (config/business_type.csv or sector default)",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 1,
+   "confirmed": 1,
+   "frameworks": 1,
+   "sole_value": null,
+   "latest": "2026-10-02",
+   "buyers": "Government Commercial Agency",
+   "list": [
+    {
+     "date": "2026-10-02",
+     "buyer": "Government Commercial Agency",
+     "title": "Mobile Voice and Data Services 2",
+     "value": 300000000.0,
+     "shared": true,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-04fc61"
+    }
+   ]
   }
  },
  "03971894": {
-  "rank": 142,
+  "rank": 139,
   "confidence": "High",
   "confidence_reasons": "two years read; only adjacent to the thesis; recurring revenue estimated",
   "why": [],
@@ -7732,10 +10705,29 @@
    "evidence": "New to the ranking: business-type default until read",
    "source": "Business type",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 1,
+   "confirmed": 1,
+   "frameworks": 0,
+   "sole_value": null,
+   "latest": "2026-12-21",
+   "buyers": "AFFINITY WATER LIMITED",
+   "list": [
+    {
+     "date": "2026-12-21",
+     "buyer": "AFFINITY WATER LIMITED",
+     "title": "UVDB Powered by Achilles QUDM for Goods, Works and Services",
+     "value": null,
+     "shared": true,
+     "match": "confirmed (company number)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-04e7a8"
+    }
+   ]
   }
  },
  "02946493": {
-  "rank": 143,
+  "rank": 140,
   "confidence": "High",
   "confidence_reasons": "figures checked against the filing; only adjacent to the thesis",
   "why": [],
@@ -7784,6 +10776,93 @@
    "evidence": "Distribution rights and product sales to an existing customer base.",
    "source": "Corporate Direct accounts (filed Sep 2026), strategic report",
    "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 1,
+   "confirmed": 0,
+   "frameworks": 0,
+   "sole_value": 10255.04,
+   "latest": "2026-01-12",
+   "buyers": "The Police and Crime Commissioner for Hertfordshire",
+   "list": [
+    {
+     "date": "2026-01-12",
+     "buyer": "The Police and Crime Commissioner for Hertfordshire",
+     "title": "Gai-Tronics (Herts)",
+     "value": 10255.04,
+     "shared": false,
+     "match": "possible (name)",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06035d"
+    }
+   ]
+  }
+ },
+ "04380546": {
+  "rank": 141,
+  "confidence": "Low",
+  "confidence_reasons": "numbers flagged",
+  "why": [],
+  "checks": [
+   "Probably owned by a private equity fund: check when it bought in",
+   "Interest cover only 0.8x: check how much debt it already carries",
+   "EBITDA is estimated because depreciation is not tagged: confirm from the accounts",
+   "Only adjacent to the investment case: confirm it owns or runs infrastructure",
+   "Repeat revenue is read from the accounts, which rarely give renewal rates: get the contract list and renewal history"
+  ],
+  "history": [
+   {
+    "year": 2022,
+    "sales": 24369933.0,
+    "margin": -0.01234898758236225,
+    "basis": "Operating profit"
+   },
+   {
+    "year": 2023,
+    "sales": 24417062.0,
+    "margin": 0.00580438383618799,
+    "basis": "Operating profit"
+   },
+   {
+    "year": 2024,
+    "sales": 29380521.0,
+    "margin": 0.02227526870609272,
+    "basis": "Operating profit"
+   },
+   {
+    "year": 2025,
+    "sales": 20980894.0,
+    "margin": 0.02662956116169311,
+    "basis": "Operating profit"
+   },
+   {
+    "year": 2026,
+    "sales": 22174733.0,
+    "margin": 0.00106093723879336,
+    "basis": "Operating profit"
+   }
+  ],
+  "ebitda": 23526.0,
+  "interest_cover": 0.7625190419084044,
+  "revenue_mix": "Strategic report: building contracted recurring revenue as a managed service provider",
+  "revenue_mix_source": "Vcg Technology Services Limited accounts, latest filing (read 26 Nov 2026)",
+  "capex_share": 0.011945101065430529,
+  "infra_test": {
+   "revenue_type": "merchant",
+   "revenue_type_basis": "described",
+   "contract_length": "1\u20133 years",
+   "contract_length_basis": "inferred",
+   "inflation_linkage": "unknown",
+   "inflation_basis": "inferred",
+   "infra_tier": "hybrid",
+   "tier_reason": null,
+   "barriers_to_entry": null,
+   "essential_service": null,
+   "evidence": "Building contracted recurring revenue as a managed service provider.",
+   "source": "VCG accounts (filed Dec 2025), strategic report",
+   "infra_confidence": "Low"
+  },
+  "contracts": {
+   "awards": 0
   }
  }
 }

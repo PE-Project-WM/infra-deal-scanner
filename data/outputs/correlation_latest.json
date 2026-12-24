@@ -1,5 +1,5 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "top_n": {
   "n": 10,
   "effective_bets": 5.2,
@@ -112,18 +112,19 @@
  },
  "top_20": {
   "n": 20,
-  "effective_bets": 6.4,
+  "effective_bets": 6.1,
   "flag": "green",
   "factors": [
    {
     "factor": "Altnet funding and interest rates",
-    "share": 0.24,
-    "exposure": 4.8,
-    "count": 5,
+    "share": 0.29,
+    "exposure": 5.8,
+    "count": 6,
     "flag": "green",
     "companies": [
-     "Cogent Communications UK",
      "Eunetworks Fiber UK",
+     "Cogent Communications UK",
+     "JSM Group Services",
      "VEA Group (85%)",
      "Rapid Response Telecoms (80%)",
      "Open Fibre Networks (70%)",
@@ -136,15 +137,14 @@
    },
    {
     "factor": "SME IT and telecoms spending",
-    "share": 0.22,
-    "exposure": 4.3,
-    "count": 4,
+    "share": 0.17,
+    "exposure": 3.4,
+    "count": 3,
     "flag": "green",
     "companies": [
-     "11:11 Systems UK",
      "Redwood Technologies Group",
      "Communicate Technology",
-     "Lumen Technologies Solutions UK",
+     "11:11 Systems UK",
      "Wifinity (20%)",
      "The Networking People (TNP) (15%)"
     ],
@@ -456,13 +456,13 @@
  "deal_type_counts": {
   "ranked": {
    "Between buckets": 42,
-   "Under pressure": 36,
+   "Under pressure": 34,
    "Steady compounder": 30,
-   "High-growth": 30,
-   "Numbers to check": 5
+   "High-growth": 29,
+   "Numbers to check": 6
   },
   "watchlist": {
-   "Under pressure": 23,
+   "Under pressure": 24,
    "Growth infrastructure": 18,
    "Numbers to check": 1
   }
