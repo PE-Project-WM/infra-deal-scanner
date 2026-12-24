@@ -249,6 +249,7 @@ if __name__ == '__main__':
                         'Illustrative only: projections are simple percentage assumptions, not management forecasts. Public data only; not investment advice.'])
     build_labels(wb)
     build_flags(wb)
+    build_contracts(wb, SECTOR, R, [(p['num'], p['name']) for p in PICKS])
     build_notes(wb)
     wb.save(out_path)
     print('saved', out_path)

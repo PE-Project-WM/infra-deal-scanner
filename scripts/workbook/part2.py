@@ -291,3 +291,48 @@ def build_infra_test(wb):
     counts = T['revenue_type'].value_counts().to_dict(), T['infra_tier'].value_counts().to_dict(), T['infra_confidence'].value_counts().to_dict()
     for k, (lab, d) in enumerate(zip(['Revenue type', 'Infra tier', 'Confidence'], counts)):
         ws.cell(row=n + k, column=2, value=f'{lab}: ' + ', '.join(f'{a} {b}' for a, b in d.items())).font = font(color='595959', italic=True, size=9)
+
+
+def build_contracts(wb, sector, R, picks):
+    """picks: [(company number, short name)] of the valued companies."""
+    """Public contract awards (Find a Tender, Contracts Finder; scripts/contracts.py). Shown, not scored."""
+    pm, ps = f'{_REPO}/data/contracts/matches.csv', f'{_REPO}/data/contracts/summary.csv'
+    if not (_os.path.exists(pm) and _os.path.exists(ps)):
+        return
+    U = _pd.read_csv(ps, dtype={'CompanyNumber': str})
+    U = U[U['sector'] == sector].set_index('CompanyNumber')
+    M = _pd.read_csv(pm, dtype={'CompanyNumber': str}, keep_default_na=False)
+    M = M[M['sector'] == sector]
+    ws = wb.create_sheet('Contracts')
+    title(ws, 'Public contracts: awards on Find a Tender and Contracts Finder since 2021',
+          'Matched by Companies House number (confirmed) or by name (possible). A framework value is the whole framework, shared by '
+          'every supplier, not this company\'s income. Shown for information; not part of the score.')
+    header_row(ws, 4, ['Rank', 'Company', 'Awards found', 'Of which frameworks', 'Matched by number', 'Won alone (£m)', 'Latest award', 'Main buyers'])
+    top = R.head(25)
+    for i, (_, r) in enumerate(top.iterrows()):
+        u = U.loc[r['CompanyNumber']] if r['CompanyNumber'] in U.index else None
+        vals = [int(r['rank']), str(r['CompanyName']).title()] + ([int(u['awards']), int(u['frameworks']), int(u['confirmed']),
+                round(u['sole_supplier_value_gbp'] / 1e6, 2) if _pd.notna(u['sole_supplier_value_gbp']) else None, u['latest_award'], u['main_buyers']]
+                if u is not None else [0, 0, 0, None, 'none found', ''])
+        for j, v in enumerate(vals, 1):
+            c = ws.cell(row=5 + i, column=j, value=v); c.font = font(); c.border = BOX
+    r0 = 5 + len(top) + 2
+    ws.cell(row=r0, column=1, value='Awards to the three valued companies (most recent first)').font = font(bold=True)
+    heads = ['Company', 'Date', 'Buyer', 'Title', 'Value (£m)', 'Shared or framework', 'Contract start', 'Contract end', 'Match', 'Notice']
+    header_row(ws, r0 + 1, heads)
+    row = r0 + 2
+    for num, name in picks:
+        g = M[M['CompanyNumber'] == num].sort_values('date', ascending=False).drop_duplicates(['ocid', 'award_id'])
+        if not len(g):
+            ws.cell(row=row, column=1, value=name).font = font(); ws.cell(row=row, column=3, value='None found').font = font(); row += 1
+            continue
+        for _, x in g.head(25).iterrows():
+            v = _pd.to_numeric(x['value'], errors='coerce')
+            shared = str(x['framework']) == 'True' or str(x['n_suppliers']) not in ('1', '1.0')
+            vals = [name, x['date'], x['buyer'], x['title'] or x['award_title'], round(v / 1e6, 3) if _pd.notna(v) else None,
+                    'yes' if shared else 'no', x['start'], x['end'], x['match'], x['url']]
+            for j, val in enumerate(vals, 1):
+                c = ws.cell(row=row, column=j, value=val); c.font = font(); c.border = BOX
+            row += 1
+    for j, w in enumerate([34, 12, 34, 50, 12, 14, 13, 13, 24, 60], 1):
+        ws.column_dimensions[get_column_letter(j)].width = w

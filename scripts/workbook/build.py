@@ -58,8 +58,10 @@ build_assumptions(wb)
 out = build_models(wb)
 build_valuation(wb, out)
 build_infra_test(wb)
+build_contracts(wb, 'digital', R, [(p[0], p[1]) for p in PICK])
 build_notes(wb)
 order = ['Shortlist', 'Valuation', 'Scorecard', 'Infra test', 'Assumptions', 'Models', 'Notes', 'Data']
+order = order[:4] + (['Contracts'] if 'Contracts' in wb.sheetnames else []) + order[4:]
 wb._sheets = [wb[n] for n in order]
 for ws in wb.worksheets:
     ws.sheet_view.showGridLines = False
