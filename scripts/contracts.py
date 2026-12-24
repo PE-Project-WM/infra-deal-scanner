@@ -87,6 +87,10 @@ def window(src, a, b, w, seen, depth=0):
     url, n, pages, urls, stale = API[src], 0, 0, set(), 0
     while url:
         if url in urls and params is None:
+            if (b - a).total_seconds() > 300:   # the next link loops: read the window again in two halves (seen releases are skipped)
+                print(f'  {src} {a}..{b}: next link repeats after {pages} pages, splitting', flush=True)
+                mid = a + (b - a) / 2
+                return n + window(src, a, mid, w, seen, depth + 1) + window(src, mid, b, w, seen, depth + 1)
             print(f'  {src} {a}..{b}: next link repeats after {pages} pages, stopping', flush=True); return n
         urls.add(url)
         pkg = get(url, params)
